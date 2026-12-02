@@ -1,0 +1,2137 @@
+string	a11y_cell_good_day	auspicious day
+string	a11y_cell_has_events	has events
+string	a11y_cell_lunar	lunar day %1$s, month %2$s
+string	a11y_day_number	Day %1$s
+string	a11y_next_month	Next month
+string	a11y_open_day_detail	Open day details
+string	a11y_prev_month	Previous month
+string	accent_betel	Betel & areca
+string	accent_brocade	Highland brocade
+string	accent_bronze_drum	Đông Sơn drum
+string	accent_calligraphy	Calligraphy
+string	accent_carved_block	Woodblocks
+string	accent_cement_tile	Cement tiles
+string	accent_ceramic	Chu Đậu ceramics
+string	accent_classic	Classic
+string	accent_embroidery	Hand embroidery
+string	accent_festival_hut	Festival huts
+string	accent_folk_print	Đông Hồ prints
+string	accent_gilt	Red & gold lacquer
+string	accent_hanoi_print	Hàng Trống prints
+string	accent_hue_woodblock	Sình prints
+string	accent_lacquer	Lacquer
+string	accent_lantern	Revolving lantern
+string	accent_nacre	Mother-of-pearl
+string	accent_puppet	Water puppets
+string	accent_rock_garden	Rock garden
+string	accent_village_carving	Đình wood carving
+string	accent_village_temple	Village temple
+string	account_delete_confirm	Delete account? Events, tasks, plan templates, day notes, prayers, custom categories, family data, acquaintances, named people and your personal details backed up on the server will be permanently removed. Your other devices will stop syncing. Data on this device stays.
+string	account_delete_no	Cancel
+string	account_delete_relogin	Your sign-in has expired. Try deleting again.
+string	account_delete_wrong_account	The account you chose is not the one signed in.
+string	account_delete_yes	Delete
+string	account_delete	Delete account and server data
+string	account_deletion_pending	Account deletion pending
+string	account_failed	Sign-in failed. Please try again later.
+string	account_no_account	Couldn't sign in with Google. If this device has no Google account, add one in system settings and try again.
+string	account_sign_in_apple	Sign in with Apple
+string	account_sign_in	Sign in with Google
+string	account_sign_out_confirm	This device stops syncing until you sign in again. Keep or delete the data on this device?
+string	account_sign_out_keep	Keep data
+string	account_sign_out_wipe	Delete data
+string	account_sign_out	Sign out
+string	account_signing_in	Signing in…
+string	account_switch_merge	Merge into this account
+string	account_switch_message	This device has data from the previously signed-in account. Sync is paused until you choose.
+string	account_switch_pending	Not synced: this device has data from the previous account
+string	account_switch_title	Data from the previous account
+string	account_switch_wipe_message	Events, notes, tasks, family tree, profile and all other synced data of the previous account will be deleted from this device. That account's synced copy stays.
+string	account_switch_wipe	Delete from device
+string	account_sync_failed	Couldn’t sync
+string	account_sync_never	Not synced yet
+string	account_sync_now	Sync now
+string	account_synced	Synced: %1$s in, %2$s out
+string	account_syncing	Syncing…
+string	account_wipe_message	Events, notes, tasks, family tree, profile and all other synced data on this device will be deleted. The synced copy in your account stays.
+string	account_wipe_sign_out	Delete and sign out
+string	account_wipe_title	Delete data on this device?
+string	action_close	Close
+string	action_remove	Remove
+string	action_today	Today
+string	ai_busy	Working…
+string	ai_consent_accept	Agree
+string	ai_consent_body	The open text is sent to OpenAI through Lunaya’s server. Only when you tap.
+string	ai_consent_title	Send this text to OpenAI?
+string	ai_privacy_policy	Privacy policy
+string	ai_quota_exceeded	No requests left today. Try again tomorrow.
+string	ai_refused	No suggestions for this content.
+string	ai_remaining	%1$d left today
+string	ai_report_confirm	Send this content for us to review?
+string	ai_report_failed	Couldn’t send the report.
+string	ai_report_send	Send
+string	ai_report_sent	Report sent.
+string	ai_report	Report content
+string	ai_unavailable	Couldn’t connect.
+string	alarm_action_dismiss	Stop
+string	alarm_action_snooze	Snooze
+string	alarm_add	Add alarm
+string	alarm_clock_hour	%1$s hour
+string	alarm_clock_lunar_date	Lunar day %1$d, month %2$s
+string	alarm_clock_solar_date	%1$s, %2$d/%3$d/%4$d
+string	alarm_date	Date
+string	alarm_delete_message	The %1$s alarm will no longer ring.
+string	alarm_delete_title	Delete alarm?
+string	alarm_delete	Delete alarm
+string	alarm_edit	Edit alarm
+string	alarm_every_day	Every day
+string	alarm_first_day	1st
+string	alarm_from_events	From events
+string	alarm_from	From
+string	alarm_full_moon	15th
+string	alarm_good_hour_from	Auspicious hour from %1$s
+string	alarm_label	Label
+string	alarm_list_title	Alarms
+string	alarm_lunar_date	Lunar %1$d/%2$d
+string	alarm_new	New alarm
+string	alarm_notif_title	Alarm
+string	alarm_repeat_good_hour	Auspicious hour
+string	alarm_repeat_lunar_phase	Lunar 1st and 15th
+string	alarm_repeat_lunar_yearly	Lunar date every year
+string	alarm_repeat_once	Once
+string	alarm_repeat_weekly	Days of the week
+string	alarm_repeat	Repeat
+string	alarm_ring_silent	Ring in Silent mode
+string	anniversary_title	%1$s · %2$d-year anniversary
+string	app_name	Lunaya
+string	backup_change_file	Change
+string	backup_choose_file	Choose file…
+string	backup_count_acquaintances	Acquaintances
+string	backup_count_categories	Categories
+string	backup_count_checklist	Checklist items
+string	backup_count_events	Events
+string	backup_count_family	Family members
+string	backup_count_notes	Notes
+string	backup_count_pinned_holidays	Pinned holidays
+string	backup_count_prayers	Prayers
+string	backup_count_settings	Settings and appearance
+string	backup_count_templates	Plan templates
+string	backup_count_themes	Themes
+string	backup_count_todos	Tasks
+string	backup_damaged	This file can't be read.
+string	backup_decrypting	Decrypting…
+string	backup_empty	The file has no data.
+string	backup_encrypting	Encrypting…
+string	backup_entry	Export and import a backup file
+string	backup_export_failed	Could not save the file.
+string	backup_exported	Backup file saved.
+string	backup_export	Export file
+string	backup_file_password	File password
+string	backup_file_size	%1$s KB
+string	backup_forget_warning	If you forget the password, the file cannot be opened.
+string	backup_help_body	In the file: events, tasks, notes and quick notes, checklist items, plan templates, categories, family tree, prayers, acquaintances, birth date and time, installed themes, pinned holidays, appearance and calendar settings.\n\nNot in the file: tarot draw history, photos picked for cards, downloaded artwork and card decks (they can be downloaded again), your sign-in account.\n\nThe file is encrypted with the password you set and stays wherever you save it (on the device, iCloud Drive, Google Drive…). Lunaya does not upload it and does not keep the password.\n\nWhen importing: Merge keeps the data and settings on this device and takes the latest edit of any item changed in both places; Replace all swaps the data on this device for the file’s contents.
+string	backup_help	What a backup contains
+string	backup_hide_password	Hide password
+string	backup_imported	Imported %1$d items.
+string	backup_importing	Importing…
+string	backup_in_file	In this file
+string	backup_merge	Merge
+string	backup_newer_version	This file comes from a newer Lunaya. Update the app and open it again.
+string	backup_nothing_new	Nothing new.
+string	backup_open	Open
+string	backup_password_again	Repeat password
+string	backup_password	Password (at least 8 characters)
+string	backup_replace_confirm_settings	Replace all data on this device with the file? Events, notes, tasks and family trees not in the file are deleted, including on synced devices. Settings are taken from the file.
+string	backup_replace_confirm	Replace all data on this device with the file? Events, notes, tasks and family trees not in the file are deleted, including on synced devices.
+string	backup_replace	Replace all
+string	backup_show_password	Show password
+string	backup_tab_export	Export
+string	backup_tab_import	Import
+string	backup_title	Backup file
+string	backup_wrong_password	Wrong password, or the file is damaged.
+string	bai_tay_bac_10	Ten
+string	bai_tay_bac_11	Jack
+string	bai_tay_bac_12	Queen
+string	bai_tay_bac_13	King
+string	bai_tay_bac_1	Ace
+string	bai_tay_bac_2	Two
+string	bai_tay_bac_3	Three
+string	bai_tay_bac_4	Four
+string	bai_tay_bac_5	Five
+string	bai_tay_bac_6	Six
+string	bai_tay_bac_7	Seven
+string	bai_tay_bac_8	Eight
+string	bai_tay_bac_9	Nine
+string	bai_tay_chat_clubs	Clubs
+string	bai_tay_chat_diamonds	Diamonds
+string	bai_tay_chat_hearts	Hearts
+string	bai_tay_chat_spades	Spades
+string	bai_tay_history_clear_confirm	Clear the whole western card history? %1$s saved draws will be lost for good. Your tarot history and today’s card are not affected.
+string	bai_tay_history_empty	No cards turned over yet.
+string	bai_tay_history	Western card history
+string	bai_tay_mo_ta	What the card shows
+string	bai_tay_nhan	Western cards
+string	bai_tay_ten	%1$s of %2$s
+string	birth_gender_unknown_self	Gender not chosen — the trigram section assumes male
+string	birth_gender_unknown	Gender not recorded — the trigram section assumes male
+string	birth_of_mine	Mine
+string	birth_pick_family	View for someone else
+string	birth_pick	Date of birth
+string	birth_viewing	Viewing for %1$s
+string	block_12_con_giap	THIS DAY AND THE 12 ANIMALS
+string	block_am_duong	SOLAR / LUNAR
+string	block_can_chi	Can Chi
+string	block_day_number	Day number
+string	block_divider	Divider
+string	block_event_list	Events
+string	block_ghi_chu	NOTE
+string	block_gio_hoang_dao	AUSPICIOUS HOURS
+string	block_good_hours	Auspicious hours
+string	block_hoang_dao	DAY QUALITY
+string	block_holiday_banner	Holiday
+string	block_hop_tuoi	THIS DAY AND YOUR YEAR
+string	block_huong_xuat_hanh	TRAVEL DIRECTIONS
+string	block_image	Image
+string	block_lunar_date	Lunar date
+string	block_lunar_day_number	Lunar day number
+string	block_month_year	Month · Year
+string	block_ngay_ky	INAUSPICIOUS DAYS
+string	block_ngay_le	HOLIDAY
+string	block_ngu_hanh	FIVE ELEMENTS
+string	block_nhi_thap_bat_tu	TWENTY-EIGHT MANSIONS
+string	block_quote	Quote
+string	block_sao_tot_xau	GOOD / BAD STARS
+string	block_solar_term	Solar term
+string	block_spacer	Spacer
+string	block_task_list	Tasks
+string	block_tiet_khi	SOLAR TERM
+string	block_trang	MOON
+string	block_truc	DUTY OFFICER
+string	block_tuoi_xung	CLASHING AGES
+string	block_van_khan	PRAYERS
+string	block_viec_hop	SUITABLE FOR
+string	block_viec_ky	AVOID ON THIS DAY
+string	block_weekday	Weekday
+string	calendar_denied_hint	Calendar access is off.
+string	calendar_event_untitled	Untitled event
+string	calendar_name	Lunaya Calendar
+string	calendar_no_writable	No writable calendar on this device. Add a calendar account in system Settings first.
+string	calendar_source_add	Import calendar
+string	calendar_source_cancel	Cancel
+string	calendar_source_changed	The source changed. Reopen it to edit.
+string	calendar_source_discard	Discard the unsaved URL and source name? Existing calendar sources are kept.
+string	calendar_source_edit	Edit source
+string	calendar_source_failed	Could not update the source. Existing data is kept.
+string	calendar_source_name	Calendar name (optional)
+string	calendar_source_no_events	No events in the downloaded range
+string	calendar_source_open	Sources
+string	calendar_source_partial	A calendar source could not load for this month
+string	calendar_source_refresh	Refresh source
+string	calendar_source_remove_message	Remove “%1$s” and all events imported from this source on this device. Events you created are kept.
+string	calendar_source_remove	Remove calendar source
+string	calendar_source_subscribe	Subscribe
+string	calendar_source_too_large	The calendar exceeds the 2 MiB limit.
+string	calendar_source_url	Calendar URL
+string	calendar_source_working	Updating…
+string	calendar_sources_empty	No calendar sources
+string	calendar_sources_title	Calendar sources
+string	calendar_suggest_title	Ready-made sources
+string	calendar_synced	%1$s entries written
+string	calendar_url_invalid	Invalid URL. HTTPS or webcal is required.
+string	canchi_nam_prefix	year
+string	canchi_ngay_prefix	day
+string	canchi_thang_prefix	month
+string	card_ai_again	Suggest again
+string	card_ai_copy	Copy
+string	card_ai_greetings	Suggest messages
+string	card_ai_open	Suggest a greeting
+string	card_ai_tone_of	%1$s tone
+string	card_art_download	Download art
+string	card_art_failed	Couldn’t download this art
+string	card_countdown	Countdown
+string	card_filter_all	All
+string	card_group_elders	Grandparents
+string	card_group_formal	Classic
+string	card_group_fun	Fun
+string	card_group_holiday	Holidays
+string	card_group_kids	Kids
+string	card_group_office	Office
+string	card_group_teen	Teen
+string	card_hub_countdown	Countdown
+string	card_hub_custom	Another date →
+string	card_hub_greeting	Greeting
+string	card_hub_other	Other occasions
+string	card_hub_upcoming	Coming up
+string	card_make	Make a card
+string	card_message	Message
+string	card_my_photo	My photo
+string	card_own_words	Card with my own words
+string	card_photo_failed	Couldn’t open this photo
+string	card_photo_remove_message	The original stays in your photo library.
+string	card_photo_remove	Remove this photo
+string	card_share	Share image
+string	card_style_art_deco	Art Deco
+string	card_style_dongho	Đông Hồ
+string	card_style_embroidery	Embroidery
+string	card_style_lacquer	Lacquer
+string	card_style_modern	Modern
+string	card_style_mosaic	Mosaic
+string	card_style_papercut	Paper cut
+string	card_style_stained_glass	Stained glass
+string	card_template_balloons	Balloons
+string	card_template_big_text	Big text
+string	card_template_blossom	Tet blossoms
+string	card_template_calligraphy	Calligraphy
+string	card_template_childrens_day	Children
+string	card_template_christmas	Christmas
+string	card_template_comic	Comic
+string	card_template_confetti	Confetti
+string	card_template_cute_animals	Cute animals
+string	card_template_desk_calendar	Desk calendar
+string	card_template_doodle	Doodle
+string	card_template_double_fifth	Double Fifth
+string	card_template_elegant	Elegant
+string	card_template_fathers_day	Father's Day
+string	card_template_fortune	Fortune
+string	card_template_frame	Frame
+string	card_template_halloween	Halloween
+string	card_template_hung_kings	Hung Kings
+string	card_template_kitchen_gods	Kitchen Gods
+string	card_template_labour_day	May Day
+string	card_template_lantern_festival	Lantern
+string	card_template_large_print	Large print
+string	card_template_lotus	Lotus
+string	card_template_lunar_new_year_day_1_ornament	Tết Day 1 · Đại Việt
+string	card_template_lunar_new_year_day_1_teen	Tết Day 1 · Teen
+string	card_template_lunar_new_year_day_1	Tết Day 1
+string	card_template_lunar_new_year_day_2_ornament	Tết Day 2 · Đại Việt
+string	card_template_lunar_new_year_day_2_teen	Tết Day 2 · Teen
+string	card_template_lunar_new_year_day_2	Tết Day 2
+string	card_template_lunar_new_year_day_3_ornament	Tết Day 3 · Đại Việt
+string	card_template_lunar_new_year_day_3_teen	Tết Day 3 · Teen
+string	card_template_lunar_new_year_day_3	Tết Day 3
+string	card_template_lunar_new_year_day_4_ornament	Tết Day 4 · Đại Việt
+string	card_template_lunar_new_year_day_4_teen	Tết Day 4 · Teen
+string	card_template_lunar_new_year_day_4	Tết Day 4
+string	card_template_lunar_new_year_eve_ornament	New Year's Eve · Đại Việt
+string	card_template_lunar_new_year_eve_teen	New Year's Eve · Teen
+string	card_template_lunar_new_year_eve	New Year's Eve
+string	card_template_lunar_new_year_ornament	Tết · Đại Việt
+string	card_template_lunar_new_year_teen	Tết · Teen
+string	card_template_lunar_new_year	Tết
+string	card_template_mid_autumn	Mid-Autumn
+string	card_template_minimal	Minimal
+string	card_template_mothers_day	Mother's Day
+string	card_template_national_day	National Day
+string	card_template_neat	Neat
+string	card_template_neon	Neon
+string	card_template_new_year_day	New Year
+string	card_template_pixel	Pixel
+string	card_template_polaroid	Polaroid
+string	card_template_postcard	Postcard
+string	card_template_poster	Poster
+string	card_template_rainbow	Rainbow
+string	card_template_reunification_day	April 30
+string	card_template_sticker	Sticker
+string	card_template_teachers_day	Teachers
+string	card_template_valentine	Valentine
+string	card_template_vietnamese_womens_day	October 20
+string	card_template_vu_lan	Vu Lan
+string	card_template_womens_day	Women's Day
+string	card_title_condolence	Condolence card
+string	card_title_field	Title
+string	card_title_plain	Card
+string	card_title	Greeting card
+string	card_tone_formal	Formal
+string	card_tone_funny	Funny
+string	card_tone_warm	Warm
+string	cat_ca_nhan	Personal
+string	cat_cancel	Cancel
+string	cat_chung	General
+string	cat_color	Colour
+string	cat_cong_viec	Work
+string	cat_delete_msg_none	Delete “%1$s”. No events use this category.
+string	cat_delete_msg	Delete “%1$s”. %2$s event(s) using it will become “uncategorised” — the events themselves are kept.
+string	cat_delete_title	Delete category?
+string	cat_gia_dinh	Family
+string	cat_hen_ho	Date
+string	cat_name_required	Enter a category name
+string	cat_name	Category name
+string	cat_new	New category
+string	cat_ngay_gio	Death anniversary
+string	cat_save	Save
+string	cat_sinh_nhat	Birthday
+string	cat_viec_hy	Celebration
+string	cay_ban_menh	Birth element: %1$s
+string	cay_can_ngay_sinh	Needs a date of birth to find your element — pick one above.
+string	cay_cung_phi_cua	Natal trigram of %1$s: %2$s — favourable directions: %3$s
+string	cay_cung_phi	Your natal trigram: %1$s — favourable directions: %2$s
+string	cay_de_ban	Desk-sized
+string	cay_huong_dat	Place to the %1$s
+string	cay_nen_tranh	Plants that clash — better avoided
+string	cay_open_geomancy	See favourable directions on the geomancy compass →
+string	cay_tuong_sinh	Plants that nourish the element
+string	cay_tuong_tro	Plants of the same element
+string	cay_uu_tien_cua	suits both the plant and %1$s
+string	cay_uu_tien	suits both the plant and you
+string	cellular_always	Always allow
+string	cellular_ask	Ask first
+string	cg_chi_ngay	Branch of the day: %1$s
+string	cg_khong_neu	Not listed
+string	checklist_add	Add
+string	checklist_bai_none	No prayer
+string	checklist_bai_ten	Prayer: %1$s
+string	checklist_bai	Prayer
+string	checklist_copy_none	No other event has items to prepare yet.
+string	checklist_copy	Copy from another event
+string	checklist_delete_message	“%1$s” will be removed from this event’s list.
+string	checklist_delete_one	Delete item: %1$s
+string	checklist_delete	Delete this item
+string	checklist_edit	Edit
+string	checklist_moc_1_day	1 day before
+string	checklist_moc_days	%1$d days before
+string	checklist_moc_none	No due date
+string	checklist_moc_on_day	On the day
+string	checklist_moc	Due
+string	checklist_move_bottom	Move to bottom
+string	checklist_move_down	Move down
+string	checklist_move_top	Move to top
+string	checklist_move_up	Move up
+string	checklist_new	New item
+string	checklist_nguoi	Assignee
+string	checklist_progress	Prep %1$d/%2$d
+string	checklist_set_bai	Attach a prayer
+string	checklist_set_moc	Set due date
+string	checklist_title	To prepare
+string	checklist_write_failed	Couldn’t save. Try again.
+string	chon_chon	Select
+string	chon_dong	Done
+string	chon_ngay_chieu_tuoi	Check against two birth dates
+string	chon_ngay_dang_quet	Checking the next 60 days…
+string	chon_ngay_kieng	Against: %1$s
+string	chon_ngay_muc_duoc	Neutral
+string	chon_ngay_muc_ky	Best avoided
+string	chon_ngay_muc_tot	Suitable
+string	chon_ngay_nen	For: %1$s
+string	chon_ngay_nguoi_1	First person
+string	chon_ngay_nguoi_2	Second person
+string	chon_ngay_title	Pick a day
+string	chon_ngay_tom_tat	%1$d suitable days out of the next %2$d
+string	chon_ngay_xung_1	Clashes with first person
+string	chon_ngay_xung_2	Clashes with second person
+string	chon_ngay_xung_ca_hai	Clashes with both
+string	chu_tinh_hoa	Mars
+string	chu_tinh_kim	Venus
+string	chu_tinh_mat_trang	Moon
+string	chu_tinh_mat_troi	Sun
+string	chu_tinh_moc	Jupiter
+string	chu_tinh_tho	Saturn
+string	chu_tinh_thuy	Mercury
+string	clarity_clearest	Clearest
+string	clarity_clear	Clear
+string	clarity_normal	Normal
+string	compass_acquiring	Acquiring compass signal… If the needle stays still, wave the device in a figure-eight to calibrate.
+string	compass_calibrate	Magnetometer is uncalibrated — the reading may be off. Wave the device in a figure-eight for a few seconds, away from magnets, magnetic cases and steel-framed desks.
+string	compass_facing	Facing %1$s · %2$s
+string	compass_guide_intro	Three rings, from the outside in.
+string	compass_guide_quat	The two coloured sectors\n• Green: today’s Joy God direction.\n• Red: today’s Wealth God direction.\nBoth are looked up from the day’s stem, so they change daily. Each covers a full 45° sector rather than a thin ray.
+string	compass_guide_r1	1 · 360° scale\nTick marks and degree labels. The red arrow at the top shows the direction the phone is facing; the line below the dial reads out the degrees and the mountain name.
+string	compass_guide_r2	2 · Twenty-four mountains\nThe ring is split into 24 sectors of 15° each:\n• Twelve branches.\n• Eight stems, without Wu and Ji: those two belong to the centre and have no direction.\n• Four trigrams: Qian, Kun, Gen, Xun.\nEach mountain is centred on a multiple of 15°, so Zi runs from 352.5° to 7.5°.
+string	compass_guide_r3	3 · Eight directions\nNorth, northeast, east… Boundaries fall midway between two directions, so north wraps past 0°: from 337.5° to 22.5°.
+string	compass_guide_title	Reading the travel compass
+string	compass_guide_use	Using it\n• Hold the phone level and read the direction on the line below the dial.\n• Lowering the phone turns the dial, so tap Lock before reading.\n\nThe needle points to magnetic north, not true north. Magnetic declination in Vietnam is about 1°, less than half a sector, so it never changes the direction name.\n\nOn a phone without a magnetometer the dial still draws and both directions still read out; only the needle is missing.
+string	compass_no_sensor	This device has no magnetometer, so there is no needle. The two directions below are still correct for today.
+string	compass_plant_chip	Place plant
+string	compass_plant_title	Plant placement
+string	compass_son	Mountain %1$s
+string	compass_title	Travel compass
+string	confirm_delete_no	Cancel
+string	confirm_delete_yes	Delete
+string	convert_days_value	%1$s days
+string	convert_day	Day
+string	convert_from	From
+string	convert_include_end	Include end date
+string	convert_invalid	Enter a valid date
+string	convert_leap_month_too_short	Leap month %1$s of %2$s has only %3$s days
+string	convert_leap_month	Leap month
+string	convert_lunar_date	Lunar date
+string	convert_lunar_to_solar	Lunar → Solar
+string	convert_lunar_year	Lunar year
+string	convert_mode_convert	Convert
+string	convert_mode_distance	Between
+string	convert_mode_sexagenary	Stem-branch
+string	convert_month_too_short	Lunar month %1$s of %2$s has only %3$s days
+string	convert_month	Month
+string	convert_nam_am	Lunar year
+string	convert_nap_am_value	Nayin: %1$s · %2$s
+string	convert_no_leap	Year %1$s has no leap month %2$s
+string	convert_open_day	Open this day →
+string	convert_out_of_range	Only years 1900–2199 are supported
+string	convert_result_lunar	%1$s %2$s, year %3$s
+string	convert_same_years	Years with the same stem-branch
+string	convert_solar_date	Solar date
+string	convert_solar_to_lunar	Solar → Lunar
+string	convert_thang_am	Lunar month
+string	convert_title	Date Converter
+string	convert_to	To
+string	convert_unit_months	%1$s mo
+string	convert_unit_weeks	%1$s wk
+string	convert_unit_years	%1$s y
+string	convert_year	Year
+string	countdown_add	Add a countdown
+string	countdown_card_left	In
+string	countdown_card_title	Countdown card
+string	countdown_card_to	until %1$s
+string	countdown_card	Countdown card
+string	countdown_custom_day	Custom day
+string	countdown_custom_name	Name
+string	countdown_days	in %1$d days
+string	countdown_full_moon	Full moon, month %1$s
+string	countdown_new_moon	New moon, month %1$s
+string	countdown_note	Note
+string	countdown_options	Options
+string	countdown_pick_target	Pick a date
+string	countdown_pin	Pin
+string	countdown_show_lunar	Show lunar date
+string	countdown_target	Count to
+string	countdown_today	Today
+string	countdown_tomorrow	Tomorrow
+string	countdown_unit_days	days
+string	countdown_unpin	Unpin
+string	cung_bach_duong	Aries
+string	cung_bao_binh	Aquarius
+string	cung_bo_cap	Scorpio
+string	cung_cu_giai	Cancer
+string	cung_hoang_dao	ZODIAC SIGN
+string	cung_khoang	%1$s – %2$s
+string	cung_kim_nguu	Taurus
+string	cung_ma_ket	Capricorn
+string	cung_nhan_ma	Sagittarius
+string	cung_song_ngu	Pisces
+string	cung_song_tu	Gemini
+string	cung_su_tu	Leo
+string	cung_thien_binh	Libra
+string	cung_xu_nu	Virgo
+string	customize_accent	Accent
+string	customize_background	Background photo
+string	customize_block_colors	Block text colors
+string	customize_block_default	Theme
+string	customize_default_name	My theme
+string	customize_fix_contrast	Make readable
+string	customize_font_body	Body font
+string	customize_font_display	Heading font
+string	customize_grain	Grain
+string	customize_hard_to_read	Hard to read on this background
+string	customize_image_failed	Couldn't read the photo
+string	customize_ink	Text
+string	customize_level_light	Light
+string	customize_level_medium	Medium
+string	customize_level_off	Off
+string	customize_level_strong	Strong
+string	customize_name	Theme name
+string	customize_paper	Background
+string	customize_pattern	Pattern
+string	customize_pick_image	Choose photo
+string	customize_remove_image	Remove photo
+string	customize_save_as	Save as new theme
+string	customize_save	Save
+string	customize_size_body	Text size
+string	customize_size_day	Date size
+string	customize_stain	Stains
+string	customize_title	Customize theme
+string	daily_bg_anh_chup	Photo
+string	daily_bg_ban_mai	Dawn
+string	daily_bg_cat_giay	Paper cut
+string	daily_bg_de_thuong	Cute
+string	daily_bg_dem_trang	Moonlit night
+string	daily_bg_dip_le	Occasions
+string	daily_bg_dong_ho	Đông Hồ
+string	daily_bg_gallery_count	%1$d images
+string	daily_bg_gam_voc	Scenic Vietnam
+string	daily_bg_giay_muc	Ink wash
+string	daily_bg_gom_men_lam	Blue ceramics
+string	daily_bg_hien_dai	Modern
+string	daily_bg_in_use	In use
+string	daily_bg_lua_sen	Lotus Silk
+string	daily_bg_mau_nuoc	Watercolor
+string	daily_bg_off	Off
+string	daily_bg_phat_phap	Dharma
+string	daily_bg_pho_co	Old Quarters
+string	daily_bg_random	Random
+string	daily_bg_tet	Tết
+string	daily_bg_theme	From theme
+string	daily_bg_tranh_lua	Silk painting
+string	daily_bg_use	Use this set
+string	daily_bg_view	View set
+string	day_detail_see_all	See the full sheet: auspicious hours, stars, clashing ages…
+string	detail_back	Back
+string	detail_mo_chon_ngay	Pick a good day for this →
+string	detail_mo_ghi_chu	See all your notes →
+string	detail_mo_la_ban	Open travel compass →
+string	detail_them_ghi_chu	Add a note
+string	detail_tra_web	Search the web →
+string	donate_body	Lunaya is free and always will be — every feature is open to everyone. If it helps you, you can buy the developer a coffee.
+string	donate_failed	Payment didn’t go through
+string	donate_thanks_n	Thank you for supporting %1$s times!
+string	donate_thanks	Thank you for your support!
+string	donate_tier_coffee	A coffee
+string	donate_tier_generous	Generous
+string	donate_tier_lunch	A lunch
+string	donate_title	SUPPORT THE DEVELOPER
+string	download_gate_later	Later
+string	download_gate_message	Download “%1$s” · %2$s
+string	download_gate_start	Download
+string	download_gate_title	Using mobile data
+string	downloads_accent_art	Lookup screen art
+string	downloads_backgrounds	Daily backgrounds
+string	downloads_card_art	Card art
+string	downloads_cellular	Mobile data
+string	downloads_decks	Card decks
+string	downloads_delete_background_set_in_use	In use: the app downloads these again when needed.
+string	downloads_delete_background_set_message	Choosing this set again downloads it again.
+string	downloads_delete_background_set	Delete backgrounds: %1$s?
+string	downloads_delete_card_art_message	Cards use the built-in art.
+string	downloads_delete_card_art	Delete downloaded card art (%1$s)?
+string	downloads_delete_decks_message	The deck in use goes back to the one built into the app.
+string	downloads_delete_decks	Delete downloaded card decks (%1$s)?
+string	downloads_free	%1$s free on this device
+string	downloads_stored	Downloaded
+string	du_nien_dien_nien	Yan Nian
+string	du_nien_hoa_hai	Huo Hai
+string	du_nien_luc_sat	Liu Sha
+string	du_nien_ngu_quy	Wu Gui
+string	du_nien_phuc_vi	Fu Wei
+string	du_nien_sinh_khi	Sheng Qi
+string	du_nien_thien_y	Tian Yi
+string	du_nien_tuyet_menh	Jue Ming
+string	dur_hm	%1$dh %2$dm
+string	dur_m	%1$d min
+string	editor_apply	Apply
+string	editor_clear_all_confirm	Remove all %1$s blocks from the grid? The empty layout saves right away.
+string	editor_clear_all	Clear all
+string	editor_count	%1$s/%2$s blocks
+string	editor_delete_msg	Removes “%1$s” from the layout. You can add it back, but the position and size you set are lost.
+string	editor_delete_title	Remove block?
+string	editor_delete	Delete
+string	editor_grid_full	Grid is full — remove a block to add another
+string	editor_name_hint	Theme name
+string	editor_name_save	Save
+string	editor_name_title	Name this theme
+string	editor_no_gap	No free gap left — drag a block onto the grid and existing blocks will shift down
+string	editor_no_room	No room left in the grid
+string	editor_reset_confirm	Discard every change made in this session and return to the layout you started with?
+string	editor_reset_yes	Reset
+string	editor_reset	Reset to original
+string	editor_save_as	Save as new
+string	editor_save	Save
+string	editor_title	Edit layout
+string	encryption_auth_reason	Authenticate to see your recovery code
+string	encryption_checking	Checking…
+string	encryption_close	Close
+string	encryption_code_failed	Couldn’t check
+string	encryption_code_typo	Typo in the code
+string	encryption_code_unsaved	Not saved
+string	encryption_code_warning	Without this code, your other devices can’t open your data.
+string	encryption_code_wrong	Wrong code
+string	encryption_code	Recovery code
+string	encryption_copied	Copied
+string	encryption_copy	Copy
+string	encryption_creating	Creating…
+string	encryption_enable_failed	Couldn’t turn on
+string	encryption_enable	Turn on encryption
+string	encryption_enabling	Turning on…
+string	encryption_enter_code	Enter recovery code
+string	encryption_new_code_failed	Couldn’t create a code
+string	encryption_new_code	New recovery code
+string	encryption_reset_auth_reason	Authenticate to reset encryption
+string	encryption_reset_button	Reset
+string	encryption_reset_confirm_lost	Cloud data will be replaced with the data on this device. Your other devices will need the new recovery code.
+string	encryption_reset_confirm_on	Your other devices will need the new recovery code. The old code will stop working.
+string	encryption_reset_failed	Couldn’t reset
+string	encryption_reset_in_progress	Reset not finished yet
+string	encryption_resetting	Resetting…
+string	encryption_reset	Reset encryption
+string	encryption_saved	Saved
+string	encryption_share	Share
+string	encryption_status_key_missing	Reset needed
+string	encryption_status_needs_code	Recovery code needed
+string	encryption_status_off	Off
+string	encryption_status_on	On
+string	encryption_sync_needs_code	Recovery code needed to sync
+string	encryption_sync_unavailable	Couldn’t check encryption
+string	encryption_title	End-to-end encryption
+string	encryption_unlock	Unlock
+string	event_ai_checklist	Suggest preparation tasks
+string	event_ai_fill	Fill in
+string	event_ai_sentence_open	Fill from a sentence
+string	event_ai_sentence	Quick add from a sentence
+string	event_all_day_label	All day
+string	event_all_day	All day
+string	event_anniversary	Yearly anniversary
+string	event_by_lunar	By lunar date
+string	event_cancel	Cancel
+string	event_category_none	Uncategorised
+string	event_category	Category
+string	event_countdown_pin	Pin countdown
+string	event_countdown	Countdown
+string	event_date_invalid	Enter a valid date
+string	event_date	Date
+string	event_delete_confirm_checklist	Delete this event? Its reminder, system calendar entry and %1$s item(s) to prepare will be removed too.
+string	event_delete_confirm	Delete this event? Its reminder and system calendar entry go too.
+string	event_delete_following_confirm_checklist	The %1$s occurrence and all later ones will be deleted, with their reminders and %2$s item(s) to prepare.
+string	event_delete_following_confirm	The %1$s occurrence and all later ones will be deleted, with their reminders.
+string	event_delete_this_confirm_checklist	The %1$s occurrence will be deleted with its reminder and %2$s item(s) to prepare.
+string	event_delete_this_confirm	The %1$s occurrence and its reminder will be deleted.
+string	event_delete	Delete event
+string	event_deleting	Deleting…
+string	event_discard_new_checklist	This new event hasn’t been saved and will be discarded, along with %1$s item(s) to prepare.
+string	event_discard_no	Keep editing
+string	event_discard_title	Discard unsaved changes?
+string	event_discard_yes	Discard changes
+string	event_duration_days	%1$d days
+string	event_duration_day	%1$d day
+string	event_duration_hours	%1$d hours
+string	event_duration_hour	%1$d hour
+string	event_duration_minutes	%1$d minutes
+string	event_duration_minute	%1$d minute
+string	event_edit	Edit event
+string	event_end_before_start	The end date must be on or after the start date.
+string	event_end_date	End date
+string	event_field_location	Location
+string	event_field_notes	Notes
+string	event_field_title	Title
+string	event_hour	Hour
+string	event_import_add_copy	Add as new
+string	event_import_exists	This event is already on this device.
+string	event_import_open	Open
+string	event_import_title	Import event
+string	event_import_too_new	This event was made with a newer version of Lunaya than the one installed.
+string	event_import_unreadable	This event can’t be read.
+string	event_import_update	Update
+string	event_leap_month	Leap month
+string	event_load_failed	Could not open the event. Go back and try again.
+string	event_loading	Opening event…
+string	event_location_denied	Location permission not granted.
+string	event_location_failed	Could not get a location.
+string	event_location_loading	Getting location…
+string	event_lunar_label	lunar %1$s/%2$s
+string	event_minute	Minute
+string	event_multi_day	Spans several days
+string	event_new	New event
+string	event_people_add_name	Add “%1$s”
+string	event_people_add	Add
+string	event_people_name	Name
+string	event_people_remove	Remove %1$s
+string	event_people	People
+string	event_priority_days_unit	last days
+string	event_priority_days	Last %1$d days
+string	event_priority	High priority
+string	event_range_days	%1$s days
+string	event_range_label	%1$s – %2$s · %3$s days
+string	event_range_longer_than_repeat	Longer than the repeat cycle
+string	event_range_too_long	That range is too long — two years at most.
+string	event_reminder_after	Reminder %1$s after
+string	event_reminder_at_start	Reminder at start
+string	event_reminder_before	Reminder %1$s before
+string	event_reminder_kind_alarm	Alarm
+string	event_reminder	Remind me
+string	event_repeat_forever	No end
+string	event_repeat_until_before_start	Before the first occurrence
+string	event_repeat_until_label	%1$s, until %2$s
+string	event_repeat_until	Repeat until
+string	event_repeat	Repeat
+string	event_save	Save
+string	event_saving	Saving…
+string	event_scope_all	All events
+string	event_scope_delete_title	Delete recurring event
+string	event_scope_edit_title	Edit recurring event
+string	event_scope_following	This and following events
+string	event_scope_this	This event
+string	event_share_file	Calendar file
+string	event_share_link	Link
+string	event_share_text	Text
+string	event_share	Share event
+string	event_started_days_ago	Started %1$d days ago
+string	event_started_yesterday	Started yesterday
+string	event_time_end	Ends
+string	event_time_start	Starts
+string	event_time	Time
+string	event_title_required	Enter a title
+string	event_use_current_location	Use current location
+string	event_view_edit	Edit
+string	event_write_failed	Could not complete the action. Your draft is still here so you can try again.
+string	events_empty	No events yet
+string	events_pane_empty	Nothing selected.
+string	events_past_delete_failed	Couldn’t delete. Try again.
+string	events_past_delete_many	Delete %1$s selected events? Their reminders, system calendar entries and items to prepare go too.
+string	events_past_delete_one	Delete the selected event? Its reminder, system calendar entry and items to prepare go too.
+string	events_past_delete_title	Delete past events
+string	events_past_delete	Delete (%1$d)
+string	events_past_empty	No past events
+string	events_past_load_failed	Couldn’t load the list.
+string	events_past_select_all	Select all
+string	events_past_select_none	Deselect all
+string	events_past_title	Past events
+string	events_sync_failed	Couldn’t sync
+string	events_synced	Synced
+string	events_title	Plan
+string	events_upcoming	Coming up
+string	ext_cal_empty	No calendars found on this device
+string	ext_cal_need_permission	Allow calendar access to list them
+string	ext_cal_own	Created by this app
+string	ext_cal_title	Calendars on this device
+string	family_deceased	Deceased
+string	family_memorial_no_date	Date of death unknown — add it to create a memorial reminder
+string	field_done	Done — hide keyboard
+string	font_large	Large
+string	font_medium	Medium
+string	font_small	Small
+string	force_update_body	The version you are running is too old. Please update to keep using Lunaya.
+string	force_update_button	Update
+string	force_update_title	Update required
+string	format_dmy	Day/Month
+string	format_mdy	Month/Day
+string	format_system	System
+string	format_time_12	12-hour
+string	format_time_24	24-hour
+string	format_ymd	Year-Month-Day
+string	gallery_all	Themes
+string	gallery_apply	Use this theme
+string	gallery_create	Create theme
+string	gallery_customize	Customize
+string	gallery_edit_layout	Edit layout
+string	gallery_export_failed	Couldn't export the file
+string	gallery_export	Export
+string	gallery_filter_all	All
+string	gallery_filter_dark	Dark
+string	gallery_filter_light	Light
+string	gallery_group_classic	Classic
+string	gallery_group_element	Suits %1$s
+string	gallery_group_mine	Mine
+string	gallery_group_seasonal	Occasions
+string	gallery_group_styled	Styled
+string	gallery_he_thong_note	Follows your phone’s light or dark setting
+string	gallery_import	Import file
+string	gallery_rename	Rename
+string	gallery_title	Choose a theme
+string	gallery_using	In use
+string	gallery_web_store	Web gallery
+string	geomancy_chau_bau	treasure, auspicious
+string	geomancy_du_nien_cua	For the birth year of %1$s: %2$s — %3$s
+string	geomancy_du_nien	For your birth year: %1$s — %2$s
+string	geomancy_group_bad	Bad
+string	geomancy_group_good	Good
+string	geomancy_guide_intro	Eight rings, from the outside in.
+string	geomancy_guide_r1	1 · 360° scale\nTick marks and degree labels. The red arrow at the top shows the direction the phone is facing.
+string	geomancy_guide_r2	2 · Eight Mansions cycle\nHow each direction relates to your natal trigram:\n• Green: the four favourable ones, Sheng Qi, Tian Yi, Yan Nian, Fu Wei.\n• Red: the four unfavourable ones, Jue Ming, Wu Gui, Liu Sha, Huo Hai.\nThis ring appears only once a birth date is set.
+string	geomancy_guide_r3	3 · Sixty penetrating dragons\nThe sixty-year cycle spread evenly around the circle, 6° each, starting at Jia-Zi on the first degree of Ren (337.5°). Green cells are the treasure dragons — auspicious.
+string	geomancy_guide_r4	4 and 5 · Heaven plate, human plate\nTwo rings offset 7.5° from the earth plate, one each way. They carry the same twenty-four mountains, only rotated, with labels in a lighter ink than the main ring.\n\nSources disagree about which plate is for receiving water and which for measuring peaks.
+string	geomancy_guide_r6	6 · Earth plate, 24 mountains\nThe main ring, 15° each:\n• Twelve branches.\n• Eight stems, without Wu and Ji: those two belong to the centre and have no direction.\n• Four trigrams: Qian, Kun, Gen, Xun.\nEach mountain is centred on a multiple of 15°, so Zi runs from 352.5° to 7.5°.
+string	geomancy_guide_r7	7 · Eight directions\nNorth, northeast, east… Boundaries fall midway between two directions, so north wraps past 0°: from 337.5° to 22.5°.
+string	geomancy_guide_r8	8 · Later Heaven trigrams\nEach trigram’s name and its three lines, read from the outside in. This is the Later Heaven arrangement: Qian at the northwest, Kan due north, Li due south; the Earlier Heaven order puts Qian in the south.\n\nThe taiji sits at the centre.
+string	geomancy_guide_title	Reading the compass
+string	geomancy_guide_use	Using it\n• Hold the phone level and read the direction on the line below the dial.\n• Lowering the phone turns the dial, so tap Lock before reading: one mountain spans only 15°, and a few degrees of hand tremor reads as a different one.\n\nThe needle points to magnetic north, not true north. Magnetic declination in Vietnam is about 1°, less than half a sector, so it never changes the direction name.
+string	geomancy_guide	Guide
+string	geomancy_hint	24 mountains · eight trigrams · degree scale
+string	geomancy_hung	off-mark, avoid
+string	geomancy_lock	Lock
+string	geomancy_long	Penetrating dragon: %1$s — %2$s
+string	geomancy_ring_dia	Earth plate
+string	geomancy_ring_nhan	Human plate
+string	geomancy_ring_thien	Heaven plate
+string	geomancy_title	Geomancy compass
+string	geomancy_tot	auspicious
+string	geomancy_unlock	Locked
+string	geomancy_xau	avoid
+string	ghi_chu_placeholder	Jot down something worth remembering…
+string	giai_gio_khoi	On %1$s days the %2$s presides over the %3$s hour.
+string	giai_gio_la_hac	The %1$s hour falls to the %2$s, an inauspicious (hắc đạo) spirit.
+string	giai_gio_la_hoang	The %1$s hour falls to the %2$s, an auspicious (hoàng đạo) spirit.
+string	giai_gio_nguoc_tot	The twelve spirits make this hour good and Lục Nhâm makes it bad; the books do not say which one prevails.
+string	giai_gio_nguoc_xau	The twelve spirits make this hour bad and Lục Nhâm makes it good; the books do not say which one prevails.
+string	giai_gio_tot	The books count it a good hour, fit for any undertaking.
+string	giai_gio_xau	The books count it a bad hour, to be avoided for any undertaking.
+string	giai_ln_dem	Lunar month %1$d lands on %2$s, day %3$d on %4$s and the %5$s hour on %6$s.
+string	giai_ngay_hac	• Shenshu Jing: an inauspicious day is no day for breaking ground, building, moving house, long journeys or weddings.\n• Xieji Bianfang Shu: what to do or avoid depends on the day's other good and bad stars.
+string	giai_ngay_hoang	• Shenshu Jing: an auspicious day suits any undertaking.\n• Xieji Bianfang Shu: what to do or avoid depends on the day's other good and bad stars.
+string	giai_ngay_khoi	In lunar month %1$d the %2$s presides over %3$s days.
+string	giai_ngay_la_hac	This %1$s day falls to the %2$s, an inauspicious (hắc đạo) spirit.
+string	giai_ngay_la_hoang	This %1$s day falls to the %2$s, an auspicious (hoàng đạo) spirit.
+string	giai_than_dau	The %1$s comes first among the six auspicious (hoàng đạo) spirits.
+string	go_to_date	Go to date
+string	good_hours_next	%2$s starts in %1$s
+string	good_hours_now	Now in the %1$s hour
+string	gq_cham	TAP TO CAST
+string	gq_dai_tuong	Great Images commentary
+string	gq_gieo_lai	Cast again
+string	gq_hao_am	yin
+string	gq_hao_dong_a11y	%1$s · changing
+string	gq_hao_dong	Changing lines: %1$s
+string	gq_hao_dung	Governing line · %1$s
+string	gq_hao_duong	yang
+string	gq_hao_so	Line %1$d · %2$s
+string	gq_hao_tu	Lines that are moving
+string	gq_khong_hao_dong	No changing line — the hexagram does not transform.
+string	gq_lan	Line %1$d / 6
+string	gq_noi_ngoai	%1$s above · %2$s below
+string	gq_quai_tu	The judgement
+string	gq_que_bien	Transformed hexagram
+string	greeting_audience_colleagues	Colleagues
+string	greeting_audience_friends	Friends
+string	greeting_audience_grandparents	Grandparents
+string	greeting_audience_kids	Kids
+string	greeting_audience_parents	Parents
+string	greeting_audience_teens	Teens
+string	greeting_occasion_anniversary	Anniversary
+string	greeting_occasion_baby	Baby milestones
+string	greeting_occasion_birthday	Birthday
+string	greeting_occasion_christmas	Christmas
+string	greeting_occasion_condolence	Condolences
+string	greeting_occasion_exams	Exams
+string	greeting_occasion_friendship	Friendship
+string	greeting_occasion_get_well	Get well
+string	greeting_occasion_good_luck	Good luck
+string	greeting_occasion_graduation	Graduation
+string	greeting_occasion_housewarming	Housewarming
+string	greeting_occasion_longevity	Longevity
+string	greeting_occasion_love	Love
+string	greeting_occasion_mid_autumn	Mid-Autumn
+string	greeting_occasion_new_year	New Year
+string	greeting_occasion_opening	Opening
+string	greeting_occasion_promotion	New job
+string	greeting_occasion_retirement	Retirement
+string	greeting_occasion_sorry	Apology
+string	greeting_occasion_teachers	Teachers
+string	greeting_occasion_tet	Tet
+string	greeting_occasion_thank_you	Thank you
+string	greeting_occasion_travel	Bon voyage
+string	greeting_occasion_valentine	Valentine's Day
+string	greeting_occasion_wedding	Wedding
+string	greeting_occasion_weekend	Weekend
+string	greeting_occasion_women	Women
+string	greeting_tone_funny	Funny
+string	group_about	About
+string	group_account	Account
+string	group_appearance	Appearance
+string	group_calendar	Calendar
+string	group_downloads	Downloads
+string	group_notifications	Notifications
+string	han_dia_vong	Địa Võng
+string	han_diem_vuong	Diêm Vương
+string	han_huynh_tuyen	Huỳnh Tuyền
+string	han_ngu_mo	Ngũ Mộ
+string	han_tam_kheo	Tam Kheo
+string	han_thien_la	Thiên La
+string	han_thien_tinh	Thiên Tinh
+string	han_toan_tan	Toán Tận
+string	hoangoc_luc_hoang_oc_meaning	hoang ốc: abandoned house
+string	hoangoc_luc_hoang_oc	Lục Hoang Ốc — bad
+string	hoangoc_ngu_tho_tu_meaning	thọ tử: death
+string	hoangoc_ngu_tho_tu	Ngũ Thọ Tử — bad
+string	hoangoc_nhat_cat_meaning	cát: auspicious
+string	hoangoc_nhat_cat	Nhất Cát — good
+string	hoangoc_nhi_nghi_meaning	nghi: favourable
+string	hoangoc_nhi_nghi	Nhì Nghi — good
+string	hoangoc_tam_dia_sat_meaning	địa sát: hostile ground
+string	hoangoc_tam_dia_sat	Tam Địa Sát — bad
+string	hoangoc_tu_tan_tai_meaning	tấn tài: wealth comes in
+string	hoangoc_tu_tan_tai	Tứ Tấn Tài — good
+string	holiday_icon_art	Illustrated
+string	holiday_icon_line	Line
+string	holiday_icon_off	Off
+string	holiday_icon_pastel	Pastel
+string	holiday_icon_seal	Seal
+string	holiday_icon_traditional	Traditional
+string	holiday_more_count	+%1$d
+string	holidays_empty	No holidays for this year.
+string	holidays_lunar	Lunar %1$s/%2$s
+string	holidays_month	MONTH %1$s
+string	holidays_next_year	Next year
+string	holidays_prev_year	Previous year
+string	holidays_title	Holidays
+string	hop_tuoi_huong_tot	Your favourable directions
+string	hop_tuoi_hy_than	Joy God is in the %1$s today — for you that is %2$s
+string	hop_tuoi_khong_xung	Does not clash with %1$s
+string	hop_tuoi_tai_than	Wealth God is in the %1$s today — for you that is %2$s
+string	hop_tuoi_xung	Clashes with %1$s
+string	horoscope_age	Lunar age %1$d · solar age %2$d
+string	horoscope_birth_empty	Not set
+string	horoscope_birth_label	Date of birth (solar)
+string	horoscope_female	Female
+string	horoscope_han	Yearly hardship
+string	horoscope_male	Male
+string	horoscope_need_birth	Enter your date of birth
+string	horoscope_star	Ruling star
+string	horoscope_tamtai_no	Not a Tam Tai year
+string	horoscope_tamtai_years	Tam Tai falls in %1$s — next: %2$d
+string	horoscope_tamtai_yes	This is a Tam Tai year
+string	horoscope_tamtai	Tam Tai
+string	horoscope_title	Yearly Fortune %1$d
+string	hours_bad	Inauspicious
+string	hours_good	Auspicious
+string	hours_ln_0	Great Peace
+string	hours_ln_1	Lingering
+string	hours_ln_2	Swift Joy
+string	hours_ln_3	Red Mouth
+string	hours_ln_4	Small Blessing
+string	hours_ln_5	Emptiness
+string	hours_open	See all 12 hours
+string	hours_than_0	Azure Dragon
+string	hours_than_10	Keeper of Life
+string	hours_than_11	Curved Array
+string	hours_than_1	Bright Hall
+string	hours_than_2	Heavenly Punishment
+string	hours_than_3	Vermilion Bird
+string	hours_than_4	Golden Coffer
+string	hours_than_5	Precious Light
+string	hours_than_6	White Tiger
+string	hours_than_7	Jade Hall
+string	hours_than_8	Heavenly Prison
+string	hours_than_9	Black Tortoise
+string	hours_title	Hours of %1$d/%2$d
+string	hrs_cung_phi	Trigram (Cung Phi)
+string	hrs_so_chu_dao	Life Path number
+string	hrs_tong_quan	OVERVIEW
+string	icon_style_title	App icon
+string	import_failed	Couldn't import.
+string	import_invalid	Invalid theme file.
+string	intent_days_left_one	%1$s · tomorrow
+string	intent_days_left	%1$s · in %2$s days
+string	intent_no_match	No match for “%1$s”
+string	intent_prep	%1$s of %2$s done
+string	intent_todo_added	Added “%1$s”
+string	intent_todo_question_today	Add “%1$s” for today?
+string	intent_todo_question	Add “%1$s” on %2$s?
+string	kimlau_khong_pham	Not affected
+string	kimlau_luc_suc	Kim Lâu Lục Súc — harms livestock
+string	kimlau_than	Kim Lâu Thân — harms the owner
+string	kimlau_the	Kim Lâu Thê — harms the wife
+string	kimlau_tu	Kim Lâu Tử — harms children
+string	kt_am	Yin
+string	kt_ban_ngay_dong	%1$s: %2$d h %3$d min · noon Sun at %4$d°
+string	kt_ban_ngay	Daylight
+string	kt_ca_dao	Folk sayings
+string	kt_can	Heavenly stem
+string	kt_chia_se	Share
+string	kt_chi	Earthly branch
+string	kt_dong_nam	%1$d: %2$s · %3$s
+string	kt_duong	Yang
+string	kt_giao_tiet	Begins
+string	kt_gio_truc_dong	%1$s and %2$s days: %3$s hour, %4$s
+string	kt_gio_truc	Hours it presides over
+string	kt_gio	Hours
+string	kt_ha_noi	Hanoi
+string	kt_hau_dong	%1$s: %2$s
+string	kt_hoa_giap	60-year cycle
+string	kt_khi_hau	Weather
+string	kt_kinh_do	Solar longitude %1$s°
+string	kt_lan_toi_ngay	Day: %1$s
+string	kt_lan_toi_thang	Month: lunar month %1$d of %2$d, from %3$s
+string	kt_lan_toi	Next
+string	kt_loi_sach	In the book
+string	kt_luc_nham	Lục Nhâm
+string	kt_mansion_meaning	Do and avoid
+string	kt_mansion_traits	Luminary · animal
+string	kt_mua_vu	Farming
+string	kt_muoi_hai_than	The twelve spirits
+string	kt_nam	Years
+string	kt_nap_am	Nạp âm
+string	kt_ngay_truc_dong	Lunar months %1$d and %2$d: %3$s days
+string	kt_ngay_truc	Days it presides over
+string	kt_ngu_am	note %1$s
+string	kt_nhi_thap_bat_tu	28 mansions
+string	kt_phep_luc_nham	Lục Nhâm hours
+string	kt_phong_tuc	Customs
+string	kt_tam_hau	Three pentads
+string	kt_ten_goi	Name
+string	kt_tiet_khi	24 solar terms
+string	kt_tiet	Sectional term
+string	kt_tp_hcm	Ho Chi Minh City
+string	kt_trong_am_lich	In the lunar calendar
+string	kt_trung_khi	Principal term
+string	ky_con_nuoc	Con Nước
+string	ky_duong_cong_ky	Dương Công Kỵ
+string	ky_nguyet_ky	Nguyệt Kỵ
+string	ky_sat_chu	Sát Chủ
+string	ky_tam_nuong	Tam Nương
+string	ky_tho_tu	Thọ Tử
+string	ky_van_su_khong_lanh	Vạn Sự Không Lành
+string	ky_vang_vong	Vãng Vong
+string	label_events	Events
+string	label_good_hours	Auspicious hours
+string	label_hac_dao	Inauspicious day
+string	label_hoang_dao	Auspicious day
+string	label_hy_than	God of Joy
+string	label_leap_month	leap
+string	label_leap_short	L
+string	label_lunar_short	lunar
+string	label_lunar	Lunar
+string	label_ngu_hanh_khac	overcomes
+string	label_ngu_hanh_sinh	generates
+string	label_no_events	No events
+string	label_no_ky	No inauspicious marks today
+string	label_none	None
+string	label_sao_tot	Good
+string	label_sao_xau	Bad
+string	label_solar_term	Solar term
+string	label_solar	Solar
+string	label_tai_than	God of Wealth
+string	label_tiet_khi_change	Changes
+string	label_tiet_khi_next	Next
+string	label_tiet_khi_now	Current
+string	label_tiet_khi_start	Begins
+string	lamnha_help	Explain
+string	lamnha_hoang_oc_rule	Count six stations in a loop: age 10 sits at Nhất Cát, 20 at Nhì Nghi, 30 at Tam Địa Sát, 40 at Tứ Tấn Tài, 50 at Ngũ Thọ Tử, 60 at Lục Hoang Ốc, 70 back at Nhất Cát. From your tens station, move one station per extra year. A bad station means avoid building. Not counted under 10.
+string	lamnha_hoang_oc_yours_exact	Lunar age %1$d sits at %2$s.
+string	lamnha_hoang_oc_yours	Lunar age %1$d: age %2$d sits at %3$s, %4$d more stations lead to %5$s.
+string	lamnha_hoang_oc	Hoang Ốc
+string	lamnha_kim_lau_rule	Divide your lunar age (tuổi mụ) by 9. A remainder of 1, 3, 6 or 8 is Kim Lâu: avoid starting a house.
+string	lamnha_kim_lau_yours	Lunar age %1$d divided by 9 leaves %2$d.
+string	lamnha_kim_lau	Kim Lâu
+string	lamnha_next_year	Nearest clear year: %1$d
+string	lamnha_ok	No taboo this year
+string	lamnha_pham	This year has a taboo
+string	lamnha_remainder	Remainder %1$s
+string	lamnha_tam_tai_rule	Three bad years in a row by birth-year animal, repeating every 12 years. Avoid building in those years.
+string	lamnha_tam_tai_yours	Born in a %1$s year: tam tai falls in %2$s years.
+string	licenses_intro	%1$s open-source libraries are used in this app.
+string	licenses_proprietary_note	Proprietary licence — see the vendor’s own terms page
+string	licenses_source	Library source code
+string	licenses_title	Open source licenses
+string	lich_thang_am	Lunar month %1$d
+string	lich_thang_nhuan	Leap month %1$d
+string	link_open_failed	Couldn't open
+string	loban_bad	Unlucky section
+string	loban_cung_ban	Bản
+string	loban_cung_benh	Bệnh
+string	loban_cung_co_doc	Cô Độc
+string	loban_cung_dinh	Đinh
+string	loban_cung_hai_am	Hại
+string	loban_cung_hai	Hại
+string	loban_cung_hiem_hoa	Hiểm Hoạ
+string	loban_cung_hung	Hưng
+string	loban_cung_kho	Khổ
+string	loban_cung_kiep	Kiếp
+string	loban_cung_ly	Ly
+string	loban_cung_nghia_am	Nghĩa
+string	loban_cung_nghia	Nghĩa
+string	loban_cung_nhan_loc	Nhân Lộc
+string	loban_cung_quan_am	Quan
+string	loban_cung_quan	Quan
+string	loban_cung_quy_nhan	Quý Nhân
+string	loban_cung_tai_am	Tài
+string	loban_cung_tai	Tài
+string	loban_cung_te_tuong	Tể Tướng
+string	loban_cung_that	Thất
+string	loban_cung_thien_tac	Thiên Tặc
+string	loban_cung_thien_tai_tot	Thiên Tài
+string	loban_cung_thien_tai_xau	Thiên Tai
+string	loban_cung_tu	Tử
+string	loban_cung_vuong	Vượng
+string	loban_empty	Enter a measurement to check
+string	loban_good	Lucky section
+string	loban_input	Measurement
+string	loban_note	Measure doorways with the openings ruler, not the solid-work one.
+string	loban_ruler_am_phan	38.8 cm · ancestral
+string	loban_ruler_duong_trach	42.9 cm · solid work
+string	loban_ruler_thong_thuy	52.2 cm · openings
+string	loban_sub_cung	Sub-section: %1$s
+string	loban_suggest_range	Anything from %1$s to %2$s stays in this section
+string	loban_suggest	Use %1$s — %2$s section
+string	loban_title	Lo Ban ruler
+string	loban_unit_cm	cm
+string	loban_unit_mm	mm
+string	loban_unit_m	m
+string	loban_use_am_phan	Graves and ancestral altars
+string	loban_use_duong_trach	Solid work: steps, counters, cabinets, beds
+string	loban_use_thong_thuy	Openings: door and gate clearances, vents
+string	loi_chuc_copied	Copied
+string	ls_chua_du	Pick a full birth date and birth hour to place the stars.
+string	ls_cuc	Phase %1$s
+string	ls_cung_trong	No stars in this palace.
+string	ls_duong_noi	Solid lines join the trine; the dashed line marks the opposing palace.
+string	ls_gio_sinh	Birth hour
+string	ls_menh_than	Life %1$s · Body %2$s
+string	ls_men	Male
+string	ls_ngay_sinh	Birth date
+string	ls_than	Body
+string	ls_triet	Triệt
+string	ls_tuan	Tuần
+string	ls_used_inputs	Lunar %1$s · %2$s hour
+string	ls_women	Female
+string	lunar_full_moon	Full moon
+string	lunar_month_only	lunar month %1$s
+string	lunar_new_moon	New moon
+string	mansion_bad	Inauspicious
+string	mansion_good	Auspicious
+string	mansion_meaning_0	Unfavourable for starting work
+string	mansion_meaning_10	Building goes smoothly. Very good for opening a business and taking down roofs. Unfavourable for marriage and burial
+string	mansion_meaning_11	Building and repairs bring wealth. Avoid burial
+string	mansion_meaning_12	Avoid starting work, building and marriage. Good for burial
+string	mansion_meaning_13	Bad for everything
+string	mansion_meaning_14	Favourable for building and repairs. Unfavourable for marriage
+string	mansion_meaning_15	Very favourable for burial, digging channels and marriage
+string	mansion_meaning_16	Strongly avoid building and repairs. Favourable for burial and marriage
+string	mansion_meaning_17	Good for everything
+string	mansion_meaning_18	Favourable for everything except burial
+string	mansion_meaning_19	Bad for everything
+string	mansion_meaning_1	Unfavourable for starting work
+string	mansion_meaning_20	Bad for everything
+string	mansion_meaning_21	Building brings wealth and fortune; suitable for burial
+string	mansion_meaning_22	Bad for everything
+string	mansion_meaning_23	Good for everything
+string	mansion_meaning_24	Good for everything
+string	mansion_meaning_25	Good for everything
+string	mansion_meaning_26	Bad for everything
+string	mansion_meaning_27	Avoid doing anything; if you must, it is unfavourable for women
+string	mansion_meaning_2	Favourable for building, repairs, marriage and burial
+string	mansion_meaning_3	Good for everything
+string	mansion_meaning_4	Favourable only for building. Unfavourable for burial and digging channels. Favourable for marriage
+string	mansion_meaning_5	Favourable for starting construction, repairs and marriage
+string	mansion_meaning_6	Good for everything
+string	mansion_meaning_7	Unfavourable for building, repairs, burial and marriage. Avoid taking down doors on this day
+string	mansion_meaning_8	Good for everything
+string	mansion_meaning_9	Avoid starting work, building and burial
+string	mau_hoa	red · pink · orange · purple
+string	mau_kim	white · grey · metallic
+string	mau_moc	green
+string	mau_tho	yellow · earth brown
+string	mau_thuy	black · deep blue
+string	memory_add_word	Add word
+string	memory_analyze	Analyze
+string	memory_delete_confirm	Delete this note? It is removed from every synced device.
+string	memory_dictate	Speak
+string	memory_expand	More suggestions
+string	memory_link_all	Link all
+string	memory_link_confirm	Send %1$d notes to OpenAI to find links?
+string	memory_link_send	Send
+string	memory_link_standalone	On its own
+string	memory_more	More options
+string	memory_new	+ New note
+string	memory_related	Related
+string	memory_story_confirm	Send %1$d notes to OpenAI to analyze?
+string	memory_story_open	Unsettled
+string	memory_story_patterns	Recurring
+string	memory_story_people	People
+string	memory_story_places	Places
+string	memory_story_timeline	Timeline
+string	memory_text	Write it down
+string	menh_mau_hop	Favourable colours
+string	menh_mau_ky	Colours to avoid
+string	menh_so	Numbers per the He Tu chart
+string	mong_khong_thay	This omen isn’t listed.
+string	mong_nhom_an_uong	Food and drink
+string	mong_nhom_cam_thu	Snakes, birds and beasts
+string	mong_nhom_nuoc_lua	Water and fire
+string	mong_nhom_tang_benh	Mourning and illness
+string	mong_nhom_than_the	The body
+string	mong_nhom_tien_cua	Money and goods
+string	mong_nhom_troi_dat	Sky and weather
+string	mong_sach_doan	The book reads it as:
+string	mong_tat_ca	All
+string	mong_thu_cac_chu_de	Try one of the omens it does hold:
+string	mong_tim	What did you dream of?
+string	month_legend_hoang_dao	Auspicious day
+string	month_legend_moon	New · full moon
+string	month_open_day	View day details
+string	month_panel_empty	No events
+string	month_short	M%1$s
+string	month_title	Month %1$s · %2$s
+string	month_week_number	Week %1$d, year %2$d (ISO)
+string	nav_bar_compact	Compact
+string	nav_bar_full	Full
+string	nav_events	Plan
+string	nav_menu	Menu
+string	nav_month	Month
+string	nav_reselect	Reopen from start
+string	nav_settings	Settings
+string	nav_today	Today
+string	net_failed	Couldn’t download
+string	net_no_space	Storage almost full
+string	net_offline	No connection
+string	net_slow	Slow connection
+string	net_wait_wifi	Waiting for Wi-Fi
+string	nguyen_to_hoa	Fire
+string	nguyen_to_khi	Air
+string	nguyen_to_tho	Earth
+string	nguyen_to_thuy	Water
+string	note_edit_title	Note for %1$s
+string	note_pick_day	Day
+string	note_tool_back	Previous tools
+string	note_tool_bold	Bold
+string	note_tool_bullets	Bulleted list
+string	note_tool_checklist	Checklist
+string	note_tool_heading1	Heading 1
+string	note_tool_heading2	Heading 2
+string	note_tool_italic	Italic
+string	note_tool_more	More tools
+string	note_tool_numbers	Numbered list
+string	note_tool_redo	Redo
+string	note_tool_strike	Strikethrough
+string	note_tool_underline	Underline
+string	note_tool_undo	Undo
+string	notes_delete_message	Delete the note “%1$s”? What you wrote will be gone and cannot be recovered.
+string	notes_empty	No notes yet.
+string	notes_new	New note
+string	notes_title	My notes
+string	notif_denied_hint	Notifications are turned off.
+string	notif_enable	Enable reminders
+string	notif_eve_body	%1$s · lunar %2$s/%3$s — time to get ready
+string	notif_event_before	%1$s · %2$s
+string	notif_event_eve	Tomorrow: %1$s
+string	notif_event_reminder	Reminder
+string	notif_event_som	In %1$s days: %2$s
+string	notif_exact_fix	This device does not allow exact alarms, so reminders can drift. Tap to allow.
+string	notif_exact_off	Reminders may arrive late
+string	notif_holiday_eve	Tomorrow: %1$s
+string	notif_holiday_kem_am	%1$s · %2$s
+string	notif_holiday_som	In %1$s days: %2$s
+string	notif_holiday_title	Holiday
+string	notif_lunar_15th_eve	Tomorrow is the full moon
+string	notif_lunar_15th	Full moon day
+string	notif_lunar_1st_eve	Tomorrow is the first of the lunar month
+string	notif_lunar_1st	First day of the lunar month
+string	notif_lunar_body	%1$s · lunar %2$s/%3$s
+string	notif_prep_left	%1$s · To prepare: %2$d left
+string	notif_quote_body	Open Lunaya to read today’s quote
+string	notif_quote_title	Quote of the day
+string	notif_time_label	Notification time
+string	notif_toggle_holiday	Holidays
+string	notif_toggle_lunar	First day and full moon
+string	notif_toggle_quote	Morning quote
+string	onboarding_calendar_body	Lunar dates, solar dates and solar terms on one calendar page.
+string	onboarding_calendar_title	Lunar & solar calendar
+string	onboarding_choose_theme	Choose your theme
+string	onboarding_continue	Continue
+string	onboarding_family_body	Grandparents, parents, children and memorial-day reminders.
+string	onboarding_family_title	Family tree
+string	onboarding_holidays_body	See holidays and the days ahead.
+string	onboarding_holidays_title	Holidays & month view
+string	onboarding_lang_en	English
+string	onboarding_lang_vi	Tiếng Việt
+string	onboarding_language_other	Ngôn ngữ
+string	onboarding_language	Language
+string	onboarding_loading	Preparing your calendar…
+string	onboarding_save_error	Could not save your theme. Please try again.
+string	onboarding_skip	Skip
+string	onboarding_start	Get started
+string	open_system_settings	Open system Settings
+string	pattern_hoa_thi	Quatrefoil
+string	pattern_hoi_van	Meander
+string	pattern_mat_vai	Linen
+string	pattern_song_nuoc	Waves
+string	pattern_tram_cham	Dots
+string	pham_chat_bien_doi	Mutable
+string	pham_chat_co_dinh	Fixed
+string	pham_chat_khoi_dau	Cardinal
+string	phat_doc	Read aloud
+string	phat_dung_doc	Stop
+string	phat_nguon_anh	The Dhammapada · translated by F. Max Müller (1881)
+string	phat_nhom_oan_han	Hatred
+string	phat_nhom_tam_y	Mind
+string	phat_nhom_tinh_tan	Earnestness
+string	phat_nhom_tri_ngu	Fools and the wise
+string	phat_nhom_tu_than	Self
+string	phat_nhom_vo_thuong	Impermanence
+string	phat_tim	Search the verses
+string	picker_after	In
+string	picker_days	days
+string	placeholder_events	Events
+string	placeholder_milestone	Milestone M0 — empty shell
+string	placeholder_month	Month grid
+string	placeholder_settings	Settings
+string	placeholder_today	Daily calendar sheet
+string	plan_seg_event	Event
+string	plan_seg_past	Past
+string	plan_seg_tasks	Tasks
+string	plan_seg_todo	Task
+string	plan_tpl_builtin	Built-in
+string	plan_tpl_clone	Duplicate
+string	plan_tpl_copy_name	%1$s (copy)
+string	plan_tpl_count_1	1 task
+string	plan_tpl_count	%1$d tasks
+string	plan_tpl_delete_message	“%1$s” will be deleted. Tasks already copied to events stay.
+string	plan_tpl_delete	Delete template
+string	plan_tpl_hide	Hide
+string	plan_tpl_item_delete_message	“%1$s” will be removed from this template.
+string	plan_tpl_manage	Manage templates
+string	plan_tpl_mine	My templates
+string	plan_tpl_name	Template name
+string	plan_tpl_new	New template
+string	plan_tpl_save_as	Save as template
+string	plan_tpl_saved	Saved as template
+string	plan_tpl_show_hidden	Show hidden built-in templates
+string	plan_tpl_title	Plan templates
+string	plan_tpl_use	Use an occasion template
+string	plant_element_label	Birth element
+string	playing_deck_art_deco	Art Deco
+string	playing_deck_children	Children
+string	playing_deck_christmas	Christmas
+string	playing_deck_classic	Classic
+string	playing_deck_dongho	Đông Hồ
+string	playing_deck_double_fifth	Double Fifth
+string	playing_deck_flowers	Women's Day
+string	playing_deck_halloween	Halloween
+string	playing_deck_hung_kings	Hùng Kings
+string	playing_deck_mid_autumn	Mid-Autumn
+string	playing_deck_national	Apr 30 · Sep 2
+string	playing_deck_occasion	By occasion
+string	playing_deck_teachers	Teachers' Day
+string	playing_deck_tet	Tết
+string	playing_deck_traditional	Traditional
+string	playing_deck_valentine	Valentine's
+string	playing_deck_vu_lan	Vu Lan
+string	profile_birthday_create	Create
+string	profile_birthday_creating	Adding birthday reminder…
+string	profile_birthday_delete_message	Delete your birthday reminder? Its notifications, system calendar entry and preparation list are removed too.
+string	profile_birthday_lunar	Lunar
+string	profile_birthday_next	Next: %1$s
+string	profile_birthday_reminder	Birthday reminder
+string	profile_birthday_solar	Solar
+string	profile_birthday_title	My birthday
+string	profile_birthday_update	Update
+string	profile_birthday_updating	Updating birthday reminder…
+string	profile_clear_birth_date_message	Age, sign and card groups will no longer follow your birth date.
+string	profile_clear_birth_date	Clear birth date?
+string	profile_clear_message	Your birth date, birth time and gender will be deleted, including on devices synced to your account. Age-based lookups and widgets will no longer use them.
+string	profile_clear	Delete birth date, time and gender
+string	profile_conflict_backup	Backed up: %1$s
+string	profile_conflict_local	This device: %1$s
+string	profile_conflict_use_backup	Use backup
+string	profile_conflict_use_local	Use this device
+string	profile_gender	Gender
+string	profile_hour_chi	%1$s hour
+string	profile_lunar_age	%1$s · lunar age %2$d
+string	quai_cannn	Gen
+string	quai_can	Qian
+string	quai_chan	Zhen
+string	quai_doai	Dui
+string	quai_kham	Kan
+string	quai_khon	Kun
+string	quai_ly	Li
+string	quai_ton	Xun
+string	quotes_empty	No matching quote
+string	quotes_favorite_label	Favorite
+string	quotes_filter_all	All
+string	quotes_filter_favorites	Favorites
+string	quotes_no_favorites	No quotes saved yet.
+string	quotes_search_hint	Search by text or author
+string	quotes_search_label	Search
+string	quotes_share_label	Share this quote
+string	quotes_share	Share
+string	quotes_title	Quotes
+string	quotes_topic_all	All topics
+string	quotes_topic_ca_dao	Folk sayings
+string	quotes_topic_can_dam	Courage
+string	quotes_topic_cuoc_song	Life
+string	quotes_topic_dao_duc	Virtue
+string	quotes_topic_gia_dinh	Family
+string	quotes_topic_hanh_phuc	Happiness
+string	quotes_topic_hoc_tap	Learning
+string	quotes_topic_lao_dong	Work
+string	quotes_topic_que_huong	Homeland
+string	quotes_topic_suc_khoe	Health
+string	quotes_topic_thanh_cong	Success
+string	quotes_topic_that_bai	Failure
+string	quotes_topic_thoi_gian	Time
+string	quotes_topic_tien_bac	Money
+string	quotes_topic_tinh_ban	Friendship
+string	quotes_topic_tinh_yeu	Love
+string	quotes_topic_tri_tue	Wisdom
+string	quotes_unfavorite_confirm	Remove this quote from Favorites? The favorites list does not sync across devices, so it cannot be restored from elsewhere.
+string	quotes_unfavorite_title	Remove favorite
+string	quotes_unfavorite_yes	Remove
+string	remind_15m	15 minutes before
+string	remind_1d	1 day before
+string	remind_1h	1 hour before
+string	remind_1mo	1 month before
+string	remind_1w	1 week before
+string	remind_2d	2 days before
+string	remind_2w	2 weeks before
+string	remind_3d	3 days before
+string	remind_5m	5 minutes before
+string	remind_after_short	%1$s after
+string	remind_at_time_all_day	That morning · %1$s
+string	remind_at_time	At time of event
+string	remind_none	No reminder
+string	remind_short_15m	15 min
+string	remind_short_1d	1 day
+string	remind_short_1h	1 hour
+string	remind_short_1mo	1 month
+string	remind_short_1w	1 week
+string	remind_short_2d	2 days
+string	remind_short_2w	2 weeks
+string	remind_short_3d	3 days
+string	remind_short_5m	5 min
+string	remind_short_at_time	at start
+string	reminders_summary	Reminders: %1$s
+string	repeat_advanced_title	Advanced repeat
+string	repeat_advanced	Advanced…
+string	repeat_daily	Daily
+string	repeat_freq	Repeat
+string	repeat_lunar_yearly	Yearly (lunar)
+string	repeat_mon_fri	Mon – Fri
+string	repeat_mon_sat	Mon – Sat
+string	repeat_monthly_last	Monthly on the last %1$s
+string	repeat_monthly_on_day	Day %1$d of every month
+string	repeat_monthly_ordinal	Monthly on the %2$s %1$s
+string	repeat_monthly	Monthly
+string	repeat_none	Does not repeat
+string	repeat_on_date	Day of month
+string	repeat_on_weekday	Day of week
+string	repeat_on	On
+string	repeat_ordinal_1	first
+string	repeat_ordinal_2	second
+string	repeat_ordinal_3	third
+string	repeat_ordinal_4	fourth
+string	repeat_week_last	Last
+string	repeat_weekday	Weekday
+string	repeat_weekly_days	Weekly: %1$s
+string	repeat_weekly	Weekly
+string	repeat_week	Week
+string	repeat_yearly_last	Yearly on the last %1$s of %2$s
+string	repeat_yearly_on_date	Every year on %2$s %1$d
+string	repeat_yearly_ordinal	Yearly on the %2$s %1$s of %3$s
+string	repeat_yearly	Yearly
+string	sao_ke_do	Kế Đô
+string	sao_la_hau	La Hầu
+string	sao_moc_duc	Mộc Đức
+string	sao_thai_am	Thái Âm
+string	sao_thai_bach	Thái Bạch
+string	sao_thai_duong	Thái Dương
+string	sao_tho_tu	Thổ Tú
+string	sao_thuy_dieu	Thủy Diệu
+string	sao_van_hon	Vân Hớn
+string	save_failed	Couldn’t save.
+string	scroll_back	Previous
+string	scroll_forward	More
+string	search_action	Search
+string	search_empty	Nothing found.
+string	search_go_to_date_lunar	Open this day (from lunar)
+string	search_go_to_date	Open this day
+string	search_placeholder	Holiday, event, note… or a date
+string	search_title	Search
+string	settings_about	ABOUT
+string	settings_account	ACCOUNT
+string	settings_appearance	APPEARANCE
+string	settings_auto_occasion_theme	Auto occasion theme
+string	settings_background_clarity	Clarity
+string	settings_background	Background
+string	settings_backup_sync	BACKUP & SYNC
+string	settings_calendar_sync	Sync to system Calendar
+string	settings_calendar	CALENDAR
+string	settings_chi_icon	Chinese zodiac icons
+string	settings_contact_body	\n\n---\nApp version: %1$s\nOperating system: %2$s
+string	settings_contact_subject	Lunaya — Support request
+string	settings_contact	Contact support
+string	settings_convert	Date converter
+string	settings_daily_background	Daily background
+string	settings_date_format	Date format
+string	settings_edit_layout	Edit calendar layout
+string	settings_first_day	First day of week
+string	settings_font_size	Text size
+string	settings_group_about_hint	Version · rating · contact · open source licenses
+string	settings_group_account_hint	Birth date and time · sign in · backup · sync
+string	settings_group_appearance_hint	Theme · background · holiday icons · text size
+string	settings_group_calendar_hint	Lunar time zone · open app to · first day of week · lunar dates · date and time format
+string	settings_group_downloads_hint	Mobile data · downloaded content
+string	settings_group_hint_icon	app icon
+string	settings_group_hint_language	language
+string	settings_group_hint_widget	widget
+string	settings_group_notify_hint	Events · holidays · new · full moon · daily quote
+string	settings_holiday_icon	Holiday icons
+string	settings_horoscope	Yearly fortune
+string	settings_installed_themes	Installed themes
+string	settings_language_current	English
+string	settings_language	App language
+string	settings_lunar_tz	Lunar time zone
+string	settings_nav_bar_idle_dim	Fade out when not in use
+string	settings_nav_bar	Navigation bar
+string	settings_notifications	NOTIFICATIONS
+string	settings_plan_lunar	Show lunar dates in Plan
+string	settings_plan_reminders	Show reminders in Plan
+string	settings_profile	MY PROFILE
+string	settings_quotes	Quotes
+string	settings_rate	Rate Lunaya
+string	settings_sign_icon	Zodiac sign icons
+string	settings_start_tab_last	Last viewed tab
+string	settings_start_tab	Open app to
+string	settings_theme	Theme
+string	settings_time_format	Time format
+string	settings_tools_auto_order	Sort by usage
+string	settings_tools_entry	Look up
+string	settings_tools_hint	Calendar and dates · everyday life · classical texts · cards and numbers
+string	settings_tools_reset_order_action	Reset
+string	settings_tools_reset_order_confirm	Clear usage counts on this device? Look up returns to the default order.
+string	settings_tools_reset_order	Reset order
+string	settings_tools	LOOK UP
+string	settings_update_available	Update available — install now
+string	settings_update_checking	Asking the app store…
+string	settings_update_check	Check for updates
+string	settings_update_latest	You're on the latest version
+string	settings_update_unreachable	Couldn't reach the app store.
+string	settings_version	Version
+string	settings_website_hint	vanvolabs.com/lunaya
+string	settings_website	Lunaya on the web
+string	settings_week_numbers	Show week numbers
+string	settings_widgets	Widgets
+string	share_failed_message	The image could not be prepared.
+string	share_failed_title	Couldn’t share
+string	share_text_failed_message	The share sheet could not be opened. Try again later.
+string	soft_update_body	The new version fixes bugs and adds content. Update whenever you like.
+string	soft_update_later	Later
+string	soft_update_title	A new version is out
+string	sync_sign_in	Sign in →
+string	tarot_cham_de_lat	Tap a card to turn it over
+string	tarot_deck_choose	Choose deck
+string	tarot_deck_dongho	Dong Ho
+string	tarot_deck_flat	Flat
+string	tarot_deck_lacquer	Lacquer
+string	tarot_deck_rider_waite	Rider–Waite
+string	tarot_deck_silk	Silk painting
+string	tarot_deck_title	Deck
+string	tarot_doc_them	Read the meaning
+string	tarot_history_clear_confirm	Clear the whole draw history? %1$s saved draws will be lost for good. Today’s cards stay on the Tarot screen.
+string	tarot_history_clear	Clear draw history
+string	tarot_history_count	%1$s draws
+string	tarot_history_empty	No cards turned yet.
+string	tarot_history	Draw history
+string	tarot_nghia_nguoc	REVERSED
+string	tarot_nghia_xuoi	UPRIGHT
+string	tarot_nguoc	reversed
+string	tarot_trai_ba	Three cards
+string	tarot_trai_mot	One card
+string	tarot_vi_tri_don	Single card
+string	tarot_vi_tri_hien_tai	PRESENT
+string	tarot_vi_tri_qua_khu	PAST
+string	tarot_vi_tri_tuong_lai	FUTURE
+string	tarot_xem_day_du	See full meaning →
+string	tarot_xem_nghia_nguoc	Show reversed meaning ›
+string	tarot_xem_nghia_xuoi	Show upright meaning ›
+string	tay_ban_do_hint	The LEFT hand, palm outward. Tradition reads the left hand for men and the right for women — mirror it if reading a woman’s hand.
+string	tay_ban_do	Map of the eight palaces
+string	tay_cung_chu_ve	governs %1$s
+string	tay_khong_thay	No entry for this.
+string	tay_nhom_ban_tay	Hands and fingers
+string	tay_nhom_duong_van	Palm lines
+string	tay_nhom_long_tay	The palm
+string	tay_nhom_xuong_sac	Bone, flesh and colour
+string	tay_sach_chep	The treatise reads:
+string	tay_thu_cac_chu_de	Try one of the entries it does hold:
+string	tay_tim	Search the treatise
+string	tay_van_chinh	The three main lines
+string	term_can_0	Giáp
+string	term_can_1	Ất
+string	term_can_2	Bính
+string	term_can_3	Đinh
+string	term_can_4	Mậu
+string	term_can_5	Kỷ
+string	term_can_6	Canh
+string	term_can_7	Tân
+string	term_can_8	Nhâm
+string	term_can_9	Quý
+string	term_chi_0	Tý
+string	term_chi_10	Tuất
+string	term_chi_11	Hợi
+string	term_chi_1	Sửu
+string	term_chi_2	Dần
+string	term_chi_3	Mão
+string	term_chi_4	Thìn
+string	term_chi_5	Tỵ
+string	term_chi_6	Ngọ
+string	term_chi_7	Mùi
+string	term_chi_8	Thân
+string	term_chi_9	Dậu
+string	term_gio_0	23-1h
+string	term_gio_10	19-21h
+string	term_gio_11	21-23h
+string	term_gio_1	1-3h
+string	term_gio_2	3-5h
+string	term_gio_3	5-7h
+string	term_gio_4	7-9h
+string	term_gio_5	9-11h
+string	term_gio_6	11-13h
+string	term_gio_7	13-15h
+string	term_gio_8	15-17h
+string	term_gio_9	17-19h
+string	term_huong_0	North
+string	term_huong_1	Northeast
+string	term_huong_2	East
+string	term_huong_3	Southeast
+string	term_huong_4	South
+string	term_huong_5	Southwest
+string	term_huong_6	West
+string	term_huong_7	Northwest
+string	term_luminary_0	Sun
+string	term_luminary_1	Moon
+string	term_luminary_2	Mars
+string	term_luminary_3	Mercury
+string	term_luminary_4	Jupiter
+string	term_luminary_5	Venus
+string	term_luminary_6	Saturn
+string	term_mansion_animal_0	Rat
+string	term_mansion_animal_10	Ape
+string	term_mansion_animal_11	Wild dog
+string	term_mansion_animal_12	Goat
+string	term_mansion_animal_13	Roe deer
+string	term_mansion_animal_14	Horse
+string	term_mansion_animal_15	Deer
+string	term_mansion_animal_16	Snake
+string	term_mansion_animal_17	Earthworm
+string	term_mansion_animal_18	Flood dragon
+string	term_mansion_animal_19	Dragon
+string	term_mansion_animal_1	Swallow
+string	term_mansion_animal_20	Raccoon dog
+string	term_mansion_animal_21	Hare
+string	term_mansion_animal_22	Fox
+string	term_mansion_animal_23	Tiger
+string	term_mansion_animal_24	Leopard
+string	term_mansion_animal_25	Xiezhi
+string	term_mansion_animal_26	Ox
+string	term_mansion_animal_27	Bat
+string	term_mansion_animal_2	Pig
+string	term_mansion_animal_3	Porcupine
+string	term_mansion_animal_4	Wolf
+string	term_mansion_animal_5	Dog
+string	term_mansion_animal_6	Pheasant
+string	term_mansion_animal_7	Rooster
+string	term_mansion_animal_8	Crow
+string	term_mansion_animal_9	Monkey
+string	term_mansion_symbol_0	Black Tortoise · North
+string	term_mansion_symbol_1	White Tiger · West
+string	term_mansion_symbol_2	Vermilion Bird · South
+string	term_mansion_symbol_3	Azure Dragon · East
+string	term_month_full_0	January
+string	term_month_full_10	November
+string	term_month_full_11	December
+string	term_month_full_1	February
+string	term_month_full_2	March
+string	term_month_full_3	April
+string	term_month_full_4	May
+string	term_month_full_5	June
+string	term_month_full_6	July
+string	term_month_full_7	August
+string	term_month_full_8	September
+string	term_month_full_9	October
+string	term_month_short_0	Jan
+string	term_month_short_10	Nov
+string	term_month_short_11	Dec
+string	term_month_short_1	Feb
+string	term_month_short_2	Mar
+string	term_month_short_3	Apr
+string	term_month_short_4	May
+string	term_month_short_5	Jun
+string	term_month_short_6	Jul
+string	term_month_short_7	Aug
+string	term_month_short_8	Sep
+string	term_month_short_9	Oct
+string	term_nh_0	Metal
+string	term_nh_1	Water
+string	term_nh_2	Wood
+string	term_nh_3	Fire
+string	term_nh_4	Earth
+string	term_sao_0	Void
+string	term_sao_10	Three Stars
+string	term_sao_11	Well
+string	term_sao_12	Ghost
+string	term_sao_13	Willow
+string	term_sao_14	Star
+string	term_sao_15	Extended Net
+string	term_sao_16	Wings
+string	term_sao_17	Chariot
+string	term_sao_18	Horn
+string	term_sao_19	Neck
+string	term_sao_1	Rooftop
+string	term_sao_20	Root
+string	term_sao_21	Room
+string	term_sao_22	Heart
+string	term_sao_23	Tail
+string	term_sao_24	Winnowing Basket
+string	term_sao_25	Dipper
+string	term_sao_26	Ox
+string	term_sao_27	Girl
+string	term_sao_2	Encampment
+string	term_sao_3	Wall
+string	term_sao_4	Legs
+string	term_sao_5	Bond
+string	term_sao_6	Stomach
+string	term_sao_7	Hairy Head
+string	term_sao_8	Net
+string	term_sao_9	Turtle Beak
+string	term_tk_0	Spring Equinox
+string	term_tk_10	End of Heat
+string	term_tk_11	White Dew
+string	term_tk_12	Autumn Equinox
+string	term_tk_13	Cold Dew
+string	term_tk_14	Frost Descent
+string	term_tk_15	Beginning of Winter
+string	term_tk_16	Minor Snow
+string	term_tk_17	Major Snow
+string	term_tk_18	Winter Solstice
+string	term_tk_19	Minor Cold
+string	term_tk_1	Pure Brightness
+string	term_tk_20	Major Cold
+string	term_tk_21	Beginning of Spring
+string	term_tk_22	Rain Water
+string	term_tk_23	Awakening of Insects
+string	term_tk_2	Grain Rain
+string	term_tk_3	Beginning of Summer
+string	term_tk_4	Grain Buds
+string	term_tk_5	Grain in Ear
+string	term_tk_6	Summer Solstice
+string	term_tk_7	Minor Heat
+string	term_tk_8	Major Heat
+string	term_tk_9	Beginning of Autumn
+string	term_tkn_0	Mid-spring
+string	term_tkn_10	Heat ends
+string	term_tkn_11	Dew forms
+string	term_tkn_12	Mid-autumn
+string	term_tkn_13	Chilly dew
+string	term_tkn_14	First frost
+string	term_tkn_15	Early winter
+string	term_tkn_16	Light snow
+string	term_tkn_17	Heavy snow
+string	term_tkn_18	Midwinter
+string	term_tkn_19	First chill
+string	term_tkn_1	Clear skies
+string	term_tkn_20	Bitter cold
+string	term_tkn_21	Early spring
+string	term_tkn_22	Damp rain
+string	term_tkn_23	Insects wake
+string	term_tkn_2	Rain for grain
+string	term_tkn_3	Early summer
+string	term_tkn_4	Grain filling
+string	term_tkn_5	Sowing time
+string	term_tkn_6	Midsummer
+string	term_tkn_7	Mild heat
+string	term_tkn_8	Sweltering
+string	term_tkn_9	Early autumn
+string	term_truc_0	Establish
+string	term_truc_10	Open
+string	term_truc_11	Close
+string	term_truc_1	Remove
+string	term_truc_2	Full
+string	term_truc_3	Balance
+string	term_truc_4	Stable
+string	term_truc_5	Initiate
+string	term_truc_6	Destruction
+string	term_truc_7	Danger
+string	term_truc_8	Success
+string	term_truc_9	Receive
+string	term_wd_0	Sunday
+string	term_wd_1	Monday
+string	term_wd_2	Tuesday
+string	term_wd_3	Wednesday
+string	term_wd_4	Thursday
+string	term_wd_5	Friday
+string	term_wd_6	Saturday
+string	term_wd_short_0	Sun
+string	term_wd_short_1	Mon
+string	term_wd_short_2	Tue
+string	term_wd_short_3	Wed
+string	term_wd_short_4	Thu
+string	term_wd_short_5	Fri
+string	term_wd_short_6	Sat
+string	tham_khao_van_hoa	For cultural reference only, not advice.
+string	theme_ban_sua	%1$s · edited
+string	theme_delete_confirm_own	Delete this custom theme for good? It can’t be restored.
+string	theme_delete_confirm	Remove this theme from the device? You can install it again if you kept the file.
+string	theme_link_download	Download
+string	theme_link_failed_title	Couldn't download
+string	theme_link_loading	Downloading theme…
+string	theme_link_message	Lunaya will download a theme file from %1$s. You'll preview it before deciding to use it — themes are never applied automatically.
+string	theme_link_title	Download this theme?
+string	theme_system	System
+string	tiet_khi_moment	%1$s · %2$d/%3$d
+string	time_am	AM
+string	time_pm	PM
+string	timeline_born	Born
+string	timeline_died	Died
+string	timeline_empty	Nothing yet.
+string	timeline_select	Select
+string	today_days_ahead	in %1$d days
+string	today_days_back	%1$d days ago
+string	today_mo_chi_tiet	Open day details
+string	today_mo_ngay_le	Open holiday details
+string	today_mo_su_kien	Open events
+string	today_mo_viec	Open tasks
+string	today_open_quotes	Open quotes
+string	today_share	↑
+string	today_tools_glyph	☰
+string	today_yesterday	Yesterday
+string	todo_delete_confirm_plain	This task will be deleted.
+string	todo_delete_confirm	Delete this task? Its reminder is removed too.
+string	todo_delete_this_confirm_plain	The %1$s occurrence of this task will be deleted.
+string	todo_delete	Delete task
+string	todo_due	Due
+string	todo_edit	Edit task
+string	todo_empty	No tasks yet
+string	todo_late_days	%1$d days late
+string	todo_late_day	1 day late
+string	todo_load_failed	Couldn’t open the task. Go back and try again.
+string	todo_loading	Opening task…
+string	todo_new	New task
+string	todo_overdue	Overdue
+string	todo_remind_at_due	At due time
+string	todo_reminder_at_due	Remind at due time
+string	todo_scope_delete_title	Delete recurring task
+string	todo_today	Today
+string	tool_alarm_clock_hint	Can chi hours · auspicious hours
+string	tool_alarm_clock	Alarm · Clock
+string	tool_bai_tay_hint	Card of the day · 52-card deck
+string	tool_bai_tay	Western Cards
+string	tool_card_hint	Greetings · countdowns by occasion
+string	tool_card	Cards
+string	tool_cay_hint	House plants for your birth element · where to place them
+string	tool_cay	Plants by element
+string	tool_chon_ngay_hint	Weddings · openings · groundbreaking · travel
+string	tool_chon_ngay	Pick a day
+string	tool_compass_hint	Points to the Hỷ Thần and Tài Thần directions
+string	tool_compass	Travel compass
+string	tool_convert_hint	Lunar ⇄ solar · days between · stem-branch years
+string	tool_convert	Date converter
+string	tool_countdown_card_hint	Countdown image to a date
+string	tool_countdown_card	Countdown card
+string	tool_giai_mong_hint	Look up dream omens from the Duke of Zhou · curated
+string	tool_giai_mong	Dream omens
+string	tool_gieo_que_hint	Three coins, six throws · 64 hexagrams
+string	tool_gieo_que	Cast an I Ching hexagram
+string	tool_holidays_hint	Holidays, commemorations and traditional festivals, solar and lunar
+string	tool_holidays	Holidays of the year
+string	tool_horoscope_hint	Ruling star · hardship · Tam Tai
+string	tool_horoscope	Yearly fortune
+string	tool_kien_thuc_hint	24 solar terms · 60-year cycle
+string	tool_kien_thuc	Calendar basics
+string	tool_la_so_hint	Places the stars across 12 palaces from your birth date and hour
+string	tool_la_so	Zi Wei natal chart
+string	tool_lamnha_hint	Kim Lâu · Hoang Ốc · Tam Tai
+string	tool_lamnha	House building age
+string	tool_loban_hint	Check whether a measurement falls on a lucky section
+string	tool_loban	Lo Ban ruler
+string	tool_loi_chuc_hint	Wishes by occasion
+string	tool_loi_chuc	Greetings
+string	tool_memory_hint	Passing ideas · sudden memories
+string	tool_memory	Quick notes
+string	tool_notes_hint	Browse every note you have written, by date
+string	tool_notes	My notes
+string	tool_phat_day_hint	Verses by theme · mind, hatred, earnestness
+string	tool_phat_day	Dhammapada
+string	tool_pinned	Pinned
+string	tool_pin	Pin
+string	tool_quotes_hint	Quotes and folk sayings, browse by topic
+string	tool_quotes	Quotes
+string	tool_tarot_hint	Card of the day · Rider–Waite 1909 deck
+string	tool_tarot	Tarot
+string	tool_thansohoc_hint	Life path · expression · personal numbers
+string	tool_thansohoc	Numerology
+string	tool_tuong_tay_hint	Hands and palm lines, from a classical Chinese treatise
+string	tool_tuong_tay	Hand reading
+string	tool_unpin	Unpin
+string	tool_van_khan_hint	Tết, full moons, death anniversaries · your family’s prayers · old ritual texts
+string	tool_van_khan	Prayers
+string	tool_vante_hint	Death anniversaries, seasonal rites and household deities — 3 texts, 1932
+string	tool_vante	Old ritual texts
+string	tool_xem_tuoi_hint	Element, stems and branches, trigram · two people or a group
+string	tool_xem_tuoi	Age compatibility
+string	tools_group_calendar	CALENDAR
+string	tools_group_cards	CARDS AND NUMBERS
+string	tools_group_fortune	FROM CLASSICAL TEXTS
+string	tools_group_frequent	FREQUENTLY USED
+string	tools_group_life	EVERYDAY
+string	tools_title	Look up
+string	trang_chi_tiet	%1$s lit · %2$s days old
+string	trang_pha_ha_huyen_xuong	Waning crescent
+string	trang_pha_ha_huyen	Last quarter
+string	trang_pha_soc	New moon
+string	trang_pha_thuong_huyen_len	Waxing crescent
+string	trang_pha_thuong_huyen	First quarter
+string	trang_pha_trang_len	Waxing gibbous
+string	trang_pha_trang_tan	Waning gibbous
+string	trang_pha_vong	Full moon
+string	tsh_age_from	From age %1$d
+string	tsh_age_range	Ages %1$d–%2$d
+string	tsh_arrow_empty	Empty arrow
+string	tsh_arrow_full	Arrow
+string	tsh_attitude	Attitude number
+string	tsh_challenge	Challenge %1$d
+string	tsh_chu_dao	Root number
+string	tsh_cycle_first	First cycle
+string	tsh_cycle_last	Last cycle
+string	tsh_cycle_middle	Middle cycle
+string	tsh_duong_doi	Life path number
+string	tsh_group_chart	BIRTH CHART
+string	tsh_group_stages	PINNACLES AND CHALLENGES
+string	tsh_hai_bo_so	The two sets
+string	tsh_ho_ten	Full name
+string	tsh_linh_hon	Soul urge number
+string	tsh_maturity	Maturity number
+string	tsh_missing_digit	Missing number
+string	tsh_nam_ca_nhan	Personal year
+string	tsh_ngay_ca_nhan	Personal day
+string	tsh_ngay_sinh_so	Birthday number
+string	tsh_nguoi_2	Second person
+string	tsh_nh_cung	Same element: %1$s
+string	tsh_nh_khac	%1$s overcomes %2$s
+string	tsh_nh_khong	The two elements neither generate nor overcome each other.
+string	tsh_nh_sinh	%1$s generates %2$s
+string	tsh_nhan_cach	Personality number
+string	tsh_nhom_ho_ten	FROM FULL NAME
+string	tsh_nhom_ngay_sinh	FROM BIRTH DATE
+string	tsh_nhom_thoi_diem	BY DATE
+string	tsh_no_nghiep	Karmic debt number
+string	tsh_pinnacle	Pinnacle %1$d
+string	tsh_qh_khong	Not in any of the five relations.
+string	tsh_qh_luc_hai	Lục Hại (six harms)
+string	tsh_qh_luc_hop	Lục Hợp (six harmonies)
+string	tsh_qh_luc_xung	Lục Xung (six clashes)
+string	tsh_qh_tam_hop	Tam Hợp (trine)
+string	tsh_qh_tu_hanh_xung	Tứ Hành Xung (four clashing branches)
+string	tsh_repeated_digit	Repeated number
+string	tsh_repeated_value	%1$s · %2$d times
+string	tsh_so_sanh	Compare with another person
+string	tsh_su_menh	Expression number
+string	tsh_thang_ca_nhan	Personal month
+string	tz_china	China · Taiwan · HK · Singapore (+8)
+string	tz_japan_korea	Japan · Korea (+9)
+string	tz_short_7	+7 Vietnam
+string	tz_short_8	+8 China
+string	tz_short_9	+9 Japan · Korea
+string	tz_vietnam	Vietnam (+7)
+string	vankhan_chep	Add to your family’s prayers
+string	vankhan_chia_se	Share
+string	vankhan_cua_nha	Your family’s prayers
+string	vankhan_dip	Occasion
+string	vankhan_gio	Death anniversaries
+string	vankhan_khong_gan	Not linked
+string	vankhan_khong_ten	Untitled prayer
+string	vankhan_mung_mot	1st of every lunar month
+string	vankhan_noi_dung	Prayer text
+string	vankhan_ram	15th of every lunar month
+string	vankhan_sua_title	Edit prayer
+string	vankhan_sua	Edit
+string	vankhan_them	Add a prayer
+string	vankhan_tieu_de	Title
+string	vankhan_tim	Search prayers
+string	vankhan_xoa_message	“%1$s” will be deleted from this device and every synced device.
+string	vankhan_xoa_title	Delete prayer?
+string	vante_chu_thich	AUTHOR'S NOTES
+string	vante_doc	▷  Read aloud
+string	vante_dung	■  Stop
+string	vante_mo_tu_vi	Looking for your year star and its remedy? Open the yearly reading →
+string	vante_thieu_giong	No Vietnamese voice installed. Tap to install.
+string	viec_an_sang	Placing a bed
+string	viec_an_tang	Burial
+string	viec_cau_tai	Receiving money
+string	viec_dong_tho	Breaking ground
+string	viec_dung_cot	Raising the frame
+string	viec_gia_thu	Wedding
+string	viec_khai_truong	Opening a business
+string	viec_ky_hop_dong	Signing a contract
+string	viec_nhap_trach	Moving house
+string	viec_te_tu	Making offerings
+string	viec_trong_trot	Planting
+string	viec_xuat_hanh	Setting out
+string	wd_fri	Fri
+string	wd_mon	Mon
+string	wd_sat	Sat
+string	wd_sun	Sun
+string	wd_thu	Thu
+string	wd_tue	Tue
+string	wd_wed	Wed
+string	week_title	Week of %1$s – %2$s
+string	widget_baitay_chua_lat	No card drawn today
+string	widget_baitay_da_lat	Card drawn today
+string	widget_can_ngay_sinh	No date of birth
+string	widget_chon_ngay_ca_hai	Good: %1$s · Avoid: %2$s
+string	widget_chon_ngay_hop	Good today for: %1$s
+string	widget_chon_ngay_khong	Nothing stands out today
+string	widget_chon_ngay_ky	Avoid today: %1$s
+string	widget_clock_name	Clock
+string	widget_countdown_name	Countdown
+string	widget_holiday_next	%1$s · in %2$s days
+string	widget_holiday_today	Today: %1$s
+string	widget_lunar_short	Lunar %1$s/%2$s
+string	widget_month_name	Month calendar
+string	widget_month_next	Next month
+string	widget_month_prev	Previous month
+string	widget_month_today	Back to current month
+string	widget_month_year	%1$s · %2$s
+string	widget_plan_empty	Nothing planned
+string	widget_plan_name	Today’s plan
+string	widget_tarot_chua_lat	No card drawn today
+string	widget_tarot_da_lat	Card drawn today
+string	widget_today_name	Today’s page
+string	widget_tso_ngay	Personal day: %1$d
+string	xt_bo_nguoi	Remove %1$s from the group
+string	xt_bo_thay_doi	Discard what you entered for this acquaintance?
+string	xt_ca_nhom	Whole group
+string	xt_can_hanh	%1$s is %2$s, %3$s is %4$s.
+string	xt_can_hop	%1$s and %2$s combine, transforming into %3$s.
+string	xt_chon_nguoi	Choose people
+string	xt_chua_co_gia_pha	No one in your family tree has a date of birth
+string	xt_chua_co_ngay_sinh	No date of birth
+string	xt_chua_co_nguoi_quen	No acquaintances yet
+string	xt_chua_khai_gioi_tinh	Gender not set
+string	xt_cung_hanh	Same element
+string	xt_cung_tuoi_cau	Both born in %1$s years.
+string	xt_cung_tuoi	Same branch
+string	xt_dong_tu_menh	East group
+string	xt_du_nguoi	%1$d people already
+string	xt_gio_sinh	Time of birth
+string	xt_hoa	into %1$s
+string	xt_khac_cap	%1$s overcomes %2$s
+string	xt_khong_co	No pairs
+string	xt_luu	Save
+string	xt_ngay_sinh	Date of birth
+string	xt_ngu_hop	Stem union
+string	xt_nguoi_quen_moi	New acquaintance
+string	xt_nguoi_so	Person %1$s
+string	xt_nguon_gia_pha	Family tree
+string	xt_nguon_nhap	Enter a date
+string	xt_nguon_quen	Acquaintances
+string	xt_sinh_ngay	Born %1$s
+string	xt_sua_nguoi_quen	Edit acquaintance
+string	xt_sua	Edit %1$s
+string	xt_tay_tu_menh	West group
+string	xt_tc_ban_menh	Element
+string	xt_tc_can	Stems
+string	xt_tc_chi	Branches
+string	xt_tc_cung_phi	Trigram
+string	xt_ten	Name
+string	xt_them_nguoi_quen	Add an acquaintance
+string	xt_them_nguoi	Add person
+string	xt_them	Add
+string	xt_theo_hanh	By element
+string	xt_thuoc_dong	%1$s belongs to the East group
+string	xt_thuoc_tay	%1$s belongs to the West group
+string	xt_toi	Me
+string	xt_tuong_khac	Overcoming
+string	xt_tuong_sinh	Generating
+string	xt_xoa_message	Delete “%1$s” from your acquaintances on this device and on every device signed in to your account.
+string	xt_xoa_nguoi_quen	Delete acquaintance
+string	xt_xong	Done
+string	year_title	Year %1$s
+string	zodiac_all	All twelve signs
+string	zodiac_change_birth	Change birth date
+string	zodiac_element	Element
+string	zodiac_hint	Your sign from your birth date, with a reading drawn from the Tetrabiblos
+string	zodiac_icon_ceramic	Ceramic
+string	zodiac_icon_christmas	Christmas
+string	zodiac_icon_dongho	Đông Hồ
+string	zodiac_icon_embroidery	Embroidery
+string	zodiac_icon_flat	Flat
+string	zodiac_icon_kawaii	Cute
+string	zodiac_icon_lacquer	Lacquer
+string	zodiac_icon_line	Line
+string	zodiac_icon_lunar_new_year	Lunar New Year
+string	zodiac_icon_mid_autumn	Mid-Autumn
+string	zodiac_icon_papercut	Papercut
+string	zodiac_icon_woodcut	Woodcut
+string	zodiac_opposite	Opposite sign
+string	zodiac_pick_birth	Pick your birth date to see your sign
+string	zodiac_quality	Quality
+string	zodiac_ruler	Ruling planet
+string	zodiac_share	Share
+string	zodiac_sign_of	Sign of %1$s
+string	zodiac_title	12 zodiac signs
+string	zodiac_your_sign	Your sign

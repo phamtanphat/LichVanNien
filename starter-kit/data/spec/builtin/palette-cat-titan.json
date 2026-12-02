@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "palette-cat-titan",
+  "name": {
+    "vi": "Titan Sa Mạc",
+    "en": "Desert Titanium"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Titan Sa Mạc, phối mực tương phản cho tờ lịch.",
+    "en": "Desert Titanium with contrasting calendar ink."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "topic": "mau-iphone",
+  "device": {
+    "platform": "ios",
+    "manufacturer": "apple",
+    "models": [
+      "iPhone 16 Pro"
+    ],
+    "priority": 20
+  },
+  "colors": {
+    "paper": "#C9AE96",
+    "paperShade": "#B59A82",
+    "ink": "#2B211A",
+    "inkFaint": "#4F4236",
+    "vermilion": "#7E2318",
+    "seal": "#651A11",
+    "jade": "#2F4A36",
+    "gold": "#8A6B2E",
+    "divider": "#B5A08C",
+    "surface": "#D4BCA6",
+    "onSurface": "#2B211A"
+  },
+  "texture": {
+    "grainAlpha": 0.05,
+    "stainAlpha": 0,
+    "inkBleed": 0.25,
+    "tornEdge": false,
+    "pattern": "mat-vai",
+    "patternAlpha": 0.05,
+    "patternScale": 1.2
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 10
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "palette-titan-moc",
+  "name": {
+    "vi": "Titan Tự Nhiên",
+    "en": "Natural Titanium"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Titan Tự Nhiên, phối mực tương phản cho tờ lịch.",
+    "en": "Natural Titanium with contrasting calendar ink."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "topic": "mau-iphone",
+  "device": {
+    "platform": "ios",
+    "manufacturer": "apple",
+    "models": [
+      "iPhone 15 Pro"
+    ],
+    "priority": 30
+  },
+  "colors": {
+    "paper": "#C6C3BC",
+    "paperShade": "#B2AFA8",
+    "ink": "#22211E",
+    "inkFaint": "#514F49",
+    "vermilion": "#7C1F16",
+    "seal": "#63170F",
+    "jade": "#2C4634",
+    "gold": "#83652C",
+    "divider": "#B0ADA6",
+    "surface": "#D2CFC8",
+    "onSurface": "#22211E"
+  },
+  "texture": {
+    "grainAlpha": 0.05,
+    "stainAlpha": 0,
+    "inkBleed": 0.25,
+    "tornEdge": false,
+    "pattern": "mat-vai",
+    "patternAlpha": 0.05,
+    "patternScale": 1.2
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 10
+  }
+}

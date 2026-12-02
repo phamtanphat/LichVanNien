@@ -1,0 +1,1254 @@
+{
+ "note": "Dữ liệu gốc từ key 'data' gồm mảng 12 tháng, mỗi phần tử của mỗi tháng là 2 mảng CAN va CHI",
+ "data": [
+  {
+   "can": [
+    [
+     "Thiên Quý"
+    ],
+    [
+     "Thiên Quý"
+    ],
+    [
+     "Nguyệt Đức",
+     "Nguyệt Ân"
+    ],
+    [
+     "Thiên Đức"
+    ],
+    [],
+    [
+     "Thiên Phúc"
+    ],
+    [],
+    [
+     "Nguyệt Đức Hợp (Tốt mọi việc, kỵ tố tụng)"
+    ],
+    [
+     "Thiên Đức Hợp",
+     "Nguyệt Không (Tốt cho việc làm nhà, làm giường)"
+    ],
+    []
+   ],
+   "chi": [
+    [
+     "Sinh Khí",
+     "Ích Hậu",
+     "Mẫu Thương",
+     "Đại Hồng Sa",
+     "Thanh Long"
+    ],
+    [
+     "Tuế Hợp",
+     "Tục Thế (Tốt mọi việc, nhất là giá thú)",
+     "Đại Hồng Sa",
+     "Minh Đường"
+    ],
+    [
+     "Mãn Đức Tinh",
+     "Yếu Yên (Tốt mọi việc, nhất là giá thú)",
+     "Phúc Hậu"
+    ],
+    [],
+    [
+     "Thiên Phú",
+     "Thiên Tài",
+     "Lộc Khố"
+    ],
+    [
+     "Địa Tài (Tốt cho việc cầu tài lộc, khai trương)",
+     "Hoạt Điệu",
+     "Kim Đường"
+    ],
+    [
+     "Thiên Mã",
+     "Nguyệt Tài",
+     "Tam Hợp",
+     "Dân Nhật"
+    ],
+    [
+     "Thiên Thành",
+     "Kính Tâm (Tốt cho tang lễ)",
+     "Ngọc Đường"
+    ],
+    [
+     "Minh Tinh",
+     "Nguyệt Giải",
+     "Giải Thần",
+     "Phổ Hộ",
+     "Dịch Mã (Tốt mọi việc, nhất là xuất hành)"
+    ],
+    [
+     "Phúc Sinh",
+     "Cát Khánh",
+     "Âm Đức"
+    ],
+    [
+     "Thiên Hỷ (Tốt mọi việc, nhất là giá thú)",
+     "Thiên Quan",
+     "Tam Hợp",
+     "Hoàng Ân"
+    ],
+    [
+     "Thánh Tâm",
+     "Ngũ Phú",
+     "U Vi Tinh",
+     "Lục Hợp",
+     "Mẫu Thương"
+    ]
+   ],
+   "can_chi": [
+    [
+     4,
+     2,
+     "Thiên Xá"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [
+     "Nguyệt Đức",
+     "Thiên Quý"
+    ],
+    [
+     "Thiên Quý"
+    ],
+    [],
+    [
+     "Nguyệt Ân"
+    ],
+    [
+     "Thiên Phúc"
+    ],
+    [
+     "Nguyệt Đức Hợp (Tốt mọi việc, kỵ tố tụng)"
+    ],
+    [
+     "Nguyệt Không (Tốt cho việc làm nhà, làm giường)"
+    ],
+    [],
+    [],
+    []
+   ],
+   "chi": [
+    [
+     "Thiên Đức Hợp",
+     "Thiên Quan",
+     "Tuế Hợp",
+     "Mẫu Thương",
+     "Đại Hồng Sa"
+    ],
+    [
+     "Sinh Khí",
+     "Kính Tâm (Tốt cho tang lễ)",
+     "Đại Hồng Sa",
+     "Hoàng Ân"
+    ],
+    [
+     "Ngũ Phú",
+     "Cát Khánh",
+     "Phổ Hộ",
+     "Phúc Hậu",
+     "Thanh Long"
+    ],
+    [
+     "Phúc Sinh",
+     "Quan Nhật",
+     "Minh Đường"
+    ],
+    [
+     "U Vi Tinh"
+    ],
+    [
+     "Thiên Phú",
+     "Nguyệt Tài",
+     "Thánh Tâm",
+     "Lộc Khố",
+     "Dịch Mã (Tốt mọi việc, nhất là xuất hành)"
+    ],
+    [
+     "Thiên Tài",
+     "Ích Hậu",
+     "Dân Nhật"
+    ],
+    [
+     "Địa Tài (Tốt cho việc cầu tài lộc, khai trương)",
+     "Âm Đức",
+     "Mãn Đức Tinh",
+     "Tục Thế (Tốt mọi việc, nhất là giá thú)",
+     "Tam Hợp",
+     "Kim Đường"
+    ],
+    [
+     "Thiên Đức",
+     "Thiên Mã",
+     "Nguyệt Giải",
+     "Giải Thần",
+     "Yếu Yên (Tốt mọi việc, nhất là giá thú)"
+    ],
+    [
+     "Thiên Thành",
+     "Ngọc Đường"
+    ],
+    [
+     "Minh Tinh",
+     "Hoạt Điệu",
+     "Lục Hợp"
+    ],
+    [
+     "Thiên Hỷ (Tốt mọi việc, nhất là giá thú)",
+     "Tam Hợp",
+     "Mẫu Thương"
+    ]
+   ],
+   "can_chi": [
+    [
+     4,
+     2,
+     "Thiên Xá"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [
+     "Thiên Quý"
+    ],
+    [
+     "Thiên Quý"
+    ],
+    [
+     "Nguyệt Không (Tốt cho việc làm nhà, làm giường)"
+    ],
+    [
+     "Thiên Đức Hợp",
+     "Nguyệt Đức Hợp (Tốt mọi việc, kỵ tố tụng)"
+    ],
+    [],
+    [],
+    [
+     "Nguyệt Ân"
+    ],
+    [],
+    [
+     "Thiên Đức",
+     "Nguyệt Đức"
+    ],
+    []
+   ],
+   "chi": [
+    [
+     "Thiên Hỷ (Tốt mọi việc, nhất là giá thú)",
+     "Minh Tinh",
+     "Thánh Tâm",
+     "Tam Hợp",
+     "Mẫu Thương",
+     "Đại Hồng Sa"
+    ],
+    [
+     "U Vi Tinh",
+     "Ích Hậu",
+     "Đại Hồng Sa"
+    ],
+    [
+     "Sinh Khí",
+     "Thiên Quan",
+     "Tục Thế (Tốt mọi việc, nhất là giá thú)",
+     "Dịch Mã (Tốt mọi việc, nhất là xuất hành)",
+     "Phúc Hậu",
+     "Hoàng Ân"
+    ],
+    [
+     "Yếu Yên (Tốt mọi việc, nhất là giá thú)"
+    ],
+    [
+     "Mãn Đức Tinh",
+     "Thanh Long"
+    ],
+    [
+     "Nguyệt Tài",
+     "Ngũ Phú",
+     "Âm Đức",
+     "Minh Đường"
+    ],
+    [
+     "Thiên Phú",
+     "Lộc Khố",
+     "Dân Nhật"
+    ],
+    [
+     "Hoạt Điệu"
+    ],
+    [
+     "Thiên Tài",
+     "Kính Tâm (Tốt cho tang lễ)",
+     "Tam Hợp"
+    ],
+    [
+     "Địa Tài (Tốt cho việc cầu tài lộc, khai trương)",
+     "Nguyệt Giải",
+     "Phổ Hộ",
+     "Lục Hợp",
+     "Kim Đường"
+    ],
+    [
+     "Thiên Mã",
+     "Phúc Sinh",
+     "Giải Thần"
+    ],
+    [
+     "Thiên Thành",
+     "Cát Khánh",
+     "Tuế Hợp",
+     "Mẫu Thương",
+     "Ngọc Đường"
+    ]
+   ],
+   "can_chi": [
+    [
+     4,
+     2,
+     "Thiên Xá"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [
+     "Nguyệt Không (Tốt cho việc làm nhà, làm giường)"
+    ],
+    [
+     "Nguyệt Đức Hợp (Tốt mọi việc, kỵ tố tụng)"
+    ],
+    [
+     "Thiên Đức Hợp",
+     "Thiên Quý"
+    ],
+    [
+     "Thiên Quý"
+    ],
+    [],
+    [
+     "Nguyệt Ân"
+    ],
+    [
+     "Nguyệt Đức"
+    ],
+    [
+     "Thiên Đức",
+     "Thiên Phúc"
+    ],
+    [],
+    [
+     "Thiên Phúc"
+    ]
+   ],
+   "chi": [
+    [
+     "Thiên Mã",
+     "Hoạt Điệu"
+    ],
+    [
+     "Thiên Hỷ (Tốt mọi việc, nhất là giá thú)",
+     "Thiên Thành",
+     "Tam Hợp",
+     "Ngọc Đường"
+    ],
+    [
+     "Minh Tinh",
+     "Kính Tâm (Tốt cho tang lễ)",
+     "Mẫu Thương"
+    ],
+    [
+     "Sinh Khí",
+     "Âm Đức",
+     "Phổ Hộ",
+     "Mẫu Thương"
+    ],
+    [
+     "Thiên Quan",
+     "Phúc Sinh",
+     "Cát Khánh",
+     "Đại Hồng Sa"
+    ],
+    [
+     "Phúc Hậu",
+     "Đại Hồng Sa",
+     "Hoàng Ân"
+    ],
+    [
+     "Thánh Tâm",
+     "U Vi Tinh",
+     "Thanh Long"
+    ],
+    [
+     "Thiên Phú",
+     "Nguyệt Tài",
+     "Lộc Khố",
+     "Ích Hậu",
+     "Minh Đường"
+    ],
+    [
+     "Ngũ Phú",
+     "Tục Thế (Tốt mọi việc, nhất là giá thú)",
+     "Lục Hợp"
+    ],
+    [
+     "Mãn Đức Tinh",
+     "Nguyệt Giải",
+     "Yếu Yên (Tốt mọi việc, nhất là giá thú)",
+     "Tam Hợp",
+     "Dân Nhật"
+    ],
+    [
+     "Thiên Tài",
+     "Tuế Hợp",
+     "Giải Thần"
+    ],
+    [
+     "Địa Tài (Tốt cho việc cầu tài lộc, khai trương)",
+     "Dịch Mã (Tốt mọi việc, nhất là xuất hành)",
+     "Kim Đường"
+    ]
+   ],
+   "can_chi": [
+    [
+     0,
+     6,
+     "Thiên Xá"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [],
+    [],
+    [
+     "Nguyệt Đức",
+     "Thiên Quý"
+    ],
+    [
+     "Thiên Quý"
+    ],
+    [
+     "Nguyệt Ân"
+    ],
+    [],
+    [],
+    [
+     "Nguyệt Đức Hợp (Tốt mọi việc, kỵ tố tụng)",
+     "Thiên Phúc"
+    ],
+    [
+     "Thiên Phúc",
+     "Nguyệt Không (Tốt cho việc làm nhà, làm giường)"
+    ],
+    []
+   ],
+   "chi": [
+    [
+     "Thiên Tài",
+     "Giải Thần"
+    ],
+    [
+     "Địa Tài (Tốt cho việc cầu tài lộc, khai trương)",
+     "Thánh Tâm",
+     "Cát Khánh",
+     "Âm Đức",
+     "Kim Đường"
+    ],
+    [
+     "Thiên Đức Hợp",
+     "Thiên Hỷ (Tốt mọi việc, nhất là giá thú)",
+     "Thiên Mã",
+     "Ích Hậu",
+     "Tam Hợp",
+     "Mẫu Thương"
+    ],
+    [
+     "Thiên Thành",
+     "U Vi Tinh",
+     "Tục Thế (Tốt mọi việc, nhất là giá thú)",
+     "Mẫu Thương",
+     "Ngọc Đường"
+    ],
+    [
+     "Sinh Khí",
+     "Minh Tinh",
+     "Yếu Yên (Tốt mọi việc, nhất là giá thú)",
+     "Đại Hồng Sa"
+    ],
+    [
+     "Phúc Hậu",
+     "Đại Hồng Sa"
+    ],
+    [
+     "Thiên Quan",
+     "Mãn Đức Tinh",
+     "Quan Nhật"
+    ],
+    [
+     "Lục Hợp"
+    ],
+    [
+     "Thiên Phú",
+     "Lộc Khố",
+     "Dịch Mã (Tốt mọi việc, nhất là xuất hành)",
+     "Thanh Long"
+    ],
+    [
+     "Nguyệt Tài",
+     "Kính Tâm (Tốt cho tang lễ)",
+     "Tuế Hợp",
+     "Hoạt Điệu",
+     "Dân Nhật",
+     "Hoàng Ân",
+     "Minh Đường"
+    ],
+    [
+     "Nguyệt Giải",
+     "Phổ Hộ",
+     "Tam Hợp"
+    ],
+    [
+     "Thiên Đức",
+     "Ngũ Phú",
+     "Phúc Sinh"
+    ]
+   ],
+   "can_chi": [
+    [
+     0,
+     6,
+     "Thiên Xá"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [
+     "Thiên Đức",
+     "Nguyệt Đức"
+    ],
+    [],
+    [
+     "Thiên Quý"
+    ],
+    [
+     "Thiên Quý"
+    ],
+    [],
+    [
+     "Thiên Đức Hợp",
+     "Nguyệt Đức Hợp (Tốt mọi việc, kỵ tố tụng)"
+    ],
+    [
+     "Nguyệt Không (Tốt cho việc làm nhà, làm giường)"
+    ],
+    [
+     "Nguyệt Ân"
+    ],
+    [],
+    []
+   ],
+   "chi": [
+    [
+     "Giải Thần"
+    ],
+    [],
+    [
+     "Thiên Tài",
+     "Ngũ Phú",
+     "Hoạt Điệu",
+     "Mẫu Thương"
+    ],
+    [
+     "Thiên Hỷ (Tốt mọi việc, nhất là giá thú)",
+     "Địa Tài (Tốt cho việc cầu tài lộc, khai trương)",
+     "Kính Tâm (Tốt cho tang lễ)",
+     "Tam Hợp",
+     "Mẫu Thương",
+     "Hoàng Ân",
+     "Kim Đường"
+    ],
+    [
+     "Thiên Mã",
+     "Phổ Hộ",
+     "Đại Hồng Sa"
+    ],
+    [
+     "Sinh Khí",
+     "Thiên Thành",
+     "Phúc Sinh",
+     "Dịch Mã (Tốt mọi việc, nhất là xuất hành)",
+     "Phúc Hậu",
+     "Đại Hồng Sa",
+     "Ngọc Đường"
+    ],
+    [
+     "Minh Tinh",
+     "Cát Khánh",
+     "Lục Hợp"
+    ],
+    [
+     "Thánh Tâm"
+    ],
+    [
+     "Thiên Quan",
+     "U Vi Tinh",
+     "Tuế Hợp",
+     "Ích Hậu"
+    ],
+    [
+     "Thiên Phú",
+     "Lộc Khố",
+     "Tục Thế (Tốt mọi việc, nhất là giá thú)",
+     "Dân Nhật"
+    ],
+    [
+     "Nguyệt Giải",
+     "Yếu Yên (Tốt mọi việc, nhất là giá thú)",
+     "Thanh Long"
+    ],
+    [
+     "Nguyệt Tài",
+     "Âm Đức",
+     "Mãn Đức Tinh",
+     "Tam Hợp",
+     "Minh Đường"
+    ]
+   ],
+   "can_chi": [
+    [
+     0,
+     6,
+     "Thiên Xá"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [],
+    [
+     "Thiên Phúc"
+    ],
+    [
+     "Nguyệt Không (Tốt cho việc làm nhà, làm giường)"
+    ],
+    [
+     "Nguyệt Đức Hợp (Tốt mọi việc, kỵ tố tụng)"
+    ],
+    [
+     "Thiên Đức Hợp"
+    ],
+    [],
+    [
+     "Thiên Quý"
+    ],
+    [
+     "Thiên Quý"
+    ],
+    [
+     "Nguyệt Đức",
+     "Nguyệt Ân"
+    ],
+    [
+     "Thiên Đức"
+    ]
+   ],
+   "chi": [
+    [
+     "Phúc Sinh",
+     "Tam Hợp",
+     "Dân Nhật",
+     "Hoàng Ân",
+     "Thanh Long"
+    ],
+    [
+     "Mẫu Thương",
+     "Minh Đường"
+    ],
+    [
+     "Thánh Tâm",
+     "Giải Thần",
+     "Dịch Mã (Tốt mọi việc, nhất là xuất hành)"
+    ],
+    [
+     "Cát Khánh",
+     "Ích Hậu"
+    ],
+    [
+     "Thiên Hỷ (Tốt mọi việc, nhất là giá thú)",
+     "Thiên Tài",
+     "Tục Thế (Tốt mọi việc, nhất là giá thú)",
+     "Tam Hợp",
+     "Mẫu Thương"
+    ],
+    [
+     "Địa Tài (Tốt cho việc cầu tài lộc, khai trương)",
+     "Ngũ Phú",
+     "U Vi Tinh",
+     "Yếu Yên (Tốt mọi việc, nhất là giá thú)",
+     "Lục Hợp",
+     "Kim Đường"
+    ],
+    [
+     "Sinh Khí",
+     "Thiên Mã",
+     "Nguyệt Tài",
+     "Đại Hồng Sa"
+    ],
+    [
+     "Thiên Thành",
+     "Tuế Hợp",
+     "Đại Hồng Sa",
+     "Ngọc Đường"
+    ],
+    [
+     "Minh Tinh",
+     "Mãn Đức Tinh",
+     "Phúc Hậu"
+    ],
+    [
+     "Âm Đức"
+    ],
+    [
+     "Thiên Phú",
+     "Thiên Quan",
+     "Lộc Khố",
+     "Kính Tâm (Tốt cho tang lễ)"
+    ],
+    [
+     "Nguyệt Giải",
+     "Hoạt Điệu",
+     "Phổ Hộ"
+    ]
+   ],
+   "can_chi": [
+    [
+     4,
+     8,
+     "Thiên Xá"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [
+     "Thiên Phúc",
+     "Nguyệt Không (Tốt cho việc làm nhà, làm giường)"
+    ],
+    [
+     "Nguyệt Đức Hợp (Tốt mọi việc, kỵ tố tụng)"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Nguyệt Đức",
+     "Thiên Quý"
+    ],
+    [
+     "Thiên Quý"
+    ],
+    [],
+    [
+     "Nguyệt Ân"
+    ]
+   ],
+   "chi": [
+    [
+     "Thiên Quan",
+     "Dân Nhật"
+    ],
+    [
+     "Mãn Đức Tinh",
+     "Tam Hợp",
+     "Mẫu Thương"
+    ],
+    [
+     "Thiên Đức",
+     "Giải Thần",
+     "Thanh Long"
+    ],
+    [
+     "Minh Đường"
+    ],
+    [
+     "Kính Tâm (Tốt cho tang lễ)",
+     "Hoạt Điệu",
+     "Lục Hợp",
+     "Mẫu Thương"
+    ],
+    [
+     "Thiên Hỷ (Tốt mọi việc, nhất là giá thú)",
+     "Nguyệt Tài",
+     "Phổ Hộ",
+     "Tam Hợp"
+    ],
+    [
+     "Thiên Tài",
+     "Phúc Sinh",
+     "Tuế Hợp",
+     "Đại Hồng Sa",
+     "Hoàng Ân"
+    ],
+    [
+     "Sinh Khí",
+     "Địa Tài (Tốt cho việc cầu tài lộc, khai trương)",
+     "Âm Đức",
+     "Đại Hồng Sa",
+     "Kim Đường"
+    ],
+    [
+     "Thiên Mã",
+     "Thánh Tâm",
+     "Ngũ Phú",
+     "Cát Khánh",
+     "Phúc Hậu"
+    ],
+    [
+     "Thiên Thành",
+     "Quan Nhật",
+     "Ích Hậu",
+     "Ngọc Đường"
+    ],
+    [
+     "Minh Tinh",
+     "U Vi Tinh",
+     "Tục Thế (Tốt mọi việc, nhất là giá thú)"
+    ],
+    [
+     "Thiên Đức Hợp",
+     "Thiên Phú",
+     "Lộc Khố",
+     "Nguyệt Giải",
+     "Yếu Yên (Tốt mọi việc, nhất là giá thú)",
+     "Dịch Mã (Tốt mọi việc, nhất là xuất hành)"
+    ]
+   ],
+   "can_chi": [
+    [
+     4,
+     8,
+     "Thiên Xá"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [],
+    [],
+    [
+     "Thiên Đức",
+     "Nguyệt Đức"
+    ],
+    [],
+    [],
+    [],
+    [
+     "Thiên Quý",
+     "Nguyệt Ân"
+    ],
+    [
+     "Thiên Đức Hợp",
+     "Nguyệt Đức Hợp (Tốt mọi việc, kỵ tố tụng)",
+     "Thiên Quý"
+    ],
+    [
+     "Nguyệt Không (Tốt cho việc làm nhà, làm giường)"
+    ],
+    []
+   ],
+   "chi": [
+    [
+     "Thiên Phú",
+     "Minh Tinh",
+     "Lộc Khố",
+     "Phổ Hộ",
+     "Dân Nhật"
+    ],
+    [
+     "Phúc Sinh",
+     "Hoạt Điệu",
+     "Mẫu Thương"
+    ],
+    [
+     "Thiên Quan",
+     "Tam Hợp"
+    ],
+    [
+     "Thánh Tâm",
+     "Lục Hợp"
+    ],
+    [
+     "Giải Thần",
+     "Ích Hậu",
+     "Mẫu Thương",
+     "Thanh Long"
+    ],
+    [
+     "Nguyệt Tài",
+     "Cát Khánh",
+     "Âm Đức",
+     "Tuế Hợp",
+     "Tục Thế (Tốt mọi việc, nhất là giá thú)",
+     "Minh Đường"
+    ],
+    [
+     "Thiên Hỷ (Tốt mọi việc, nhất là giá thú)",
+     "Nguyệt Giải",
+     "Yếu Yên (Tốt mọi việc, nhất là giá thú)",
+     "Tam Hợp",
+     "Đại Hồng Sa"
+    ],
+    [
+     "U Vi Tinh",
+     "Đại Hồng Sa"
+    ],
+    [
+     "Sinh Khí",
+     "Thiên Tài",
+     "Dịch Mã (Tốt mọi việc, nhất là xuất hành)",
+     "Phúc Hậu"
+    ],
+    [
+     "Địa Tài (Tốt cho việc cầu tài lộc, khai trương)",
+     "Kim Đường"
+    ],
+    [
+     "Thiên Mã",
+     "Mãn Đức Tinh"
+    ],
+    [
+     "Thiên Thành",
+     "Ngũ Phú",
+     "Kính Tâm (Tốt cho tang lễ)",
+     "Hoàng Ân",
+     "Ngọc Đường"
+    ]
+   ],
+   "can_chi": [
+    [
+     4,
+     8,
+     "Thiên Xá"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [
+     "Nguyệt Đức"
+    ],
+    [
+     "Thiên Đức",
+     "Nguyệt Ân"
+    ],
+    [],
+    [
+     "Thiên Phúc"
+    ],
+    [],
+    [
+     "Nguyệt Đức Hợp (Tốt mọi việc, kỵ tố tụng)"
+    ],
+    [
+     "Thiên Đức Hợp",
+     "Nguyệt Không (Tốt cho việc làm nhà, làm giường)"
+    ],
+    [],
+    [
+     "Thiên Quý"
+    ],
+    [
+     "Thiên Quý"
+    ]
+   ],
+   "chi": [
+    [
+     "Thiên Mã",
+     "U Vi Tinh",
+     "Yếu Yên (Tốt mọi việc, nhất là giá thú)"
+    ],
+    [
+     "Thiên Phú",
+     "Thiên Thành",
+     "Lộc Khố",
+     "Ngọc Đường"
+    ],
+    [
+     "Minh Tinh",
+     "Ngũ Phú",
+     "Lục Hợp"
+    ],
+    [
+     "Âm Đức",
+     "Mãn Đức Tinh",
+     "Tam Hợp",
+     "Dân Nhật"
+    ],
+    [
+     "Thiên Quan",
+     "Tuế Hợp",
+     "Giải Thần",
+     "Hoàng Ân"
+    ],
+    [
+     "Kính Tâm (Tốt cho tang lễ)",
+     "Dịch Mã (Tốt mọi việc, nhất là xuất hành)"
+    ],
+    [
+     "Nguyệt Giải",
+     "Hoạt Điệu",
+     "Phổ Hộ",
+     "Thanh Long"
+    ],
+    [
+     "Thiên Hỷ (Tốt mọi việc, nhất là giá thú)",
+     "Nguyệt Tài",
+     "Phúc Sinh",
+     "Tam Hợp",
+     "Minh Đường"
+    ],
+    [
+     "Mẫu Thương",
+     "Đại Hồng Sa"
+    ],
+    [
+     "Sinh Khí",
+     "Thánh Tâm",
+     "Mẫu Thương"
+    ],
+    [
+     "Thiên Tài",
+     "Cát Khánh",
+     "Ích Hậu",
+     "Đại Hồng Sa"
+    ],
+    [
+     "Địa Tài (Tốt cho việc cầu tài lộc, khai trương)",
+     "Tục Thế (Tốt mọi việc, nhất là giá thú)",
+     "Phúc Hậu",
+     "Kim Đường"
+    ]
+   ],
+   "can_chi": [
+    [
+     0,
+     0,
+     "Thiên Xá"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [
+     "Nguyệt Ân"
+    ],
+    [],
+    [
+     "Thiên Phúc",
+     "Nguyệt Không (Tốt cho việc làm nhà, làm giường)"
+    ],
+    [
+     "Nguyệt Đức Hợp (Tốt mọi việc, kỵ tố tụng)"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Thiên Quý",
+     "Nguyệt Đức"
+    ],
+    [
+     "Thiên Quý"
+    ]
+   ],
+   "chi": [
+    [
+     "Thiên Tài",
+     "Mãn Đức Tinh",
+     "Kính Tâm (Tốt cho tang lễ)",
+     "Quan Nhật"
+    ],
+    [
+     "Địa Tài (Tốt cho việc cầu tài lộc, khai trương)",
+     "Âm Đức",
+     "Phổ Hộ",
+     "Lục Hợp",
+     "Kim Đường"
+    ],
+    [
+     "Thiên Phú",
+     "Thiên Mã",
+     "Lộc Khố",
+     "Phúc Sinh",
+     "Dịch Mã (Tốt mọi việc, nhất là xuất hành)"
+    ],
+    [
+     "Thiên Thành",
+     "Tuế Hợp",
+     "Hoạt Điệu",
+     "Dân Nhật",
+     "Ngọc Đường"
+    ],
+    [
+     "Minh Tinh",
+     "Thánh Tâm",
+     "Tam Hợp"
+    ],
+    [
+     "Thiên Đức",
+     "Ngũ Phú",
+     "Ích Hậu"
+    ],
+    [
+     "Thiên Quan",
+     "Giải Thần",
+     "Tục Thế (Tốt mọi việc, nhất là giá thú)"
+    ],
+    [
+     "Cát Khánh",
+     "Nguyệt Giải",
+     "Yếu Yên (Tốt mọi việc, nhất là giá thú)"
+    ],
+    [
+     "Thiên Đức Hợp",
+     "Thiên Hỷ (Tốt mọi việc, nhất là giá thú)",
+     "Tam Hợp",
+     "Mẫu Thương",
+     "Đại Hồng Sa",
+     "Hoàng Ân",
+     "Thanh Long"
+    ],
+    [
+     "Nguyệt Tài",
+     "U Vi Tinh",
+     "Mẫu Thương",
+     "Minh Đường"
+    ],
+    [
+     "Sinh Khí",
+     "Đại Hồng Sa"
+    ],
+    [
+     "Phúc Hậu"
+    ]
+   ],
+   "can_chi": [
+    [
+     0,
+     0,
+     "Thiên Xá"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [
+     "Nguyệt Không (Tốt cho việc làm nhà, làm giường)"
+    ],
+    [
+     "Thiên Đức Hợp",
+     "Nguyệt Đức Hợp (Tốt mọi việc, kỵ tố tụng)"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Thiên Đức",
+     "Nguyệt Đức"
+    ],
+    [
+     "Nguyệt Ân"
+    ],
+    [
+     "Thiên Quý"
+    ],
+    [
+     "Thiên Quý"
+    ]
+   ],
+   "chi": [
+    [
+     "Cát Khánh",
+     "Tục Thế (Tốt mọi việc, nhất là giá thú)",
+     "Lục Hợp"
+    ],
+    [
+     "Yếu Yên (Tốt mọi việc, nhất là giá thú)"
+    ],
+    [
+     "Thiên Tài",
+     "U Vi Tinh",
+     "Tuế Hợp"
+    ],
+    [
+     "Thiên Phú",
+     "Địa Tài (Tốt cho việc cầu tài lộc, khai trương)",
+     "Lộc Khố",
+     "Dân Nhật",
+     "Kim Đường"
+    ],
+    [
+     "Thiên Mã"
+    ],
+    [
+     "Thiên Thành",
+     "Mãn Đức Tinh",
+     "Tam Hợp",
+     "Ngọc Đường"
+    ],
+    [
+     "Minh Tinh",
+     "Kính Tâm (Tốt cho tang lễ)",
+     "Giải Thần"
+    ],
+    [
+     "Nguyệt Giải",
+     "Phổ Hộ",
+     "Hoàng Ân"
+    ],
+    [
+     "Thiên Quan",
+     "Ngũ Phú",
+     "Phúc Sinh",
+     "Hoạt Điệu",
+     "Mẫu Thương",
+     "Đại Hồng Sa"
+    ],
+    [
+     "Thiên Hỷ (Tốt mọi việc, nhất là giá thú)",
+     "Tam Hợp",
+     "Mẫu Thương"
+    ],
+    [
+     "Thánh Tâm",
+     "Đại Hồng Sa",
+     "Thanh Long"
+    ],
+    [
+     "Sinh Khí",
+     "Nguyệt Tài",
+     "Âm Đức",
+     "Ích Hậu",
+     "Dịch Mã (Tốt mọi việc, nhất là xuất hành)",
+     "Phúc Hậu",
+     "Minh Đường"
+    ]
+   ],
+   "can_chi": [
+    [
+     0,
+     0,
+     "Thiên Xá"
+    ]
+   ]
+  }
+ ]
+}

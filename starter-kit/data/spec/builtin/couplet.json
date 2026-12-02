@@ -1,0 +1,144 @@
+{
+ "formatVersion": 2,
+ "id": "couplet",
+ "name": {
+  "vi": "Câu đối",
+  "en": "Couplet"
+ },
+ "author": "Lunaya",
+ "license": "app-builtin",
+ "description": {
+  "vi": "Hai dải chữ dọc hai bên như câu đối, ngày âm ở giữa.",
+  "en": "Two vertical strips like a couplet, lunar day in the middle."
+ },
+ "isDark": false,
+ "basedOn": "giay-cu",
+ "colors": {
+  "paper": "#F3E9D6",
+  "paperShade": "#E9DCC3",
+  "ink": "#2A1D16",
+  "inkFaint": "#66564A",
+  "vermilion": "#9E2B20",
+  "seal": "#7F2219",
+  "jade": "#46664F",
+  "gold": "#9A752B",
+  "divider": "#D4C4A6",
+  "surface": "#F9F2E4",
+  "onSurface": "#2A1D16"
+ },
+ "darkVariant": {
+  "paper": "#1A1210",
+  "paperShade": "#231916",
+  "ink": "#F0E3C8",
+  "inkFaint": "#B3A48E",
+  "vermilion": "#E2765C",
+  "seal": "#CF6F57",
+  "jade": "#8FB69A",
+  "gold": "#D8B35E",
+  "divider": "#3D2E27",
+  "surface": "#251B17",
+  "onSurface": "#F0E3C8"
+ },
+ "typography": {
+  "fontDisplay": "bitter",
+  "fontBody": "be-vietnam-pro"
+ },
+ "texture": {
+  "grainAlpha": 0.0,
+  "stainAlpha": 0.0,
+  "inkBleed": 0.4,
+  "tornEdge": false
+ },
+ "shapes": {
+  "cornerRadius": 0,
+  "borderWidth": 1,
+  "dividerWidth": 1
+ },
+ "layout": {
+  "rows": 24,
+  "phone": [
+   {
+    "type": "holiday-banner",
+    "col": 2,
+    "row": 0,
+    "colSpan": 8,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "day-number",
+    "col": 2,
+    "row": 1,
+    "colSpan": 8,
+    "rowSpan": 4,
+    "style": {
+     "align": "center",
+     "weight": "bold",
+     "scale": 1.2
+    }
+   },
+   {
+    "type": "weekday",
+    "col": 0,
+    "row": 2,
+    "colSpan": 2,
+    "rowSpan": 8,
+    "style": {
+     "align": "center",
+     "weight": "bold",
+     "color": "vermilion",
+     "rotation": 270
+    }
+   },
+   {
+    "type": "month-year",
+    "col": 10,
+    "row": 2,
+    "colSpan": 2,
+    "rowSpan": 8,
+    "style": {
+     "align": "center",
+     "color": "vermilion",
+     "rotation": 90
+    }
+   },
+   {
+    "type": "lunar-day-number",
+    "col": 3,
+    "row": 5,
+    "colSpan": 6,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "lunar-date",
+    "col": 2,
+    "row": 7,
+    "colSpan": 8,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "can-chi",
+    "col": 2,
+    "row": 8,
+    "colSpan": 8,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "color": "inkFaint",
+     "scale": 1.3
+    }
+   }
+  ]
+ }
+}

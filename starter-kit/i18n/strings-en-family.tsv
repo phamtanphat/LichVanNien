@@ -1,0 +1,317 @@
+string	family_add_child	Add child
+string	family_add_near	Add person linked to %1$s
+string	family_add_parent	Add parent
+string	family_add_partner	Add partner
+string	family_add_relation	Add relationship
+string	family_add_unrelated	Add separate person
+string	family_add	Add person
+string	family_age_old	aged %1$d
+string	family_age_young	aged %1$d
+string	family_age	%1$dy
+string	family_birth_date	Birth date
+string	family_birth_name	Birth name
+string	family_birth_time	Birth time
+string	family_birthday_create	Add birthday reminder
+string	family_birthday_delete_ask	Delete the birthday reminder for %1$s? Its notifications, system calendar entry and preparation list are removed too.
+string	family_birthday_delete_message	%1$s is now marked as deceased. Delete this person's birthday reminder from Events?
+string	family_birthday_delete_title	Delete birthday reminder
+string	family_birthday_deleting	Deleting birthday reminder…
+string	family_birthday_done	Birthday reminder added.
+string	family_birthday_dup_message	“%1$s” already exists. Delete “%2$s”? Its notifications, system calendar entry and preparation list are removed too.
+string	family_birthday_dup_title	Delete duplicate birthday reminder
+string	family_birthday_exists	Birthday reminder added
+string	family_birthday_out_of_range	Birthday reminders support years of birth 1900–2199 only
+string	family_birthday_title	%1$s's birthday
+string	family_birth	Born: %1$s
+string	family_bulk_all_set	All set
+string	family_bulk_and_more	%1$s and %2$d others
+string	family_bulk_birthday_count	With a birth date: %1$d · Already set: %2$d
+string	family_bulk_birthday_unknown	No birth date: %1$d
+string	family_bulk_birthday	Birthdays
+string	family_bulk_create_update	Add %1$d · update %2$d
+string	family_bulk_create	Add reminders: %1$d
+string	family_bulk_delete_ask	Delete the birthday reminders of %1$s? Their notifications, system calendar entries and preparation lists are removed too.
+string	family_bulk_delete_birthdays	Delete birthday reminders of deceased people: %1$d
+string	family_bulk_delete_title	Delete birthday reminders
+string	family_bulk_deleted	Reminders deleted: %1$d
+string	family_bulk_failed	Couldn't save the reminders.
+string	family_bulk_memorial_count	With a death date: %1$d · Already set: %2$d
+string	family_bulk_memorial_unknown	No death date: %1$d
+string	family_bulk_memorial	Death anniversaries
+string	family_bulk_not_set	Not set: %1$d
+string	family_bulk_out_of_range	Outside 1900–2199: %1$d
+string	family_bulk_reapply_effect	Date, repeat and reminder time overwritten: %1$d
+string	family_bulk_reapply	Re-apply to existing reminders: %1$d
+string	family_bulk_saving	Saving reminders…
+string	family_bulk_scope	Family trees: %1$d · People: %2$d
+string	family_bulk_title	Memorial and birthday reminders
+string	family_bulk_to_add	To add: %1$d
+string	family_bulk_to_update	To update: %1$d
+string	family_bulk_update	Update reminders: %1$d
+string	family_child_of	Child of: %1$s
+string	family_child	Child
+string	family_clear_date_message	Only the selected date is removed. The person and their relationships stay unchanged.
+string	family_clear_date_time_message	The selected date and time are removed. The person and their relationships stay unchanged.
+string	family_clear_date	Clear %1$s
+string	family_collapsed_count	%1$d hidden below
+string	family_collapse	Collapse branch
+string	family_date_type_hint	Type 8 digits — 15081952 = 15 Aug 1952
+string	family_date_type	Type
+string	family_date_unknown	Not set
+string	family_day_label	Day
+string	family_death_date	Death date
+string	family_death_time	Time of death
+string	family_death	Died: %1$s
+string	family_debug_export	Export family data
+string	family_debug_warning	JSON includes names, life dates, addresses, notes and deleted entries. Share it only with someone you trust.
+string	family_delete_message	Delete %1$s and their relationships. Descendants and other data stay unchanged.
+string	family_delete_near	Delete %1$s
+string	family_delete	Delete person
+string	family_deselect	Deselect
+string	family_edit_relation	Edit relationship
+string	family_edit	Edit person
+string	family_edu_college	College
+string	family_edu_doctorate	Doctorate
+string	family_edu_high_school	High school
+string	family_edu_lower_secondary	Lower secondary
+string	family_edu_master	Master’s
+string	family_edu_primary	Primary school
+string	family_edu_university	University
+string	family_edu_vocational	Vocational
+string	family_empty	No family members yet
+string	family_expand	Expand branch
+string	family_export_age	Age
+string	family_export_birth_name	Birth name: %1$s
+string	family_export_continue	Continue
+string	family_export_death_lunar	Lunar date of death
+string	family_export_failed_message	Please try again.
+string	family_export_failed	Could not export family tree
+string	family_export_field_line	%1$s: %2$s
+string	family_export_fields	Details to include
+string	family_export_full	Full
+string	family_export_hidden	Hidden
+string	family_export_hide_living_birth	Hide birth dates of living people
+string	family_export_kinship	Kinship terms
+string	family_export_people_one	%1$d person
+string	family_export_people	%1$d people
+string	family_export_save	Save %1$s
+string	family_export_share	Share %1$s
+string	family_export_stats	Living and deceased counts
+string	family_export_time	Birth and death times
+string	family_export_year	Year only
+string	family_exporting	Creating family tree file…
+string	family_export	Share / export family tree
+string	family_field_add	Add item
+string	family_field_biography	Biography
+string	family_field_count	%1$s (%2$d)
+string	family_field_custom	Other
+string	family_field_date	Date
+string	family_field_delete_message	Delete %1$s for this person. Other details stay unchanged.
+string	family_field_delete_named	Delete %1$s
+string	family_field_delete	Delete item
+string	family_field_done_named	Done editing %1$s
+string	family_field_down_named	Move %1$s down
+string	family_field_edit_named	Edit %1$s
+string	family_field_education	Education
+string	family_field_hobby	Hobbies
+string	family_field_hometown	Hometown
+string	family_field_need_title	Items under Other need a title.
+string	family_field_occupation	Occupation
+string	family_field_personality	Personality
+string	family_field_title	Title
+string	family_field_type	Choose item
+string	family_field_up_named	Move %1$s up
+string	family_field_value	Details
+string	family_fit	Center tree
+string	family_funeral_burial_place	Burial place
+string	family_funeral_burial	Burial
+string	family_funeral_day100	100th-day rite
+string	family_funeral_day49	49th-day rite
+string	family_funeral_encoffin	Encoffining
+string	family_funeral_end_mourning	End of mourning
+string	family_funeral_first_anniversary	First death anniversary
+string	family_funeral_items_one	%1$s funeral item
+string	family_funeral_items	%1$s funeral items
+string	family_funeral_mourning	Mourning attire
+string	family_funeral_procession	Funeral procession
+string	family_funeral_reburial	Reburial
+string	family_funeral_second_anniversary	Second death anniversary
+string	family_funeral	Funeral
+string	family_gender_unknown	Unspecified
+string	family_graph	Tree
+string	family_hint	People and family relationships
+string	family_home_name	Nickname
+string	family_import_done	People imported: %1$d. Relationships: %2$d.
+string	family_import_empty	The file has no people.
+string	family_import_failed	Could not read the file. Pick a JSON file this app exported.
+string	family_import_hint	Imports into a NEW family tree; it does not merge into the open one.
+string	family_import_skipped	People imported: %1$d. Relationships: %2$d. Unusable records skipped: %3$d.
+string	family_invalid_dates	The death date cannot be before the birth date.
+string	family_invalid_relation	This relationship already exists or creates an ancestry cycle.
+string	family_kin_ancestor	Ancestor
+string	family_kin_bac_gai	Older uncle’s wife
+string	family_kin_bac	Older uncle/aunt
+string	family_kin_ba	Father
+string	family_kin_brother	Older brother
+string	family_kin_cau	Maternal uncle
+string	family_kin_chat	Great-grandchild
+string	family_kin_cha	Father
+string	family_kin_child_in_law	Child-in-law
+string	family_kin_child	Child
+string	family_kin_chit	Great-great-great-grandchild
+string	family_kin_chu_duong	Aunt’s husband
+string	family_kin_chut	Great-great-grandchild
+string	family_kin_chu	Younger paternal uncle
+string	family_kin_co_aunt	Paternal aunt
+string	family_kin_co_o	Paternal aunt
+string	family_kin_co_parent_in_law	Co-parent-in-law
+string	family_kin_cousin	Cousin (%1$s)
+string	family_kin_co	Great-grandparent
+string	family_kin_cu	Great-grandparent
+string	family_kin_daughter_in_law	Daughter-in-law
+string	family_kin_descendant	Descendant
+string	family_kin_di	Maternal aunt
+string	family_kin_duong	Aunt’s husband
+string	family_kin_father	Father
+string	family_kin_grandchild	Grandchild
+string	family_kin_grandfather	Grandfather
+string	family_kin_grandmother	Grandmother
+string	family_kin_grandparent	Grandparent
+string	family_kin_husband_side	%1$s (husband’s family)
+string	family_kin_husband	Husband
+string	family_kin_ky	Great-great-grandparent
+string	family_kin_ma_mother	Mother
+string	family_kin_maternal	%1$s (maternal)
+string	family_kin_ma	Mother
+string	family_kin_mother	Mother
+string	family_kin_mo	Maternal uncle’s wife
+string	family_kin_nephew_niece	Nephew/niece
+string	family_kin_older_brother_in_law	Older brother-in-law
+string	family_kin_older_sister_in_law	Older sister-in-law
+string	family_kin_parent_in_law	Parent-in-law
+string	family_kin_parent_sibling	Parent’s sibling
+string	family_kin_parent	Parent
+string	family_kin_partner	Partner
+string	family_kin_paternal	%1$s (paternal)
+string	family_kin_relative	Relative
+string	family_kin_self	Reference
+string	family_kin_sibling_in_law	Sibling by marriage
+string	family_kin_sibling	Sibling
+string	family_kin_sister	Older sister
+string	family_kin_son_in_law	Son-in-law
+string	family_kin_suggestion	Suggested family terms
+string	family_kin_thim	Younger paternal uncle’s wife
+string	family_kin_unrelated	No relationship linked
+string	family_kin_variants	Terms may vary between families.
+string	family_kin_wife_side	%1$s (wife’s family)
+string	family_kin_wife	Wife
+string	family_kin_younger_brother_in_law	Younger brother-in-law
+string	family_kin_younger_sister_in_law	Younger sister-in-law
+string	family_kin_younger	Younger sibling
+string	family_list	List
+string	family_load_failed	Could not load the family tree.
+string	family_loading	Loading family tree…
+string	family_location	Residence
+string	family_lunar_leap	Lunar: %1$s leap · %2$s
+string	family_lunar	Lunar: %1$s · %2$s
+string	family_memorial_ask	Add a yearly memorial reminder for %1$s? It repeats on the lunar date of the death date, and you can edit it under Events.
+string	family_memorial_create	Add memorial reminder
+string	family_memorial_creating	Adding memorial reminder…
+string	family_memorial_delete_ask	Delete "%2$s", the memorial reminder for %1$s? Its notifications, system calendar entry and preparation list are removed too.
+string	family_memorial_delete_title	Delete memorial reminder
+string	family_memorial_deleting	Deleting memorial reminder…
+string	family_memorial_done	Memorial reminder added.
+string	family_memorial_exists	Memorial reminder added
+string	family_memorial_out_of_range	Memorial reminders support years of death 1900–2199 only
+string	family_memorial_title	%1$s memorial
+string	family_missing_person	Person not yet in this tree
+string	family_month_label	Month
+string	family_more_info	More details
+string	family_move_left	Move left
+string	family_move_right	Move right
+string	family_name	Full name
+string	family_notes	Notes
+string	family_options	Options
+string	family_parent_of	Parent of: %1$s
+string	family_parent	Parent
+string	family_partner_of	Partner of: %1$s
+string	family_partner	Partner
+string	family_pdf_wide_message	The whole tree is fitted onto one A4 page, so on this tree the text ends up smaller than comfortable to read in print.
+string	family_pdf_wide	Wide tree, small text
+string	family_person_deleted	This person was deleted. The draft on this screen is kept.
+string	family_pick_person	Choose person
+string	family_png_too_large	This tree is too large for a PNG. Export a PDF instead.
+string	family_reference_label	Reference person
+string	family_reference_name	Reference: %1$s
+string	family_reference_none	not set
+string	family_reference	Choose reference person
+string	family_region_central	Central
+string	family_region_north	North
+string	family_region_south	South
+string	family_region	Kinship wording
+string	family_relation_discard	Discard unsaved relationship changes? Stored relationships stay unchanged.
+string	family_relations	Relationships
+string	family_reminder_create_failed	Couldn’t create the reminder.
+string	family_reminder_move_failed	Couldn't move the reminder to the new date.
+string	family_reminder_open	Open reminder
+string	family_remove_relation_message	Only the relationship with %1$s is removed. Both people and other relationships stay unchanged.
+string	family_remove_relation	Remove relationship
+string	family_save	Save
+string	family_saving	Saving…
+string	family_search	Search names
+string	family_self_ask	Is %1$s you?
+string	family_self_clear	No one
+string	family_self_confirm_profile	Saved to your profile: %1$s
+string	family_self_confirm_reminder	%1$s’s birthday reminder becomes your birthday reminder
+string	family_self_conflict_settings	Settings: %1$s
+string	family_self_conflict_title	Birth details differ
+string	family_self_conflict_tree	Family tree: %1$s
+string	family_self_label	Me
+string	family_self_no	Someone else
+string	family_self_set	This is me
+string	family_self_use_settings	Use Settings
+string	family_self_use_tree	Use family tree
+string	family_self_yes	Yes, me
+string	family_self	Me in this tree
+string	family_set_reference	Set as reference
+string	family_solar_equivalent	Solar date: %1$s
+string	family_sort_birth	By birth date
+string	family_sort_family	Family order
+string	family_sort_name	By name
+string	family_sort	Sort
+string	family_stats_alive	Living
+string	family_stats_line_unknown	%1$s: %2$d (%3$d male, %4$d female, %5$d unspecified)
+string	family_stats_line	%1$s: %2$d (%3$d male, %4$d female)
+string	family_stats_none	%1$s: none
+string	family_stats	Statistics
+string	family_suggest_from_burial	From the burial date
+string	family_suggest_full_months	Full lunar months, leap month included
+string	family_suggest_next_day	Full days, the day after
+string	family_suggest_same_lunar	Same lunar date
+string	family_suggest_third_year	After three years
+string	family_suggest_with_death	Counting the day of death
+string	family_time_chi	%1$s · %2$s hour
+string	family_time_unknown	Unknown
+string	family_title	Family tree
+string	family_tree_choose	Choose a family tree
+string	family_tree_clone_name	%1$s (copy)
+string	family_tree_clone	Duplicate family tree
+string	family_tree_default	My family tree
+string	family_tree_delete_message	Delete the family tree “%1$s”? Everyone in it (%2$s) and every relationship are lost. This cannot be undone.
+string	family_tree_delete	Delete family tree
+string	family_tree_empty_people	no one yet
+string	family_tree_import	Import family tree from file
+string	family_tree_name	Tree name
+string	family_tree_new	New family tree
+string	family_tree_people_one	%1$d person
+string	family_tree_people	%1$d people
+string	family_tree_rename	Rename family tree
+string	family_tree_untitled	Untitled family tree
+string	family_undeceased_and	%1$s and %2$s
+string	family_undeceased_datetime	the death date and time
+string	family_undeceased_date	the death date
+string	family_undeceased_message	This deletes %1$s for this person. Other details stay unchanged.
+string	family_undeceased_title	Unmark as deceased
+string	family_undeceased_yes	Unmark
+string	family_write_failed	Could not save. The information may have changed; reopen it to edit.
+string	family_year_label	Year

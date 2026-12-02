@@ -1,0 +1,47 @@
+# =============================================================================
+# Reference Artifacts & Preview Assets (Không commit vào Git)
+# =============================================================================
+references/artifacts/
+references/assets-preview/
+*.ipa
+*.apk
+*.aab
+*.dSYM.zip
+*.dSYM/
+
+# =============================================================================
+# macOS / OS
+# =============================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# =============================================================================
+# Kotlin Multiplatform / Gradle / Android / Xcode
+# =============================================================================
+.gradle/
+**/build/
+.kotlin/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Xcode / iOS
+**/xcuserdata/
+**/DerivedData/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+Pods/
+*.ipa.tmp
+
+# Node / Tooling / Temp
+node_modules/
+*.log
+tmp/
+.env
+.env.*

@@ -1,0 +1,15 @@
+{
+  "formatVersion": 2,
+  "id": "thu-phap-dem",
+  "name": { "vi": "Thư pháp đêm", "en": "Calligraphy Night" },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": { "vi": "Bố cục Thư pháp trên nền tối.", "en": "The Calligraphy layout on a dark ground." },
+  "isDark": true,
+  "basedOn": "thu-phap",
+  "colors": {
+    "paper": "#14120F", "paperShade": "#1C1915", "ink": "#EEE6D6", "inkFaint": "#A39A8C",
+    "vermilion": "#DB735E", "seal": "#D3735F", "jade": "#86B297", "gold": "#CFAE60",
+    "divider": "#38322A", "surface": "#1D1A16", "onSurface": "#EEE6D6"
+  }
+}

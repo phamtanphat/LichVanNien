@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "id": "giay-do",
+  "name": {
+    "vi": "Giấy dó",
+    "en": "Do Paper"
+  },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": {
+    "vi": "Giấy dó ngà, thớ sợi thưa nổi lên khi soi nghiêng. Mực nho, son nhạt.",
+    "en": "Ivory poonah paper with a sparse visible fibre. Soot ink, pale cinnabar."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "colors": {
+    "paper": "#F6F0E2",
+    "paperShade": "#EAE2CF",
+    "ink": "#33302A",
+    "inkFaint": "#716B60",
+    "vermilion": "#B5453A",
+    "seal": "#8E3229",
+    "jade": "#627156",
+    "gold": "#B39247",
+    "divider": "#D8CDB4",
+    "surface": "#FBF7EC",
+    "onSurface": "#33302A"
+  },
+  "darkVariant": {
+    "paper": "#1B1915",
+    "paperShade": "#232019",
+    "ink": "#EFE7D5",
+    "inkFaint": "#9C9484",
+    "vermilion": "#DB7264",
+    "divider": "#3A352B",
+    "surface": "#221F19",
+    "onSurface": "#EFE7D5",
+    "jade": "#879577",
+    "seal": "#DA6F75"
+  },
+  "texture": {
+    "grainAlpha": 0.05,
+    "stainAlpha": 0.03,
+    "inkBleed": 0.4,
+    "tornEdge": true,
+    "pattern": "tram-cham",
+    "patternAlpha": 0.05,
+    "patternScale": 1.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "formatVersion": 2,
+  "id": "hanging-scroll-dem",
+  "name": { "vi": "Tranh treo đêm", "en": "Hanging Scroll Night" },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": { "vi": "Bố cục Tranh treo trên nền tối.", "en": "The Hanging scroll layout on a dark ground." },
+  "isDark": true,
+  "basedOn": "hanging-scroll",
+  "colors": {
+    "paper": "#10141F", "paperShade": "#171C29", "ink": "#EDE6D6", "inkFaint": "#A9A396",
+    "vermilion": "#E07A5F", "seal": "#CF705A", "jade": "#8DBA9E", "gold": "#D4B064",
+    "divider": "#2C3242", "surface": "#1A1F2C", "onSurface": "#EDE6D6"
+  }
+}

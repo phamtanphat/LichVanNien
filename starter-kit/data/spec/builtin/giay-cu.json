@@ -1,0 +1,134 @@
+{
+ "formatVersion": 1,
+ "id": "giay-cu",
+ "name": {
+  "vi": "Giấy cũ",
+  "en": "Old Paper"
+ },
+ "author": "Lunaya",
+ "license": "app-builtin",
+ "description": {
+  "vi": "Tờ lịch bloc giấy ngả vàng, in offset hai màu, mực đỏ son cho chủ nhật và ngày lễ."
+ },
+ "isDark": false,
+ "colors": {
+  "paper": "#EFE4CE",
+  "paperShade": "#E3D6BC",
+  "ink": "#2A241C",
+  "inkFaint": "#6E6354",
+  "vermilion": "#B23A2F",
+  "seal": "#8C2B22",
+  "jade": "#536B53",
+  "gold": "#B08D3F",
+  "divider": "#CFC0A2",
+  "surface": "#F5EDDC",
+  "onSurface": "#2A241C"
+ },
+ "darkVariant": {
+  "paper": "#1A1714",
+  "paperShade": "#221E1A",
+  "ink": "#EDE4D3",
+  "inkFaint": "#9A9086",
+  "vermilion": "#D7715F",
+  "divider": "#3A332C",
+  "surface": "#211C18",
+  "onSurface": "#EDE4D3",
+  "jade": "#7D947B",
+  "seal": "#D76E70"
+ },
+ "typography": {
+  "fontDisplay": "playfair-display",
+  "fontBody": "be-vietnam-pro",
+  "scale": {
+   "dayNumber": 1.0,
+   "body": 1.0
+  }
+ },
+ "texture": {
+  "grainAlpha": 0.13,
+  "stainAlpha": 0.1,
+  "inkBleed": 0.5,
+  "tornEdge": true
+ },
+ "shapes": {
+  "cornerRadius": 2,
+  "borderWidth": 1,
+  "dividerWidth": 1
+ },
+ "layout": {
+  "today": {
+   "header": [
+    {
+     "type": "month-year",
+     "style": {
+      "align": "center",
+      "color": "inkFaint"
+     }
+    },
+    {
+     "type": "weekday",
+     "style": {
+      "align": "center",
+      "scale": 1.1
+     }
+    }
+   ],
+   "hero": [
+    {
+     "type": "day-number",
+     "style": {
+      "align": "center"
+     }
+    }
+   ],
+   "lunar": [
+    {
+     "type": "lunar-date",
+     "style": {
+      "align": "center"
+     }
+    },
+    {
+     "type": "can-chi",
+     "style": {
+      "align": "center",
+      "scale": 0.9,
+      "color": "jade"
+     }
+    }
+   ],
+   "info": [
+    {
+     "type": "holiday-banner",
+     "style": {
+      "color": "vermilion"
+     }
+    },
+    {
+     "type": "solar-term"
+    },
+    {
+     "type": "good-hours"
+    },
+    {
+     "type": "event-list"
+    },
+    {
+     "type": "task-list"
+    },
+    {
+     "type": "divider"
+    },
+    {
+     "type": "quote",
+     "style": {
+      "align": "center",
+      "opacity": 0.85,
+      "font": "playfair-display"
+     }
+    }
+   ],
+   "footer": []
+  }
+ }
+}

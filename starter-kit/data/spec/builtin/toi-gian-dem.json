@@ -1,0 +1,15 @@
+{
+  "formatVersion": 2,
+  "id": "toi-gian-dem",
+  "name": { "vi": "Tối giản đêm", "en": "Minimal Night" },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": { "vi": "Bố cục Tối giản trên nền tối.", "en": "The Minimal layout on a dark ground." },
+  "isDark": true,
+  "basedOn": "toi-gian",
+  "colors": {
+    "paper": "#121315", "paperShade": "#191A1D", "ink": "#EEEEEC", "inkFaint": "#A1A3A8",
+    "vermilion": "#EE6F57", "seal": "#D06E5E", "jade": "#86BFA9", "gold": "#CDB27A",
+    "divider": "#2C2E33", "surface": "#1A1B1E", "onSurface": "#EEEEEC"
+  }
+}

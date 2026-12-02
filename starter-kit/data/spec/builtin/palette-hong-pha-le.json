@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "palette-hong-pha-le",
+  "name": {
+    "vi": "Hồng",
+    "en": "Pink"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Hồng, phối mực tương phản cho tờ lịch.",
+    "en": "Pink with contrasting calendar ink."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "topic": "mau-iphone",
+  "device": {
+    "platform": "ios",
+    "manufacturer": "apple",
+    "models": [
+      "iPhone 15"
+    ],
+    "priority": 31
+  },
+  "colors": {
+    "paper": "#EFD4D8",
+    "paperShade": "#DFC0C6",
+    "ink": "#2C2124",
+    "inkFaint": "#6D5A5F",
+    "vermilion": "#A8323F",
+    "seal": "#872630",
+    "jade": "#496553",
+    "gold": "#8A6A30",
+    "divider": "#DCC4C9",
+    "surface": "#F5E0E3",
+    "onSurface": "#2C2124"
+  },
+  "texture": {
+    "grainAlpha": 0.05,
+    "stainAlpha": 0,
+    "inkBleed": 0.25,
+    "tornEdge": false,
+    "pattern": "mat-vai",
+    "patternAlpha": 0.05,
+    "patternScale": 1.2
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 10
+  }
+}

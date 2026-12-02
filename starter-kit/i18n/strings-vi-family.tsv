@@ -1,0 +1,317 @@
+string	family_add_child	Thêm con
+string	family_add_near	Thêm người nối với %1$s
+string	family_add_parent	Thêm cha/mẹ
+string	family_add_partner	Thêm bạn đời
+string	family_add_relation	Thêm quan hệ
+string	family_add_unrelated	Thêm người riêng
+string	family_add	Thêm người
+string	family_age_old	hưởng thọ %1$d
+string	family_age_young	hưởng dương %1$d
+string	family_age	%1$dt
+string	family_birth_date	Ngày sinh
+string	family_birth_name	Tên húy
+string	family_birth_time	Giờ sinh
+string	family_birthday_create	Tạo nhắc sinh nhật
+string	family_birthday_delete_ask	Xoá nhắc sinh nhật của %1$s? Lời nhắc, mục trong lịch hệ thống và việc cần chuẩn bị của nó cũng bị gỡ theo.
+string	family_birthday_delete_message	%1$s đã được đánh dấu đã mất. Xoá nhắc sinh nhật của người này khỏi tab Sự kiện?
+string	family_birthday_delete_title	Xoá nhắc sinh nhật
+string	family_birthday_deleting	Đang xoá nhắc sinh nhật…
+string	family_birthday_done	Đã tạo nhắc sinh nhật.
+string	family_birthday_dup_message	Đã có “%1$s”. Xoá “%2$s”? Lời nhắc, mục trong lịch hệ thống và việc cần chuẩn bị của nó cũng bị gỡ theo.
+string	family_birthday_dup_title	Xoá nhắc sinh nhật trùng
+string	family_birthday_exists	Đã có nhắc sinh nhật
+string	family_birthday_out_of_range	Nhắc sinh nhật chỉ hỗ trợ năm sinh 1900–2199
+string	family_birthday_title	Sinh nhật %1$s
+string	family_birth	Sinh: %1$s
+string	family_bulk_all_set	Đã đủ
+string	family_bulk_and_more	%1$s và %2$d người khác
+string	family_bulk_birthday_count	%1$d người có ngày sinh · %2$d đã có nhắc
+string	family_bulk_birthday_unknown	%1$d chưa rõ ngày sinh
+string	family_bulk_birthday	Sinh nhật
+string	family_bulk_create_update	Tạo %1$d · cập nhật %2$d
+string	family_bulk_create	Tạo %1$d nhắc
+string	family_bulk_delete_ask	Xoá nhắc sinh nhật của %1$s? Lời nhắc, mục trong lịch hệ thống và việc cần chuẩn bị đi kèm cũng bị gỡ theo.
+string	family_bulk_delete_birthdays	Xoá %1$d nhắc sinh nhật của người đã mất
+string	family_bulk_delete_title	Xoá nhắc sinh nhật
+string	family_bulk_deleted	%1$d nhắc đã xoá
+string	family_bulk_failed	Chưa ghi được nhắc.
+string	family_bulk_memorial_count	%1$d người có ngày mất · %2$d đã có nhắc
+string	family_bulk_memorial_unknown	%1$d chưa rõ ngày mất
+string	family_bulk_memorial	Giỗ
+string	family_bulk_not_set	%1$d chưa có nhắc
+string	family_bulk_out_of_range	%1$d ngoài năm 1900–2199
+string	family_bulk_reapply_effect	Ghi đè ngày, kiểu lặp và giờ nhắc của %1$d nhắc
+string	family_bulk_reapply	Áp lại cho %1$d nhắc đã có
+string	family_bulk_saving	Đang ghi nhắc…
+string	family_bulk_scope	%1$d gia phả · %2$d người
+string	family_bulk_title	Nhắc giỗ và sinh nhật
+string	family_bulk_to_add	Sẽ tạo %1$d
+string	family_bulk_to_update	Sẽ cập nhật %1$d
+string	family_bulk_update	Cập nhật %1$d nhắc
+string	family_child_of	Con của: %1$s
+string	family_child	Con
+string	family_clear_date_message	Chỉ xoá ngày đang chọn. Người và các quan hệ giữ nguyên.
+string	family_clear_date_time_message	Xoá cả ngày và giờ đang chọn. Người và các quan hệ giữ nguyên.
+string	family_clear_date	Xoá %1$s
+string	family_collapsed_count	Đã gập %1$d người
+string	family_collapse	Thu nhánh
+string	family_date_type_hint	Gõ 8 chữ số — 15081952 = 15/08/1952
+string	family_date_type	Nhập
+string	family_date_unknown	Chưa chọn
+string	family_day_label	Ngày
+string	family_death_date	Ngày mất
+string	family_death_time	Giờ mất
+string	family_death	Mất: %1$s
+string	family_debug_export	Xuất dữ liệu gia phả
+string	family_debug_warning	JSON chứa tên, ngày sinh/ngày mất, địa chỉ, ghi chú và cả mục đã xoá. Chỉ gửi cho người bạn tin cậy.
+string	family_delete_message	Xoá %1$s và các quan hệ của người này. Con/cháu và dữ liệu khác giữ nguyên.
+string	family_delete_near	Xoá %1$s
+string	family_delete	Xoá người
+string	family_deselect	Bỏ chọn
+string	family_edit_relation	Sửa quan hệ
+string	family_edit	Sửa người
+string	family_edu_college	Cao đẳng
+string	family_edu_doctorate	Tiến sĩ
+string	family_edu_high_school	THPT
+string	family_edu_lower_secondary	THCS
+string	family_edu_master	Thạc sĩ
+string	family_edu_primary	Tiểu học
+string	family_edu_university	Đại học
+string	family_edu_vocational	Trung cấp
+string	family_empty	Chưa có người trong gia phả
+string	family_expand	Mở nhánh
+string	family_export_age	Tuổi
+string	family_export_birth_name	Tên húy: %1$s
+string	family_export_continue	Tiếp tục
+string	family_export_death_lunar	Ngày âm của ngày mất
+string	family_export_failed_message	Vui lòng thử lại.
+string	family_export_failed	Chưa xuất được gia phả
+string	family_export_field_line	%1$s: %2$s
+string	family_export_fields	Thông tin hiển thị
+string	family_export_full	Đầy đủ
+string	family_export_hidden	Ẩn
+string	family_export_hide_living_birth	Ẩn ngày sinh người còn sống
+string	family_export_kinship	Xưng hô
+string	family_export_people_one	%1$d người
+string	family_export_people	%1$d người
+string	family_export_save	Lưu %1$s
+string	family_export_share	Chia sẻ %1$s
+string	family_export_stats	Số người còn sống, đã mất
+string	family_export_time	Giờ sinh, giờ mất
+string	family_export_year	Chỉ năm
+string	family_exporting	Đang tạo tệp gia phả…
+string	family_export	Chia sẻ / xuất gia phả
+string	family_field_add	Thêm mục
+string	family_field_biography	Tiểu sử
+string	family_field_count	%1$s (%2$d)
+string	family_field_custom	Mục khác
+string	family_field_date	Ngày
+string	family_field_delete_message	Xoá %1$s của người này. Thông tin khác giữ nguyên.
+string	family_field_delete_named	Xoá %1$s
+string	family_field_delete	Xoá mục
+string	family_field_done_named	Xong mục %1$s
+string	family_field_down_named	Chuyển %1$s xuống
+string	family_field_edit_named	Sửa %1$s
+string	family_field_education	Trình độ học vấn
+string	family_field_hobby	Sở thích
+string	family_field_hometown	Quê quán
+string	family_field_need_title	Mục khác cần có tiêu đề.
+string	family_field_occupation	Nghề nghiệp
+string	family_field_personality	Tính cách
+string	family_field_title	Tiêu đề
+string	family_field_type	Chọn mục
+string	family_field_up_named	Chuyển %1$s lên
+string	family_field_value	Nội dung
+string	family_fit	Đưa sơ đồ về giữa
+string	family_funeral_burial_place	Nơi an táng
+string	family_funeral_burial	An táng
+string	family_funeral_day100	Lễ 100 ngày
+string	family_funeral_day49	Lễ 49 ngày
+string	family_funeral_encoffin	Nhập quan
+string	family_funeral_end_mourning	Trừ phục
+string	family_funeral_first_anniversary	Giỗ đầu
+string	family_funeral_items_one	%1$s mục tang lễ
+string	family_funeral_items	%1$s mục tang lễ
+string	family_funeral_mourning	Phát tang
+string	family_funeral_procession	Đưa tang
+string	family_funeral_reburial	Cải táng
+string	family_funeral_second_anniversary	Giỗ hết
+string	family_funeral	Tang lễ
+string	family_gender_unknown	Chưa rõ
+string	family_graph	Sơ đồ
+string	family_hint	Người và quan hệ trong gia đình
+string	family_home_name	Tên gọi ở nhà
+string	family_import_done	Đã nhập %1$d người và %2$d quan hệ.
+string	family_import_empty	Tệp không có người nào.
+string	family_import_failed	Không đọc được tệp. Chọn tệp JSON do chính app này xuất ra.
+string	family_import_hint	Nhập vào một gia phả MỚI, không trộn vào cây đang mở.
+string	family_import_skipped	Đã nhập %1$d người và %2$d quan hệ. Bỏ qua %3$d bản ghi không dùng được.
+string	family_invalid_dates	Ngày mất không thể trước ngày sinh.
+string	family_invalid_relation	Quan hệ này đã có hoặc tạo vòng tổ tiên.
+string	family_kin_ancestor	Tổ tiên
+string	family_kin_bac_gai	Bác gái
+string	family_kin_bac	Bác
+string	family_kin_ba	Ba
+string	family_kin_brother	Anh
+string	family_kin_cau	Cậu
+string	family_kin_chat	Chắt
+string	family_kin_cha	Cha
+string	family_kin_child_in_law	Con dâu/rể
+string	family_kin_child	Con
+string	family_kin_chit	Chít
+string	family_kin_chu_duong	Chú (dượng)
+string	family_kin_chut	Chút
+string	family_kin_chu	Chú
+string	family_kin_co_aunt	Cô
+string	family_kin_co_o	Cô (o)
+string	family_kin_co_parent_in_law	Sui gia
+string	family_kin_cousin	%1$s họ
+string	family_kin_co	Cố
+string	family_kin_cu	Cụ
+string	family_kin_daughter_in_law	Con dâu
+string	family_kin_descendant	Con cháu
+string	family_kin_di	Dì
+string	family_kin_duong	Dượng
+string	family_kin_father	Bố
+string	family_kin_grandchild	Cháu
+string	family_kin_grandfather	Ông
+string	family_kin_grandmother	Bà
+string	family_kin_grandparent	Ông/bà
+string	family_kin_husband_side	%1$s chồng
+string	family_kin_husband	Chồng
+string	family_kin_ky	Kỵ
+string	family_kin_ma_mother	Mẹ (mạ)
+string	family_kin_maternal	%1$s ngoại
+string	family_kin_ma	Má
+string	family_kin_mother	Mẹ
+string	family_kin_mo	Mợ
+string	family_kin_nephew_niece	Cháu
+string	family_kin_older_brother_in_law	Anh rể
+string	family_kin_older_sister_in_law	Chị dâu
+string	family_kin_parent_in_law	Cha/mẹ vợ hoặc chồng
+string	family_kin_parent_sibling	Anh/chị/em của cha mẹ
+string	family_kin_parent	Cha/mẹ
+string	family_kin_partner	Bạn đời
+string	family_kin_paternal	%1$s nội
+string	family_kin_relative	Họ hàng
+string	family_kin_self	Mốc
+string	family_kin_sibling_in_law	Anh/chị/em qua hôn nhân
+string	family_kin_sibling	Anh/chị/em
+string	family_kin_sister	Chị
+string	family_kin_son_in_law	Con rể
+string	family_kin_suggestion	Xưng hô gợi ý
+string	family_kin_thim	Thím
+string	family_kin_unrelated	Chưa có quan hệ
+string	family_kin_variants	Cách gọi có thể khác theo gia đình.
+string	family_kin_wife_side	%1$s vợ
+string	family_kin_wife	Vợ
+string	family_kin_younger_brother_in_law	Em rể
+string	family_kin_younger_sister_in_law	Em dâu
+string	family_kin_younger	Em
+string	family_list	Danh sách
+string	family_load_failed	Chưa đọc được gia phả.
+string	family_loading	Đang tải gia phả…
+string	family_location	Nơi thường trú
+string	family_lunar_leap	Âm: %1$s nhuận năm %2$s
+string	family_lunar	Âm: %1$s năm %2$s
+string	family_memorial_ask	Tạo nhắc giỗ hằng năm cho %1$s? Sự kiện sẽ lặp theo ngày âm của ngày mất, và bạn sửa lại được ở tab Sự kiện.
+string	family_memorial_create	Tạo nhắc ngày giỗ
+string	family_memorial_creating	Đang tạo nhắc giỗ…
+string	family_memorial_delete_ask	Xoá "%2$s", nhắc giỗ của %1$s? Lời nhắc, mục trong lịch hệ thống và việc cần chuẩn bị của nó cũng bị gỡ theo.
+string	family_memorial_delete_title	Xoá nhắc giỗ
+string	family_memorial_deleting	Đang xoá nhắc giỗ…
+string	family_memorial_done	Đã tạo nhắc giỗ.
+string	family_memorial_exists	Đã có nhắc giỗ
+string	family_memorial_out_of_range	Nhắc giỗ chỉ hỗ trợ năm mất 1900–2199
+string	family_memorial_title	Giỗ %1$s
+string	family_missing_person	Người chưa có trong gia phả
+string	family_month_label	Tháng
+string	family_more_info	Thông tin thêm
+string	family_move_left	Đưa sang trái
+string	family_move_right	Đưa sang phải
+string	family_name	Họ tên
+string	family_notes	Ghi chú
+string	family_options	Tuỳ chọn
+string	family_parent_of	Cha/mẹ của: %1$s
+string	family_parent	Cha/mẹ
+string	family_partner_of	Bạn đời của: %1$s
+string	family_partner	Bạn đời
+string	family_pdf_wide_message	Cả cây ép vừa một trang A4, nên ở cây này chữ nhỏ hơn mức đọc thoải mái khi in.
+string	family_pdf_wide	Cây rộng, chữ sẽ nhỏ
+string	family_person_deleted	Người này đã bị xoá. Bản sửa trên màn hình vẫn được giữ.
+string	family_pick_person	Chọn người
+string	family_png_too_large	Cây quá lớn để xuất PNG. Hãy xuất PDF.
+string	family_reference_label	Người làm mốc
+string	family_reference_name	Mốc: %1$s
+string	family_reference_none	chưa chọn
+string	family_reference	Chọn người làm mốc
+string	family_region_central	Trung
+string	family_region_north	Bắc
+string	family_region_south	Nam
+string	family_region	Cách gọi theo vùng
+string	family_relation_discard	Bỏ bản sửa quan hệ chưa lưu? Các quan hệ đang lưu giữ nguyên.
+string	family_relations	Quan hệ
+string	family_reminder_create_failed	Chưa tạo được nhắc.
+string	family_reminder_move_failed	Chưa dời được nhắc theo ngày mới.
+string	family_reminder_open	Mở nhắc
+string	family_remove_relation_message	Chỉ gỡ quan hệ với %1$s. Hai người và các quan hệ khác giữ nguyên.
+string	family_remove_relation	Gỡ quan hệ
+string	family_save	Lưu
+string	family_saving	Đang lưu…
+string	family_search	Tìm tên
+string	family_self_ask	%1$s có phải là bạn?
+string	family_self_clear	Không ai
+string	family_self_confirm_profile	Ghi vào hồ sơ của bạn: %1$s
+string	family_self_confirm_reminder	Nhắc sinh nhật của %1$s thành nhắc sinh nhật của bạn
+string	family_self_conflict_settings	Cài đặt: %1$s
+string	family_self_conflict_title	Thông tin sinh khác nhau
+string	family_self_conflict_tree	Gia phả: %1$s
+string	family_self_label	Tôi
+string	family_self_no	Người khác
+string	family_self_set	Đây là tôi
+string	family_self_use_settings	Dùng Cài đặt
+string	family_self_use_tree	Dùng gia phả
+string	family_self_yes	Là tôi
+string	family_self	Tôi trong gia phả này
+string	family_set_reference	Đặt làm mốc
+string	family_solar_equivalent	Dương lịch: %1$s
+string	family_sort_birth	Theo ngày sinh
+string	family_sort_family	Thứ tự gia đình
+string	family_sort_name	Theo tên
+string	family_sort	Sắp xếp
+string	family_stats_alive	Còn sống
+string	family_stats_line_unknown	%1$s: %2$d người (%3$d nam, %4$d nữ, %5$d chưa rõ)
+string	family_stats_line	%1$s: %2$d người (%3$d nam, %4$d nữ)
+string	family_stats_none	%1$s: không có ai
+string	family_stats	Thống kê
+string	family_suggest_from_burial	Tính từ ngày an táng
+string	family_suggest_full_months	Đủ tháng âm, tính cả tháng nhuận
+string	family_suggest_next_day	Tròn ngày, cúng hôm sau
+string	family_suggest_same_lunar	Cùng ngày âm
+string	family_suggest_third_year	Sau ba năm
+string	family_suggest_with_death	Tính cả ngày mất
+string	family_time_chi	%1$s · giờ %2$s
+string	family_time_unknown	Không rõ
+string	family_title	Gia phả
+string	family_tree_choose	Chọn gia phả
+string	family_tree_clone_name	%1$s (bản sao)
+string	family_tree_clone	Nhân bản gia phả
+string	family_tree_default	Gia phả của tôi
+string	family_tree_delete_message	Xoá gia phả “%1$s”? Mất toàn bộ %2$s người và mọi quan hệ trong cây này. Không lấy lại được.
+string	family_tree_delete	Xoá gia phả
+string	family_tree_empty_people	chưa có ai
+string	family_tree_import	Nhập gia phả từ tệp
+string	family_tree_name	Tên gia phả
+string	family_tree_new	Tạo gia phả mới
+string	family_tree_people_one	%1$d người
+string	family_tree_people	%1$d người
+string	family_tree_rename	Đổi tên gia phả
+string	family_tree_untitled	Gia phả chưa đặt tên
+string	family_undeceased_and	%1$s và %2$s
+string	family_undeceased_datetime	ngày giờ mất
+string	family_undeceased_date	ngày mất
+string	family_undeceased_message	Xoá %1$s của người này. Thông tin khác giữ nguyên.
+string	family_undeceased_title	Bỏ đánh dấu đã mất
+string	family_undeceased_yes	Bỏ đánh dấu
+string	family_write_failed	Chưa lưu được. Thông tin có thể đã thay đổi; mở lại để sửa.
+string	family_year_label	Năm

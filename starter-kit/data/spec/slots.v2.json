@@ -1,0 +1,284 @@
+{
+  "note": "Lưới 2 chiều của màn Hôm nay. Nguồn sự thật DÙNG CHUNG cho app (Kotlin) và web (JS). Xem docs/THEME_FORMAT.md §5. | formatVersion 2 (25/09/2026): bỏ 5 ô chuyên biệt, thay bằng lưới 12 cột × hàng co giãn; mỗi khối có col/row/colSpan/rowSpan.",
+  "formatVersion": 2,
+  "grid": {
+    "cols": 12,
+    "maxRows": 24,
+    "maxComponents": 12,
+    "rowMinHeightDp": 16,
+    "_note_rowHeight": "Hàng cao TỐI THIỂU rowMinHeightDp và GIÃN theo khối cao nhất trong hàng. Cố định dp là chữ bị cắt ngang thân ở fontScale lớn — đã trả giá ở widget tuần và picker ngày.",
+    "forbidden": [
+      {
+        "col": 0,
+        "row": 0,
+        "colSpan": 2,
+        "rowSpan": 2,
+        "why": "nút ☰ mở hub Tra cứu"
+      },
+      {
+        "col": 10,
+        "row": 0,
+        "colSpan": 2,
+        "rowSpan": 2,
+        "why": "nút ↑ chia sẻ ảnh tờ lịch"
+      }
+    ],
+    "_note_forbidden": "ĐO từ TodayScreen.kt: cả hai nút align TopStart/TopEnd, padding(12.dp) + size(40.dp), tức chiếm y = 12..52 dp — VẮT QUA HAI HÀNG lưới 30 dp, không phải một. Hai nút nằm NGOÀI cây theme (THEME_FORMAT §9.7) nhưng vẽ ĐÈ lên vùng nội dung; mô hình 5 ô cũ né chúng bằng luật riêng cho ô `header`, lưới tự do không có 'khối đầu tiên' để áp luật ấy nên phải cấm đích danh ô. Thiếu nó thì theme hợp lệ vẫn cho ra khối bấm không được."
+  },
+  "targets": {
+    "phone": {
+      "canvasMaxDp": 560,
+      "_note": "Màn hẹp. `ContentWidthLimit` = BE_NGANG_TOI_DA (TabletWidth.kt)."
+    },
+    "tablet": {
+      "canvasMaxDp": null,
+      "_note": "null = FULL bề ngang pane, và chỉ khi theme KHAI layout.tablet. Ba lý do gốc của mức chặn 560 (TabletWidth.kt, đo 02/09/2026) đều là lỗi của BỐ CỤC CỐ ĐỊNH: nội dung trải hết bề ngang, số ngày khổng lồ vì cỡ suy từ chiều cao ô hero, khối info căn trái lệch phần trên. Khi người dùng tự đặt colSpan/rowSpan/align cho từng khối thì cả ba tiền đề biến mất. Theme KHÔNG khai layout.tablet vẫn giữ 560 — hành vi cũ không đổi."
+    }
+  },
+  "_note_targets": "Theme khai `phone` thì chạy trên CẢ HAI (nâng lên tablet được). Khai `tablet` mà không khai `phone` thì KHÔNG chọn được trên máy hẹp — 10 khối tràn màn 360 dp, và bố cục hỏng không kẹp lại được như màu. Ranh giới đo bằng WindowWidthClass.HEP.",
+  "components": [
+    {
+      "type": "day-number",
+      "action": "OPEN_DAY_DETAIL",
+      "minColSpan": 4,
+      "minRowSpan": 2,
+      "styleKeys": [
+        "color",
+        "font",
+        "scale",
+        "weight",
+        "opacity",
+        "align",
+        "rotation"
+      ]
+    },
+    {
+      "type": "weekday",
+      "action": "NONE",
+      "minColSpan": 6,
+      "minRowSpan": 1,
+      "styleKeys": [
+        "color",
+        "font",
+        "scale",
+        "weight",
+        "opacity",
+        "align",
+        "rotation"
+      ]
+    },
+    {
+      "type": "month-year",
+      "action": "GO_TO_DATE",
+      "minColSpan": 3,
+      "minRowSpan": 1,
+      "styleKeys": [
+        "color",
+        "font",
+        "scale",
+        "weight",
+        "opacity",
+        "align",
+        "rotation"
+      ]
+    },
+    {
+      "type": "lunar-date",
+      "action": "OPEN_DAY_DETAIL",
+      "minColSpan": 4,
+      "minRowSpan": 1,
+      "styleKeys": [
+        "color",
+        "font",
+        "scale",
+        "weight",
+        "opacity",
+        "align",
+        "rotation"
+      ]
+    },
+    {
+      "type": "lunar-day-number",
+      "action": "OPEN_DAY_DETAIL",
+      "minColSpan": 4,
+      "minRowSpan": 2,
+      "styleKeys": [
+        "color",
+        "font",
+        "scale",
+        "weight",
+        "opacity",
+        "align",
+        "rotation"
+      ]
+    },
+    {
+      "type": "can-chi",
+      "action": "OPEN_DAY_DETAIL",
+      "minColSpan": 5,
+      "minRowSpan": 1,
+      "styleKeys": [
+        "color",
+        "font",
+        "scale",
+        "weight",
+        "opacity",
+        "align",
+        "rotation"
+      ]
+    },
+    {
+      "type": "holiday-banner",
+      "action": "OPEN_HOLIDAY",
+      "minColSpan": 8,
+      "minRowSpan": 1,
+      "styleKeys": [
+        "color",
+        "font",
+        "scale",
+        "weight",
+        "opacity",
+        "align",
+        "rotation"
+      ]
+    },
+    {
+      "type": "solar-term",
+      "action": "OPEN_DAY_DETAIL",
+      "minColSpan": 6,
+      "minRowSpan": 1,
+      "styleKeys": [
+        "color",
+        "font",
+        "scale",
+        "weight",
+        "opacity",
+        "align",
+        "rotation"
+      ]
+    },
+    {
+      "type": "good-hours",
+      "action": "OPEN_HOURS",
+      "minColSpan": 8,
+      "_note_minRowSpan": "GIỮ 1, đừng nâng. Khối này vẽ BỐN dòng và cần 3 hàng để không bị cắt — nhưng yêu cầu ấy nằm ở HANG_DICH (GridMigration.kt), KHÔNG ở sàn. Lý do đo được 29/09/2026: `giaiLuoi` kẹp size TRƯỚC vị trí, nên nâng sàn làm khối phình ra đè khối ngay dưới ⇒ khối dưới bị BỎ (CHONG_KHOI) — theme người dùng đã lưu MẤT nội dung, im lặng. Sàn là hợp đồng cho khối MỚI; theme cũ phải vẽ y như lúc lưu. Test `themeCuKhongBiSanMoiLamMATkhoi` khoá điều này.",
+      "minRowSpan": 1,
+      "styleKeys": [
+        "color",
+        "font",
+        "scale",
+        "weight",
+        "opacity",
+        "align",
+        "rotation"
+      ]
+    },
+    {
+      "type": "quote",
+      "action": "OPEN_QUOTES",
+      "minColSpan": 8,
+      "minRowSpan": 2,
+      "styleKeys": [
+        "color",
+        "font",
+        "scale",
+        "weight",
+        "opacity",
+        "align",
+        "rotation"
+      ]
+    },
+    {
+      "type": "event-list",
+      "action": "OPEN_EVENTS",
+      "minColSpan": 6,
+      "minRowSpan": 2,
+      "styleKeys": [
+        "color",
+        "font",
+        "scale",
+        "opacity",
+        "rotation"
+      ]
+    },
+    {
+      "type": "task-list",
+      "action": "OPEN_TODOS",
+      "minColSpan": 6,
+      "minRowSpan": 2,
+      "styleKeys": [
+        "color",
+        "font",
+        "scale",
+        "opacity",
+        "rotation"
+      ]
+    },
+    {
+      "type": "image",
+      "action": "NONE",
+      "minColSpan": 2,
+      "minRowSpan": 1,
+      "styleKeys": [
+        "opacity",
+        "align",
+        "src",
+        "rotation"
+      ]
+    },
+    {
+      "type": "divider",
+      "action": "NONE",
+      "minColSpan": 2,
+      "minRowSpan": 1,
+      "styleKeys": [
+        "color",
+        "opacity",
+        "thickness"
+      ]
+    },
+    {
+      "type": "spacer",
+      "action": "NONE",
+      "minColSpan": 1,
+      "minRowSpan": 1,
+      "styleKeys": []
+    }
+  ],
+  "_note_minSpan": "minColSpan là vế còn thiếu của 'ép nhỏ thì co chữ': autoSize có SÀN (10 sp), dưới sàn thì editor phải CHẶN resize chứ không co tiếp. Con số suy từ nội dung thật của từng khối ở 12 cột. | SỬA 25/09/2026 sau khi dựng bản vẽ: weekday 4→6 (WEDNESDAY + letterSpacing 3 tụt xuống 9 sp ở 4 cột, dưới sàn 10), holiday-banner 6→8 (tên lễ dài nhất trong kho 69 mục). Cả hai sai cùng một kiểu: tính theo chuỗi tiếng Việt mà quên bản tiếng Anh dài hơn.",
+  "_note_styleKeys": "Thuộc tính chỉnh được, theo LOẠI khối. `image` không có font/cỡ chữ/đậm; `divider` có `thickness` mà khối chữ không có; `spacer` không có gì. Panel thuộc tính đọc thẳng bảng này.",
+  "fonts": [
+    "be-vietnam-pro",
+    "playfair-display",
+    "bitter",
+    "dancing-script",
+    "josefin-sans",
+    "lora",
+    "montserrat",
+    "quicksand",
+    "prata",
+    "charm",
+    "pacifico"
+  ],
+  "colorTokens": [
+    "paper",
+    "paperShade",
+    "ink",
+    "inkFaint",
+    "vermilion",
+    "seal",
+    "jade",
+    "gold",
+    "divider",
+    "surface",
+    "onSurface"
+  ],
+  "patterns": [
+    "hoi-van",
+    "song-nuoc",
+    "tram-cham",
+    "mat-vai",
+    "hoa-thi"
+  ],
+  "_note_rotation": "Góc xoay NỘI DUNG của khối, tập đóng {0,90,180,270}. Khối vẫn chiếm đúng ô đã khai — phép xoay không đổi colSpan/rowSpan, nên solver lưới không phải biết gì về nó. Góc ngoài tập thì KẸP về mốc gần nhất (làm tròn), không từ chối. divider và spacer KHÔNG có: một vạch xoay 90° là một vạch dọc, và đó là khối khác."
+}

@@ -1,0 +1,22 @@
+schema: spec-driven
+
+context: |
+  Dự án: Lịch Vạn Niên (kiến trúc tham chiếu từ Lunaya Lịch Việt, xây dựng độc lập).
+  Tech stack mục tiêu:
+    - Kotlin Multiplatform (KMP) + Compose Multiplatform (CMP) cho Android và iOS.
+    - Kiến trúc Offline-First, Clean Domain + Repository + ViewModel/StateFlow.
+    - DI: Koin; Database: SQLDelight (tương thích schema tại starter-kit/db/schema-latest.sql); Preferences: DataStore.
+    - Networking: Ktor Client; Calendar ICS parser: QuickJS/Zipline hoặc native parser theo spec dong-bo-lich-ngoai.
+    - Đồng bộ đám mây & sao lưu: E2EE (HKDF-SHA256 + AES-256-GCM) và định dạng backup nhị phân theo spec tai-khoan-e2ee-sync-backup.
+    - iOS Bridge & WidgetKit: Swift/SwiftUI mỏng kết nối qua các giao diện Bridge chuẩn hoá trong shared module.
+  Ngôn ngữ tài liệu:
+    - Viết toàn bộ proposal, design, delta spec và tasks bằng tiếng Việt (giữ nguyên tên kỹ thuật tiếng Anh cho class, bảng SQL, hằng số và thuật toán).
+  Nguyên tắc bảo mật & bản quyền:
+    - Tuyệt đối không hardcode secret/API token trong mã nguồn hoặc spec; mọi khoá nhạy cảm phải đọc qua BuildConfig/XCConfig/Remote Config.
+    - Sử dụng bộ dữ liệu tại starter-kit/ theo đúng phân loại bản quyền ghi trong starter-kit/README.md (tự thiết kế bộ icon/minh hoạ và câu chữ riêng khi phát hành thương mại).
+
+rules:
+  proposal:
+    - Nêu rõ phạm vi (in-scope / out-of-scope) và ánh xạ trực tiếp tới các cụm spec liên quan trong openspec/specs/.
+  tasks:
+    - Chia nhỏ task theo từng tầng (Domain/Engine -> SQLDelight/Data -> UI Compose -> Platform Bridge -> Unit Test), mỗi task có tiêu chí kiểm chứng rõ ràng.

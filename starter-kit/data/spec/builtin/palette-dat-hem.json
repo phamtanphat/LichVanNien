@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "palette-dat-hem",
+  "name": {
+    "vi": "Nâu đất",
+    "en": "Canyon"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Nâu đất, phối mực tương phản cho tờ lịch.",
+    "en": "Canyon with contrasting calendar ink."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "topic": "mau-pixel",
+  "device": {
+    "platform": "android",
+    "manufacturer": "google",
+    "models": [
+      "Pixel 11 Pro"
+    ],
+    "priority": 0
+  },
+  "colors": {
+    "paper": "#E5C3A8",
+    "paperShade": "#D2AA8E",
+    "ink": "#322015",
+    "inkFaint": "#694E3D",
+    "vermilion": "#8E3923",
+    "seal": "#86301C",
+    "jade": "#4D573D",
+    "gold": "#96702A",
+    "divider": "#C9A489",
+    "surface": "#F0D8C4",
+    "onSurface": "#322015"
+  },
+  "texture": {
+    "grainAlpha": 0.06,
+    "stainAlpha": 0.03,
+    "inkBleed": 0.35,
+    "tornEdge": false,
+    "pattern": "tram-cham",
+    "patternAlpha": 0.05,
+    "patternScale": 1.1
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 8
+  }
+}

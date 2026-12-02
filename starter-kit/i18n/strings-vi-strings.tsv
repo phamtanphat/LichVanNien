@@ -1,0 +1,2154 @@
+string	a11y_cell_good_day	ngày hoàng đạo
+string	a11y_cell_has_events	có sự kiện
+string	a11y_cell_lunar	âm lịch ngày %1$s tháng %2$s
+string	a11y_day_number	Ngày %1$s
+string	a11y_next_month	Tháng sau
+string	a11y_open_day_detail	Mở chi tiết ngày
+string	a11y_prev_month	Tháng trước
+string	accent_betel	Têm trầu cánh phượng
+string	accent_brocade	Thổ cẩm
+string	accent_bronze_drum	Trống đồng Đông Sơn
+string	accent_calligraphy	Thư pháp giấy dó
+string	accent_carved_block	Mộc bản
+string	accent_cement_tile	Gạch bông
+string	accent_ceramic	Gốm Chu Đậu
+string	accent_classic	Cổ điển
+string	accent_embroidery	Thêu tay
+string	accent_festival_hut	Bài chòi
+string	accent_folk_print	Tranh Đông Hồ
+string	accent_gilt	Sơn son thếp vàng
+string	accent_hanoi_print	Tranh Hàng Trống
+string	accent_hue_woodblock	Tranh làng Sình
+string	accent_lacquer	Sơn mài
+string	accent_lantern	Đèn kéo quân
+string	accent_nacre	Khảm xà cừ
+string	accent_puppet	Múa rối nước
+string	accent_rock_garden	Non bộ
+string	accent_village_carving	Chạm gỗ đình làng
+string	accent_village_temple	Chùa làng
+string	account_delete_confirm	Xoá tài khoản? Sự kiện, việc, mẫu kế hoạch, ghi chú, bài văn khấn, danh mục tự tạo, gia phả, người quen, người được nhắc tên và hồ sơ cá nhân đã sao lưu trên máy chủ sẽ bị xoá vĩnh viễn. Các thiết bị khác sẽ ngừng đồng bộ. Dữ liệu trên máy này vẫn giữ nguyên.
+string	account_delete_no	Huỷ
+string	account_delete_relogin	Phiên đăng nhập đã hết hạn. Thử xoá lại.
+string	account_delete_wrong_account	Tài khoản vừa chọn không phải tài khoản đang đăng nhập.
+string	account_delete_yes	Xoá
+string	account_delete	Xoá tài khoản và dữ liệu trên máy chủ
+string	account_deletion_pending	Tài khoản đang chờ xoá
+string	account_failed	Đăng nhập không thành công. Thử lại sau.
+string	account_no_account	Chưa đăng nhập được bằng Google. Nếu máy chưa có tài khoản Google, thêm trong Cài đặt của máy rồi thử lại.
+string	account_sign_in_apple	Đăng nhập với Apple
+string	account_sign_in	Đăng nhập bằng Google
+string	account_sign_out_confirm	Máy này sẽ ngừng đồng bộ cho tới khi bạn đăng nhập lại. Giữ hay xoá dữ liệu trên máy này?
+string	account_sign_out_keep	Giữ dữ liệu
+string	account_sign_out_wipe	Xoá dữ liệu
+string	account_sign_out	Đăng xuất
+string	account_signing_in	Đang đăng nhập…
+string	account_switch_merge	Gộp vào tài khoản này
+string	account_switch_message	Máy này đang có dữ liệu của tài khoản đăng nhập trước. Đồng bộ dừng cho tới khi bạn chọn.
+string	account_switch_pending	Chưa đồng bộ: máy đang có dữ liệu của tài khoản trước
+string	account_switch_title	Dữ liệu của tài khoản trước
+string	account_switch_wipe_message	Sự kiện, ghi chú, việc, gia phả, hồ sơ và mọi dữ liệu đồng bộ khác của tài khoản trước sẽ bị xoá khỏi máy này. Bản đã đồng bộ trong tài khoản ấy vẫn còn.
+string	account_switch_wipe	Xoá khỏi máy
+string	account_sync_failed	Chưa đồng bộ được
+string	account_sync_never	Chưa đồng bộ lần nào
+string	account_sync_now	Đồng bộ ngay
+string	account_synced	Đã đồng bộ: nhận %1$s, gửi %2$s
+string	account_syncing	Đang đồng bộ…
+string	account_wipe_message	Sự kiện, ghi chú, việc, gia phả, hồ sơ và mọi dữ liệu đồng bộ khác trên máy này sẽ bị xoá. Bản đã đồng bộ trong tài khoản vẫn còn.
+string	account_wipe_sign_out	Xoá và đăng xuất
+string	account_wipe_title	Xoá dữ liệu trên máy?
+string	action_close	Đóng
+string	action_remove	Xoá
+string	action_today	Hôm nay
+string	ai_busy	Đang xử lý…
+string	ai_consent_accept	Đồng ý
+string	ai_consent_body	Phần chữ đang mở được gửi tới OpenAI qua máy chủ của Lunaya. Chỉ gửi khi bạn bấm.
+string	ai_consent_title	Gửi nội dung này tới OpenAI?
+string	ai_privacy_policy	Chính sách quyền riêng tư
+string	ai_quota_exceeded	Hết lượt hôm nay. Mai dùng tiếp.
+string	ai_refused	Không gợi ý được cho nội dung này.
+string	ai_remaining	Còn %1$d lượt hôm nay
+string	ai_report_confirm	Gửi nội dung này để chúng tôi xem xét?
+string	ai_report_failed	Chưa gửi được báo cáo.
+string	ai_report_send	Gửi
+string	ai_report_sent	Đã gửi báo cáo.
+string	ai_report	Báo cáo nội dung
+string	ai_unavailable	Chưa kết nối được.
+string	alarm_action_dismiss	Tắt
+string	alarm_action_snooze	Hoãn
+string	alarm_add	Thêm báo thức
+string	alarm_clock_hour	Giờ %1$s
+string	alarm_clock_lunar_date	Ngày %1$d tháng %2$s âm lịch
+string	alarm_clock_solar_date	%1$s, %2$d/%3$d/%4$d
+string	alarm_date	Ngày
+string	alarm_delete_message	Báo thức %1$s sẽ không kêu nữa.
+string	alarm_delete_title	Xoá báo thức?
+string	alarm_delete	Xoá báo thức
+string	alarm_edit	Sửa báo thức
+string	alarm_every_day	Mọi ngày
+string	alarm_first_day	Mùng 1
+string	alarm_from_events	Từ sự kiện
+string	alarm_from	Từ
+string	alarm_full_moon	Rằm
+string	alarm_good_hour_from	Giờ hoàng đạo từ %1$s
+string	alarm_label	Nhãn
+string	alarm_list_title	Báo thức
+string	alarm_lunar_date	%1$d/%2$d âm
+string	alarm_new	Báo thức mới
+string	alarm_notif_title	Báo thức
+string	alarm_repeat_good_hour	Giờ hoàng đạo
+string	alarm_repeat_lunar_phase	Mùng 1 và rằm
+string	alarm_repeat_lunar_yearly	Ngày âm hằng năm
+string	alarm_repeat_once	Một lần
+string	alarm_repeat_weekly	Theo thứ
+string	alarm_repeat	Lặp lại
+string	alarm_ring_silent	Kêu cả khi im lặng
+string	anniversary_title	%1$s · kỷ niệm %2$d năm
+string	app_name	Lịch Việt
+string	backup_change_file	Đổi
+string	backup_choose_file	Chọn tệp…
+string	backup_count_acquaintances	Người quen
+string	backup_count_categories	Danh mục
+string	backup_count_checklist	Mục chuẩn bị
+string	backup_count_events	Sự kiện
+string	backup_count_family	Người trong gia phả
+string	backup_count_notes	Ghi chú
+string	backup_count_pinned_holidays	Ngày lễ đã ghim
+string	backup_count_prayers	Bài văn khấn
+string	backup_count_settings	Cài đặt và giao diện
+string	backup_count_templates	Mẫu kế hoạch
+string	backup_count_themes	Theme
+string	backup_count_todos	Việc
+string	backup_damaged	Không đọc được tệp này.
+string	backup_decrypting	Đang giải mã…
+string	backup_empty	Tệp không có dữ liệu.
+string	backup_encrypting	Đang mã hoá…
+string	backup_entry	Xuất và nhập tệp sao lưu
+string	backup_export_failed	Không lưu được tệp.
+string	backup_exported	Đã lưu tệp sao lưu.
+string	backup_export	Xuất tệp
+string	backup_file_password	Mật khẩu của tệp
+string	backup_file_size	%1$s KB
+string	backup_forget_warning	Quên mật khẩu thì không mở được tệp.
+string	backup_help_body	Có trong tệp: sự kiện, việc, ghi chú và Sổ ghi nhanh, việc cần chuẩn bị, mẫu kế hoạch, danh mục, gia phả, văn khấn, người quen, ngày giờ sinh, theme đã cài, ngày lễ đã ghim, cài đặt giao diện và lịch.\n\nKhông có trong tệp: lịch sử rút bài, ảnh đã chọn cho thiệp, tranh và bộ bài tải về (tải lại được), tài khoản đăng nhập.\n\nTệp được mã hoá bằng mật khẩu bạn đặt và chỉ nằm ở nơi bạn lưu (trong máy, iCloud Drive, Google Drive…). Lunaya không gửi tệp lên máy chủ và không giữ mật khẩu.\n\nKhi nhập: Gộp giữ dữ liệu và cài đặt trên máy, mục nào sửa ở cả hai nơi thì lấy bản sửa sau cùng; Thay toàn bộ thay dữ liệu trên máy bằng nội dung tệp.
+string	backup_help	Tệp sao lưu gồm gì
+string	backup_hide_password	Ẩn mật khẩu
+string	backup_imported	Đã nhập %1$d mục.
+string	backup_importing	Đang nhập…
+string	backup_in_file	Trong tệp
+string	backup_merge	Gộp
+string	backup_newer_version	Tệp tạo từ bản Lunaya mới hơn. Cập nhật app rồi mở lại.
+string	backup_nothing_new	Không có gì mới.
+string	backup_open	Mở
+string	backup_password_again	Nhập lại mật khẩu
+string	backup_password	Mật khẩu (ít nhất 8 ký tự)
+string	backup_replace_confirm_settings	Thay toàn bộ dữ liệu trên máy bằng nội dung tệp? Sự kiện, ghi chú, việc, gia phả không có trong tệp sẽ bị xoá, kể cả trên các máy đồng bộ. Cài đặt lấy theo tệp.
+string	backup_replace_confirm	Thay toàn bộ dữ liệu trên máy bằng nội dung tệp? Sự kiện, ghi chú, việc, gia phả không có trong tệp sẽ bị xoá, kể cả trên các máy đồng bộ.
+string	backup_replace	Thay toàn bộ
+string	backup_show_password	Hiện mật khẩu
+string	backup_tab_export	Xuất
+string	backup_tab_import	Nhập
+string	backup_title	Tệp sao lưu
+string	backup_wrong_password	Sai mật khẩu, hoặc tệp đã hỏng.
+string	bai_tay_bac_10	10
+string	bai_tay_bac_11	Bồi
+string	bai_tay_bac_12	Đầm
+string	bai_tay_bac_13	Già
+string	bai_tay_bac_1	Át
+string	bai_tay_bac_2	2
+string	bai_tay_bac_3	3
+string	bai_tay_bac_4	4
+string	bai_tay_bac_5	5
+string	bai_tay_bac_6	6
+string	bai_tay_bac_7	7
+string	bai_tay_bac_8	8
+string	bai_tay_bac_9	9
+string	bai_tay_chat_clubs	Chuồn
+string	bai_tay_chat_diamonds	Rô
+string	bai_tay_chat_hearts	Cơ
+string	bai_tay_chat_spades	Bích
+string	bai_tay_history_clear_confirm	Xoá toàn bộ lịch sử bói bài tây? %1$s lượt đã lưu sẽ mất và không lấy lại được. Lịch sử Tarot và lá của hôm nay không bị ảnh hưởng.
+string	bai_tay_history_empty	Chưa lật lá nào.
+string	bai_tay_history	Lịch sử bói bài tây
+string	bai_tay_mo_ta	Ý nghĩa lá bài
+string	bai_tay_nhan	Bài tây
+string	bai_tay_ten	%1$s %2$s
+string	birth_gender_unknown_self	Chưa chọn giới tính — phần theo cung phi tạm lấy mặc định nam
+string	birth_gender_unknown	Người này chưa khai giới tính — phần theo cung phi tạm lấy mặc định nam
+string	birth_of_mine	Của tôi
+string	birth_pick_family	Xem cho người khác
+string	birth_pick	Ngày sinh
+string	birth_viewing	Đang xem cho %1$s
+string	block_12_con_giap	NGÀY NÀY VỚI 12 CON GIÁP
+string	block_am_duong	ÂM DƯƠNG
+string	block_can_chi	Can Chi
+string	block_day_number	Số ngày
+string	block_divider	Đường kẻ
+string	block_event_list	Sự kiện
+string	block_ghi_chu	GHI CHÚ
+string	block_gio_hoang_dao	GIỜ HOÀNG ĐẠO
+string	block_good_hours	Giờ hoàng đạo
+string	block_hoang_dao	HOÀNG ĐẠO
+string	block_holiday_banner	Ngày lễ
+string	block_hop_tuoi	NGÀY NÀY VỚI TUỔI BẠN
+string	block_huong_xuat_hanh	HƯỚNG XUẤT HÀNH
+string	block_image	Ảnh
+string	block_lunar_date	Ngày âm
+string	block_lunar_day_number	Số ngày âm
+string	block_month_year	Tháng · Năm
+string	block_ngay_ky	NGÀY KỴ
+string	block_ngay_le	NGÀY LỄ
+string	block_ngu_hanh	NGŨ HÀNH
+string	block_nhi_thap_bat_tu	NHỊ THẬP BÁT TÚ
+string	block_quote	Danh ngôn
+string	block_sao_tot_xau	SAO TỐT / SAO XẤU
+string	block_solar_term	Tiết khí
+string	block_spacer	Khoảng trống
+string	block_task_list	Việc
+string	block_tiet_khi	TIẾT KHÍ
+string	block_trang	TRĂNG
+string	block_truc	TRỰC
+string	block_tuoi_xung	TUỔI XUNG
+string	block_van_khan	VĂN KHẤN
+string	block_viec_hop	NGÀY NÀY HỢP VIỆC
+string	block_viec_ky	NGÀY NÀY KỴ VIỆC
+string	block_weekday	Thứ
+string	calendar_denied_hint	Quyền lịch đang tắt.
+string	calendar_event_untitled	Sự kiện không tên
+string	calendar_name	Lịch Việt
+string	calendar_no_writable	Máy chưa có lịch nào ghi được. Thêm một tài khoản lịch trong Cài đặt hệ thống trước.
+string	calendar_source_add	Nhập lịch
+string	calendar_source_cancel	Huỷ
+string	calendar_source_changed	Nguồn đã thay đổi. Vui lòng mở lại để sửa.
+string	calendar_source_discard	Bỏ URL và tên nguồn chưa lưu? Nguồn lịch đang có được giữ nguyên.
+string	calendar_source_edit	Sửa nguồn
+string	calendar_source_failed	Không cập nhật được nguồn. Dữ liệu đã có được giữ nguyên.
+string	calendar_source_name	Tên lịch (tuỳ chọn)
+string	calendar_source_no_events	Chưa có sự kiện trong khoảng đã tải
+string	calendar_source_open	Nguồn
+string	calendar_source_partial	Có nguồn lịch chưa tải xong cho tháng này
+string	calendar_source_refresh	Cập nhật nguồn
+string	calendar_source_remove_message	Gỡ “%1$s” và toàn bộ sự kiện nhập từ nguồn này trên máy. Sự kiện bạn tự tạo được giữ nguyên.
+string	calendar_source_remove	Gỡ nguồn lịch
+string	calendar_source_subscribe	Đăng ký
+string	calendar_source_too_large	Lịch vượt giới hạn 2 MiB.
+string	calendar_source_url	URL lịch
+string	calendar_source_working	Đang cập nhật…
+string	calendar_sources_empty	Chưa có nguồn lịch
+string	calendar_sources_title	Nguồn lịch
+string	calendar_suggest_title	Nguồn có sẵn
+string	calendar_synced	Đã ghi %1$s mục
+string	calendar_url_invalid	URL không hợp lệ. Cần HTTPS hoặc webcal.
+string	canchi_nam_prefix	năm
+string	canchi_ngay_prefix	ngày
+string	canchi_thang_prefix	tháng
+string	card_ai_again	Gợi lại
+string	card_ai_copy	Chép
+string	card_ai_greetings	Gợi lời chúc
+string	card_ai_open	Gợi ý lời chúc
+string	card_ai_tone_of	giọng %1$s
+string	card_art_download	Tải tranh
+string	card_art_failed	Không tải được tranh
+string	card_countdown	Đếm ngược
+string	card_filter_all	Tất cả
+string	card_group_elders	Ông bà
+string	card_group_formal	Trang trọng
+string	card_group_fun	Vui nhộn
+string	card_group_holiday	Ngày lễ
+string	card_group_kids	Trẻ em
+string	card_group_office	Công sở
+string	card_group_teen	Teen
+string	card_hub_countdown	Đếm ngược
+string	card_hub_custom	Ngày khác →
+string	card_hub_greeting	Lời chúc
+string	card_hub_other	Dịp khác
+string	card_hub_upcoming	Sắp tới
+string	card_make	Tạo thiệp
+string	card_message	Lời chúc
+string	card_my_photo	Ảnh của tôi
+string	card_own_words	Tạo thiệp với lời của tôi
+string	card_photo_failed	Không mở được ảnh này
+string	card_photo_remove_message	Ảnh gốc trong thư viện ảnh vẫn giữ nguyên.
+string	card_photo_remove	Bỏ ảnh này
+string	card_share	Chia sẻ ảnh
+string	card_style_art_deco	Art Deco
+string	card_style_dongho	Đông Hồ
+string	card_style_embroidery	Thêu
+string	card_style_lacquer	Sơn mài
+string	card_style_modern	Hiện đại
+string	card_style_mosaic	Khảm
+string	card_style_papercut	Cắt giấy
+string	card_style_stained_glass	Kính màu
+string	card_template_balloons	Bong bóng
+string	card_template_big_text	Chữ to
+string	card_template_blossom	Mai đào
+string	card_template_calligraphy	Thư pháp
+string	card_template_childrens_day	1/6
+string	card_template_christmas	Giáng sinh
+string	card_template_comic	Truyện tranh
+string	card_template_confetti	Confetti
+string	card_template_cute_animals	Thú cute
+string	card_template_desk_calendar	Lịch bàn
+string	card_template_doodle	Vẽ tay
+string	card_template_double_fifth	Đoan Ngọ
+string	card_template_elegant	Thanh lịch
+string	card_template_fathers_day	Ngày của Cha
+string	card_template_fortune	Phúc lộc
+string	card_template_frame	Khung lễ
+string	card_template_halloween	Halloween
+string	card_template_hung_kings	Giỗ Tổ
+string	card_template_kitchen_gods	Ông Táo
+string	card_template_labour_day	1/5
+string	card_template_lantern_festival	Nguyên tiêu
+string	card_template_large_print	Chữ to
+string	card_template_lotus	Sen
+string	card_template_lunar_new_year_day_1_ornament	Mùng 1 · Đại Việt
+string	card_template_lunar_new_year_day_1_teen	Mùng 1 · Teen
+string	card_template_lunar_new_year_day_1	Mùng 1
+string	card_template_lunar_new_year_day_2_ornament	Mùng 2 · Đại Việt
+string	card_template_lunar_new_year_day_2_teen	Mùng 2 · Teen
+string	card_template_lunar_new_year_day_2	Mùng 2
+string	card_template_lunar_new_year_day_3_ornament	Mùng 3 · Đại Việt
+string	card_template_lunar_new_year_day_3_teen	Mùng 3 · Teen
+string	card_template_lunar_new_year_day_3	Mùng 3
+string	card_template_lunar_new_year_day_4_ornament	Mùng 4 · Đại Việt
+string	card_template_lunar_new_year_day_4_teen	Mùng 4 · Teen
+string	card_template_lunar_new_year_day_4	Mùng 4
+string	card_template_lunar_new_year_eve_ornament	Giao thừa · Đại Việt
+string	card_template_lunar_new_year_eve_teen	Giao thừa · Teen
+string	card_template_lunar_new_year_eve	Giao thừa
+string	card_template_lunar_new_year_ornament	Tết · Đại Việt
+string	card_template_lunar_new_year_teen	Tết · Teen
+string	card_template_lunar_new_year	Tết
+string	card_template_mid_autumn	Trung thu
+string	card_template_minimal	Tối giản
+string	card_template_mothers_day	Ngày của Mẹ
+string	card_template_national_day	2/9
+string	card_template_neat	Gọn gàng
+string	card_template_neon	Neon
+string	card_template_new_year_day	Năm mới
+string	card_template_pixel	Pixel
+string	card_template_polaroid	Polaroid
+string	card_template_postcard	Bưu thiếp
+string	card_template_poster	Poster
+string	card_template_rainbow	Cầu vồng
+string	card_template_reunification_day	30/4
+string	card_template_sticker	Sticker
+string	card_template_teachers_day	20/11
+string	card_template_valentine	Valentine
+string	card_template_vietnamese_womens_day	20/10
+string	card_template_vu_lan	Vu Lan
+string	card_template_womens_day	8/3
+string	card_title_condolence	Thiệp chia buồn
+string	card_title_field	Tiêu đề
+string	card_title_plain	Thiệp
+string	card_title	Thiệp lời chúc
+string	card_tone_formal	Trang trọng
+string	card_tone_funny	Hài hước
+string	card_tone_warm	Thân mật
+string	cat_ca_nhan	Cá nhân
+string	cat_cancel	Huỷ
+string	cat_chung	Chung
+string	cat_color	Màu
+string	cat_cong_viec	Công việc
+string	cat_delete_msg_none	Xoá “%1$s”. Không sự kiện nào đang dùng danh mục này.
+string	cat_delete_msg	Xoá “%1$s”. %2$s sự kiện đang dùng danh mục này sẽ về “chưa phân loại” — bản thân sự kiện không mất.
+string	cat_delete_title	Xoá danh mục?
+string	cat_gia_dinh	Gia đình
+string	cat_hen_ho	Hẹn hò
+string	cat_name_required	Nhập tên danh mục
+string	cat_name	Tên danh mục
+string	cat_new	Danh mục mới
+string	cat_ngay_gio	Ngày giỗ
+string	cat_save	Lưu
+string	cat_sinh_nhat	Sinh nhật
+string	cat_viec_hy	Việc hỷ
+string	cay_ban_menh	Bản mệnh: %1$s
+string	cay_can_ngay_sinh	Cần ngày sinh để biết bản mệnh — chọn ở trên.
+string	cay_cung_phi_cua	Cung phi của %1$s: %2$s — hướng tốt: %3$s
+string	cay_cung_phi	Cung phi của bạn: %1$s — hướng tốt: %2$s
+string	cay_de_ban	Để bàn được
+string	cay_huong_dat	Đặt hướng %1$s
+string	cay_nen_tranh	Cây khắc mệnh — nên tránh
+string	cay_open_geomancy	Xem hướng tốt trên la bàn phong thuỷ →
+string	cay_tuong_sinh	Cây bồi đắp cho mệnh
+string	cay_tuong_tro	Cây cùng hành
+string	cay_uu_tien_cua	hợp cả cây lẫn tuổi %1$s
+string	cay_uu_tien	hợp cả cây lẫn tuổi bạn
+string	cellular_always	Luôn cho phép
+string	cellular_ask	Hỏi trước
+string	cg_chi_ngay	Chi của ngày: %1$s
+string	cg_khong_neu	Không nêu
+string	checklist_add	Thêm
+string	checklist_bai_none	Không gắn bài
+string	checklist_bai_ten	Văn khấn: %1$s
+string	checklist_bai	Văn khấn
+string	checklist_copy_none	Chưa có sự kiện nào khác có việc cần chuẩn bị.
+string	checklist_copy	Chép từ sự kiện khác
+string	checklist_delete_message	“%1$s” sẽ bị xoá khỏi danh sách của sự kiện này.
+string	checklist_delete_one	Xoá việc: %1$s
+string	checklist_delete	Xoá việc này
+string	checklist_edit	Sửa
+string	checklist_moc_1_day	Trước 1 ngày
+string	checklist_moc_days	Trước %1$d ngày
+string	checklist_moc_none	Không có mốc
+string	checklist_moc_on_day	Đúng ngày
+string	checklist_moc	Mốc
+string	checklist_move_bottom	Xuống cuối
+string	checklist_move_down	Chuyển xuống
+string	checklist_move_top	Lên đầu
+string	checklist_move_up	Chuyển lên
+string	checklist_new	Việc mới
+string	checklist_nguoi	Người làm
+string	checklist_progress	Chuẩn bị %1$d/%2$d
+string	checklist_set_bai	Gắn bài khấn
+string	checklist_set_moc	Đặt mốc
+string	checklist_title	Việc cần chuẩn bị
+string	checklist_write_failed	Chưa ghi được, thử lại.
+string	chon_chon	Chọn
+string	chon_dong	Xong
+string	chon_ngay_chieu_tuoi	Chiếu tuổi hai người
+string	chon_ngay_dang_quet	Đang xét 60 ngày tới…
+string	chon_ngay_kieng	Kiêng: %1$s
+string	chon_ngay_muc_duoc	Bình thường
+string	chon_ngay_muc_ky	Nên tránh
+string	chon_ngay_muc_tot	Hợp
+string	chon_ngay_nen	Nên: %1$s
+string	chon_ngay_nguoi_1	Người thứ nhất
+string	chon_ngay_nguoi_2	Người thứ hai
+string	chon_ngay_title	Chọn ngày tốt
+string	chon_ngay_tom_tat	%1$d ngày hợp trong %2$d ngày tới
+string	chon_ngay_xung_1	Xung tuổi người thứ nhất
+string	chon_ngay_xung_2	Xung tuổi người thứ hai
+string	chon_ngay_xung_ca_hai	Xung tuổi cả hai người
+string	chu_tinh_hoa	Hoả tinh
+string	chu_tinh_kim	Kim tinh
+string	chu_tinh_mat_trang	Mặt Trăng
+string	chu_tinh_mat_troi	Mặt Trời
+string	chu_tinh_moc	Mộc tinh
+string	chu_tinh_tho	Thổ tinh
+string	chu_tinh_thuy	Thuỷ tinh
+string	clarity_clearest	Rất rõ
+string	clarity_clear	Rõ
+string	clarity_normal	Vừa
+string	compass_acquiring	Đang bắt tín hiệu la bàn… Nếu kim không nhúc nhích, hãy vẽ hình số 8 trong không khí để hiệu chuẩn.
+string	compass_calibrate	Từ kế chưa chuẩn — số đo có thể lệch. Vẽ hình số 8 trong không khí vài giây, và tránh xa nam châm, ốp lưng có nam châm hay mặt bàn khung thép.
+string	compass_facing	Đang hướng %1$s · %2$s
+string	compass_guide_intro	Ba vành, kể từ ngoài vào tâm.
+string	compass_guide_quat	Hai quạt màu\n• Quạt lục: hướng Hỷ Thần của ngày hôm nay.\n• Quạt son: hướng Tài Thần của ngày hôm nay.\nHai hướng tra theo Can của ngày nên đổi mỗi ngày. Mỗi quạt phủ trọn một hướng 45°, không phải một tia mảnh.
+string	compass_guide_r1	1 · Thang độ 360°\nVạch chia và số độ. Mũi tên son ở đỉnh chỉ hướng máy đang quay tới; dòng chữ dưới mặt la bàn đọc ra số độ và tên sơn.
+string	compass_guide_r2	2 · Hai mươi tư sơn\nVòng chia 24 phần, mỗi sơn 15°:\n• Mười hai chi.\n• Tám can, không có Mậu và Kỷ: hai can ấy thuộc trung ương, không có phương vị.\n• Bốn quái Càn, Khôn, Cấn, Tốn.\nMỗi sơn lấy tâm tại bội số của 15°, nên sơn Tý trải từ 352,5° tới 7,5°.
+string	compass_guide_r3	3 · Tám hướng\nBắc, Đông Bắc, Đông… Ranh giới nằm giữa hai hướng, nên Bắc vắt qua mốc 0°: từ 337,5° tới 22,5°.
+string	compass_guide_title	Đọc la bàn xuất hành
+string	compass_guide_use	Cách dùng\n• Giơ máy nằm ngang, đọc hướng ở dòng chữ dưới mặt la bàn.\n• Hạ máy xuống là hình đã xoay đi, nên bấm Khoá trước khi đọc.\n\nKim chỉ bắc từ, không phải bắc thật. Độ lệch từ thiên ở Việt Nam khoảng 1°, nhỏ hơn nửa cung nên không đổi tên hướng.\n\nMáy không có từ kế thì mặt la bàn vẫn vẽ và hai hướng vẫn đọc được, chỉ thiếu kim.
+string	compass_no_sensor	Máy này không có cảm biến từ trường nên không có kim chỉ. Hai hướng dưới đây vẫn đúng cho hôm nay.
+string	compass_plant_chip	Đặt cây
+string	compass_plant_title	Hướng đặt cây
+string	compass_son	Sơn %1$s
+string	compass_title	La bàn xuất hành
+string	confirm_delete_no	Huỷ
+string	confirm_delete_yes	Xoá
+string	convert_days_value	%1$s ngày
+string	convert_day	Ngày
+string	convert_from	Từ ngày
+string	convert_include_end	Tính cả ngày cuối
+string	convert_invalid	Nhập ngày hợp lệ
+string	convert_leap_month_too_short	Tháng %1$s nhuận năm %2$s chỉ có %3$s ngày
+string	convert_leap_month	Tháng nhuận
+string	convert_lunar_date	Ngày âm
+string	convert_lunar_to_solar	Âm → Dương
+string	convert_lunar_year	Năm âm lịch
+string	convert_mode_convert	Đổi ngày
+string	convert_mode_distance	Khoảng cách
+string	convert_mode_sexagenary	Can chi
+string	convert_month_too_short	Tháng %1$s âm năm %2$s chỉ có %3$s ngày
+string	convert_month	Tháng
+string	convert_nam_am	Năm âm
+string	convert_nap_am_value	Nạp âm: %1$s
+string	convert_no_leap	Năm %1$s không có tháng nhuận %2$s
+string	convert_open_day	Mở ngày này →
+string	convert_out_of_range	Chỉ hỗ trợ năm 1900–2199
+string	convert_result_lunar	%1$s %2$s, năm %3$s
+string	convert_same_years	Các năm cùng can chi
+string	convert_solar_date	Ngày dương
+string	convert_solar_to_lunar	Dương → Âm
+string	convert_thang_am	Tháng âm
+string	convert_title	Đổi ngày
+string	convert_to	Đến ngày
+string	convert_unit_months	%1$s tháng
+string	convert_unit_weeks	%1$s tuần
+string	convert_unit_years	%1$s năm
+string	convert_year	Năm
+string	countdown_add	Thêm ngày đếm ngược
+string	countdown_card_left	Còn
+string	countdown_card_title	Thiệp đếm ngược
+string	countdown_card_to	tới %1$s
+string	countdown_card	Tạo thiệp đếm ngược
+string	countdown_custom_day	Ngày tự đặt
+string	countdown_custom_name	Tên
+string	countdown_days	còn %1$d ngày
+string	countdown_full_moon	Rằm tháng %1$s
+string	countdown_new_moon	Mùng 1 tháng %1$s
+string	countdown_note	Lời nhắn
+string	countdown_options	Tuỳ chọn
+string	countdown_pick_target	Chọn ngày
+string	countdown_pin	Ghim
+string	countdown_show_lunar	Hiện ngày âm
+string	countdown_target	Đếm tới
+string	countdown_today	Hôm nay
+string	countdown_tomorrow	Ngày mai
+string	countdown_unit_days	ngày
+string	countdown_unpin	Bỏ ghim
+string	cung_bach_duong	Bạch Dương
+string	cung_bao_binh	Bảo Bình
+string	cung_bo_cap	Bọ Cạp
+string	cung_cu_giai	Cự Giải
+string	cung_hoang_dao	CUNG HOÀNG ĐẠO
+string	cung_khoang	%1$s – %2$s
+string	cung_kim_nguu	Kim Ngưu
+string	cung_ma_ket	Ma Kết
+string	cung_nhan_ma	Nhân Mã
+string	cung_song_ngu	Song Ngư
+string	cung_song_tu	Song Tử
+string	cung_su_tu	Sư Tử
+string	cung_thien_binh	Thiên Bình
+string	cung_xu_nu	Xử Nữ
+string	customize_accent	Màu nhấn
+string	customize_background	Ảnh nền
+string	customize_block_colors	Màu chữ từng khối
+string	customize_block_default	Theo theme
+string	customize_default_name	Theme của tôi
+string	customize_fix_contrast	Sửa cho dễ đọc
+string	customize_font_body	Font nội dung
+string	customize_font_display	Font tiêu đề
+string	customize_grain	Hạt giấy
+string	customize_hard_to_read	Chữ khó đọc trên nền này
+string	customize_image_failed	Không đọc được ảnh
+string	customize_ink	Màu chữ
+string	customize_level_light	Nhẹ
+string	customize_level_medium	Vừa
+string	customize_level_off	Tắt
+string	customize_level_strong	Đậm
+string	customize_name	Tên theme
+string	customize_paper	Màu nền
+string	customize_pattern	Hoa văn
+string	customize_pick_image	Chọn ảnh
+string	customize_remove_image	Bỏ ảnh
+string	customize_save_as	Lưu thành theme mới
+string	customize_save	Lưu
+string	customize_size_body	Cỡ chữ
+string	customize_size_day	Cỡ số ngày
+string	customize_stain	Vết ố
+string	customize_title	Tự chỉnh theme
+string	daily_bg_anh_chup	Ảnh chụp
+string	daily_bg_ban_mai	Ban mai
+string	daily_bg_cat_giay	Cắt giấy
+string	daily_bg_de_thuong	Dễ thương
+string	daily_bg_dem_trang	Đêm trăng
+string	daily_bg_dip_le	Dịp lễ
+string	daily_bg_dong_ho	Đông Hồ
+string	daily_bg_gallery_count	%1$d ảnh
+string	daily_bg_gam_voc	Gấm vóc
+string	daily_bg_giay_muc	Giấy mực
+string	daily_bg_gom_men_lam	Gốm men lam
+string	daily_bg_hien_dai	Hiện đại
+string	daily_bg_in_use	Đang dùng
+string	daily_bg_lua_sen	Tranh lụa sen
+string	daily_bg_mau_nuoc	Màu nước
+string	daily_bg_off	Tắt
+string	daily_bg_phat_phap	Phật pháp
+string	daily_bg_pho_co	Phố cổ
+string	daily_bg_random	Ngẫu nhiên
+string	daily_bg_tet	Tết
+string	daily_bg_theme	Theo theme
+string	daily_bg_tranh_lua	Tranh lụa
+string	daily_bg_use	Dùng bộ này
+string	daily_bg_view	Xem bộ ảnh
+string	day_detail_see_all	Xem đầy đủ: giờ hoàng đạo, sao tốt xấu, tuổi xung…
+string	detail_back	Quay lại
+string	detail_mo_chon_ngay	Chọn ngày tốt cho việc này →
+string	detail_mo_ghi_chu	Xem mọi ghi chú đã viết →
+string	detail_mo_la_ban	Mở la bàn xuất hành →
+string	detail_them_ghi_chu	Thêm ghi chú
+string	detail_tra_web	Tra thêm trên web →
+string	donate_body	Lunaya miễn phí và sẽ luôn miễn phí — mọi tính năng đều mở cho tất cả mọi người. Nếu thấy có ích, bạn có thể mời tác giả một ly cà phê.
+string	donate_failed	Chưa thanh toán được
+string	donate_thanks_n	Cảm ơn bạn đã ủng hộ %1$s lần!
+string	donate_thanks	Cảm ơn bạn đã ủng hộ!
+string	donate_tier_coffee	Ly cà phê
+string	donate_tier_generous	Hào phóng
+string	donate_tier_lunch	Bữa trưa
+string	donate_title	ỦNG HỘ TÁC GIẢ
+string	download_gate_later	Để sau
+string	download_gate_message	Tải “%1$s” · %2$s
+string	download_gate_start	Tải
+string	download_gate_title	Đang dùng mạng di động
+string	downloads_accent_art	Tranh màn Tra cứu
+string	downloads_backgrounds	Ảnh nền mỗi ngày
+string	downloads_card_art	Tranh thiệp
+string	downloads_cellular	Mạng di động
+string	downloads_decks	Bộ bài
+string	downloads_delete_background_set_in_use	Bộ đang dùng: app sẽ tải lại ảnh khi cần.
+string	downloads_delete_background_set_message	Chọn lại bộ này thì phải tải lại.
+string	downloads_delete_background_set	Xoá ảnh nền %1$s?
+string	downloads_delete_card_art_message	Thiệp dùng tranh có sẵn.
+string	downloads_delete_card_art	Xoá tranh thiệp đã tải (%1$s)?
+string	downloads_delete_decks_message	Bộ đang dùng về bộ có sẵn trong app.
+string	downloads_delete_decks	Xoá bộ bài đã tải (%1$s)?
+string	downloads_free	Máy còn trống %1$s
+string	downloads_stored	Đã tải
+string	du_nien_dien_nien	Diên niên
+string	du_nien_hoa_hai	Hoạ hại
+string	du_nien_luc_sat	Lục sát
+string	du_nien_ngu_quy	Ngũ quỷ
+string	du_nien_phuc_vi	Phục vị
+string	du_nien_sinh_khi	Sinh khí
+string	du_nien_thien_y	Thiên y
+string	du_nien_tuyet_menh	Tuyệt mệnh
+string	dur_hm	%1$d giờ %2$d phút
+string	dur_m	%1$d phút
+string	editor_apply	Dùng
+string	editor_clear_all_confirm	Gỡ toàn bộ %1$s khối khỏi lưới? Bố cục trống sẽ tự lưu ngay — muốn lấy lại thì bấm Bắt đầu lại từ theme nền.
+string	editor_clear_all	Xoá hết
+string	editor_count	%1$s/%2$s khối
+string	editor_delete_msg	Bỏ khối “%1$s” khỏi bố cục. Thêm lại được, nhưng vị trí và kích thước bạn đã chỉnh thì mất.
+string	editor_delete_title	Xoá khối?
+string	editor_delete	Xoá
+string	editor_grid_full	Lưới đã đầy — xoá bớt một khối để thêm khối mới
+string	editor_name_hint	Tên theme
+string	editor_name_save	Lưu
+string	editor_name_title	Đặt tên theme
+string	editor_no_gap	Hết chỗ trống liền mạch — kéo khối từ đây thả vào lưới, khối đang có sẽ tự dồn xuống
+string	editor_no_room	Hết chỗ trong lưới
+string	editor_reset_confirm	Bỏ mọi chỉnh sửa trong phiên này và quay về bố cục lúc mở màn?
+string	editor_reset_yes	Đặt lại
+string	editor_reset	Đặt lại như lúc mở
+string	editor_save_as	Lưu thành mới
+string	editor_save	Lưu
+string	editor_title	Sửa bố cục
+string	encryption_auth_reason	Xác thực để xem mã khôi phục
+string	encryption_checking	Đang kiểm…
+string	encryption_close	Đóng
+string	encryption_code_failed	Không kiểm được
+string	encryption_code_typo	Mã gõ sai
+string	encryption_code_unsaved	Chưa lưu
+string	encryption_code_warning	Mất mã này thì máy khác không mở được dữ liệu.
+string	encryption_code_wrong	Mã không đúng
+string	encryption_code	Mã khôi phục
+string	encryption_copied	Đã chép
+string	encryption_copy	Chép
+string	encryption_creating	Đang tạo…
+string	encryption_enable_failed	Không bật được
+string	encryption_enable	Bật mã hoá
+string	encryption_enabling	Đang bật…
+string	encryption_enter_code	Nhập mã khôi phục
+string	encryption_new_code_failed	Không tạo được mã
+string	encryption_new_code	Tạo mã mới
+string	encryption_reset_auth_reason	Xác thực để đặt lại mã hoá
+string	encryption_reset_button	Đặt lại
+string	encryption_reset_confirm_lost	Dữ liệu trên mây được thay bằng dữ liệu trên máy này. Máy khác phải nhập mã khôi phục mới.
+string	encryption_reset_confirm_on	Máy khác phải nhập mã khôi phục mới. Mã cũ không dùng được nữa.
+string	encryption_reset_failed	Không đặt lại được
+string	encryption_reset_in_progress	Chưa đặt lại xong
+string	encryption_resetting	Đang đặt lại…
+string	encryption_reset	Đặt lại mã hoá
+string	encryption_saved	Đã lưu
+string	encryption_share	Chia sẻ
+string	encryption_status_key_missing	Cần đặt lại
+string	encryption_status_needs_code	Cần mã khôi phục
+string	encryption_status_off	Chưa bật
+string	encryption_status_on	Đã bật
+string	encryption_sync_needs_code	Cần mã khôi phục để đồng bộ
+string	encryption_sync_unavailable	Chưa kiểm được mã hoá
+string	encryption_title	Mã hoá đầu-cuối
+string	encryption_unlock	Mở khoá
+string	event_ai_checklist	Gợi việc chuẩn bị
+string	event_ai_fill	Điền giúp
+string	event_ai_sentence_open	Điền bằng một câu
+string	event_ai_sentence	Tạo nhanh từ một câu
+string	event_all_day_label	Cả ngày
+string	event_all_day	Cả ngày
+string	event_anniversary	Kỷ niệm hằng năm
+string	event_by_lunar	Theo âm lịch
+string	event_cancel	Huỷ
+string	event_category_none	Không phân loại
+string	event_category	Danh mục
+string	event_countdown_pin	Ghim đếm ngược
+string	event_countdown	Đếm ngược
+string	event_date_invalid	Nhập ngày hợp lệ
+string	event_date	Ngày
+string	event_delete_confirm_checklist	Xoá sự kiện này? Lời nhắc, mục trong lịch hệ thống và %1$s việc cần chuẩn bị cũng bị gỡ theo.
+string	event_delete_confirm	Xoá sự kiện này? Lời nhắc và mục trong lịch hệ thống cũng bị gỡ theo.
+string	event_delete_following_confirm_checklist	Lần ngày %1$s và mọi lần sau sẽ bị xoá cùng lời nhắc và %2$s việc cần chuẩn bị.
+string	event_delete_following_confirm	Lần ngày %1$s và mọi lần sau sẽ bị xoá cùng lời nhắc.
+string	event_delete_this_confirm_checklist	Lần ngày %1$s sẽ bị xoá cùng lời nhắc của lần ấy và %2$s việc cần chuẩn bị.
+string	event_delete_this_confirm	Lần ngày %1$s sẽ bị xoá cùng lời nhắc của lần ấy.
+string	event_delete	Xoá sự kiện
+string	event_deleting	Đang xoá…
+string	event_discard_new_checklist	Sự kiện mới chưa lưu sẽ bị bỏ, cùng %1$s việc cần chuẩn bị.
+string	event_discard_no	Tiếp tục sửa
+string	event_discard_title	Bỏ thay đổi chưa lưu?
+string	event_discard_yes	Bỏ thay đổi
+string	event_duration_days	%1$d ngày
+string	event_duration_day	%1$d ngày
+string	event_duration_hours	%1$d giờ
+string	event_duration_hour	%1$d giờ
+string	event_duration_minutes	%1$d phút
+string	event_duration_minute	%1$d phút
+string	event_edit	Sửa sự kiện
+string	event_end_before_start	Ngày kết thúc phải từ ngày bắt đầu trở đi.
+string	event_end_date	Ngày kết thúc
+string	event_field_location	Địa điểm
+string	event_field_notes	Ghi chú
+string	event_field_title	Tiêu đề
+string	event_hour	Giờ
+string	event_import_add_copy	Thêm bản mới
+string	event_import_exists	Sự kiện này đã có trên máy.
+string	event_import_open	Mở
+string	event_import_title	Nhập sự kiện
+string	event_import_too_new	Sự kiện được tạo bằng bản Lunaya mới hơn bản đang cài.
+string	event_import_unreadable	Không đọc được sự kiện này.
+string	event_import_update	Cập nhật
+string	event_leap_month	Tháng nhuận
+string	event_load_failed	Chưa mở được sự kiện. Quay lại rồi thử lại.
+string	event_loading	Đang mở sự kiện…
+string	event_location_denied	Chưa được cấp quyền vị trí.
+string	event_location_failed	Không lấy được vị trí.
+string	event_location_loading	Đang lấy vị trí…
+string	event_lunar_label	âm %1$s/%2$s
+string	event_minute	Phút
+string	event_multi_day	Kéo dài nhiều ngày
+string	event_new	Sự kiện mới
+string	event_people_add_name	Thêm “%1$s”
+string	event_people_add	Thêm
+string	event_people_name	Tên
+string	event_people_remove	Bỏ %1$s
+string	event_people	Người
+string	event_priority_days_unit	ngày cuối
+string	event_priority_days	%1$d ngày cuối
+string	event_priority	Ưu tiên cao
+string	event_range_days	%1$s ngày
+string	event_range_label	%1$s – %2$s · %3$s ngày
+string	event_range_longer_than_repeat	Dài hơn chu kỳ lặp
+string	event_range_too_long	Khoảng quá dài — nhiều nhất 2 năm.
+string	event_reminder_after	Nhắc sau %1$s
+string	event_reminder_at_start	Nhắc lúc bắt đầu
+string	event_reminder_before	Nhắc trước %1$s
+string	event_reminder_kind_alarm	Báo thức
+string	event_reminder	Nhắc trước
+string	event_repeat_forever	Không giới hạn
+string	event_repeat_until_before_start	Trước lần đầu tiên
+string	event_repeat_until_label	%1$s, đến %2$s
+string	event_repeat_until	Lặp đến
+string	event_repeat	Lặp lại
+string	event_save	Lưu
+string	event_saving	Đang lưu…
+string	event_scope_all	Mọi lần
+string	event_scope_delete_title	Xoá sự kiện lặp
+string	event_scope_edit_title	Sửa sự kiện lặp
+string	event_scope_following	Lần này và các lần sau
+string	event_scope_this	Chỉ lần này
+string	event_share_file	Tệp lịch
+string	event_share_link	Liên kết
+string	event_share_text	Văn bản
+string	event_share	Chia sẻ sự kiện
+string	event_started_days_ago	Đã bắt đầu %1$d ngày trước
+string	event_started_yesterday	Đã bắt đầu hôm qua
+string	event_time_end	Kết thúc
+string	event_time_start	Bắt đầu
+string	event_time	Giờ
+string	event_title_required	Nhập tiêu đề
+string	event_use_current_location	Dùng vị trí hiện tại
+string	event_view_edit	Sửa
+string	event_write_failed	Chưa hoàn tất thao tác. Nội dung đang sửa vẫn được giữ để thử lại.
+string	events_empty	Chưa có sự kiện nào
+string	events_pane_empty	Chưa chọn mục nào.
+string	events_past_delete_failed	Chưa xoá được. Thử lại.
+string	events_past_delete_many	Xoá %1$s sự kiện đã chọn? Lời nhắc, mục trong lịch hệ thống và việc cần chuẩn bị của chúng cũng bị gỡ theo.
+string	events_past_delete_one	Xoá sự kiện đã chọn? Lời nhắc, mục trong lịch hệ thống và việc cần chuẩn bị của nó cũng bị gỡ theo.
+string	events_past_delete_title	Xoá sự kiện đã qua
+string	events_past_delete	Xoá (%1$d)
+string	events_past_empty	Không có sự kiện đã qua
+string	events_past_load_failed	Chưa nạp được danh sách.
+string	events_past_select_all	Chọn tất cả
+string	events_past_select_none	Bỏ chọn
+string	events_past_title	Sự kiện đã qua
+string	events_sync_failed	Chưa đồng bộ được
+string	events_synced	Đã đồng bộ
+string	events_title	Kế hoạch
+string	events_upcoming	Sắp tới
+string	ext_cal_empty	Không tìm thấy lịch nào trên máy
+string	ext_cal_need_permission	Cho phép đọc lịch để xem danh sách
+string	ext_cal_own	Lịch do ứng dụng này tạo
+string	ext_cal_title	Lịch trên máy
+string	family_deceased	Đã mất
+string	family_memorial_no_date	Chưa rõ ngày mất — nhập ngày để tạo nhắc giỗ
+string	field_done	Xong — ẩn bàn phím
+string	font_large	Lớn
+string	font_medium	Vừa
+string	font_small	Nhỏ
+string	force_update_body	Bản bạn đang dùng đã quá cũ. Hãy cập nhật để tiếp tục dùng Lịch Việt.
+string	force_update_button	Cập nhật
+string	force_update_title	Cần cập nhật
+string	format_dmy	Ngày/Tháng
+string	format_mdy	Tháng/Ngày
+string	format_system	Theo máy
+string	format_time_12	12 giờ
+string	format_time_24	24 giờ
+string	format_ymd	Năm-Tháng-Ngày
+string	gallery_all	Theme
+string	gallery_apply	Dùng theme này
+string	gallery_create	Tạo theme
+string	gallery_customize	Tự chỉnh
+string	gallery_edit_layout	Sửa bố cục
+string	gallery_export_failed	Không xuất được file
+string	gallery_export	Xuất file
+string	gallery_filter_all	Tất cả
+string	gallery_filter_dark	Tối
+string	gallery_filter_light	Sáng
+string	gallery_group_classic	Cổ điển
+string	gallery_group_element	Hợp mệnh %1$s
+string	gallery_group_mine	Của tôi
+string	gallery_group_seasonal	Dịp lễ
+string	gallery_group_styled	Phong cách
+string	gallery_he_thong_note	Đổi theo máy sáng hay tối
+string	gallery_import	Nhập từ file
+string	gallery_rename	Đổi tên
+string	gallery_title	Chọn theme
+string	gallery_using	Đang dùng
+string	gallery_web_store	Kho trên web
+string	geomancy_chau_bau	châu báu, toàn cát
+string	geomancy_du_nien_cua	Với tuổi %1$s: %2$s — %3$s
+string	geomancy_du_nien	Với tuổi bạn: %1$s — %2$s
+string	geomancy_group_bad	Xấu
+string	geomancy_group_good	Tốt
+string	geomancy_guide_intro	Tám vành, kể từ ngoài vào tâm.
+string	geomancy_guide_r1	1 · Thang độ 360°\nVạch chia và số độ. Mũi tên son ở đỉnh chỉ hướng máy đang quay tới.
+string	geomancy_guide_r2	2 · Du niên (bát trạch)\nQuan hệ giữa cung phi của bạn và từng hướng:\n• Mực lục: bốn hướng tốt, gồm Sinh khí, Thiên y, Diên niên, Phục vị.\n• Mực son: bốn hướng xấu, gồm Tuyệt mệnh, Ngũ quỷ, Lục sát, Hoạ hại.\nVành này chỉ hiện khi đã có ngày sinh.
+string	geomancy_guide_r3	3 · Thấu địa 60 long\nSáu mươi hoa giáp chia đều vòng tròn, mỗi long 6°, khởi từ Giáp Tý ở đầu sơn Nhâm (337,5°). Ô nền lục là long châu báu — cát.
+string	geomancy_guide_r4	4 và 5 · Thiên bàn, nhân bàn\nHai vành lệch 7,5° so với địa bàn, một bên phải, một bên trái. Hai vành in cùng hai mươi tư sơn nhưng xoay đi, chữ mực nhạt hơn vành chính.\n\nCác nguồn nói ngược nhau về vành nào dùng để nạp thuỷ, vành nào để tiêu sa.
+string	geomancy_guide_r6	6 · Địa bàn 24 sơn\nVành chính, mỗi sơn 15°:\n• Mười hai chi.\n• Tám can, không có Mậu và Kỷ: hai can ấy thuộc trung ương, không có phương vị.\n• Bốn quái Càn, Khôn, Cấn, Tốn.\nMỗi sơn lấy tâm tại bội số của 15°, nên sơn Tý trải từ 352,5° tới 7,5°.
+string	geomancy_guide_r7	7 · Tám hướng\nBắc, Đông Bắc, Đông… Ranh giới nằm giữa hai hướng, nên Bắc vắt qua mốc 0°: từ 337,5° tới 22,5°.
+string	geomancy_guide_r8	8 · Bát quái hậu thiên\nTên quẻ và ba hào của nó, đọc từ ngoài vào. Đây là thứ tự hậu thiên: Càn ở tây bắc, Khảm chính bắc, Ly chính nam; thứ tự tiên thiên thì đặt Càn ở nam.\n\nTrong cùng là thái cực.
+string	geomancy_guide_title	Đọc mặt la bàn
+string	geomancy_guide_use	Cách dùng\n• Giơ máy nằm ngang, đọc hướng ở dòng chữ dưới mặt la bàn.\n• Hạ máy xuống là hình đã xoay đi, nên bấm Khoá trước khi đọc: một sơn chỉ rộng 15°, run tay vài độ là đọc sang sơn khác.\n\nKim chỉ bắc từ, không phải bắc thật. Độ lệch từ thiên ở Việt Nam khoảng 1°, nhỏ hơn nửa cung nên không đổi tên hướng.
+string	geomancy_guide	Hướng dẫn
+string	geomancy_hint	Địa bàn 24 sơn · bát quái · thang độ
+string	geomancy_hung	sai lệch, nên tránh
+string	geomancy_lock	Khoá
+string	geomancy_long	Thấu địa long: %1$s — %2$s
+string	geomancy_ring_dia	Địa bàn chính châm
+string	geomancy_ring_nhan	Nhân bàn trung châm
+string	geomancy_ring_thien	Thiên bàn phùng châm
+string	geomancy_title	La bàn phong thuỷ
+string	geomancy_tot	hướng tốt
+string	geomancy_unlock	Đang khoá
+string	geomancy_xau	nên tránh
+string	ghi_chu_placeholder	Ghi lại điều đáng nhớ của ngày này…
+string	giai_gio_khoi	Ngày %1$s, %2$s trực giờ %3$s.
+string	giai_gio_la_hac	Giờ %1$s là %2$s, thần hắc đạo.
+string	giai_gio_la_hoang	Giờ %1$s là %2$s, thần hoàng đạo.
+string	giai_gio_nguoc_tot	Mười hai thần cho giờ này tốt, Lục Nhâm cho là xấu; sách không nói phép nào trội hơn.
+string	giai_gio_nguoc_xau	Mười hai thần cho giờ này xấu, Lục Nhâm cho là tốt; sách không nói phép nào trội hơn.
+string	giai_gio_tot	Sách coi giờ này tốt, việc gì cũng hợp.
+string	giai_gio_xau	Sách coi giờ này xấu, việc gì cũng kiêng.
+string	giai_ln_dem	Tháng %1$d ở %2$s, ngày %3$d ở %4$s, giờ %5$s ở %6$s.
+string	giai_ngay_hac	• Thần Xu Kinh: ngày hắc đạo không nên động thổ, làm nhà, dời chỗ ở, đi xa, cưới hỏi.\n• Hiệp Kỷ Biện Phương Thư: nên làm hay kiêng còn tuỳ các sao tốt, xấu khác của ngày.
+string	giai_ngay_hoang	• Thần Xu Kinh: ngày hoàng đạo hợp mọi việc.\n• Hiệp Kỷ Biện Phương Thư: nên làm hay kiêng còn tuỳ các sao tốt, xấu khác của ngày.
+string	giai_ngay_khoi	Tháng %1$d âm lịch, %2$s trực ngày %3$s.
+string	giai_ngay_la_hac	Ngày %1$s là %2$s, thần hắc đạo.
+string	giai_ngay_la_hoang	Ngày %1$s là %2$s, thần hoàng đạo.
+string	giai_than_dau	%1$s đứng đầu sáu thần hoàng đạo.
+string	go_to_date	Đi tới ngày
+string	good_hours_next	Còn %1$s nữa tới giờ %2$s
+string	good_hours_now	Đang trong giờ %1$s
+string	gq_cham	CHẠM ĐỂ GIEO
+string	gq_dai_tuong	Đại Tượng truyện
+string	gq_gieo_lai	Gieo lại
+string	gq_hao_am	âm
+string	gq_hao_dong_a11y	%1$s · động
+string	gq_hao_dong	Hào động: %1$s
+string	gq_hao_dung	Hào dụng · %1$s
+string	gq_hao_duong	dương
+string	gq_hao_so	Hào %1$d · %2$s
+string	gq_hao_tu	Lời hào động
+string	gq_khong_hao_dong	Không có hào động — quẻ không biến.
+string	gq_lan	Hào %1$d / 6
+string	gq_noi_ngoai	%1$s trên · %2$s dưới
+string	gq_quai_tu	Lời quẻ
+string	gq_que_bien	Quẻ biến
+string	greeting_audience_colleagues	Đồng nghiệp
+string	greeting_audience_friends	Bạn bè
+string	greeting_audience_grandparents	Ông bà
+string	greeting_audience_kids	Trẻ em
+string	greeting_audience_parents	Bố mẹ
+string	greeting_audience_teens	Teen
+string	greeting_occasion_anniversary	Kỷ niệm
+string	greeting_occasion_baby	Đầy tháng, thôi nôi
+string	greeting_occasion_birthday	Sinh nhật
+string	greeting_occasion_christmas	Giáng sinh
+string	greeting_occasion_condolence	Chia buồn
+string	greeting_occasion_exams	Thi cử
+string	greeting_occasion_friendship	Bạn bè
+string	greeting_occasion_get_well	Thăm ốm
+string	greeting_occasion_good_luck	May mắn
+string	greeting_occasion_graduation	Tốt nghiệp
+string	greeting_occasion_housewarming	Tân gia
+string	greeting_occasion_longevity	Mừng thọ
+string	greeting_occasion_love	Tình yêu
+string	greeting_occasion_mid_autumn	Trung thu
+string	greeting_occasion_new_year	Năm mới
+string	greeting_occasion_opening	Khai trương
+string	greeting_occasion_promotion	Thăng chức, việc mới
+string	greeting_occasion_retirement	Nghỉ hưu
+string	greeting_occasion_sorry	Xin lỗi
+string	greeting_occasion_teachers	Nhà giáo
+string	greeting_occasion_tet	Tết
+string	greeting_occasion_thank_you	Cảm ơn
+string	greeting_occasion_travel	Đi xa
+string	greeting_occasion_valentine	Valentine
+string	greeting_occasion_wedding	Cưới hỏi
+string	greeting_occasion_weekend	Cuối tuần
+string	greeting_occasion_women	Phụ nữ
+string	greeting_tone_funny	Hài hước
+string	group_about	Giới thiệu
+string	group_account	Tài khoản
+string	group_appearance	Giao diện
+string	group_calendar	Lịch
+string	group_downloads	Tải về
+string	group_notifications	Thông báo
+string	han_dia_vong_luan	Địa Võng là "lưới đất", đi cặp với Thiên La: cổ thư đặt nó ở chi Tuất, cũng là chỗ Quý Nhân không đóng. Bài vị của người Việt viết 地綱. Dân gian hiểu hạn này là dễ mang tai tiếng, nên giữ mình cho kỹ.
+string	han_dia_vong	Địa Võng
+string	han_diem_vuong_luan	Tên hạn mượn danh Diêm Vương, chủ cõi âm. Sách Hán có thần sát 閻王關 — một "cửa ải" phải qua. Dân gian Việt gắn hạn này với tin buồn từ người ở xa, nên nó thường được nhắc kèm lời dặn hỏi han người thân phương xa.
+string	han_diem_vuong	Diêm Vương
+string	han_huynh_tuyen_luan	Huỳnh Tuyền nghĩa đen là "suối vàng" — lối nói cũ chỉ cõi chết, nên bản thân cái tên đã mang nghĩa nặng. Tập quán Việt xếp đây là một trong hai đại hạn, gắn với ốm đau và hao tán, và là hạn thường được cúng giải.
+string	han_huynh_tuyen	Huỳnh Tuyền
+string	han_ngu_mo_luan	Ngũ Mộ là "mộ của năm hành" — chỗ khí đã tàng, đã qua thời vượng. Cổ thư kiêng ngày Ngũ Mộ khi xây cất, động thổ, cưới hỏi và xuất quân. Tập quán Việt mượn tên ấy đặt cho một hạn, hiểu theo nghĩa hao tiền tốn của.
+string	han_ngu_mo	Ngũ Mộ
+string	han_tam_kheo_luan	Chữ "kheo" ở đây là 丘 — gò đống. Tam Kheo là tên một thần sát cũ; tập quán Việt gán cho nó chuyện tay chân nhức mỏi, mình mẩy không yên, và khuyên giữ sức thay vì gắng sức.
+string	han_tam_kheo	Tam Kheo
+string	han_thien_la_luan	Thiên La là "lưới trời". Cổ thư đặt Thiên La ở chi Thìn và ghi rằng Quý Nhân không đóng ở đó — một vị trí sao lành né tránh. Từ hình ảnh cái lưới, tập quán Việt hiểu hạn này là dễ bị vướng, bị phá ngang.
+string	han_thien_la	Thiên La
+string	han_thien_tinh_luan	Chữ trong bài vị của người Việt là 天晶, không phải 天刑 như suy đoán quen thuộc. Tập quán Việt gắn hạn này với thị phi và kiện tụng, khuyên tránh đôi co và cẩn thận với giấy tờ, tranh chấp.
+string	han_thien_tinh	Thiên Tinh
+string	han_toan_tan_luan	"Toán tận" là số đã tính hết — hình dung một mạch đếm đi tới cuối. Đây là hạn thứ hai được xếp vào đại hạn; dân gian gắn với tật bệnh và hao tán, và khuyên giữ gìn thân thể trước hết.
+string	han_toan_tan	Toán Tận
+string	hoangoc_luc_hoang_oc_meaning	hoang ốc: nhà hoang
+string	hoangoc_luc_hoang_oc	Lục Hoang Ốc — xấu
+string	hoangoc_ngu_tho_tu_meaning	thọ tử: chết chóc
+string	hoangoc_ngu_tho_tu	Ngũ Thọ Tử — xấu
+string	hoangoc_nhat_cat_meaning	cát: tốt lành
+string	hoangoc_nhat_cat	Nhất Cát — tốt
+string	hoangoc_nhi_nghi_meaning	nghi: thuận, hợp
+string	hoangoc_nhi_nghi	Nhì Nghi — tốt
+string	hoangoc_tam_dia_sat_meaning	địa sát: đất dữ
+string	hoangoc_tam_dia_sat	Tam Địa Sát — xấu
+string	hoangoc_tu_tan_tai_meaning	tấn tài: tiền của vào
+string	hoangoc_tu_tan_tai	Tứ Tấn Tài — tốt
+string	holiday_icon_art	Tranh
+string	holiday_icon_line	Nét thanh
+string	holiday_icon_off	Tắt
+string	holiday_icon_pastel	Pastel
+string	holiday_icon_seal	Dấu son
+string	holiday_icon_traditional	Truyền thống
+string	holiday_more_count	+%1$d
+string	holidays_empty	Năm này không có ngày lễ nào trong kho.
+string	holidays_lunar	%1$s/%2$s âm
+string	holidays_month	THÁNG %1$s
+string	holidays_next_year	Năm sau
+string	holidays_prev_year	Năm trước
+string	holidays_title	Ngày lễ
+string	hop_tuoi_huong_tot	Hướng tốt của bạn
+string	hop_tuoi_hy_than	Hỷ Thần hôm nay ở %1$s — với tuổi bạn là %2$s
+string	hop_tuoi_khong_xung	Không xung tuổi %1$s
+string	hop_tuoi_tai_than	Tài Thần hôm nay ở %1$s — với tuổi bạn là %2$s
+string	hop_tuoi_xung	Xung tuổi %1$s
+string	horoscope_age	Tuổi mụ %1$d · tuổi dương %2$d
+string	horoscope_birth_empty	Chưa chọn
+string	horoscope_birth_label	Ngày sinh dương lịch
+string	horoscope_female	Nữ
+string	horoscope_han	Hạn
+string	horoscope_male	Nam
+string	horoscope_need_birth	Nhập ngày sinh để xem
+string	horoscope_star	Sao chiếu mệnh
+string	horoscope_tamtai_no	Năm nay không phải tam tai
+string	horoscope_tamtai_years	Tam tai vào năm %1$s — gần nhất: %2$d
+string	horoscope_tamtai_yes	Năm nay là năm tam tai
+string	horoscope_tamtai	Tam tai
+string	horoscope_title	Tử vi năm %1$d
+string	hours_bad	Hắc đạo
+string	hours_good	Hoàng đạo
+string	hours_ln_0	Đại An
+string	hours_ln_1	Lưu Liên
+string	hours_ln_2	Tốc Hỷ
+string	hours_ln_3	Xích Khẩu
+string	hours_ln_4	Tiểu Cát
+string	hours_ln_5	Không Vong
+string	hours_open	Xem cả 12 khung giờ
+string	hours_than_0	Thanh Long
+string	hours_than_10	Tư Mệnh
+string	hours_than_11	Câu Trận
+string	hours_than_1	Minh Đường
+string	hours_than_2	Thiên Hình
+string	hours_than_3	Chu Tước
+string	hours_than_4	Kim Quỹ
+string	hours_than_5	Bảo Quang
+string	hours_than_6	Bạch Hổ
+string	hours_than_7	Ngọc Đường
+string	hours_than_8	Thiên Lao
+string	hours_than_9	Huyền Vũ
+string	hours_title	Giờ ngày %1$d/%2$d
+string	hrs_cung_phi	Cung phi
+string	hrs_so_chu_dao	Số chủ đạo
+string	hrs_tong_quan	TỔNG QUAN
+string	icon_style_title	Kiểu icon
+string	import_failed	Chưa nhập được.
+string	import_invalid	Tệp theme không hợp lệ.
+string	intent_days_left_one	%1$s · ngày mai
+string	intent_days_left	%1$s · còn %2$s ngày
+string	intent_no_match	Không thấy “%1$s”
+string	intent_prep	xong %1$s trên %2$s
+string	intent_todo_added	Đã thêm “%1$s”
+string	intent_todo_question_today	Thêm việc “%1$s” hôm nay?
+string	intent_todo_question	Thêm việc “%1$s” ngày %2$s?
+string	kimlau_khong_pham	Không phạm
+string	kimlau_luc_suc	Kim Lâu Lục Súc — hại gia súc
+string	kimlau_than	Kim Lâu Thân — hại gia chủ
+string	kimlau_the	Kim Lâu Thê — hại vợ
+string	kimlau_tu	Kim Lâu Tử — hại con
+string	kt_am	Âm
+string	kt_ban_ngay_dong	%1$s: %2$d giờ %3$d phút · giữa trưa Mặt Trời cao %4$d°
+string	kt_ban_ngay	Ban ngày
+string	kt_ca_dao	Ca dao, tục ngữ
+string	kt_can	Thiên can
+string	kt_chia_se	Chia sẻ
+string	kt_chi	Địa chi
+string	kt_dong_nam	%1$d: %2$s · %3$s
+string	kt_duong	Dương
+string	kt_giao_tiet	Giờ giao tiết
+string	kt_gio_truc_dong	Ngày %1$s, %2$s: giờ %3$s, %4$s
+string	kt_gio_truc	Giờ trực
+string	kt_gio	Giờ
+string	kt_ha_noi	Hà Nội
+string	kt_hau_dong	%1$s: %2$s
+string	kt_hoa_giap	60 hoa giáp
+string	kt_khi_hau	Thời tiết
+string	kt_kinh_do	Kinh độ Mặt Trời %1$s°
+string	kt_lan_toi_ngay	Ngày: %1$s
+string	kt_lan_toi_thang	Tháng: %1$d âm lịch năm %2$d, từ %3$s
+string	kt_lan_toi	Lần tới
+string	kt_loi_sach	Lời sách
+string	kt_luc_nham	Lục Nhâm
+string	kt_mansion_meaning	Việc nên, kiêng
+string	kt_mansion_traits	Thất diệu · con vật
+string	kt_mua_vu	Mùa vụ
+string	kt_muoi_hai_than	Mười hai thần
+string	kt_nam	Năm
+string	kt_nap_am	Nạp âm
+string	kt_ngay_truc_dong	Tháng %1$d, %2$d: ngày %3$s
+string	kt_ngay_truc	Ngày trực
+string	kt_ngu_am	âm %1$s
+string	kt_nhi_thap_bat_tu	28 tú
+string	kt_phep_luc_nham	Lục Nhâm thời khắc
+string	kt_phong_tuc	Phong tục
+string	kt_tam_hau	Ba hậu
+string	kt_ten_goi	Tên gọi
+string	kt_tiet_khi	24 tiết khí
+string	kt_tiet	Tiết
+string	kt_tp_hcm	TP.HCM
+string	kt_trong_am_lich	Trong âm lịch
+string	kt_trung_khi	Trung khí
+string	ky_con_nuoc	Con Nước
+string	ky_duong_cong_ky	Dương Công Kỵ
+string	ky_nguyet_ky	Nguyệt Kỵ
+string	ky_sat_chu	Sát Chủ
+string	ky_tam_nuong	Tam Nương
+string	ky_tho_tu	Thọ Tử
+string	ky_van_su_khong_lanh	Vạn Sự Không Lành
+string	ky_vang_vong	Vãng Vong
+string	label_events	Sự kiện
+string	label_good_hours	Giờ hoàng đạo
+string	label_hac_dao	Ngày hắc đạo
+string	label_hoang_dao	Ngày hoàng đạo
+string	label_hy_than	Hỷ Thần
+string	label_leap_month	nhuận
+string	label_leap_short	N
+string	label_lunar_short	âm
+string	label_lunar	Âm
+string	label_ngu_hanh_khac	khắc
+string	label_ngu_hanh_sinh	sinh
+string	label_no_events	Không có sự kiện
+string	label_no_ky	Ngày này không phạm ngày kỵ nào
+string	label_none	Không có
+string	label_sao_tot	Tốt
+string	label_sao_xau	Xấu
+string	label_solar_term	Tiết khí
+string	label_solar	Dương
+string	label_tai_than	Tài Thần
+string	label_tiet_khi_change	Chuyển tiết
+string	label_tiet_khi_next	Kế tiếp
+string	label_tiet_khi_now	Hiện tại
+string	label_tiet_khi_start	Khởi tiết
+string	lamnha_help	Giải thích
+string	lamnha_hoang_oc_rule	Đếm sáu cung theo vòng: 10 tuổi ở Nhất Cát, 20 ở Nhì Nghi, 30 ở Tam Địa Sát, 40 ở Tứ Tấn Tài, 50 ở Ngũ Thọ Tử, 60 ở Lục Hoang Ốc, 70 lại về Nhất Cát. Từ cung của số chục, mỗi tuổi lẻ đếm tiếp một cung. Rơi vào cung xấu thì kiêng làm nhà. Dưới 10 tuổi không tính.
+string	lamnha_hoang_oc_yours_exact	Tuổi mụ %1$d ở cung %2$s.
+string	lamnha_hoang_oc_yours	Tuổi mụ %1$d: %2$d tuổi ở %3$s, đếm tiếp %4$d cung tới %5$s.
+string	lamnha_hoang_oc	Hoang Ốc
+string	lamnha_kim_lau_rule	Lấy tuổi mụ chia 9: dư 1, 3, 6 hoặc 8 là phạm Kim Lâu, kiêng khởi công làm nhà.
+string	lamnha_kim_lau_yours	Tuổi mụ %1$d chia 9 dư %2$d.
+string	lamnha_kim_lau	Kim Lâu
+string	lamnha_next_year	Năm gần nhất không phạm: %1$d
+string	lamnha_ok	Năm nay không phạm hạn nào
+string	lamnha_pham	Năm nay có hạn
+string	lamnha_remainder	Dư %1$s
+string	lamnha_tam_tai_rule	Ba năm liền xấu theo con giáp năm sinh, 12 năm lặp lại một lần. Trong ba năm này kiêng làm nhà.
+string	lamnha_tam_tai_yours	Tuổi %1$s gặp tam tai vào các năm %2$s.
+string	licenses_intro	%1$s thư viện mã nguồn mở được dùng trong ứng dụng này.
+string	licenses_proprietary_note	Giấy phép độc quyền — xem điều khoản tại trang của nhà cung cấp
+string	licenses_source	Mã nguồn thư viện
+string	licenses_title	Giấy phép nguồn mở
+string	lich_thang_am	Tháng %1$d âm
+string	lich_thang_nhuan	Tháng %1$d nhuận
+string	link_open_failed	Không mở được
+string	loban_bad	Cung xấu
+string	loban_cung_ban	Bản
+string	loban_cung_benh	Bệnh
+string	loban_cung_co_doc	Cô Độc
+string	loban_cung_dinh	Đinh
+string	loban_cung_hai_am	Hại
+string	loban_cung_hai	Hại
+string	loban_cung_hiem_hoa	Hiểm Hoạ
+string	loban_cung_hung	Hưng
+string	loban_cung_kho	Khổ
+string	loban_cung_kiep	Kiếp
+string	loban_cung_ly	Ly
+string	loban_cung_nghia_am	Nghĩa
+string	loban_cung_nghia	Nghĩa
+string	loban_cung_nhan_loc	Nhân Lộc
+string	loban_cung_quan_am	Quan
+string	loban_cung_quan	Quan
+string	loban_cung_quy_nhan	Quý Nhân
+string	loban_cung_tai_am	Tài
+string	loban_cung_tai	Tài
+string	loban_cung_te_tuong	Tể Tướng
+string	loban_cung_that	Thất
+string	loban_cung_thien_tac	Thiên Tặc
+string	loban_cung_thien_tai_tot	Thiên Tài
+string	loban_cung_thien_tai_xau	Thiên Tai
+string	loban_cung_tu	Tử
+string	loban_cung_vuong	Vượng
+string	loban_empty	Nhập số đo để tra
+string	loban_good	Cung tốt
+string	loban_input	Số đo
+string	loban_note	Đo cửa thì dùng thước thông thuỷ, không dùng dương trạch.
+string	loban_ruler_am_phan	38,8 cm · âm phần
+string	loban_ruler_duong_trach	42,9 cm · dương trạch
+string	loban_ruler_thong_thuy	52,2 cm · thông thuỷ
+string	loban_sub_cung	Tiểu cung: %1$s
+string	loban_suggest_range	Cả khoảng %1$s – %2$s đều thuộc cung này
+string	loban_suggest	Nên lấy %1$s — cung %2$s
+string	loban_title	Thước Lỗ Ban
+string	loban_unit_cm	cm
+string	loban_unit_mm	mm
+string	loban_unit_m	m
+string	loban_use_am_phan	Mồ mả, bàn thờ
+string	loban_use_duong_trach	Khối đặc: bậc thềm, bệ bếp, tủ, giường
+string	loban_use_thong_thuy	Khoảng trống: lọt lòng cửa, cổng, ô thoáng
+string	loi_chuc_copied	Đã chép
+string	ls_chua_du	Chọn đủ ngày tháng năm sinh và giờ sinh để an sao.
+string	ls_cuc	%1$s cục
+string	ls_cung_trong	Cung này không có sao nào.
+string	ls_duong_noi	Nét liền nối tam hợp, nét đứt nối cung xung chiếu.
+string	ls_gio_sinh	Giờ sinh
+string	ls_menh_than	Mệnh %1$s · Thân %2$s
+string	ls_men	Nam
+string	ls_ngay_sinh	Ngày sinh
+string	ls_than	Thân
+string	ls_triet	Triệt
+string	ls_tuan	Tuần
+string	ls_used_inputs	Âm %1$s · giờ %2$s
+string	ls_women	Nữ
+string	lunar_full_moon	Rằm
+string	lunar_month_only	tháng %1$s âm
+string	lunar_new_moon	Mùng 1
+string	mansion_bad	Xấu
+string	mansion_good	Tốt
+string	mansion_meaning_0	Không lợi cho khởi tạo
+string	mansion_meaning_10	Khởi công, tạo tác được an hòa. Rất tốt cho khai trương, dỡ mái. Không lợi cho hôn nhân và mai táng
+string	mansion_meaning_11	Khởi công, tu tạo có lợi cho tài lộc. Không nên mai táng
+string	mansion_meaning_12	Không nên khởi công, tạo tác và hôn nhân. Riêng mai táng thì tốt
+string	mansion_meaning_13	Xấu mọi việc
+string	mansion_meaning_14	Thuận lợi cho khởi công, tu tạo. Không lợi cho hôn nhân, cưới gả
+string	mansion_meaning_15	Rất thuận lợi cho việc cất táng, khai mương, hôn nhân
+string	mansion_meaning_16	Tối kỵ cho việc khởi công, tu tạo. Thuận cho cất táng hôn nhân
+string	mansion_meaning_17	Tốt mọi việc
+string	mansion_meaning_18	Thuận lợi cho tất cả mọi việc. Riêng mai táng xấu
+string	mansion_meaning_19	Xấu mọi việc
+string	mansion_meaning_1	Không lợi cho khởi tạo
+string	mansion_meaning_20	Xấu mọi việc
+string	mansion_meaning_21	Tạo tác vượng tài, phú quý đắc lộc, mai táng hợp
+string	mansion_meaning_22	Xấu mọi việc
+string	mansion_meaning_23	Tốt mọi việc
+string	mansion_meaning_24	Tốt mọi việc
+string	mansion_meaning_25	Tốt mọi việc
+string	mansion_meaning_26	Xấu mọi việc
+string	mansion_meaning_27	Không nên làm bất cứ việc gì, nếu tiến hành thì bất lợi cho phụ nữ
+string	mansion_meaning_2	Thuận lợi cho khởi công tu tạo, hôn nhân, mai táng
+string	mansion_meaning_3	Tốt mọi việc
+string	mansion_meaning_4	Chỉ lợi cho khởi tạo. Không lợi cho chôn cất, khai mương. Lợi cho hôn nhân
+string	mansion_meaning_5	Thuận lợi cho khởi công, tu tạo và hôn nhân giá thú
+string	mansion_meaning_6	Tốt mọi việc
+string	mansion_meaning_7	Không lợi cho khởi công tu tạo, mai táng, hôn nhân. Không nên dỡ cửa vào ngày này
+string	mansion_meaning_8	Tốt mọi việc
+string	mansion_meaning_9	Không nên khởi công, tạo tác, mai táng
+string	mau_hoa	đỏ · hồng · cam · tím
+string	mau_kim	trắng · xám · ánh kim
+string	mau_moc	xanh lá
+string	mau_tho	vàng · nâu đất
+string	mau_thuy	đen · xanh nước biển
+string	memory_add_word	Thêm chữ
+string	memory_analyze	Phân tích
+string	memory_delete_confirm	Xoá bản ghi này? Nội dung mất trên mọi máy đã đồng bộ.
+string	memory_dictate	Nói
+string	memory_expand	Mở rộng gợi ý
+string	memory_link_all	Liên kết tất cả
+string	memory_link_confirm	Gửi %1$d bản ghi tới OpenAI để tìm liên hệ?
+string	memory_link_send	Gửi
+string	memory_link_standalone	Đứng riêng
+string	memory_more	Tuỳ chọn khác
+string	memory_new	+ Ghi mới
+string	memory_related	Liên quan
+string	memory_story_confirm	Gửi %1$d bản ghi tới OpenAI để phân tích?
+string	memory_story_open	Bỏ ngỏ
+string	memory_story_patterns	Lặp lại
+string	memory_story_people	Người
+string	memory_story_places	Nơi
+string	memory_story_timeline	Diễn biến
+string	memory_text	Ghi lại
+string	menh_mau_hop	Màu hợp
+string	menh_mau_ky	Màu nên tránh
+string	menh_so	Số theo Hà Đồ
+string	mong_khong_thay	Không thấy điềm này.
+string	mong_nhom_an_uong	Ăn uống
+string	mong_nhom_cam_thu	Rắn rồng, chim thú
+string	mong_nhom_nuoc_lua	Nước lửa
+string	mong_nhom_tang_benh	Tang ma, bệnh tật
+string	mong_nhom_than_the	Thân thể
+string	mong_nhom_tien_cua	Tiền của
+string	mong_nhom_troi_dat	Trời đất, mưa nắng
+string	mong_sach_doan	Sách đoán:
+string	mong_tat_ca	Tất cả
+string	mong_thu_cac_chu_de	Thử các điềm đang có:
+string	mong_tim	Nằm mơ thấy gì?
+string	month_legend_hoang_dao	Ngày hoàng đạo
+string	month_legend_moon	Mùng 1 · rằm
+string	month_open_day	Xem chi tiết ngày
+string	month_panel_empty	Không có sự kiện
+string	month_short	Th %1$s
+string	month_title	Tháng %1$s · %2$s
+string	month_week_number	Tuần %1$d, năm %2$d (ISO)
+string	nav_bar_compact	Gọn
+string	nav_bar_full	Đầy đủ
+string	nav_events	Kế hoạch
+string	nav_menu	Các mục
+string	nav_month	Tháng
+string	nav_reselect	Mở lại từ đầu
+string	nav_settings	Cài đặt
+string	nav_today	Hôm nay
+string	net_failed	Chưa tải được
+string	net_no_space	Máy gần hết dung lượng
+string	net_offline	Không có mạng
+string	net_slow	Mạng chậm
+string	net_wait_wifi	Chờ Wi-Fi
+string	nguyen_to_hoa	Hoả
+string	nguyen_to_khi	Khí
+string	nguyen_to_tho	Thổ
+string	nguyen_to_thuy	Thuỷ
+string	note_edit_title	Ghi chú ngày %1$s
+string	note_pick_day	Ngày
+string	note_tool_back	Công cụ trước
+string	note_tool_bold	Đậm
+string	note_tool_bullets	Danh sách
+string	note_tool_checklist	Danh sách việc
+string	note_tool_heading1	Tiêu đề 1
+string	note_tool_heading2	Tiêu đề 2
+string	note_tool_italic	Nghiêng
+string	note_tool_more	Thêm công cụ
+string	note_tool_numbers	Danh sách số
+string	note_tool_redo	Làm lại
+string	note_tool_strike	Gạch ngang
+string	note_tool_underline	Gạch chân
+string	note_tool_undo	Hoàn tác
+string	notes_delete_message	Xoá ghi chú “%1$s”? Nội dung đã viết sẽ mất và không lấy lại được.
+string	notes_empty	Chưa có ghi chú nào.
+string	notes_new	Ghi chú mới
+string	notes_title	Ghi chú của tôi
+string	notif_denied_hint	Thông báo đang tắt.
+string	notif_enable	Bật nhắc nhở
+string	notif_eve_body	%1$s · âm %2$s/%3$s — sắm sửa từ hôm nay cho kịp
+string	notif_event_before	%1$s · %2$s
+string	notif_event_eve	Mai: %1$s
+string	notif_event_reminder	Nhắc nhở
+string	notif_event_som	Còn %1$s ngày nữa: %2$s
+string	notif_exact_fix	Máy chưa cho đặt báo thức chính xác, nên lời nhắc có thể lệch. Chạm để cấp quyền.
+string	notif_exact_off	Lời nhắc có thể đến muộn
+string	notif_holiday_eve	Mai: %1$s
+string	notif_holiday_kem_am	%1$s · %2$s
+string	notif_holiday_som	Còn %1$s ngày nữa: %2$s
+string	notif_holiday_title	Ngày lễ
+string	notif_lunar_15th_eve	Mai là ngày rằm
+string	notif_lunar_15th	Ngày rằm
+string	notif_lunar_1st_eve	Mai là mùng 1 âm lịch
+string	notif_lunar_1st	Mùng 1 âm lịch
+string	notif_lunar_body	%1$s · âm %2$s/%3$s
+string	notif_prep_left	%1$s · còn %2$d việc chuẩn bị
+string	notif_quote_body	Mở Lunaya để đọc danh ngôn hôm nay
+string	notif_quote_title	Danh ngôn hôm nay
+string	notif_time_label	Giờ nhận thông báo
+string	notif_toggle_holiday	Ngày lễ
+string	notif_toggle_lunar	Mùng 1 và ngày rằm
+string	notif_toggle_quote	Danh ngôn buổi sáng
+string	onboarding_calendar_body	Ngày âm, ngày dương và tiết khí trong một tờ lịch.
+string	onboarding_calendar_title	Lịch âm dương
+string	onboarding_choose_theme	Chọn giao diện
+string	onboarding_continue	Tiếp tục
+string	onboarding_family_body	Ông bà, cha mẹ, con cháu và nhắc ngày giỗ.
+string	onboarding_family_title	Gia phả
+string	onboarding_holidays_body	Xem ngày lễ và những ngày sắp tới.
+string	onboarding_holidays_title	Ngày lễ & lịch tháng
+string	onboarding_lang_en	English
+string	onboarding_lang_vi	Tiếng Việt
+string	onboarding_language_other	Language
+string	onboarding_language	Ngôn ngữ
+string	onboarding_loading	Đang chuẩn bị tờ lịch…
+string	onboarding_save_error	Chưa lưu được giao diện. Vui lòng thử lại.
+string	onboarding_skip	Bỏ qua
+string	onboarding_start	Bắt đầu
+string	open_system_settings	Mở Cài đặt hệ thống
+string	pattern_hoa_thi	Hoa thị
+string	pattern_hoi_van	Hồi văn
+string	pattern_mat_vai	Mặt vải
+string	pattern_song_nuoc	Sóng nước
+string	pattern_tram_cham	Trám chấm
+string	pham_chat_bien_doi	Biến đổi
+string	pham_chat_co_dinh	Cố định
+string	pham_chat_khoi_dau	Khởi đầu
+string	phat_doc	Đọc
+string	phat_dung_doc	Dừng
+string	phat_nguon_anh	Kinh Pháp Cú · bản dịch F. Max Müller (1881)
+string	phat_nhom_oan_han	Oán hận
+string	phat_nhom_tam_y	Tâm ý
+string	phat_nhom_tinh_tan	Tinh tấn
+string	phat_nhom_tri_ngu	Trí và ngu
+string	phat_nhom_tu_than	Tu thân
+string	phat_nhom_vo_thuong	Vô thường
+string	phat_tim	Tìm trong lời dạy
+string	picker_after	Sau
+string	picker_days	ngày
+string	placeholder_events	Sự kiện
+string	placeholder_milestone	Mốc M0 — khung rỗng
+string	placeholder_month	Lưới lịch tháng
+string	placeholder_settings	Cài đặt
+string	placeholder_today	Tờ lịch bloc ngày
+string	plan_seg_event	Sự kiện
+string	plan_seg_past	Đã qua
+string	plan_seg_tasks	Việc
+string	plan_seg_todo	Việc
+string	plan_tpl_builtin	Dựng sẵn
+string	plan_tpl_clone	Nhân bản
+string	plan_tpl_copy_name	%1$s (bản sao)
+string	plan_tpl_count_1	1 việc
+string	plan_tpl_count	%1$d việc
+string	plan_tpl_delete_message	“%1$s” sẽ bị xoá. Việc đã chép vào các sự kiện vẫn giữ nguyên.
+string	plan_tpl_delete	Xoá mẫu
+string	plan_tpl_hide	Ẩn
+string	plan_tpl_item_delete_message	“%1$s” sẽ bị xoá khỏi mẫu này.
+string	plan_tpl_manage	Quản lý mẫu
+string	plan_tpl_mine	Của tôi
+string	plan_tpl_name	Tên mẫu
+string	plan_tpl_new	Mẫu mới
+string	plan_tpl_save_as	Lưu thành mẫu
+string	plan_tpl_saved	Đã lưu thành mẫu
+string	plan_tpl_show_hidden	Hiện lại mẫu dựng sẵn
+string	plan_tpl_title	Mẫu kế hoạch
+string	plan_tpl_use	Dùng mẫu theo dịp
+string	plant_element_label	Bản mệnh
+string	playing_deck_art_deco	Art Deco
+string	playing_deck_children	1/6
+string	playing_deck_christmas	Giáng sinh
+string	playing_deck_classic	Cổ điển
+string	playing_deck_dongho	Đông Hồ
+string	playing_deck_double_fifth	Đoan Ngọ
+string	playing_deck_flowers	8/3 · 20/10
+string	playing_deck_halloween	Halloween
+string	playing_deck_hung_kings	Giỗ Tổ
+string	playing_deck_mid_autumn	Trung thu
+string	playing_deck_national	30/4 · 2/9
+string	playing_deck_occasion	Theo dịp
+string	playing_deck_teachers	Nhà giáo
+string	playing_deck_tet	Tết
+string	playing_deck_traditional	Bản gốc
+string	playing_deck_valentine	Valentine
+string	playing_deck_vu_lan	Vu Lan
+string	profile_birthday_create	Tạo
+string	profile_birthday_creating	Đang tạo nhắc sinh nhật…
+string	profile_birthday_delete_message	Xoá nhắc sinh nhật của bạn? Lời nhắc, mục trong lịch hệ thống và việc cần chuẩn bị của nó cũng bị gỡ theo.
+string	profile_birthday_lunar	Âm lịch
+string	profile_birthday_next	Lần tới: %1$s
+string	profile_birthday_reminder	Nhắc sinh nhật
+string	profile_birthday_solar	Dương lịch
+string	profile_birthday_title	Sinh nhật của tôi
+string	profile_birthday_update	Cập nhật
+string	profile_birthday_updating	Đang cập nhật nhắc sinh nhật…
+string	profile_clear_birth_date_message	Tuổi, cung và nhóm thiệp theo tuổi sẽ không còn tính theo ngày sinh.
+string	profile_clear_birth_date	Xoá ngày sinh?
+string	profile_clear_message	Ngày sinh, giờ sinh và giới tính sẽ bị xoá, kể cả trên các thiết bị đồng bộ cùng tài khoản. Các phần tra cứu theo tuổi và widget không còn dùng thông tin này.
+string	profile_clear	Xoá ngày giờ sinh và giới tính
+string	profile_conflict_backup	Đã sao lưu: %1$s
+string	profile_conflict_local	Máy này: %1$s
+string	profile_conflict_use_backup	Dùng bản sao lưu
+string	profile_conflict_use_local	Dùng máy này
+string	profile_gender	Giới tính
+string	profile_hour_chi	giờ %1$s
+string	profile_lunar_age	%1$s · tuổi mụ %2$d
+string	quai_cannn	Cấn
+string	quai_can	Càn
+string	quai_chan	Chấn
+string	quai_doai	Đoài
+string	quai_kham	Khảm
+string	quai_khon	Khôn
+string	quai_ly	Ly
+string	quai_ton	Tốn
+string	quotes_empty	Không có câu nào khớp
+string	quotes_favorite_label	Yêu thích
+string	quotes_filter_all	Tất cả
+string	quotes_filter_favorites	Yêu thích
+string	quotes_no_favorites	Chưa có câu nào được đánh dấu.
+string	quotes_search_hint	Tìm theo lời hoặc tác giả
+string	quotes_search_label	Tìm
+string	quotes_share_label	Chia sẻ câu này
+string	quotes_share	Chia sẻ
+string	quotes_title	Danh ngôn
+string	quotes_topic_all	Tất cả chủ đề
+string	quotes_topic_ca_dao	Ca dao tục ngữ
+string	quotes_topic_can_dam	Can đảm
+string	quotes_topic_cuoc_song	Cuộc sống
+string	quotes_topic_dao_duc	Đạo đức
+string	quotes_topic_gia_dinh	Gia đình
+string	quotes_topic_hanh_phuc	Hạnh phúc
+string	quotes_topic_hoc_tap	Học tập
+string	quotes_topic_lao_dong	Lao động
+string	quotes_topic_que_huong	Quê hương
+string	quotes_topic_suc_khoe	Sức khoẻ
+string	quotes_topic_thanh_cong	Thành công
+string	quotes_topic_that_bai	Thất bại
+string	quotes_topic_thoi_gian	Thời gian
+string	quotes_topic_tien_bac	Tiền bạc
+string	quotes_topic_tinh_ban	Tình bạn
+string	quotes_topic_tinh_yeu	Tình yêu
+string	quotes_topic_tri_tue	Trí tuệ
+string	quotes_unfavorite_confirm	Bỏ câu này khỏi Yêu thích? Danh sách yêu thích không đồng bộ giữa các máy nên không lấy lại được từ nơi khác.
+string	quotes_unfavorite_title	Bỏ yêu thích
+string	quotes_unfavorite_yes	Bỏ
+string	remind_15m	Trước 15 phút
+string	remind_1d	Trước 1 ngày
+string	remind_1h	Trước 1 tiếng
+string	remind_1mo	Trước 1 tháng
+string	remind_1w	Trước 1 tuần
+string	remind_2d	Trước 2 ngày
+string	remind_2w	Trước 2 tuần
+string	remind_3d	Trước 3 ngày
+string	remind_5m	Trước 5 phút
+string	remind_after_short	Sau %1$s
+string	remind_at_time_all_day	Sáng hôm đó · %1$s
+string	remind_at_time	Đúng lúc diễn ra
+string	remind_none	Không nhắc
+string	remind_short_15m	15 phút
+string	remind_short_1d	1 ngày
+string	remind_short_1h	1 tiếng
+string	remind_short_1mo	1 tháng
+string	remind_short_1w	1 tuần
+string	remind_short_2d	2 ngày
+string	remind_short_2w	2 tuần
+string	remind_short_3d	3 ngày
+string	remind_short_5m	5 phút
+string	remind_short_at_time	lúc diễn ra
+string	reminders_summary	Nhắc: %1$s
+string	repeat_advanced_title	Lặp nâng cao
+string	repeat_advanced	Nâng cao…
+string	repeat_daily	Hằng ngày
+string	repeat_freq	Lặp
+string	repeat_lunar_yearly	Hằng năm (âm lịch)
+string	repeat_mon_fri	Thứ 2 – Thứ 6
+string	repeat_mon_sat	Thứ 2 – Thứ 7
+string	repeat_monthly_last	%1$s cuối cùng hằng tháng
+string	repeat_monthly_on_day	Ngày %1$d hằng tháng
+string	repeat_monthly_ordinal	%1$s tuần thứ %2$s hằng tháng
+string	repeat_monthly	Hằng tháng
+string	repeat_none	Không lặp
+string	repeat_on_date	Ngày trong tháng
+string	repeat_on_weekday	Thứ trong tuần
+string	repeat_on	Vào
+string	repeat_ordinal_1	1
+string	repeat_ordinal_2	2
+string	repeat_ordinal_3	3
+string	repeat_ordinal_4	4
+string	repeat_week_last	Cuối
+string	repeat_weekday	Thứ
+string	repeat_weekly_days	Hằng tuần: %1$s
+string	repeat_weekly	Hằng tuần
+string	repeat_week	Tuần
+string	repeat_yearly_last	%1$s cuối cùng của %2$s hằng năm
+string	repeat_yearly_on_date	Ngày %1$d %2$s hằng năm
+string	repeat_yearly_ordinal	%1$s tuần thứ %2$s của %3$s hằng năm
+string	repeat_yearly	Hằng năm
+string	sao_ke_do_luan	Ngọc Hạp Ký gọi thẳng Kế Đô là “hung tinh”: người trên không vui, vật nuôi không thịnh, dễ vướng lời ra tiếng vào. Sách lại nói đi xa thì có lợi, còn ở nhà hay gặp chuyện mập mờ khó tỏ — nên nó thường được nhắc kèm La Hầu.
+string	sao_ke_do	Kế Đô
+string	sao_la_hau_luan	Ngọc Hạp Ký gọi La Hầu là “khẩu thiệt tinh” — sao chủ về lời qua tiếng lại. Sách dặn người gặp sao này coi chừng kiện tụng, tranh cãi và bệnh về mắt; giữ lời và tránh gây sự là điều được nhắc trước tiên.
+string	sao_la_hau	La Hầu
+string	sao_moc_duc_luan	Ngọc Hạp Ký gọi Mộc Đức là “triều nguyên tinh” và xếp vào ba cát tinh. Sách nói cưới hỏi hoà hợp, người trong nhà bình an; chỗ chê chỉ là đau mắt và bệnh vặt, mà sách hạ ngay một câu nhẹ: chưa đến mức lận đận tháng năm.
+string	sao_moc_duc	Mộc Đức
+string	sao_thai_am_luan	Ngọc Hạp Ký xếp Thái Âm vào nhóm sao lành: mọi việc theo ý, cầu danh cầu lợi đều thuận, đường xa nên đi. Sách còn nói gặp việc quan thì có lý lẽ. Riêng nữ mệnh được dặn giữ gìn sức khoẻ.
+string	sao_thai_am	Thái Âm
+string	sao_thai_bach_luan	Thái Bạch là Kim tinh, ứng phương Tây. Ngọc Hạp Ký chép lời đoán rằng mọi việc khó theo ý, và nặng nhẹ khác nhau giữa nam với nữ. Riêng nghĩa hao tán thì đến từ tục ngữ Việt: “"Thái Bạch quét sạch cửa nhà"”.
+string	sao_thai_bach	Thái Bạch
+string	sao_thai_duong_luan	Ngọc Hạp Ký ví Thái Dương với ánh sáng soi khắp, không đâu không tỏ: đi xa có lợi, người trên thấy mừng, việc trong nhà hoà hợp. Đây là một trong ba cát tinh. Riêng nữ mệnh, sách xưa khuyên làm lễ giải cho yên.
+string	sao_thai_duong	Thái Dương
+string	sao_tho_tu_luan	Ngọc Hạp Ký gọi Thổ Tú là “ách tinh”. Lời sách nói tới việc quan vướng vào, ra vào không thuận, trong nhà lục đục và giấc ngủ chẳng yên; vì thế khuyên hoãn chuyến đi xa và đề phòng người xấu ngấm ngầm.
+string	sao_tho_tu	Thổ Tú
+string	sao_thuy_dieu_luan	Ngọc Hạp Ký gọi Thủy Diệu là “phúc lộc tinh” và xếp vào nhóm sao lành: đi xa có lợi, trong nhà có việc mừng. Sách chỉ dặn đúng một điều cụ thể là kiêng qua sông nước, và nhắc nữ mệnh giữ gìn lời ăn tiếng nói.
+string	sao_thuy_dieu	Thủy Diệu
+string	sao_van_hon_luan	Bản Hán chép sao này là Hoả tinh; bản Ngọc hạp in tại Việt Nam gọi Vân Hớn. Sách đặt cho nó tên “tai tinh”, dặn giữ nếp cũ, bớt phô mình, coi chừng thương tích và chuyện lôi thôi với việc quan.
+string	sao_van_hon	Vân Hớn
+string	save_failed	Chưa lưu được.
+string	scroll_back	Trước
+string	scroll_forward	Tiếp
+string	search_action	Tìm kiếm
+string	search_empty	Không tìm thấy gì.
+string	search_go_to_date_lunar	Mở ngày này (từ ngày âm)
+string	search_go_to_date	Mở ngày này
+string	search_placeholder	Tên ngày lễ, sự kiện, ghi chú… hoặc một ngày
+string	search_title	Tìm kiếm
+string	settings_about	GIỚI THIỆU
+string	settings_account	TÀI KHOẢN
+string	settings_appearance	GIAO DIỆN
+string	settings_auto_occasion_theme	Tự đổi theme dịp lễ
+string	settings_background_clarity	Độ rõ
+string	settings_background	Ảnh nền
+string	settings_backup_sync	SAO LƯU & ĐỒNG BỘ
+string	settings_calendar_sync	Đồng bộ sang Lịch hệ thống
+string	settings_calendar	LỊCH
+string	settings_chi_icon	Biểu tượng con giáp
+string	settings_contact_body	\n\n---\nPhiên bản ứng dụng: %1$s\nHệ điều hành: %2$s
+string	settings_contact_subject	Lunaya — Liên hệ hỗ trợ
+string	settings_contact	Liên hệ hỗ trợ
+string	settings_convert	Đổi ngày Âm ⇄ Dương
+string	settings_daily_background	Nền mỗi ngày
+string	settings_date_format	Định dạng ngày
+string	settings_edit_layout	Sửa bố cục tờ lịch
+string	settings_first_day	Thứ đầu tuần
+string	settings_font_size	Cỡ chữ
+string	settings_group_about_hint	Phiên bản · đánh giá · liên hệ · giấy phép nguồn mở
+string	settings_group_account_hint	Ngày giờ sinh · đăng nhập · sao lưu · đồng bộ
+string	settings_group_appearance_hint	Theme · ảnh nền · biểu tượng ngày lễ · cỡ chữ
+string	settings_group_calendar_hint	Múi giờ âm lịch · mở app vào · thứ đầu tuần · hiện ngày âm · định dạng ngày giờ
+string	settings_group_downloads_hint	Mạng di động · dữ liệu đã tải
+string	settings_group_hint_icon	kiểu icon
+string	settings_group_hint_language	ngôn ngữ
+string	settings_group_hint_widget	widget
+string	settings_group_notify_hint	Nhắc sự kiện · ngày lễ · mùng 1 · rằm · danh ngôn
+string	settings_holiday_icon	Biểu tượng ngày lễ
+string	settings_horoscope	Tử vi năm
+string	settings_installed_themes	Theme tự cài
+string	settings_language_current	Tiếng Việt
+string	settings_language	Ngôn ngữ của app
+string	settings_lunar_tz	Múi giờ âm lịch
+string	settings_nav_bar_idle_dim	Tự làm mờ khi không dùng
+string	settings_nav_bar	Thanh điều hướng
+string	settings_notifications	THÔNG BÁO
+string	settings_plan_lunar	Hiện ngày âm trong Kế hoạch
+string	settings_plan_reminders	Hiện giờ nhắc trong Kế hoạch
+string	settings_profile	HỒ SƠ CỦA TÔI
+string	settings_quotes	Danh ngôn
+string	settings_rate	Đánh giá Lunaya
+string	settings_sign_icon	Biểu tượng cung hoàng đạo
+string	settings_start_tab_last	Tab xem gần nhất
+string	settings_start_tab	Mở app vào
+string	settings_theme	Theme
+string	settings_time_format	Định dạng giờ
+string	settings_tools_auto_order	Tự sắp theo mức dùng
+string	settings_tools_entry	Tra cứu
+string	settings_tools_hint	Lịch và ngày · đời sống · theo cổ thư · rút bài và con số
+string	settings_tools_reset_order_action	Đặt lại
+string	settings_tools_reset_order_confirm	Xoá số đếm mức dùng trên máy này? Tra cứu về thứ tự gốc.
+string	settings_tools_reset_order	Đặt lại thứ tự
+string	settings_tools	TRA CỨU
+string	settings_update_available	Có bản mới — cập nhật ngay
+string	settings_update_checking	Đang hỏi cửa hàng ứng dụng…
+string	settings_update_check	Kiểm bản mới
+string	settings_update_latest	Bạn đang dùng bản mới nhất
+string	settings_update_unreachable	Không hỏi được cửa hàng ứng dụng.
+string	settings_version	Phiên bản
+string	settings_website_hint	vanvolabs.com/lunaya
+string	settings_website	Trang giới thiệu Lunaya
+string	settings_week_numbers	Hiện số tuần trong tháng
+string	settings_widgets	Widget
+string	share_failed_message	Chưa tạo được ảnh.
+string	share_failed_title	Không chia sẻ được
+string	share_text_failed_message	Chưa mở được bảng chia sẻ. Thử lại sau.
+string	soft_update_body	Bản mới sửa lỗi và thêm nội dung. Cập nhật khi bạn rảnh.
+string	soft_update_later	Để sau
+string	soft_update_title	Đã có bản mới
+string	sync_sign_in	Đăng nhập →
+string	tarot_cham_de_lat	Chạm vào lá để lật
+string	tarot_deck_choose	Chọn bộ bài
+string	tarot_deck_dongho	Đông Hồ
+string	tarot_deck_flat	Phẳng
+string	tarot_deck_lacquer	Sơn mài
+string	tarot_deck_rider_waite	Rider–Waite
+string	tarot_deck_silk	Tranh lụa
+string	tarot_deck_title	Bộ bài
+string	tarot_doc_them	Đọc ý nghĩa đầy đủ
+string	tarot_history_clear_confirm	Xoá toàn bộ lịch sử rút bài? %1$s lượt đã lưu sẽ mất và không lấy lại được. Lá của hôm nay vẫn giữ nguyên trên màn Tarot.
+string	tarot_history_clear	Xoá lịch sử rút bài
+string	tarot_history_count	%1$s lượt
+string	tarot_history_empty	Chưa lật lá nào.
+string	tarot_history	Lịch sử rút bài
+string	tarot_nghia_nguoc	Ý NGHĨA NGƯỢC
+string	tarot_nghia_xuoi	Ý NGHĨA XUÔI
+string	tarot_nguoc	lá ngược
+string	tarot_trai_ba	Ba lá
+string	tarot_trai_mot	Một lá
+string	tarot_vi_tri_don	Một lá
+string	tarot_vi_tri_hien_tai	HIỆN TẠI
+string	tarot_vi_tri_qua_khu	QUÁ KHỨ
+string	tarot_vi_tri_tuong_lai	TƯƠNG LAI
+string	tarot_xem_day_du	Xem ý nghĩa đầy đủ →
+string	tarot_xem_nghia_nguoc	Xem nghĩa ngược ›
+string	tarot_xem_nghia_xuoi	Xem nghĩa xuôi ›
+string	tay_ban_do_hint	Bàn tay TRÁI, lòng hướng ra. Tướng thuật có lệ nam xem tay trái, nữ xem tay phải — nữ thì soi ngược lại.
+string	tay_ban_do	Bản đồ tám cung
+string	tay_cung_chu_ve	chủ về %1$s
+string	tay_khong_thay	Không thấy mục này.
+string	tay_nhom_ban_tay	Dáng tay, ngón tay
+string	tay_nhom_duong_van	Đường vân
+string	tay_nhom_long_tay	Lòng bàn tay
+string	tay_nhom_xuong_sac	Xương thịt, sắc tay
+string	tay_sach_chep	Sách tướng chép:
+string	tay_thu_cac_chu_de	Thử các mục đang có:
+string	tay_tim	Tìm trong sách tướng
+string	tay_van_chinh	Ba đường vân chính
+string	term_can_0	Giáp
+string	term_can_1	Ất
+string	term_can_2	Bính
+string	term_can_3	Đinh
+string	term_can_4	Mậu
+string	term_can_5	Kỷ
+string	term_can_6	Canh
+string	term_can_7	Tân
+string	term_can_8	Nhâm
+string	term_can_9	Quý
+string	term_chi_0	Tý
+string	term_chi_10	Tuất
+string	term_chi_11	Hợi
+string	term_chi_1	Sửu
+string	term_chi_2	Dần
+string	term_chi_3	Mão
+string	term_chi_4	Thìn
+string	term_chi_5	Tỵ
+string	term_chi_6	Ngọ
+string	term_chi_7	Mùi
+string	term_chi_8	Thân
+string	term_chi_9	Dậu
+string	term_gio_0	23-1h
+string	term_gio_10	19-21h
+string	term_gio_11	21-23h
+string	term_gio_1	1-3h
+string	term_gio_2	3-5h
+string	term_gio_3	5-7h
+string	term_gio_4	7-9h
+string	term_gio_5	9-11h
+string	term_gio_6	11-13h
+string	term_gio_7	13-15h
+string	term_gio_8	15-17h
+string	term_gio_9	17-19h
+string	term_huong_0	Bắc
+string	term_huong_1	Đông Bắc
+string	term_huong_2	Đông
+string	term_huong_3	Đông Nam
+string	term_huong_4	Nam
+string	term_huong_5	Tây Nam
+string	term_huong_6	Tây
+string	term_huong_7	Tây Bắc
+string	term_luminary_0	Nhật
+string	term_luminary_1	Nguyệt
+string	term_luminary_2	Hỏa
+string	term_luminary_3	Thủy
+string	term_luminary_4	Mộc
+string	term_luminary_5	Kim
+string	term_luminary_6	Thổ
+string	term_mansion_animal_0	Thử
+string	term_mansion_animal_10	Viên
+string	term_mansion_animal_11	Hãn
+string	term_mansion_animal_12	Dương
+string	term_mansion_animal_13	Chương
+string	term_mansion_animal_14	Mã
+string	term_mansion_animal_15	Lộc
+string	term_mansion_animal_16	Xà
+string	term_mansion_animal_17	Dẫn
+string	term_mansion_animal_18	Giao
+string	term_mansion_animal_19	Long
+string	term_mansion_animal_1	Yến
+string	term_mansion_animal_20	Lạc
+string	term_mansion_animal_21	Thố
+string	term_mansion_animal_22	Hồ
+string	term_mansion_animal_23	Hổ
+string	term_mansion_animal_24	Báo
+string	term_mansion_animal_25	Giải
+string	term_mansion_animal_26	Ngưu
+string	term_mansion_animal_27	Bức
+string	term_mansion_animal_2	Trư
+string	term_mansion_animal_3	Du
+string	term_mansion_animal_4	Lang
+string	term_mansion_animal_5	Cẩu
+string	term_mansion_animal_6	Trĩ
+string	term_mansion_animal_7	Kê
+string	term_mansion_animal_8	Ô
+string	term_mansion_animal_9	Hầu
+string	term_mansion_symbol_0	Huyền Vũ · phương Bắc
+string	term_mansion_symbol_1	Bạch Hổ · phương Tây
+string	term_mansion_symbol_2	Chu Tước · phương Nam
+string	term_mansion_symbol_3	Thanh Long · phương Đông
+string	term_month_full_0	Tháng 1
+string	term_month_full_10	Tháng 11
+string	term_month_full_11	Tháng 12
+string	term_month_full_1	Tháng 2
+string	term_month_full_2	Tháng 3
+string	term_month_full_3	Tháng 4
+string	term_month_full_4	Tháng 5
+string	term_month_full_5	Tháng 6
+string	term_month_full_6	Tháng 7
+string	term_month_full_7	Tháng 8
+string	term_month_full_8	Tháng 9
+string	term_month_full_9	Tháng 10
+string	term_month_short_0	Th 1
+string	term_month_short_10	Th 11
+string	term_month_short_11	Th 12
+string	term_month_short_1	Th 2
+string	term_month_short_2	Th 3
+string	term_month_short_3	Th 4
+string	term_month_short_4	Th 5
+string	term_month_short_5	Th 6
+string	term_month_short_6	Th 7
+string	term_month_short_7	Th 8
+string	term_month_short_8	Th 9
+string	term_month_short_9	Th 10
+string	term_nh_0	Kim
+string	term_nh_1	Thủy
+string	term_nh_2	Mộc
+string	term_nh_3	Hỏa
+string	term_nh_4	Thổ
+string	term_sao_0	Hư
+string	term_sao_10	Sâm
+string	term_sao_11	Tỉnh
+string	term_sao_12	Quỷ
+string	term_sao_13	Liễu
+string	term_sao_14	Tinh
+string	term_sao_15	Trương
+string	term_sao_16	Dực
+string	term_sao_17	Chẩn
+string	term_sao_18	Giác
+string	term_sao_19	Cang
+string	term_sao_1	Nguy
+string	term_sao_20	Đê
+string	term_sao_21	Phòng
+string	term_sao_22	Tâm
+string	term_sao_23	Vĩ
+string	term_sao_24	Cơ
+string	term_sao_25	Đẩu
+string	term_sao_26	Ngưu
+string	term_sao_27	Nữ
+string	term_sao_2	Thất
+string	term_sao_3	Bích
+string	term_sao_4	Khuê
+string	term_sao_5	Lâu
+string	term_sao_6	Vị
+string	term_sao_7	Mão
+string	term_sao_8	Tất
+string	term_sao_9	Trủy
+string	term_tk_0	Xuân Phân
+string	term_tk_10	Xử Thử
+string	term_tk_11	Bạch Lộ
+string	term_tk_12	Thu Phân
+string	term_tk_13	Hàn Lộ
+string	term_tk_14	Sương Giáng
+string	term_tk_15	Lập Đông
+string	term_tk_16	Tiểu Tuyết
+string	term_tk_17	Đại Tuyết
+string	term_tk_18	Đông Chí
+string	term_tk_19	Tiểu Hàn
+string	term_tk_1	Thanh Minh
+string	term_tk_20	Đại Hàn
+string	term_tk_21	Lập Xuân
+string	term_tk_22	Vũ Thủy
+string	term_tk_23	Kinh Trập
+string	term_tk_2	Cốc Vũ
+string	term_tk_3	Lập Hạ
+string	term_tk_4	Tiểu Mãn
+string	term_tk_5	Mang Chủng
+string	term_tk_6	Hạ Chí
+string	term_tk_7	Tiểu Thử
+string	term_tk_8	Đại Thử
+string	term_tk_9	Lập Thu
+string	term_tkn_0	Giữa xuân
+string	term_tkn_10	Hết nóng
+string	term_tkn_11	Sương trắng
+string	term_tkn_12	Giữa thu
+string	term_tkn_13	Sương lạnh
+string	term_tkn_14	Sương giá
+string	term_tkn_15	Đầu đông
+string	term_tkn_16	Tuyết nhẹ
+string	term_tkn_17	Tuyết nhiều
+string	term_tkn_18	Giữa đông
+string	term_tkn_19	Chớm lạnh
+string	term_tkn_1	Trời quang
+string	term_tkn_20	Lạnh giá
+string	term_tkn_21	Đầu xuân
+string	term_tkn_22	Mưa ẩm
+string	term_tkn_23	Sâu bọ thức giấc
+string	term_tkn_2	Mưa cho lúa
+string	term_tkn_3	Đầu hè
+string	term_tkn_4	Hạt chắc dần
+string	term_tkn_5	Mùa gieo cấy
+string	term_tkn_6	Giữa hè
+string	term_tkn_7	Nóng nhẹ
+string	term_tkn_8	Nóng bức
+string	term_tkn_9	Đầu thu
+string	term_truc_0	Kiến
+string	term_truc_10	Khai
+string	term_truc_11	Bế
+string	term_truc_1	Trừ
+string	term_truc_2	Mãn
+string	term_truc_3	Bình
+string	term_truc_4	Định
+string	term_truc_5	Chấp
+string	term_truc_6	Phá
+string	term_truc_7	Nguy
+string	term_truc_8	Thành
+string	term_truc_9	Thu
+string	term_wd_0	Chủ Nhật
+string	term_wd_1	Thứ Hai
+string	term_wd_2	Thứ Ba
+string	term_wd_3	Thứ Tư
+string	term_wd_4	Thứ Năm
+string	term_wd_5	Thứ Sáu
+string	term_wd_6	Thứ Bảy
+string	term_wd_short_0	CN
+string	term_wd_short_1	T2
+string	term_wd_short_2	T3
+string	term_wd_short_3	T4
+string	term_wd_short_4	T5
+string	term_wd_short_5	T6
+string	term_wd_short_6	T7
+string	tham_khao_van_hoa	Nội dung mang tính tham khảo văn hoá, không phải lời khuyên.
+string	theme_ban_sua	%1$s · bản sửa
+string	theme_delete_confirm_own	Xoá hẳn theme tự chỉnh này? Không lấy lại được.
+string	theme_delete_confirm	Xoá theme này khỏi máy? Cài lại được nếu bạn còn giữ file.
+string	theme_link_download	Tải về
+string	theme_link_failed_title	Không tải được
+string	theme_link_loading	Đang tải giao diện…
+string	theme_link_message	Lunaya sẽ tải tệp giao diện từ %1$s. Tải xong bạn xem trước rồi mới quyết định dùng — giao diện không tự áp.
+string	theme_link_title	Tải giao diện này?
+string	theme_system	Theo hệ thống
+string	tiet_khi_moment	%1$s · %2$d/%3$d
+string	time_am	SA
+string	time_pm	CH
+string	timeline_born	Sinh
+string	timeline_died	Mất
+string	timeline_empty	Chưa có mục nào.
+string	timeline_select	Chọn
+string	today_days_ahead	%1$d ngày nữa
+string	today_days_back	%1$d ngày trước
+string	today_mo_chi_tiet	Xem chi tiết ngày
+string	today_mo_ngay_le	Xem ý nghĩa ngày lễ
+string	today_mo_su_kien	Xem sự kiện
+string	today_mo_viec	Xem việc
+string	today_open_quotes	Xem danh ngôn
+string	today_share	↑
+string	today_tools_glyph	☰
+string	today_yesterday	Hôm qua
+string	todo_delete_confirm_plain	Việc này sẽ bị xoá.
+string	todo_delete_confirm	Xoá việc này? Lời nhắc của nó cũng bị gỡ theo.
+string	todo_delete_this_confirm_plain	Lần ngày %1$s của việc này sẽ bị xoá.
+string	todo_delete	Xoá việc
+string	todo_due	Hạn
+string	todo_edit	Sửa việc
+string	todo_empty	Chưa có việc nào
+string	todo_late_days	trễ %1$d ngày
+string	todo_late_day	trễ 1 ngày
+string	todo_load_failed	Chưa mở được việc. Quay lại rồi thử lại.
+string	todo_loading	Đang mở việc…
+string	todo_new	Việc mới
+string	todo_overdue	Quá hạn
+string	todo_remind_at_due	Đúng hạn
+string	todo_reminder_at_due	Nhắc đúng hạn
+string	todo_scope_delete_title	Xoá việc lặp
+string	todo_today	Hôm nay
+string	tool_alarm_clock_hint	Giờ can chi · hoàng đạo
+string	tool_alarm_clock	Báo thức · Đồng hồ
+string	tool_bai_tay_hint	Lá của ngày · bộ 52 lá
+string	tool_bai_tay	Bói bài tây
+string	tool_card_hint	Lời chúc · đếm ngược theo dịp
+string	tool_card	Thiệp
+string	tool_cay_hint	Cây cảnh theo ngũ hành bản mệnh · hướng đặt
+string	tool_cay	Cây hợp mệnh
+string	tool_chon_ngay_hint	Cưới · khai trương · động thổ · xuất hành
+string	tool_chon_ngay	Chọn ngày tốt
+string	tool_compass_hint	Chỉ hướng Hỷ Thần · Tài Thần
+string	tool_compass	La bàn xuất hành
+string	tool_convert_hint	Âm ⇄ Dương · khoảng cách hai ngày · can chi năm
+string	tool_convert	Đổi ngày
+string	tool_countdown_card_hint	Ảnh đếm ngược tới một ngày
+string	tool_countdown_card	Thiệp đếm ngược
+string	tool_giai_mong_hint	Tra điềm mộng theo Chu Công giải mộng · tuyển chọn
+string	tool_giai_mong	Giải mộng
+string	tool_gieo_que_hint	Ba đồng xu, sáu lần · 64 quẻ Kinh Dịch
+string	tool_gieo_que	Gieo quẻ hỏi việc
+string	tool_holidays_hint	Ngày lễ, ngày kỷ niệm và lễ hội truyền thống, cả dương lẫn âm lịch
+string	tool_holidays	Ngày lễ trong năm
+string	tool_horoscope_hint	Sao chiếu mệnh · hạn · tam tai
+string	tool_horoscope	Tử vi năm
+string	tool_kien_thuc_hint	24 tiết khí · 60 hoa giáp
+string	tool_kien_thuc	Kiến thức lịch
+string	tool_la_so_hint	An sao 12 cung theo ngày giờ sinh
+string	tool_la_so	Lá số tử vi
+string	tool_lamnha_hint	Kim Lâu · Hoang Ốc · Tam Tai
+string	tool_lamnha	Xem tuổi làm nhà
+string	tool_loban_hint	Tra số đo rơi vào cung tốt hay xấu
+string	tool_loban	Thước Lỗ Ban
+string	tool_loi_chuc_hint	Câu chúc theo dịp
+string	tool_loi_chuc	Lời chúc
+string	tool_memory_hint	Ý chợt đến · điều chợt nhớ
+string	tool_memory	Sổ ghi nhanh
+string	tool_notes_hint	Xem lại mọi ghi chú đã viết theo ngày
+string	tool_notes	Ghi chú của tôi
+string	tool_phat_day_hint	Câu Pháp Cú theo chủ đề · tâm ý, oán hận, tinh tấn
+string	tool_phat_day	Lời Phật dạy
+string	tool_pinned	Đã ghim
+string	tool_pin	Ghim
+string	tool_quotes_hint	Danh ngôn · ca dao · tục ngữ, tìm theo chủ đề
+string	tool_quotes	Danh ngôn
+string	tool_tarot_hint	Lá bài của ngày · bộ Rider–Waite 1909
+string	tool_tarot	Tarot
+string	tool_thansohoc_hint	Đường đời · sứ mệnh · số cá nhân theo ngày
+string	tool_thansohoc	Thần số học
+string	tool_tuong_tay_hint	Xem bàn tay và đường vân theo sách tướng cổ
+string	tool_tuong_tay	Tướng tay
+string	tool_unpin	Bỏ ghim
+string	tool_van_khan_hint	Lễ Tết, rằm, giỗ · bài của nhà mình · văn tế cổ
+string	tool_van_khan	Văn khấn
+string	tool_vante_hint	Cúng giỗ, tiết lệ và thần linh trong nhà — 3 bài, bản 1932
+string	tool_vante	Văn tế cổ
+string	tool_xem_tuoi_hint	Bản mệnh · can chi · cung phi, hai người hoặc cả nhóm
+string	tool_xem_tuoi	Xem tuổi hợp
+string	tools_group_calendar	LỊCH VÀ NGÀY
+string	tools_group_cards	RÚT BÀI · CON SỐ
+string	tools_group_fortune	THEO CỔ THƯ
+string	tools_group_frequent	HAY DÙNG
+string	tools_group_life	ĐỜI SỐNG
+string	tools_title	Tra cứu
+string	trang_chi_tiet	Sáng %1$s · tuổi trăng %2$s ngày
+string	trang_pha_ha_huyen_xuong	Trăng lưỡi liềm cuối tháng
+string	trang_pha_ha_huyen	Hạ huyền
+string	trang_pha_soc	Trăng non
+string	trang_pha_thuong_huyen_len	Trăng lưỡi liềm đầu tháng
+string	trang_pha_thuong_huyen	Thượng huyền
+string	trang_pha_trang_len	Trăng khuyết đầu tháng
+string	trang_pha_trang_tan	Trăng khuyết cuối tháng
+string	trang_pha_vong	Trăng tròn
+string	tsh_age_from	Từ %1$d tuổi
+string	tsh_age_range	%1$d–%2$d tuổi
+string	tsh_arrow_empty	Mũi tên trống
+string	tsh_arrow_full	Mũi tên
+string	tsh_attitude	Số thái độ
+string	tsh_challenge	Thử thách %1$d
+string	tsh_chu_dao	Số chủ đạo
+string	tsh_cycle_first	Chu kỳ đầu
+string	tsh_cycle_last	Chu kỳ cuối
+string	tsh_cycle_middle	Chu kỳ giữa
+string	tsh_duong_doi	Số đường đời
+string	tsh_group_chart	BIỂU ĐỒ NGÀY SINH
+string	tsh_group_stages	ĐỈNH CAO VÀ THỬ THÁCH
+string	tsh_hai_bo_so	Hai bộ số
+string	tsh_ho_ten	Họ và tên
+string	tsh_linh_hon	Số linh hồn
+string	tsh_maturity	Số trưởng thành
+string	tsh_missing_digit	Số thiếu
+string	tsh_nam_ca_nhan	Năm cá nhân
+string	tsh_ngay_ca_nhan	Ngày cá nhân
+string	tsh_ngay_sinh_so	Số ngày sinh
+string	tsh_nguoi_2	Người thứ hai
+string	tsh_nh_cung	Cùng hành %1$s
+string	tsh_nh_khac	%1$s khắc %2$s
+string	tsh_nh_khong	Hai hành không tương sinh cũng không tương khắc.
+string	tsh_nh_sinh	%1$s sinh %2$s
+string	tsh_nhan_cach	Số nhân cách
+string	tsh_nhom_ho_ten	TỪ HỌ TÊN
+string	tsh_nhom_ngay_sinh	TỪ NGÀY SINH
+string	tsh_nhom_thoi_diem	THEO THỜI ĐIỂM
+string	tsh_no_nghiep	Số nợ nghiệp
+string	tsh_pinnacle	Đỉnh cao %1$d
+string	tsh_qh_khong	Không thuộc quan hệ nào trong năm loại.
+string	tsh_qh_luc_hai	Lục hại
+string	tsh_qh_luc_hop	Lục hợp
+string	tsh_qh_luc_xung	Lục xung
+string	tsh_qh_tam_hop	Tam hợp
+string	tsh_qh_tu_hanh_xung	Tứ hành xung
+string	tsh_repeated_digit	Số lặp
+string	tsh_repeated_value	%1$s · %2$d lần
+string	tsh_so_sanh	So với một người nữa
+string	tsh_su_menh	Số sứ mệnh
+string	tsh_thang_ca_nhan	Tháng cá nhân
+string	tz_china	Trung Quốc · Đài Loan · HK · Singapore (+8)
+string	tz_japan_korea	Nhật Bản · Hàn Quốc (+9)
+string	tz_short_7	+7 Việt Nam
+string	tz_short_8	+8 Trung Quốc
+string	tz_short_9	+9 Nhật · Hàn
+string	tz_vietnam	Việt Nam (+7)
+string	vankhan_chep	Chép vào bài nhà mình
+string	vankhan_chia_se	Chia sẻ
+string	vankhan_cua_nha	Của nhà mình
+string	vankhan_dip	Ngày khấn
+string	vankhan_gio	Ngày giỗ
+string	vankhan_khong_gan	Không gắn ngày nào
+string	vankhan_khong_ten	Bài chưa đặt tên
+string	vankhan_mung_mot	Mùng 1 hằng tháng
+string	vankhan_noi_dung	Lời khấn
+string	vankhan_ram	Rằm hằng tháng
+string	vankhan_sua_title	Sửa bài khấn
+string	vankhan_sua	Sửa bài
+string	vankhan_them	Thêm bài khấn
+string	vankhan_tieu_de	Tên bài
+string	vankhan_tim	Tìm bài khấn
+string	vankhan_xoa_message	Bài “%1$s” sẽ bị xoá khỏi máy này và mọi máy đã đồng bộ.
+string	vankhan_xoa_title	Xoá bài khấn?
+string	vante_chu_thich	CHÚ THÍCH CỦA TÁC GIẢ
+string	vante_doc	▷  Đọc thành tiếng
+string	vante_dung	■  Dừng đọc
+string	vante_mo_tu_vi	Tìm sao hạn và cách giải? Mở Tử vi năm →
+string	vante_thieu_giong	Máy chưa có giọng tiếng Việt. Chạm để cài.
+string	viec_an_sang	Kê giường
+string	viec_an_tang	An táng
+string	viec_cau_tai	Cầu tài
+string	viec_dong_tho	Động thổ
+string	viec_dung_cot	Cất nóc
+string	viec_gia_thu	Cưới hỏi
+string	viec_khai_truong	Khai trương
+string	viec_ky_hop_dong	Ký kết
+string	viec_nhap_trach	Dời nhà
+string	viec_te_tu	Cúng lễ
+string	viec_trong_trot	Trồng trọt
+string	viec_xuat_hanh	Xuất hành
+string	wd_fri	T6
+string	wd_mon	T2
+string	wd_sat	T7
+string	wd_sun	CN
+string	wd_thu	T5
+string	wd_tue	T3
+string	wd_wed	T4
+string	week_title	Tuần %1$s – %2$s
+string	widget_baitay_chua_lat	Chưa rút lá hôm nay
+string	widget_baitay_da_lat	Đã rút lá hôm nay
+string	widget_can_ngay_sinh	Chưa có ngày sinh
+string	widget_chon_ngay_ca_hai	Hợp: %1$s · Kỵ: %2$s
+string	widget_chon_ngay_hop	Hôm nay hợp: %1$s
+string	widget_chon_ngay_khong	Hôm nay không nổi bật việc gì
+string	widget_chon_ngay_ky	Hôm nay kỵ: %1$s
+string	widget_clock_name	Đồng hồ
+string	widget_countdown_name	Đếm ngược
+string	widget_holiday_next	%1$s · còn %2$s ngày
+string	widget_holiday_today	Hôm nay: %1$s
+string	widget_lunar_short	%1$s/%2$s âm
+string	widget_month_name	Lịch tháng
+string	widget_month_next	Tháng sau
+string	widget_month_prev	Tháng trước
+string	widget_month_today	Về tháng hiện tại
+string	widget_month_year	%1$s · %2$s
+string	widget_plan_empty	Không có việc
+string	widget_plan_name	Kế hoạch hôm nay
+string	widget_tarot_chua_lat	Chưa rút lá hôm nay
+string	widget_tarot_da_lat	Đã rút lá hôm nay
+string	widget_today_name	Tờ lịch hôm nay
+string	widget_tso_ngay	Ngày cá nhân: %1$d
+string	xt_bo_nguoi	Bỏ %1$s khỏi nhóm
+string	xt_bo_thay_doi	Bỏ những gì vừa nhập cho người quen này?
+string	xt_ca_nhom	Cả nhóm
+string	xt_can_hanh	%1$s thuộc %2$s, %3$s thuộc %4$s.
+string	xt_can_hop	%1$s %2$s hợp, hoá %3$s.
+string	xt_chon_nguoi	Chọn người
+string	xt_chua_co_gia_pha	Gia phả chưa có người có ngày sinh
+string	xt_chua_co_ngay_sinh	Chưa có ngày sinh
+string	xt_chua_co_nguoi_quen	Chưa có người quen
+string	xt_chua_khai_gioi_tinh	Chưa khai giới tính
+string	xt_cung_hanh	Cùng hành
+string	xt_cung_tuoi_cau	Cùng tuổi %1$s.
+string	xt_cung_tuoi	Cùng tuổi
+string	xt_dong_tu_menh	Đông tứ mệnh
+string	xt_du_nguoi	Đã đủ %1$d người
+string	xt_gio_sinh	Giờ sinh
+string	xt_hoa	hoá %1$s
+string	xt_khac_cap	%1$s khắc %2$s
+string	xt_khong_co	Không có cặp nào
+string	xt_luu	Lưu
+string	xt_ngay_sinh	Ngày sinh
+string	xt_ngu_hop	Ngũ hợp
+string	xt_nguoi_quen_moi	Người quen mới
+string	xt_nguoi_so	Người %1$s
+string	xt_nguon_gia_pha	Gia phả
+string	xt_nguon_nhap	Nhập ngày
+string	xt_nguon_quen	Người quen
+string	xt_sinh_ngay	Sinh %1$s
+string	xt_sua_nguoi_quen	Sửa người quen
+string	xt_sua	Sửa %1$s
+string	xt_tay_tu_menh	Tây tứ mệnh
+string	xt_tc_ban_menh	Bản mệnh
+string	xt_tc_can	Thiên can
+string	xt_tc_chi	Địa chi
+string	xt_tc_cung_phi	Cung phi
+string	xt_ten	Tên
+string	xt_them_nguoi_quen	Thêm người quen
+string	xt_them_nguoi	Thêm người
+string	xt_them	Thêm
+string	xt_theo_hanh	Theo hành
+string	xt_thuoc_dong	%1$s thuộc Đông tứ mệnh
+string	xt_thuoc_tay	%1$s thuộc Tây tứ mệnh
+string	xt_toi	Tôi
+string	xt_tuong_khac	Tương khắc
+string	xt_tuong_sinh	Tương sinh
+string	xt_xoa_message	Xoá “%1$s” khỏi danh sách người quen trên máy này và trên các máy cùng tài khoản.
+string	xt_xoa_nguoi_quen	Xoá người quen
+string	xt_xong	Xong
+string	year_title	Năm %1$s
+string	zodiac_all	Cả 12 cung
+string	zodiac_change_birth	Đổi ngày sinh
+string	zodiac_element	Nguyên tố
+string	zodiac_hint	Cung của bạn theo ngày sinh, kèm luận giải theo Tetrabiblos
+string	zodiac_icon_ceramic	Gốm men lam
+string	zodiac_icon_christmas	Giáng sinh
+string	zodiac_icon_dongho	Đông Hồ
+string	zodiac_icon_embroidery	Thêu
+string	zodiac_icon_flat	Phẳng
+string	zodiac_icon_kawaii	Dễ thương
+string	zodiac_icon_lacquer	Sơn mài
+string	zodiac_icon_line	Nét
+string	zodiac_icon_lunar_new_year	Tết
+string	zodiac_icon_mid_autumn	Trung thu
+string	zodiac_icon_papercut	Cắt giấy
+string	zodiac_icon_woodcut	Khắc gỗ
+string	zodiac_opposite	Cung đối
+string	zodiac_pick_birth	Chọn ngày sinh để xem cung của bạn
+string	zodiac_quality	Phẩm chất
+string	zodiac_ruler	Chủ tinh
+string	zodiac_share	Chia sẻ
+string	zodiac_sign_of	Cung của %1$s
+string	zodiac_title	12 cung hoàng đạo
+string	zodiac_your_sign	Cung của bạn

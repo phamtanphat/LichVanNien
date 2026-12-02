@@ -1,0 +1,235 @@
+{
+ "builtins": [
+  "buu-thiep",
+  "buu-thiep-dem",
+  "christmas",
+  "couplet",
+  "couplet-dem",
+  "do-man",
+  "do-tet",
+  "gach-bong",
+  "giay-cu",
+  "giay-do",
+  "giay-moi",
+  "hanging-scroll",
+  "hanging-scroll-dem",
+  "lich-bloc",
+  "lich-bloc-dem",
+  "lunar-new-year",
+  "mid-autumn",
+  "muc-dem",
+  "new-year",
+  "nuoc-luc",
+  "palette-bac-lam",
+  "palette-bang-song",
+  "palette-cam-vu-tru",
+  "palette-cat-titan",
+  "palette-dat-hem",
+  "palette-do-men",
+  "palette-do-nhung",
+  "palette-hong-halo",
+  "palette-hong-kim",
+  "palette-hong-pha-le",
+  "palette-nguyet-thach",
+  "palette-o-liu",
+  "palette-sa-chanh",
+  "palette-suong-mu",
+  "palette-tim-coban",
+  "palette-tim-tham",
+  "palette-titan-moc",
+  "palette-xanh-anh-sao",
+  "palette-xanh-ngoc-bich",
+  "palette-xanh-tham",
+  "palette-xanh-troi",
+  "poster",
+  "poster-dem",
+  "son-mai",
+  "thu-phap",
+  "thu-phap-dem",
+  "toi-gian",
+  "toi-gian-dem",
+  "truc-xanh"
+ ],
+ "devices": {
+  "palette-hong-pha-le": {
+   "platform": "ios",
+   "manufacturer": "apple",
+   "models": [
+    "iPhone 15"
+   ],
+   "priority": 31
+  },
+  "palette-xanh-troi": {
+   "platform": "android",
+   "manufacturer": "samsung",
+   "models": [
+    "SM-S948",
+    "Galaxy S26 Ultra"
+   ],
+   "priority": 0
+  },
+  "palette-hong-halo": {
+   "platform": "android",
+   "manufacturer": "vivo",
+   "models": [
+    "X300"
+   ],
+   "priority": 0
+  },
+  "do-man": {
+   "platform": "ios",
+   "manufacturer": "apple",
+   "models": [
+    "iPhone 18 Pro"
+   ],
+   "priority": 0
+  },
+  "palette-o-liu": {
+   "platform": "android",
+   "manufacturer": "google",
+   "models": [
+    "Pixel 11 Pro"
+   ],
+   "priority": 0
+  },
+  "palette-bac-lam": {
+   "platform": "android",
+   "manufacturer": "samsung",
+   "models": [
+    "SM-S938",
+    "Galaxy S25 Ultra"
+   ],
+   "priority": 10
+  },
+  "palette-nguyet-thach": {
+   "platform": "android",
+   "manufacturer": "google",
+   "models": [
+    "Pixel 10 Pro"
+   ],
+   "priority": 10
+  },
+  "palette-xanh-anh-sao": {
+   "platform": "android",
+   "manufacturer": "xiaomi",
+   "models": [
+    "Xiaomi 17 Ultra"
+   ],
+   "priority": 0
+  },
+  "palette-dat-hem": {
+   "platform": "android",
+   "manufacturer": "google",
+   "models": [
+    "Pixel 11 Pro"
+   ],
+   "priority": 0
+  },
+  "palette-xanh-tham": {
+   "platform": "ios",
+   "manufacturer": "apple",
+   "models": [
+    "iPhone 17 Pro"
+   ],
+   "priority": 10
+  },
+  "palette-do-nhung": {
+   "platform": "android",
+   "manufacturer": "oppo",
+   "models": [
+    "Find X9"
+   ],
+   "priority": 0
+  },
+  "palette-cam-vu-tru": {
+   "platform": "ios",
+   "manufacturer": "apple",
+   "models": [
+    "iPhone 17 Pro"
+   ],
+   "priority": 10
+  },
+  "palette-cat-titan": {
+   "platform": "ios",
+   "manufacturer": "apple",
+   "models": [
+    "iPhone 16 Pro"
+   ],
+   "priority": 20
+  },
+  "palette-xanh-ngoc-bich": {
+   "platform": "ios",
+   "manufacturer": "apple",
+   "models": [
+    "iPhone 16"
+   ],
+   "priority": 21
+  },
+  "palette-bang-song": {
+   "platform": "ios",
+   "manufacturer": "apple",
+   "models": [
+    "iPhone 18 Pro"
+   ],
+   "priority": 0
+  },
+  "palette-sa-chanh": {
+   "platform": "android",
+   "manufacturer": "google",
+   "models": [
+    "Pixel 10"
+   ],
+   "priority": 20
+  },
+  "palette-suong-mu": {
+   "platform": "android",
+   "manufacturer": "google",
+   "models": [
+    "Pixel 11 Pro"
+   ],
+   "priority": 0
+  },
+  "palette-titan-moc": {
+   "platform": "ios",
+   "manufacturer": "apple",
+   "models": [
+    "iPhone 15 Pro"
+   ],
+   "priority": 30
+  },
+  "palette-tim-tham": {
+   "platform": "ios",
+   "manufacturer": "apple",
+   "models": [
+    "iPhone 14 Pro"
+   ],
+   "priority": 40
+  },
+  "palette-do-men": {
+   "platform": "android",
+   "manufacturer": "huawei",
+   "models": [
+    "Pura 80 Pro"
+   ],
+   "priority": 0
+  },
+  "palette-tim-coban": {
+   "platform": "android",
+   "manufacturer": "samsung",
+   "models": [
+    "SM-S948",
+    "Galaxy S26 Ultra"
+   ],
+   "priority": 0
+  },
+  "palette-hong-kim": {
+   "platform": "android",
+   "manufacturer": "samsung",
+   "models": [
+    "SM-S948",
+    "Galaxy S26 Ultra"
+   ],
+   "priority": 0
+  }
+ }
+}

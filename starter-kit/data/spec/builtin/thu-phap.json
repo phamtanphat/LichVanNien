@@ -1,0 +1,221 @@
+{
+ "formatVersion": 2,
+ "id": "thu-phap",
+ "name": {
+  "vi": "Thư pháp",
+  "en": "Calligraphy"
+ },
+ "author": "Lunaya",
+ "license": "app-builtin",
+ "description": {
+  "vi": "Nền giấy dó, ngày âm lớn ở giữa, ngày dương phụ.",
+  "en": "Do paper, large lunar day in the middle, solar date aside."
+ },
+ "isDark": false,
+ "basedOn": "giay-cu",
+ "colors": {
+  "paper": "#F1EADB",
+  "paperShade": "#E6DDCB",
+  "ink": "#1E1B18",
+  "inkFaint": "#615A51",
+  "vermilion": "#A33A2C",
+  "seal": "#8A2E22",
+  "jade": "#4A6A55",
+  "gold": "#8F7234",
+  "divider": "#D3C8B3",
+  "surface": "#F8F3E8",
+  "onSurface": "#1E1B18"
+ },
+ "typography": {
+  "fontDisplay": "playfair-display",
+  "fontBody": "be-vietnam-pro"
+ },
+ "texture": {
+  "grainAlpha": 0.0,
+  "stainAlpha": 0.0,
+  "inkBleed": 0.7,
+  "tornEdge": false
+ },
+ "shapes": {
+  "cornerRadius": 0,
+  "borderWidth": 1,
+  "dividerWidth": 1
+ },
+ "layout": {
+  "rows": 24,
+  "phone": [
+   {
+    "type": "lunar-day-number",
+    "col": 1,
+    "row": 2,
+    "colSpan": 10,
+    "rowSpan": 9,
+    "style": {
+     "align": "center",
+     "scale": 1.4
+    }
+   },
+   {
+    "type": "lunar-date",
+    "col": 0,
+    "row": 11,
+    "colSpan": 12,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "can-chi",
+    "col": 2,
+    "row": 13,
+    "colSpan": 10,
+    "rowSpan": 2,
+    "style": {
+     "align": "start",
+     "scale": 1.4,
+     "color": "inkFaint"
+    }
+   },
+   {
+    "type": "weekday",
+    "col": 0,
+    "row": 15,
+    "colSpan": 12,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "scale": 0.9
+    }
+   },
+   {
+    "type": "day-number",
+    "col": 4,
+    "row": 17,
+    "colSpan": 4,
+    "rowSpan": 3,
+    "style": {
+     "align": "center",
+     "color": "vermilion",
+     "scale": 0.8
+    }
+   },
+   {
+    "type": "month-year",
+    "col": 0,
+    "row": 20,
+    "colSpan": 12,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "color": "inkFaint"
+    }
+   },
+   {
+    "type": "holiday-banner",
+    "col": 0,
+    "row": 21,
+    "colSpan": 12,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "quote",
+    "col": 0,
+    "row": 22,
+    "colSpan": 12,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "font": "playfair-display",
+     "opacity": 0.85
+    }
+   }
+  ],
+  "imagePhone": [
+   {
+    "type": "holiday-banner",
+    "col": 2,
+    "row": 0,
+    "colSpan": 8,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "lunar-day-number",
+    "col": 2,
+    "row": 1,
+    "colSpan": 8,
+    "rowSpan": 3,
+    "style": {
+     "align": "center",
+     "scale": 1.4
+    }
+   },
+   {
+    "type": "lunar-date",
+    "col": 0,
+    "row": 4,
+    "colSpan": 12,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "can-chi",
+    "col": 1,
+    "row": 5,
+    "colSpan": 10,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "color": "inkFaint",
+     "scale": 1.4
+    }
+   },
+   {
+    "type": "weekday",
+    "col": 1,
+    "row": 7,
+    "colSpan": 6,
+    "rowSpan": 2,
+    "style": {
+     "align": "end",
+     "scale": 0.9
+    }
+   },
+   {
+    "type": "day-number",
+    "col": 7,
+    "row": 7,
+    "colSpan": 4,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "color": "vermilion",
+     "scale": 0.8
+    }
+   },
+   {
+    "type": "month-year",
+    "col": 0,
+    "row": 9,
+    "colSpan": 12,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "color": "inkFaint"
+    }
+   }
+  ]
+ }
+}
