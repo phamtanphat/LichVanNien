@@ -46,8 +46,8 @@ jobs:
       - name: Make gradlew executable
         run: chmod +x gradlew
 
-      - name: Run AAA Unit Tests & Compile Android
-        run: ./gradlew :shared:testDebugUnitTest :androidApp:compileDebugKotlin --no-daemon --console=plain
+      - name: Run Shared Detekt Lint, AAA Unit Tests & Compile Android
+        run: ./gradlew detekt :shared:testDebugUnitTest :androidApp:compileDebugKotlin --no-daemon --console=plain
 
       - name: Upload test report on failure
         if: failure()
