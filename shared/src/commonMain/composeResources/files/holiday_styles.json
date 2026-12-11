@@ -1,0 +1,1660 @@
+{
+ "version": 1,
+ "holidays": {
+  "20": {
+   "group": "international",
+   "required": [
+    "new year sunrise",
+    "fireworks over water at midnight",
+    "fresh calendar page feel"
+   ],
+   "forbidden": [
+    "vietnamese temple or pagoda roof",
+    "red silk lanterns",
+    "star lantern",
+    "ao dai",
+    "conical hat",
+    "Hoi An or Hanoi old-town street",
+    "incense",
+    "altar",
+    "Tet blossoms (dao, mai)",
+    "Chinese or Japanese architecture"
+   ],
+   "palette": [
+    "#F6C35B",
+    "#1F3A5F",
+    "#F28C5B",
+    "#FFF4DC"
+   ],
+   "cardTemplate": true
+  },
+  "2": {
+   "group": "vn-traditional",
+   "required": [
+    "pink peach blossom branch (dao, North)",
+    "yellow apricot blossom branch (mai, South) together with dao",
+    "banh chung wrapped in dong leaves",
+    "red couplet paper without letters"
+   ],
+   "forbidden": [
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#D7263D",
+    "#F2B705",
+    "#F7A1B5",
+    "#3A7D44",
+    "#FFF1D6"
+   ],
+   "cardTemplate": true
+  },
+  "3": {
+   "sameAs": 2
+  },
+  "4": {
+   "sameAs": 2
+  },
+  "5": {
+   "sameAs": 2
+  },
+  "119": {
+   "group": "vn-traditional",
+   "required": [
+    "Huong Pagoda stream with small rowing boats",
+    "limestone karsts",
+    "spring mist"
+   ],
+   "forbidden": [
+    "red silk lanterns",
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#7FA88B",
+    "#C9D6C3",
+    "#E9C46A",
+    "#5B6D7A"
+   ],
+   "cardTemplate": false
+  },
+  "121": {
+   "group": "vn-traditional",
+   "required": [
+    "Giong legend iron horse silhouette",
+    "bamboo forest",
+    "Soc temple spring festival flags as plain cloth"
+   ],
+   "forbidden": [
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#8C5A3C",
+    "#5E8C61",
+    "#E9C46A",
+    "#F4E9D8"
+   ],
+   "cardTemplate": false
+  },
+  "100": {
+   "group": "vn-modern",
+   "required": [
+    "university or school gate",
+    "campus courtyard",
+    "stacks of books and notebooks",
+    "backpacks",
+    "bicycles parked in a row",
+    "graduation caps",
+    "winter-spring student scene"
+   ],
+   "forbidden": [
+    "flame tree in bloom (summer)",
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs",
+    "a lone ao dai on a hanger"
+   ],
+   "palette": [
+    "#2E6DB4",
+    "#FFFFFF",
+    "#F4D35E",
+    "#A7C4E5"
+   ],
+   "cardTemplate": false
+  },
+  "114": {
+   "group": "vn-traditional",
+   "required": [
+    "fruit offering on stone ledge",
+    "dawn sky",
+    "single incense wisp"
+   ],
+   "forbidden": [
+    "deity figure or statue",
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#F2C14E",
+    "#C8553D",
+    "#F6E7CB",
+    "#6B4F3A"
+   ],
+   "cardTemplate": false
+  },
+  "115": {
+   "group": "vn-traditional",
+   "required": [
+    "red lacquer tray",
+    "gold coins",
+    "fresh fruit"
+   ],
+   "forbidden": [
+    "deity figure or statue",
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#C1272D",
+    "#F2B705",
+    "#FFF1D6",
+    "#7A3E1D"
+   ],
+   "cardTemplate": false
+  },
+  "120": {
+   "group": "vn-traditional",
+   "required": [
+    "Lim hill",
+    "quan ho boat on pond",
+    "non quai thao hat",
+    "spring mist"
+   ],
+   "forbidden": [
+    "people faces",
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#3E6B48",
+    "#C9A227",
+    "#E8D5B7",
+    "#8E3B46"
+   ],
+   "cardTemplate": false
+  },
+  "9": {
+   "group": "vn-traditional",
+   "required": [
+    "first full moon of the year",
+    "Vietnamese pagoda lotus pond",
+    "banh troi or offering tray",
+    "spring mist"
+   ],
+   "forbidden": [
+    "star lantern (Mid-Autumn)",
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#F2E3B3",
+    "#3B5B7A",
+    "#E07A5F",
+    "#9BB89A"
+   ],
+   "cardTemplate": true
+  },
+  "101": {
+   "group": "vn-modern",
+   "required": [
+    "red-gold national tones",
+    "spring peach and apricot blossoms",
+    "dawn over Vietnamese fields"
+   ],
+   "forbidden": [
+    "hammer and sickle in AI rendering",
+    "flags",
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#C8102E",
+    "#FFCD00",
+    "#F7E8D0",
+    "#5B7553"
+   ],
+   "cardTemplate": false
+  },
+  "21": {
+   "group": "international",
+   "required": [
+    "red roses",
+    "heart shapes",
+    "chocolate or gift box",
+    "soft romantic light"
+   ],
+   "forbidden": [
+    "Hoan Kiem Turtle Tower",
+    "flame tree",
+    "vietnamese temple or pagoda roof",
+    "red silk lanterns",
+    "star lantern",
+    "ao dai",
+    "conical hat",
+    "Hoi An or Hanoi old-town street",
+    "incense",
+    "altar",
+    "Tet blossoms (dao, mai)",
+    "Chinese or Japanese architecture"
+   ],
+   "palette": [
+    "#D7263D",
+    "#F7A1B5",
+    "#FFF0F3",
+    "#7A1E2C"
+   ],
+   "cardTemplate": true
+  },
+  "116": {
+   "group": "vn-traditional",
+   "required": [
+    "white lotus",
+    "willow branch in small vase",
+    "plain altar shelf"
+   ],
+   "forbidden": [
+    "deity figure or statue",
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#F5EFE6",
+    "#A8C3A0",
+    "#D9C5A0",
+    "#6E7F80"
+   ],
+   "cardTemplate": false
+  },
+  "117": {
+   "sameAs": 116
+  },
+  "118": {
+   "sameAs": 116
+  },
+  "22": {
+   "group": "vn-modern",
+   "required": [
+    "medicinal herbs",
+    "stethoscope or mortar",
+    "white and green clinic tones"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#2A9D8F",
+    "#FFFFFF",
+    "#A8DADC",
+    "#E9F5F2"
+   ],
+   "cardTemplate": false
+  },
+  "10": {
+   "group": "vn-traditional",
+   "required": [
+    "banh troi and banh chay in bowl",
+    "late spring garden"
+   ],
+   "forbidden": [
+    "yellow mai blossoms (Tet only)",
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#FFFFFF",
+    "#E9C46A",
+    "#B5C99A",
+    "#8D6E63"
+   ],
+   "cardTemplate": false
+  },
+  "23": {
+   "group": "international",
+   "required": [
+    "flowers bouquet",
+    "soft feminine palette",
+    "mimosa or tulips or roses"
+   ],
+   "forbidden": [
+    "vietnamese temple or pagoda roof",
+    "red silk lanterns",
+    "star lantern",
+    "ao dai",
+    "conical hat",
+    "Hoi An or Hanoi old-town street",
+    "incense",
+    "altar",
+    "Tet blossoms (dao, mai)",
+    "Chinese or Japanese architecture"
+   ],
+   "palette": [
+    "#E8798E",
+    "#F6D6AD",
+    "#FFFFFF",
+    "#9C6B98"
+   ],
+   "cardTemplate": true
+  },
+  "11": {
+   "group": "vn-traditional",
+   "required": [
+    "Dong Son bronze drum face with central star",
+    "Hung Temple hill (Nghia Linh) in spring",
+    "banh chung and banh giay"
+   ],
+   "forbidden": [
+    "Chinese palace roof",
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#8C6239",
+    "#C9A227",
+    "#4F7A54",
+    "#F4E4C1"
+   ],
+   "cardTemplate": true
+  },
+  "24": {
+   "group": "vn-modern",
+   "required": [
+    "young bamboo shoots",
+    "fresh spring green",
+    "youth energy"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#1E88E5",
+    "#43A047",
+    "#FFFFFF",
+    "#E3F2FD"
+   ],
+   "cardTemplate": false
+  },
+  "102": {
+   "group": "vn-modern",
+   "required": [
+    "sports gear",
+    "running track or lakeside morning exercise",
+    "badminton or football"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#F4A261",
+    "#2A9D8F",
+    "#FFFFFF",
+    "#264653"
+   ],
+   "cardTemplate": false
+  },
+  "25": {
+   "group": "international",
+   "required": [
+    "paper windmill",
+    "confetti",
+    "playful jester colors"
+   ],
+   "forbidden": [
+    "Tet blossoms",
+    "vietnamese temple or pagoda roof",
+    "red silk lanterns",
+    "star lantern",
+    "ao dai",
+    "conical hat",
+    "Hoi An or Hanoi old-town street",
+    "incense",
+    "altar",
+    "Tet blossoms (dao, mai)",
+    "Chinese or Japanese architecture"
+   ],
+   "palette": [
+    "#F94144",
+    "#F9C74F",
+    "#90BE6D",
+    "#577590"
+   ],
+   "cardTemplate": false
+  },
+  "12": {
+   "group": "vn-traditional",
+   "required": [
+    "pink lotus",
+    "lotus lanterns floating",
+    "Vietnamese pagoda in the distance allowed"
+   ],
+   "forbidden": [
+    "Buddha face rendering",
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#F7A1B5",
+    "#F2C14E",
+    "#5C946E",
+    "#FFF5E1"
+   ],
+   "cardTemplate": false
+  },
+  "103": {
+   "group": "vn-modern",
+   "required": [
+    "ethnic brocade textiles",
+    "stilt house",
+    "mountain terraces"
+   ],
+   "forbidden": [
+    "incense",
+    "temple or pagoda",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#B23A48",
+    "#F2B705",
+    "#2D6A4F",
+    "#1B263B"
+   ],
+   "cardTemplate": false
+  },
+  "104": {
+   "group": "vn-modern",
+   "required": [
+    "stack of books",
+    "reading nook",
+    "open window"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#8D6E63",
+    "#F6E7CB",
+    "#4E6E58",
+    "#D9A441"
+   ],
+   "cardTemplate": false
+  },
+  "26": {
+   "group": "vn-modern",
+   "required": [
+    "flame tree in bloom",
+    "Saigon boulevard",
+    "reunification sunlight"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#E63946",
+    "#F4A261",
+    "#FFE8D6",
+    "#457B9D"
+   ],
+   "cardTemplate": true
+  },
+  "27": {
+   "group": "international",
+   "required": [
+    "workers' tools",
+    "rice field or factory",
+    "labour celebration"
+   ],
+   "forbidden": [
+    "vietnamese temple or pagoda roof",
+    "red silk lanterns",
+    "star lantern",
+    "ao dai",
+    "conical hat",
+    "Hoi An or Hanoi old-town street",
+    "incense",
+    "altar",
+    "Tet blossoms (dao, mai)",
+    "Chinese or Japanese architecture"
+   ],
+   "palette": [
+    "#C8102E",
+    "#F2B705",
+    "#5B7553",
+    "#F4E9D8"
+   ],
+   "cardTemplate": true
+  },
+  "13": {
+   "group": "vn-traditional",
+   "required": [
+    "lychee and plum",
+    "ruou nep (fermented sticky rice)",
+    "banh tro",
+    "five-colored thread"
+   ],
+   "forbidden": [
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#C1272D",
+    "#7CB342",
+    "#F4E1C1",
+    "#6D4C41"
+   ],
+   "cardTemplate": true
+  },
+  "28": {
+   "group": "vn-modern",
+   "required": [
+    "Dien Bien valley terraces",
+    "Him Lam hill mist",
+    "northwest mountains"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#556B2F",
+    "#A3B18A",
+    "#E9C46A",
+    "#3A5A40"
+   ],
+   "cardTemplate": false
+  },
+  "29": {
+   "group": "international",
+   "required": [
+    "carnations",
+    "soft pink flowers",
+    "handwritten-card feel without letters"
+   ],
+   "forbidden": [
+    "conical hat",
+    "vietnamese temple or pagoda roof",
+    "red silk lanterns",
+    "star lantern",
+    "ao dai",
+    "Hoi An or Hanoi old-town street",
+    "incense",
+    "altar",
+    "Tet blossoms (dao, mai)",
+    "Chinese or Japanese architecture"
+   ],
+   "palette": [
+    "#F4A6B8",
+    "#FFFFFF",
+    "#E5989B",
+    "#6D597A"
+   ],
+   "cardTemplate": true
+  },
+  "105": {
+   "group": "vn-modern",
+   "required": [
+    "red pioneer scarf",
+    "school desk",
+    "children's drum"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#D62828",
+    "#FFFFFF",
+    "#F6BD60",
+    "#3D5A80"
+   ],
+   "cardTemplate": false
+  },
+  "106": {
+   "group": "vn-modern",
+   "required": [
+    "microscope",
+    "circuit or satellite motif",
+    "modern lab"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#00B4D8",
+    "#0077B6",
+    "#E0FBFC",
+    "#023E8A"
+   ],
+   "cardTemplate": false
+  },
+  "30": {
+   "group": "vn-modern",
+   "required": [
+    "pink lotus pond",
+    "simple stilt house at Kim Lien or Phu Chu Tich"
+   ],
+   "forbidden": [
+    "portrait of real person",
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#F7A1B5",
+    "#3A7D44",
+    "#FFF3E0",
+    "#8D6E63"
+   ],
+   "cardTemplate": false
+  },
+  "31": {
+   "group": "international",
+   "required": [
+    "toys, kites, balloons",
+    "bright playful colors",
+    "children's playground"
+   ],
+   "forbidden": [
+    "star lantern (Mid-Autumn)",
+    "carp lantern",
+    "vietnamese temple or pagoda roof",
+    "red silk lanterns",
+    "star lantern",
+    "ao dai",
+    "conical hat",
+    "Hoi An or Hanoi old-town street",
+    "incense",
+    "altar",
+    "Tet blossoms (dao, mai)",
+    "Chinese or Japanese architecture"
+   ],
+   "palette": [
+    "#FF6B6B",
+    "#4ECDC4",
+    "#FFE66D",
+    "#1A535C"
+   ],
+   "cardTemplate": true
+  },
+  "107": {
+   "group": "vn-modern",
+   "required": [
+    "Nha Rong wharf in Saigon",
+    "ship at dawn"
+   ],
+   "forbidden": [
+    "portrait of real person",
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#457B9D",
+    "#F1FAEE",
+    "#E9C46A",
+    "#1D3557"
+   ],
+   "cardTemplate": false
+  },
+  "108": {
+   "group": "vn-modern",
+   "required": [
+    "armchair and green tea",
+    "veranda",
+    "longevity calm"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#6B8F71",
+    "#F2E8CF",
+    "#A68A64",
+    "#386641"
+   ],
+   "cardTemplate": false
+  },
+  "32": {
+   "group": "international",
+   "required": [
+    "tie or wristwatch",
+    "father's tools or bicycle",
+    "warm evening light"
+   ],
+   "forbidden": [
+    "vietnamese temple or pagoda roof",
+    "red silk lanterns",
+    "star lantern",
+    "ao dai",
+    "conical hat",
+    "Hoi An or Hanoi old-town street",
+    "incense",
+    "altar",
+    "Tet blossoms (dao, mai)",
+    "Chinese or Japanese architecture"
+   ],
+   "palette": [
+    "#264653",
+    "#E9C46A",
+    "#F4A261",
+    "#E7ECEF"
+   ],
+   "cardTemplate": true
+  },
+  "33": {
+   "group": "vn-modern",
+   "required": [
+    "newspapers",
+    "fountain pen",
+    "camera"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#3D405B",
+    "#F4F1DE",
+    "#E07A5F",
+    "#81B29A"
+   ],
+   "cardTemplate": false
+  },
+  "34": {
+   "group": "vn-modern",
+   "required": [
+    "family meal on mat",
+    "home kitchen warmth"
+   ],
+   "forbidden": [
+    "altar",
+    "temple or pagoda",
+    "incense",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#E76F51",
+    "#F4A261",
+    "#FFF1D6",
+    "#2A9D8F"
+   ],
+   "cardTemplate": false
+  },
+  "35": {
+   "group": "international",
+   "required": [
+    "globe",
+    "many small paper boats or figures",
+    "blue-green world"
+   ],
+   "forbidden": [
+    "vietnamese temple or pagoda roof",
+    "red silk lanterns",
+    "star lantern",
+    "ao dai",
+    "conical hat",
+    "Hoi An or Hanoi old-town street",
+    "incense",
+    "altar",
+    "Tet blossoms (dao, mai)",
+    "Chinese or Japanese architecture"
+   ],
+   "palette": [
+    "#219EBC",
+    "#8ECAE6",
+    "#FFB703",
+    "#023047"
+   ],
+   "cardTemplate": false
+  },
+  "14": {
+   "group": "vn-traditional",
+   "required": [
+    "red and white roses",
+    "Vietnamese pagoda courtyard",
+    "quiet, gentle filial gratitude"
+   ],
+   "forbidden": [
+    "Chinese ghost festival paper offerings",
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs",
+    "incense",
+    "smoke",
+    "altar",
+    "candles"
+   ],
+   "palette": [
+    "#C1121F",
+    "#FFFFFF",
+    "#D4A373",
+    "#6B705C"
+   ],
+   "cardTemplate": true
+  },
+  "36": {
+   "group": "vn-modern",
+   "required": [
+    "white chrysanthemums",
+    "martyrs' cemetery stone",
+    "candles at dusk"
+   ],
+   "forbidden": [
+    "fireworks",
+    "party balloons",
+    "festive confetti",
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#FFFFFF",
+    "#ADB5BD",
+    "#E9C46A",
+    "#495057"
+   ],
+   "cardTemplate": false
+  },
+  "37": {
+   "group": "vn-modern",
+   "required": [
+    "bamboo scaffold",
+    "work site",
+    "solidarity"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#1D3557",
+    "#E63946",
+    "#F1FAEE",
+    "#A8DADC"
+   ],
+   "cardTemplate": false
+  },
+  "122": {
+   "group": "vn-traditional",
+   "required": [
+    "Do Son coast",
+    "buffalo silhouette on sand arena",
+    "festival banners without text"
+   ],
+   "forbidden": [
+    "blood",
+    "fighting injury",
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#8B5E3C",
+    "#E9C46A",
+    "#457B9D",
+    "#F4E9D8"
+   ],
+   "cardTemplate": false
+  },
+  "109": {
+   "group": "vn-modern",
+   "required": [
+    "young green shoots",
+    "healing land",
+    "orange ribbon"
+   ],
+   "forbidden": [
+    "fireworks",
+    "party balloons",
+    "festive confetti",
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#F77F00",
+    "#6A994E",
+    "#F2E8CF",
+    "#386641"
+   ],
+   "cardTemplate": false
+  },
+  "15": {
+   "group": "vn-traditional",
+   "required": [
+    "Vietnamese five-pointed star lantern",
+    "carp lantern",
+    "mooncakes",
+    "full moon",
+    "lion dance head"
+   ],
+   "forbidden": [
+    "round red Chinese lanterns",
+    "Chang'e figure",
+    "Chinese or Japanese or Korean architecture",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#F2C14E",
+    "#E63946",
+    "#1D3557",
+    "#F4A261",
+    "#FFF3D6"
+   ],
+   "cardTemplate": true
+  },
+  "38": {
+   "group": "vn-modern",
+   "required": [
+    "old tree-lined Hanoi street",
+    "August light"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#C8102E",
+    "#F2B705",
+    "#5B7553",
+    "#F4E9D8"
+   ],
+   "cardTemplate": false
+  },
+  "39": {
+   "group": "vn-modern",
+   "required": [
+    "Ba Dinh square",
+    "lotus",
+    "clear autumn sky",
+    "red-gold national tones"
+   ],
+   "forbidden": [
+    "flags (AI distortion)",
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#C8102E",
+    "#FFCD00",
+    "#FFFFFF",
+    "#2E7D32"
+   ],
+   "cardTemplate": true
+  },
+  "16": {
+   "group": "vn-traditional",
+   "required": [
+    "yellow chrysanthemums",
+    "hillside climb",
+    "chrysanthemum wine"
+   ],
+   "forbidden": [
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#F2B705",
+    "#8D6E63",
+    "#C9D6C3",
+    "#5B7553"
+   ],
+   "cardTemplate": false
+  },
+  "41": {
+   "group": "international",
+   "required": [
+    "park bench",
+    "walking cane",
+    "autumn leaves"
+   ],
+   "forbidden": [
+    "vietnamese temple or pagoda roof",
+    "red silk lanterns",
+    "star lantern",
+    "ao dai",
+    "conical hat",
+    "Hoi An or Hanoi old-town street",
+    "incense",
+    "altar",
+    "Tet blossoms (dao, mai)",
+    "Chinese or Japanese architecture"
+   ],
+   "palette": [
+    "#A68A64",
+    "#F2E8CF",
+    "#6B8F71",
+    "#BC6C25"
+   ],
+   "cardTemplate": false
+  },
+  "42": {
+   "group": "vn-modern",
+   "required": [
+    "hoa sua white blossoms",
+    "old Hanoi corner",
+    "October autumn"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#F4F1DE",
+    "#7F9172",
+    "#E9C46A",
+    "#3D405B"
+   ],
+   "cardTemplate": false
+  },
+  "17": {
+   "group": "vn-traditional",
+   "required": [
+    "new rice grains",
+    "woven bamboo basket",
+    "golden paddy"
+   ],
+   "forbidden": [
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#E9C46A",
+    "#BC6C25",
+    "#DDA15E",
+    "#606C38"
+   ],
+   "cardTemplate": false
+  },
+  "43": {
+   "group": "vn-modern",
+   "required": [
+    "ledger and abacus",
+    "modern office skyline",
+    "handshake-free business symbol"
+   ],
+   "forbidden": [
+    "incense",
+    "temple or pagoda",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#14213D",
+    "#FCA311",
+    "#E5E5E5",
+    "#2A9D8F"
+   ],
+   "cardTemplate": false
+  },
+  "18": {
+   "group": "vn-traditional",
+   "required": [
+    "bowl of new rice",
+    "fruit on wooden table",
+    "late autumn harvest"
+   ],
+   "forbidden": [
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#DDA15E",
+    "#FEFAE0",
+    "#606C38",
+    "#BC6C25"
+   ],
+   "cardTemplate": false
+  },
+  "110": {
+   "group": "vn-modern",
+   "required": [
+    "bowl of rice shared",
+    "helping hands symbol without faces",
+    "simple wooden table"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#BC6C25",
+    "#FEFAE0",
+    "#6A994E",
+    "#283618"
+   ],
+   "cardTemplate": false
+  },
+  "44": {
+   "group": "vn-modern",
+   "required": [
+    "ao dai silk",
+    "roses or lotus bouquet",
+    "soft feminine tones"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#E5989B",
+    "#FFCDB2",
+    "#B5838D",
+    "#6D6875"
+   ],
+   "cardTemplate": true
+  },
+  "45": {
+   "group": "international",
+   "required": [
+    "carved jack-o'-lanterns",
+    "bats and full moon",
+    "bare trees",
+    "Western haunted house or graveyard fence",
+    "spooky night",
+    "orange-purple-black palette"
+   ],
+   "forbidden": [
+    "vietnamese temple or pagoda roof",
+    "red silk lanterns",
+    "star lantern",
+    "ao dai",
+    "conical hat",
+    "Hoi An or Hanoi old-town street",
+    "incense",
+    "altar",
+    "Tet blossoms (dao, mai)",
+    "Chinese or Japanese architecture",
+    "any Asian or Vietnamese architecture",
+    "tiled or curved Asian roofs",
+    "wooden Asian houses or porches",
+    "hanging lanterns of any kind (only carved pumpkins glow)"
+   ],
+   "palette": [
+    "#FF7518",
+    "#2E1A47",
+    "#1B1B1B",
+    "#8E44AD"
+   ],
+   "cardTemplate": true
+  },
+  "46": {
+   "group": "vn-modern",
+   "required": [
+    "scale of justice",
+    "law books",
+    "modern courthouse columns"
+   ],
+   "forbidden": [
+    "temple roof (Van Mieu)",
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#1D3557",
+    "#E9C46A",
+    "#F1FAEE",
+    "#457B9D"
+   ],
+   "cardTemplate": false
+  },
+  "40": {
+   "group": "vn-modern",
+   "required": [
+    "bamboo stems bound together",
+    "unity",
+    "countryside"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#4F772D",
+    "#C8102E",
+    "#F2E8CF",
+    "#90A955"
+   ],
+   "cardTemplate": false
+  },
+  "47": {
+   "group": "vn-modern",
+   "required": [
+    "open book and chalk",
+    "flower bouquet for teacher",
+    "classroom"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#E76F51",
+    "#2A9D8F",
+    "#F4F1DE",
+    "#264653"
+   ],
+   "cardTemplate": true
+  },
+  "48": {
+   "group": "vn-modern",
+   "required": [
+    "red cross on white cloth",
+    "clean clinic window",
+    "lilies"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#D62828",
+    "#FFFFFF",
+    "#ADB5BD",
+    "#F8F9FA"
+   ],
+   "cardTemplate": false
+  },
+  "111": {
+   "group": "vn-traditional",
+   "required": [
+    "Vietnamese communal house (dinh) roof with flat ridge",
+    "heritage stone stele",
+    "Hue citadel or Hoi An heritage"
+   ],
+   "forbidden": [
+    "Chinese upturned palace eaves",
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#8C5A3C",
+    "#C9A227",
+    "#F4E4C1",
+    "#5B7553"
+   ],
+   "cardTemplate": false
+  },
+  "123": {
+   "group": "vn-modern",
+   "required": [
+    "arts and culture objects (dan bau, water puppets, folk paintings)",
+    "festive cultural stage"
+   ],
+   "forbidden": [
+    "Chinese upturned palace eaves",
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#C1272D",
+    "#E9C46A",
+    "#264653",
+    "#F4E9D8"
+   ],
+   "cardTemplate": false
+  },
+  "54": {
+   "group": "vn-traditional",
+   "required": [
+    "five-fruit tray",
+    "incense on ancestral altar",
+    "banh chung",
+    "peach and apricot blossoms together",
+    "New Year's Eve night"
+   ],
+   "forbidden": [
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#C1272D",
+    "#F2B705",
+    "#F7A1B5",
+    "#3A2E39"
+   ],
+   "cardTemplate": false
+  },
+  "49": {
+   "group": "international",
+   "required": [
+    "red ribbon",
+    "white cloth",
+    "hope light"
+   ],
+   "forbidden": [
+    "fireworks",
+    "party balloons",
+    "festive confetti",
+    "vietnamese temple or pagoda roof",
+    "red silk lanterns",
+    "star lantern",
+    "ao dai",
+    "conical hat",
+    "Hoi An or Hanoi old-town street",
+    "incense",
+    "altar",
+    "Tet blossoms (dao, mai)",
+    "Chinese or Japanese architecture"
+   ],
+   "palette": [
+    "#D62828",
+    "#FFFFFF",
+    "#F1FAEE",
+    "#ADB5BD"
+   ],
+   "cardTemplate": false
+  },
+  "112": {
+   "group": "vn-modern",
+   "required": [
+    "veteran's old hat on bench",
+    "banyan tree",
+    "quiet memory"
+   ],
+   "forbidden": [
+    "fireworks",
+    "party balloons",
+    "festive confetti",
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#606C38",
+    "#DDA15E",
+    "#F2E8CF",
+    "#283618"
+   ],
+   "cardTemplate": false
+  },
+  "50": {
+   "group": "vn-modern",
+   "required": [
+    "dense bamboo grove",
+    "morning mist",
+    "resolve"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#283618",
+    "#606C38",
+    "#DDA15E",
+    "#F2E8CF"
+   ],
+   "cardTemplate": false
+  },
+  "51": {
+   "group": "vn-modern",
+   "required": [
+    "green army hat silhouette without insignia",
+    "bamboo and river at dawn"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#4B5320",
+    "#C8102E",
+    "#E9C46A",
+    "#F2E8CF"
+   ],
+   "cardTemplate": false
+  },
+  "19": {
+   "group": "vn-traditional",
+   "required": [
+    "three live carp in a bowl",
+    "clay kitchen stove",
+    "paper offerings (mu ong Cong)",
+    "late-winter pre-Tet"
+   ],
+   "forbidden": [
+    "Chinese or Japanese or Korean architecture",
+    "round red Chinese lanterns",
+    "sakura",
+    "Western Christmas or Halloween motifs"
+   ],
+   "palette": [
+    "#E63946",
+    "#F4A261",
+    "#8D6E63",
+    "#FFF1D6"
+   ],
+   "cardTemplate": true
+  },
+  "52": {
+   "sameAs": 53
+  },
+  "53": {
+   "group": "international",
+   "required": [
+    "Christmas tree",
+    "fairy lights",
+    "snow or frosted window",
+    "gifts",
+    "Vietnamese cathedral allowed (Notre-Dame Saigon)"
+   ],
+   "forbidden": [
+    "vietnamese temple or pagoda roof",
+    "red silk lanterns",
+    "star lantern",
+    "ao dai",
+    "conical hat",
+    "Hoi An or Hanoi old-town street",
+    "incense",
+    "altar",
+    "Tet blossoms (dao, mai)",
+    "Chinese or Japanese architecture"
+   ],
+   "palette": [
+    "#C1121F",
+    "#2D6A4F",
+    "#F2C14E",
+    "#F8F9FA"
+   ],
+   "cardTemplate": true
+  },
+  "113": {
+   "group": "vn-modern",
+   "required": [
+    "village from above",
+    "households",
+    "family planning harmony"
+   ],
+   "forbidden": [
+    "temple or pagoda",
+    "incense",
+    "altar",
+    "red silk lanterns",
+    "curved dragon roof",
+    "Chinese or Japanese motifs"
+   ],
+   "palette": [
+    "#6A994E",
+    "#F2E8CF",
+    "#BC6C25",
+    "#386641"
+   ],
+   "cardTemplate": false
+  }
+ }
+}

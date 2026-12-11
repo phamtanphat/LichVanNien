@@ -1,0 +1,16 @@
+{
+  "formatVersion": 1,
+  "id": "truc-xanh",
+  "name": { "vi": "Trúc xanh", "en": "Green Bamboo" },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": { "vi": "Nền xanh rêu nhạt, mực chàm." },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "colors": {
+    "paper": "#E4EADC", "paperShade": "#D5DDCA", "ink": "#1F2B33", "inkFaint": "#5A6A64",
+    "vermilion": "#A8443A", "seal": "#7E2F28", "jade": "#3C724F", "gold": "#9A8A3C",
+    "divider": "#C2CDB6", "surface": "#EEF2E8", "onSurface": "#1F2B33"
+  },
+  "texture": { "grainAlpha": 0.05, "stainAlpha": 0.02, "inkBleed": 0.35, "tornEdge": true }
+}

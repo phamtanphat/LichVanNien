@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "palette-xanh-ngoc-bich",
+  "name": {
+    "vi": "Xanh Lưu Ly",
+    "en": "Ultramarine"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Xanh Lưu Ly, phối mực tương phản cho tờ lịch.",
+    "en": "Ultramarine with contrasting calendar ink."
+  },
+  "isDark": true,
+  "basedOn": "giay-cu",
+  "topic": "mau-iphone",
+  "device": {
+    "platform": "ios",
+    "manufacturer": "apple",
+    "models": [
+      "iPhone 16"
+    ],
+    "priority": 21
+  },
+  "colors": {
+    "paper": "#2E3E8F",
+    "paperShade": "#263476",
+    "ink": "#E6EAFA",
+    "inkFaint": "#BDC5E5",
+    "vermilion": "#FFB4A1",
+    "seal": "#E7BCB8",
+    "jade": "#A0D1B9",
+    "gold": "#E3C470",
+    "divider": "#43539F",
+    "surface": "#38489A",
+    "onSurface": "#E6EAFA"
+  },
+  "texture": {
+    "grainAlpha": 0.05,
+    "stainAlpha": 0,
+    "inkBleed": 0.25,
+    "tornEdge": false,
+    "pattern": "mat-vai",
+    "patternAlpha": 0.05,
+    "patternScale": 1.2
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 10
+  }
+}

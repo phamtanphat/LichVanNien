@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ical.js",
+    "version": "2.2.1",
+    "name": "ICAL.js",
+    "license": "MPL-2.0",
+    "licenseUrl": "https://github.com/kewisch/ical.js/blob/v2.2.1/LICENSE",
+    "sourceUrl": "https://registry.npmjs.org/ical.js/-/ical.js-2.2.1.tgz",
+    "platform": "android",
+    "proprietary": false,
+    "file": "ical.es5.min.cjs",
+    "sha256": "74b6aa16936daa102ca216a29c8c25b53468762dd793bd9b106074aaa7961c65"
+  },
+  {
+    "id": "quickjs",
+    "version": "2021-03-27",
+    "name": "QuickJS",
+    "license": "QuickJS-MIT",
+    "licenseUrl": "https://github.com/cashapp/zipline/blob/1.28.0/zipline/native/quickjs/quickjs.h",
+    "sourceUrl": "https://github.com/cashapp/zipline/tree/1.28.0/zipline/native/quickjs",
+    "platform": "android",
+    "proprietary": false,
+    "notice": "QuickJS-MIT.txt",
+    "sha256": "95f6e0bf992461b0c2138811648d5972d456ebc22d275ff7213926ec92a26480"
+  }
+]

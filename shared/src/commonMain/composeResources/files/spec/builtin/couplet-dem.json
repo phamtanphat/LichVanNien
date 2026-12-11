@@ -1,0 +1,15 @@
+{
+  "formatVersion": 2,
+  "id": "couplet-dem",
+  "name": { "vi": "Câu đối đêm", "en": "Couplet Night" },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": { "vi": "Bố cục Câu đối trên nền tối.", "en": "The Couplet layout on a dark ground." },
+  "isDark": true,
+  "basedOn": "couplet",
+  "colors": {
+    "paper": "#1A1210", "paperShade": "#231916", "ink": "#F0E3C8", "inkFaint": "#B3A48E",
+    "vermilion": "#E2765C", "seal": "#CF6F57", "jade": "#8FB69A", "gold": "#D8B35E",
+    "divider": "#3D2E27", "surface": "#251B17", "onSurface": "#F0E3C8"
+  }
+}

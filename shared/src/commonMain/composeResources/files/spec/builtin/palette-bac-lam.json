@@ -1,0 +1,53 @@
+{
+  "formatVersion": 1,
+  "id": "palette-bac-lam",
+  "name": {
+    "vi": "Bạc lam",
+    "en": "Titanium Silverblue"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Bạc lam, phối mực tương phản cho tờ lịch.",
+    "en": "Titanium Silverblue with contrasting calendar ink."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "topic": "mau-galaxy",
+  "device": {
+    "platform": "android",
+    "manufacturer": "samsung",
+    "models": [
+      "SM-S938",
+      "Galaxy S25 Ultra"
+    ],
+    "priority": 10
+  },
+  "colors": {
+    "paper": "#BCCAD6",
+    "paperShade": "#A5B6C5",
+    "ink": "#1F272D",
+    "inkFaint": "#48545D",
+    "vermilion": "#843D36",
+    "seal": "#822F26",
+    "jade": "#3D584F",
+    "gold": "#8D7134",
+    "divider": "#AABAC6",
+    "surface": "#D0DBE4",
+    "onSurface": "#1F272D"
+  },
+  "texture": {
+    "grainAlpha": 0.04,
+    "stainAlpha": 0.02,
+    "inkBleed": 0.3,
+    "tornEdge": false,
+    "pattern": "hoi-van",
+    "patternAlpha": 0.05,
+    "patternScale": 1.3
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 12
+  }
+}

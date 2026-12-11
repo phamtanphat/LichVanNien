@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "id": "do-man",
+  "device": {"platform": "ios", "manufacturer": "apple", "models": ["iPhone 18 Pro"], "priority": 0},
+  "name": {
+    "vi": "Đỏ Burgundy",
+    "en": "Burgundy"
+  },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": {
+    "vi": "Đỏ mận sẫm pha tím, chữ ngà hồng, nhấn champagne trên thớ nhung.",
+    "en": "Deep plum-leaning burgundy, rosy ivory letters, champagne accents on a velvet weave."
+  },
+  "isDark": true,
+  "basedOn": "giay-cu",
+  "colors": {
+    "paper": "#5A1B2D",
+    "paperShade": "#481322",
+    "ink": "#F4E8EA",
+    "inkFaint": "#C7A6AE",
+    "vermilion": "#E0A458",
+    "seal": "#EF9794",
+    "jade": "#8FB89D",
+    "gold": "#C98F4A",
+    "divider": "#8A3A4C",
+    "surface": "#6E2A3E",
+    "onSurface": "#F4E8EA"
+  },
+  "texture": {
+    "grainAlpha": 0.05,
+    "stainAlpha": 0.0,
+    "inkBleed": 0.25,
+    "tornEdge": false,
+    "pattern": "mat-vai",
+    "patternAlpha": 0.055,
+    "patternScale": 1.1
+  },
+  "shapes": {
+    "cornerRadius": 8,
+    "borderWidth": 1,
+    "dividerWidth": 1
+  }
+}

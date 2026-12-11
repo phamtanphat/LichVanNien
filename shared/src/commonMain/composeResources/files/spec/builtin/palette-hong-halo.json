@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "id": "palette-hong-halo",
+  "name": {
+    "vi": "Hồng phấn",
+    "en": "Halo Pink"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Hồng phấn, phối mực tương phản cho tờ lịch.",
+    "en": "Halo Pink with contrasting calendar ink."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "topic": "mau-vivo",
+  "device": {
+    "platform": "android",
+    "manufacturer": "vivo",
+    "models": [
+      "X300"
+    ],
+    "priority": 0
+  },
+  "colors": {
+    "paper": "#FFA9CF",
+    "paperShade": "#E891B8",
+    "ink": "#382036",
+    "inkFaint": "#713F5C",
+    "vermilion": "#8A253A",
+    "seal": "#712342",
+    "jade": "#32554D",
+    "gold": "#7A5220",
+    "divider": "#D183A6",
+    "surface": "#FFD0E4",
+    "onSurface": "#382036"
+  },
+  "texture": {
+    "grainAlpha": 0.02,
+    "stainAlpha": 0,
+    "inkBleed": 0.15,
+    "tornEdge": false
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 8
+  }
+}

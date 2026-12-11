@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lịch Vạn Niên</string>
+    <string name="tab_today">Hôm nay</string>
+    <string name="tab_month">Tháng</string>
+    <string name="tab_events">Sự kiện</string>
+    <string name="tab_settings">Cài đặt</string>
+    <string name="tab_detail">Chi tiết</string>
+    <string name="tab_convert">Đổi ngày</string>
+    <string name="weekday_monday">Thứ Hai</string>
+    <string name="weekday_tuesday">Thứ Ba</string>
+    <string name="weekday_wednesday">Thứ Tư</string>
+    <string name="weekday_thursday">Thứ Năm</string>
+    <string name="weekday_friday">Thứ Sáu</string>
+    <string name="weekday_saturday">Thứ Bảy</string>
+    <string name="weekday_sunday">Chủ Nhật</string>
+    <string name="weekday_short_mon">T2</string>
+    <string name="weekday_short_tue">T3</string>
+    <string name="weekday_short_wed">T4</string>
+    <string name="weekday_short_thu">T5</string>
+    <string name="weekday_short_fri">T6</string>
+    <string name="weekday_short_sat">T7</string>
+    <string name="weekday_short_sun">CN</string>
+    <string name="almanac_good_hours">Giờ Hoàng Đạo</string>
+    <string name="almanac_solar_term">Tiết khí</string>
+    <string name="almanac_can_chi">Can Chi</string>
+    <string name="convert_title">Đổi ngày và tra cứu</string>
+    <string name="convert_solar_to_lunar">Dương lịch sang Âm lịch</string>
+    <string name="convert_lunar_to_solar">Âm lịch sang Dương lịch</string>
+    <string name="convert_leap_month">Tháng nhuận</string>
+</resources>

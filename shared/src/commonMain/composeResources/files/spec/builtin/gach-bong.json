@@ -1,0 +1,55 @@
+{
+  "formatVersion": 1,
+  "id": "gach-bong",
+  "name": {
+    "vi": "Gạch bông",
+    "en": "Cement Tile"
+  },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": {
+    "vi": "Gạch bông Nam Bộ: nền kem, hoa thị lam, viền gạch nung.",
+    "en": "Southern cement tile: cream ground, teal florets, terracotta edging."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "colors": {
+    "paper": "#F3EEE4",
+    "paperShade": "#E5DDCE",
+    "ink": "#2E3A3C",
+    "inkFaint": "#616D6D",
+    "vermilion": "#A05643",
+    "seal": "#9B4530",
+    "jade": "#3C7472",
+    "gold": "#B8913D",
+    "divider": "#CFC5B2",
+    "surface": "#F9F5EC",
+    "onSurface": "#2E3A3C"
+  },
+  "darkVariant": {
+    "paper": "#14191A",
+    "paperShade": "#1B2122",
+    "ink": "#E6E1D6",
+    "inkFaint": "#8D9695",
+    "vermilion": "#DB7A60",
+    "jade": "#5EA29E",
+    "divider": "#28302F",
+    "surface": "#191F20",
+    "onSurface": "#E6E1D6",
+    "seal": "#D5716A"
+  },
+  "texture": {
+    "grainAlpha": 0.04,
+    "stainAlpha": 0.01,
+    "inkBleed": 0.2,
+    "tornEdge": false,
+    "pattern": "hoa-thi",
+    "patternAlpha": 0.07,
+    "patternScale": 1.2
+  },
+  "shapes": {
+    "cornerRadius": 10,
+    "borderWidth": 1,
+    "dividerWidth": 1
+  }
+}

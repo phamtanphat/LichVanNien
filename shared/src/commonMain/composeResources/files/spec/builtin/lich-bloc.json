@@ -1,0 +1,251 @@
+{
+ "formatVersion": 2,
+ "id": "lich-bloc",
+ "name": {
+  "vi": "Lịch bloc",
+  "en": "Tear-off"
+ },
+ "author": "Lunaya",
+ "license": "app-builtin",
+ "description": {
+  "vi": "Tờ lịch xé truyền thống, đủ khối thông tin.",
+  "en": "Traditional tear-off calendar sheet with every block."
+ },
+ "isDark": false,
+ "basedOn": "giay-cu",
+ "colors": {
+  "paper": "#FBF8F1",
+  "paperShade": "#EFE9DC",
+  "ink": "#1D1B19",
+  "inkFaint": "#5F5A53",
+  "vermilion": "#C0302A",
+  "seal": "#9A2620",
+  "jade": "#2F6B45",
+  "gold": "#9A7B2E",
+  "divider": "#D9D2C4",
+  "surface": "#FFFFFF",
+  "onSurface": "#1D1B19"
+ },
+ "darkVariant": {
+  "paper": "#161412",
+  "paperShade": "#1E1B18",
+  "ink": "#F1ECE3",
+  "inkFaint": "#A59E94",
+  "vermilion": "#E8665A",
+  "seal": "#D26E64",
+  "jade": "#7FBF95",
+  "gold": "#D4B460",
+  "divider": "#36312B",
+  "surface": "#1D1A17",
+  "onSurface": "#F1ECE3"
+ },
+ "typography": {
+  "fontDisplay": "playfair-display",
+  "fontBody": "be-vietnam-pro"
+ },
+ "texture": {
+  "grainAlpha": 0.06,
+  "stainAlpha": 0.02,
+  "inkBleed": 0.5,
+  "tornEdge": true
+ },
+ "shapes": {
+  "cornerRadius": 0,
+  "borderWidth": 1,
+  "dividerWidth": 1
+ },
+ "layout": {
+  "rows": 24,
+  "phone": [
+   {
+    "type": "month-year",
+    "col": 2,
+    "row": 0,
+    "colSpan": 8,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "weight": "bold",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "weekday",
+    "col": 0,
+    "row": 2,
+    "colSpan": 12,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "weight": "bold"
+    }
+   },
+   {
+    "type": "day-number",
+    "col": 0,
+    "row": 4,
+    "colSpan": 12,
+    "rowSpan": 6,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "holiday-banner",
+    "col": 0,
+    "row": 10,
+    "colSpan": 12,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "lunar-day-number",
+    "col": 0,
+    "row": 11,
+    "colSpan": 4,
+    "rowSpan": 4,
+    "style": {
+     "align": "center"
+    }
+   },
+   {
+    "type": "lunar-date",
+    "col": 4,
+    "row": 11,
+    "colSpan": 8,
+    "rowSpan": 2,
+    "style": {
+     "align": "start"
+    }
+   },
+   {
+    "type": "can-chi",
+    "col": 4,
+    "row": 13,
+    "colSpan": 8,
+    "rowSpan": 2,
+    "style": {
+     "align": "start",
+     "scale": 1.4,
+     "color": "jade"
+    }
+   },
+   {
+    "type": "solar-term",
+    "col": 0,
+    "row": 15,
+    "colSpan": 12,
+    "rowSpan": 1
+   },
+   {
+    "type": "good-hours",
+    "col": 0,
+    "row": 16,
+    "colSpan": 12,
+    "rowSpan": 3
+   },
+   {
+    "type": "event-list",
+    "col": 0,
+    "row": 19,
+    "colSpan": 12,
+    "rowSpan": 3
+   },
+   {
+    "type": "quote",
+    "col": 0,
+    "row": 22,
+    "colSpan": 12,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "scale": 0.9,
+     "opacity": 0.9
+    }
+   }
+  ],
+  "imagePhone": [
+   {
+    "type": "month-year",
+    "col": 2,
+    "row": 0,
+    "colSpan": 8,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "weight": "bold",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "weekday",
+    "col": 2,
+    "row": 1,
+    "colSpan": 8,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "weight": "bold"
+    }
+   },
+   {
+    "type": "day-number",
+    "col": 0,
+    "row": 2,
+    "colSpan": 12,
+    "rowSpan": 4,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "holiday-banner",
+    "col": 0,
+    "row": 6,
+    "colSpan": 12,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "lunar-day-number",
+    "col": 0,
+    "row": 7,
+    "colSpan": 4,
+    "rowSpan": 3,
+    "style": {
+     "align": "center"
+    }
+   },
+   {
+    "type": "lunar-date",
+    "col": 4,
+    "row": 7,
+    "colSpan": 8,
+    "rowSpan": 1,
+    "style": {
+     "align": "start"
+    }
+   },
+   {
+    "type": "can-chi",
+    "col": 4,
+    "row": 8,
+    "colSpan": 8,
+    "rowSpan": 2,
+    "style": {
+     "align": "start",
+     "scale": 1.4,
+     "color": "jade"
+    }
+   }
+  ]
+ }
+}

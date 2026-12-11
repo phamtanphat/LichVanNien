@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "palette-cam-vu-tru",
+  "name": {
+    "vi": "Cam Vũ Trụ",
+    "en": "Cosmic Orange"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Cam Vũ Trụ, phối mực tương phản cho tờ lịch.",
+    "en": "Cosmic Orange with contrasting calendar ink."
+  },
+  "isDark": true,
+  "basedOn": "giay-cu",
+  "topic": "mau-iphone",
+  "device": {
+    "platform": "ios",
+    "manufacturer": "apple",
+    "models": [
+      "iPhone 17 Pro"
+    ],
+    "priority": 10
+  },
+  "colors": {
+    "paper": "#873401",
+    "paperShade": "#6D2901",
+    "ink": "#FCEDDD",
+    "inkFaint": "#F6CCAC",
+    "vermilion": "#FFD08A",
+    "seal": "#FFC8A7",
+    "jade": "#BDDDB0",
+    "gold": "#E0B558",
+    "divider": "#A6521D",
+    "surface": "#8A3A03",
+    "onSurface": "#FCEDDD"
+  },
+  "texture": {
+    "grainAlpha": 0.05,
+    "stainAlpha": 0.0,
+    "inkBleed": 0.25,
+    "tornEdge": false,
+    "pattern": "mat-vai",
+    "patternAlpha": 0.05,
+    "patternScale": 1.2
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 10
+  }
+}

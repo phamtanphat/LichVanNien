@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "palette-xanh-tham",
+  "name": {
+    "vi": "Xanh Đậm",
+    "en": "Deep Blue"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Xanh Đậm, phối mực tương phản cho tờ lịch.",
+    "en": "Deep Blue with contrasting calendar ink."
+  },
+  "isDark": true,
+  "basedOn": "giay-cu",
+  "topic": "mau-iphone",
+  "device": {
+    "platform": "ios",
+    "manufacturer": "apple",
+    "models": [
+      "iPhone 17 Pro"
+    ],
+    "priority": 10
+  },
+  "colors": {
+    "paper": "#1F2C46",
+    "paperShade": "#16213A",
+    "ink": "#E6ECF5",
+    "inkFaint": "#A3B2C8",
+    "vermilion": "#E8A05C",
+    "seal": "#F08E7C",
+    "jade": "#86BBA4",
+    "gold": "#C9A85E",
+    "divider": "#3B4A68",
+    "surface": "#2B3B58",
+    "onSurface": "#E6ECF5"
+  },
+  "texture": {
+    "grainAlpha": 0.04,
+    "stainAlpha": 0.0,
+    "inkBleed": 0.25,
+    "tornEdge": false,
+    "pattern": "hoi-van",
+    "patternAlpha": 0.06,
+    "patternScale": 1.3
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 10
+  }
+}

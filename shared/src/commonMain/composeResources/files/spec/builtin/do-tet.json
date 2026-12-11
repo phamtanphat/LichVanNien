@@ -1,0 +1,35 @@
+{
+  "formatVersion": 1,
+  "id": "do-tet",
+  "name": { "vi": "Đỏ thắm", "en": "Crimson" },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": {
+    "vi": "Đỏ thắm phong bao, chữ ngà, nhấn vàng kim và dấu son cam.",
+    "en": "Deep envelope red, ivory letters, gilt accents and a warm orange seal."
+  },
+  "isDark": true,
+  "basedOn": "giay-cu",
+  "colors": {
+    "paper": "#8E1F18",
+    "paperShade": "#7A1A15",
+    "ink": "#FDF4E3",
+    "inkFaint": "#E2CBA8",
+    "vermilion": "#FFC53D",
+    "seal": "#F9C2A0",
+    "jade": "#BED5B0",
+    "gold": "#D9982A",
+    "divider": "#B0463A",
+    "surface": "#9C2A22",
+    "onSurface": "#FDF4E3"
+  },
+  "texture": {
+    "grainAlpha": 0.05,
+    "stainAlpha": 0.01,
+    "inkBleed": 0.3,
+    "tornEdge": true,
+    "pattern": "hoa-thi",
+    "patternAlpha": 0.045,
+    "patternScale": 1.2
+  }
+}

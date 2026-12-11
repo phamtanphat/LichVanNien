@@ -1,0 +1,55 @@
+{
+  "formatVersion": 1,
+  "id": "nuoc-luc",
+  "name": {
+    "vi": "Nước lục",
+    "en": "Celadon"
+  },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": {
+    "vi": "Men ngọc nhạt, sóng nước chìm trong men. Mực chàm sẫm.",
+    "en": "Pale celadon glaze with waves sunk in it. Deep indigo ink."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "colors": {
+    "paper": "#E9EFE8",
+    "paperShade": "#DAE3D9",
+    "ink": "#24352F",
+    "inkFaint": "#5B6E68",
+    "vermilion": "#AF4A3C",
+    "seal": "#8C3529",
+    "jade": "#4A725F",
+    "gold": "#A08B45",
+    "divider": "#C4D0C2",
+    "surface": "#F2F6F1",
+    "onSurface": "#24352F"
+  },
+  "darkVariant": {
+    "paper": "#111917",
+    "paperShade": "#18211E",
+    "ink": "#DDE7E1",
+    "inkFaint": "#8A9A93",
+    "vermilion": "#D47262",
+    "divider": "#26332E",
+    "surface": "#16201C",
+    "onSurface": "#DDE7E1",
+    "jade": "#739684",
+    "seal": "#D46F72"
+  },
+  "texture": {
+    "grainAlpha": 0.03,
+    "stainAlpha": 0.02,
+    "inkBleed": 0.3,
+    "tornEdge": false,
+    "pattern": "song-nuoc",
+    "patternAlpha": 0.06,
+    "patternScale": 1.6
+  },
+  "shapes": {
+    "cornerRadius": 8,
+    "borderWidth": 1,
+    "dividerWidth": 1
+  }
+}

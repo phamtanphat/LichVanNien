@@ -1,0 +1,15 @@
+{
+  "formatVersion": 2,
+  "id": "lich-bloc-dem",
+  "name": { "vi": "Lịch bloc đêm", "en": "Tear-off Night" },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": { "vi": "Bố cục Lịch bloc trên nền tối.", "en": "The Tear-off layout on a dark ground." },
+  "isDark": true,
+  "basedOn": "lich-bloc",
+  "colors": {
+    "paper": "#161412", "paperShade": "#1E1B18", "ink": "#F1ECE3", "inkFaint": "#A59E94",
+    "vermilion": "#E8665A", "seal": "#D26E64", "jade": "#7FBF95", "gold": "#D4B460",
+    "divider": "#36312B", "surface": "#1D1A17", "onSurface": "#F1ECE3"
+  }
+}

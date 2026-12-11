@@ -1,0 +1,53 @@
+{
+  "formatVersion": 1,
+  "id": "palette-tim-coban",
+  "name": {
+    "vi": "Tím coban",
+    "en": "Cobalt Violet"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Tím coban, phối mực tương phản cho tờ lịch.",
+    "en": "Cobalt Violet with contrasting calendar ink."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "topic": "mau-galaxy",
+  "device": {
+    "platform": "android",
+    "manufacturer": "samsung",
+    "models": [
+      "SM-S948",
+      "Galaxy S26 Ultra"
+    ],
+    "priority": 0
+  },
+  "colors": {
+    "paper": "#D6CFE8",
+    "paperShade": "#BFB5D8",
+    "ink": "#241F33",
+    "inkFaint": "#5B5375",
+    "vermilion": "#98384E",
+    "seal": "#7E2A3D",
+    "jade": "#465F55",
+    "gold": "#8A6B33",
+    "divider": "#B9AED2",
+    "surface": "#E8E3F4",
+    "onSurface": "#241F33"
+  },
+  "texture": {
+    "grainAlpha": 0.04,
+    "stainAlpha": 0.02,
+    "inkBleed": 0.3,
+    "tornEdge": false,
+    "pattern": "hoa-thi",
+    "patternAlpha": 0.05,
+    "patternScale": 1.3
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 12
+  }
+}
