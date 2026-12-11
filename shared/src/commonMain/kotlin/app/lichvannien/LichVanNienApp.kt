@@ -1,0 +1,32 @@
+package app.lichvannien
+
+import androidx.compose.runtime.Composable
+import app.lichvannien.core.theme.ThemeRepository
+import app.lichvannien.data.settings.SettingsRepository
+import app.lichvannien.ui.nav.DateJumpState
+import app.lichvannien.ui.nav.LichVanNienNavHost
+import app.lichvannien.ui.nav.StartGate
+import app.lichvannien.ui.today.TodayViewModel
+import org.koin.compose.KoinContext
+import org.koin.compose.koinInject
+import org.koin.compose.viewmodel.koinViewModel
+
+@Composable
+fun LichVanNienApp() {
+    KoinContext {
+        val settingsRepository: SettingsRepository = koinInject()
+        val themeRepository: ThemeRepository = koinInject()
+        val dateJumpState: DateJumpState = koinInject()
+        val todayViewModel: TodayViewModel = koinViewModel()
+
+        StartGate(
+            settingsRepository = settingsRepository,
+            themeRepository = themeRepository,
+        ) { _, _ ->
+            LichVanNienNavHost(
+                todayViewModel = todayViewModel,
+                dateJumpState = dateJumpState,
+            )
+        }
+    }
+}
