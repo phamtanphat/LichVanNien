@@ -177,15 +177,29 @@ fun TodayScreen(
         }
     }
 
+    TodayDialogs(
+        uiState = uiState,
+        viewModel = viewModel,
+        onJumpToday = {
+            val todayPage = uiState.todayDate.toPagerIndex()
+            scope.launch { pagerState.animateScrollToPage(todayPage) }
+            viewModel.jumpToToday()
+        },
+    )
+}
+
+@Composable
+private fun TodayDialogs(
+    uiState: TodayUiState,
+    viewModel: TodayViewModel,
+    onJumpToday: () -> Unit,
+) {
+    val colors = LocalLichTheme.current.colors
     if (uiState.isToolsSheetOpen) {
         TodayToolsSheet(
             activeThemeId = uiState.activeThemeId,
             onSelectTheme = viewModel::selectThemePreset,
-            onJumpToday = {
-                val todayPage = uiState.todayDate.toPagerIndex()
-                scope.launch { pagerState.animateScrollToPage(todayPage) }
-                viewModel.jumpToToday()
-            },
+            onJumpToday = onJumpToday,
             onDismiss = viewModel::dismissToolsSheet,
         )
     }
@@ -198,18 +212,8 @@ fun TodayScreen(
             containerColor = colors.surface,
             titleContentColor = colors.ink,
             textContentColor = colors.ink,
-            title = {
-                Text(
-                    text = "Chia sẻ tờ lịch",
-                    style = MaterialTheme.typography.titleMedium,
-                )
-            },
-            text = {
-                Text(
-                    text = summary,
-                    style = MaterialTheme.typography.bodyMedium,
-                )
-            },
+            title = { Text("Chia sẻ tờ lịch", style = MaterialTheme.typography.titleMedium) },
+            text = { Text(summary, style = MaterialTheme.typography.bodyMedium) },
             confirmButton = {
                 TextButton(onClick = viewModel::dismissShareDialog) {
                     Text("Đóng", color = colors.vermilion)

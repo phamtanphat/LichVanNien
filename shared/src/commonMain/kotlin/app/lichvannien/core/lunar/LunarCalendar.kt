@@ -127,17 +127,15 @@ object LunarCalendar {
 
         val candidate = LunarMath.jdToDate(monthStart + lunarDay - 1)
         val verify = solarToLunar(candidate, timeZone)
-        return if (
-            verify.day == lunarDay &&
-            verify.month == lunarMonth &&
-            verify.year == lunarYear &&
-            verify.isLeap == isLeap
-        ) {
-            candidate
-        } else {
-            null
-        }
+        return candidate.takeIf { verify.matches(lunarDay, lunarMonth, lunarYear, isLeap) }
     }
+
+    private fun LunarDate.matches(
+        expectedDay: Int,
+        expectedMonth: Int,
+        expectedYear: Int,
+        expectedLeap: Boolean,
+    ): Boolean = day == expectedDay && month == expectedMonth && year == expectedYear && isLeap == expectedLeap
 
     /**
      * Convenience converter that falls back day 30 -> day 29 on 29-day months (e.g., Giao Thừa in tháng Chạp thiếu).

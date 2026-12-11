@@ -54,7 +54,8 @@ fun LichVanNienNavHost(
 
             TopDestination.Settings -> UpcomingPhaseStub(
                 title = "Cài đặt & Giao diện",
-                subtitle = "Kho 49 chủ đề và tuỳ chỉnh chi tiết sẽ ra mắt ở Phase 54. Bạn có thể đổi nhanh Giấy Dó / Lịch Bloc / Mực Đêm ngay trong nút ☰ ở màn Hôm nay.",
+                subtitle = "Kho 49 chủ đề và tuỳ chỉnh chi tiết sẽ ra mắt ở Phase 54. " +
+                    "Bạn có thể đổi nhanh Giấy Dó / Lịch Bloc / Mực Đêm ngay trong nút ☰ ở màn Hôm nay.",
             )
         }
     }

@@ -77,58 +77,89 @@ object ThemeValidator {
                 warnings += "ERR_GRID_TOO_MANY"
                 break
             }
-            if (knownTypes.isNotEmpty() && raw.type !in knownTypes) {
-                warnings += "WARN_COMPONENT_UNKNOWN:${raw.type}"
-                continue
+            val block = validateSingleBlock(raw, slots, rules, knownTypes, occupied, warnings)
+            if (block != null) {
+                markOccupied(block, occupied)
+                accepted += block
             }
-            val col = raw.col ?: continue
-            val row = raw.row ?: continue
-            val colSpan = (raw.colSpan ?: 1).coerceAtLeast(1)
-            val rowSpan = (raw.rowSpan ?: 1).coerceAtLeast(1)
-
-            if (col < 0 || row < 0 || col + colSpan > cols || row + rowSpan > maxRows) {
-                warnings += "ERR_GRID_OUT_OF_BOUNDS:${raw.type}"
-                continue
-            }
-            if (touchesForbidden(col, row, colSpan, rowSpan, slots.grid.forbidden)) {
-                warnings += "ERR_GRID_FORBIDDEN_CELL:${raw.type}"
-                continue
-            }
-            if (overlapsOccupied(col, row, colSpan, rowSpan, occupied)) {
-                warnings += "ERR_GRID_OVERLAP:${raw.type}"
-                continue
-            }
-
-            for (r in row until row + rowSpan) {
-                for (c in col until col + colSpan) {
-                    occupied[r][c] = true
-                }
-            }
-
-            val st = raw.style
-            val scale = st?.scale?.let { clampDouble("component.style.scale", it, rules, warnings) } ?: 1f
-            val opacity = st?.opacity?.let { clampDouble("component.style.opacity", it, rules, warnings) } ?: 1f
-            val font = st?.font?.let { validateFontSlug(it, "inter", slots, warnings) }
-            val rotation = if (raw.type == "divider" || raw.type == "spacer") 0 else snapRotation(st?.rotation)
-
-            accepted += GridBlock(
-                type = raw.type,
-                col = col,
-                row = row,
-                colSpan = colSpan,
-                rowSpan = rowSpan,
-                colorToken = st?.color,
-                fontSlug = font,
-                scale = scale,
-                weight = st?.weight,
-                opacity = opacity,
-                align = st?.align ?: "center",
-                rotationDeg = rotation,
-                thicknessDp = st?.thickness?.toFloat()?.coerceIn(0.5f, 4f) ?: 1f,
-                src = st?.src,
-            )
         }
         return accepted
+    }
+
+    private fun validateSingleBlock(
+        raw: RawComponentBlock,
+        slots: SlotsSpec,
+        rules: ThemeRulesSpec,
+        knownTypes: Map<String, ComponentSpec>,
+        occupied: Array<BooleanArray>,
+        warnings: MutableList<String>,
+    ): GridBlock? {
+        if (knownTypes.isNotEmpty() && raw.type !in knownTypes) {
+            warnings += "WARN_COMPONENT_UNKNOWN:${raw.type}"
+            return null
+        }
+        val col = raw.col ?: return null
+        val row = raw.row ?: return null
+        val colSpan = (raw.colSpan ?: 1).coerceAtLeast(1)
+        val rowSpan = (raw.rowSpan ?: 1).coerceAtLeast(1)
+
+        val placementErr = placementError(raw.type, col, row, colSpan, rowSpan, slots.grid, occupied)
+        if (placementErr != null) {
+            warnings += placementErr
+            return null
+        }
+
+        val st = raw.style
+        val scale = st?.scale?.let { clampDouble("component.style.scale", it, rules, warnings) } ?: 1f
+        val opacity = st?.opacity?.let { clampDouble("component.style.opacity", it, rules, warnings) } ?: 1f
+        val font = st?.font?.let { validateFontSlug(it, "inter", slots, warnings) }
+        val rotation = if (raw.type == "divider" || raw.type == "spacer") 0 else snapRotation(st?.rotation)
+
+        return GridBlock(
+            type = raw.type,
+            col = col,
+            row = row,
+            colSpan = colSpan,
+            rowSpan = rowSpan,
+            colorToken = st?.color,
+            fontSlug = font,
+            scale = scale,
+            weight = st?.weight,
+            opacity = opacity,
+            align = st?.align ?: "center",
+            rotationDeg = rotation,
+            thicknessDp = st?.thickness?.toFloat()?.coerceIn(0.5f, 4f) ?: 1f,
+            src = st?.src,
+        )
+    }
+
+    private fun placementError(
+        type: String,
+        col: Int,
+        row: Int,
+        colSpan: Int,
+        rowSpan: Int,
+        grid: GridSpec,
+        occupied: Array<BooleanArray>,
+    ): String? = when {
+        isOutOfBounds(col, row, colSpan, rowSpan, grid) -> "ERR_GRID_OUT_OF_BOUNDS:$type"
+        touchesForbidden(col, row, colSpan, rowSpan, grid.forbidden) -> "ERR_GRID_FORBIDDEN_CELL:$type"
+        overlapsOccupied(col, row, colSpan, rowSpan, occupied) -> "ERR_GRID_OVERLAP:$type"
+        else -> null
+    }
+
+    private fun isOutOfBounds(col: Int, row: Int, colSpan: Int, rowSpan: Int, grid: GridSpec): Boolean {
+        val negative = col < 0 || row < 0
+        val overflow = col + colSpan > grid.cols || row + rowSpan > grid.maxRows
+        return negative || overflow
+    }
+
+    private fun markOccupied(block: GridBlock, occupied: Array<BooleanArray>) {
+        for (r in block.row until block.row + block.rowSpan) {
+            for (c in block.col until block.col + block.colSpan) {
+                occupied[r][c] = true
+            }
+        }
     }
 
     private fun touchesForbidden(
