@@ -1,4 +1,4 @@
-name: Release Build (Main/Master — APK + iOS IPA/APP)
+name: Release
 
 on:
   push:
@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   build-android:
-    name: Build Android APK (Ubuntu 1x)
+    name: Android APK
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -52,7 +52,7 @@ jobs:
           retention-days: 14
 
   build-ios:
-    name: Build iOS Unsigned IPA & APP (macOS 10x — runs only after Android passes)
+    name: iOS IPA
     needs: build-android
     if: ${{ github.event_name == 'push' || inputs.build_ios == true }}
     runs-on: macos-15
