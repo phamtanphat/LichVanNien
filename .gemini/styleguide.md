@@ -22,3 +22,8 @@
 
 ## Testing (AAA Standard)
 - Unit tests MUST follow strict **Arrange – Act – Assert** structure with isolated, single-behavior test cases covering boundary conditions, invalid inputs, and edge cases.
+
+## Git Commit & PR History Rules
+- Follow Conventional Commits: `<type>(<scope>): [P<XX>] <short English summary>` (allowed types: `feat`, `fix`, `test`, `refactor`, `build`, `ci`, `docs`, `perf`, `chore`; omit `[P<XX>]` for cross-phase infra/CI).
+- Merge `phase/XX-*` → `develop` using **Squash and merge** (1 clean commit per phase on `develop`).
+- Merge `develop` → `main` using **Create a merge commit** to preserve release milestones.

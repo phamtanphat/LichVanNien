@@ -18,7 +18,7 @@
 ## Pillar 2 — DESIGN (Visual System, Tokens & Screen Mockups)
 | Document | Purpose |
 |---|---|
-| [design-system/lich-van-nien/MASTER.md](../design-system/lich-van-nien/MASTER.md) | Global visual tokens (11 semantic colors, `Playfair Display` + `Be Vietnam Pro`, `10sp` floor, `48dp` targets, zero emojis). |
+| [design-system/lich-van-nien/MASTER.md](../design-system/lich-van-nien/MASTER.md) | Global visual tokens (11 semantic colors, `Inter` default sans-serif + heritage presets, `10sp` floor, `48dp` targets, zero emojis). |
 | [design-system/lich-van-nien/preview/screen-flow-mindmap.md](../design-system/lich-van-nien/preview/screen-flow-mindmap.md) | Visual Mermaid **Mind Map** of entry flows + links to all **66 standalone screen HTML mockups** (`screen-01..66.html`). |
 | `design-system/lich-van-nien/pages/*.md` | Per-screen design spec overrides (authored/refined when implementing each phase). |
 
@@ -37,4 +37,10 @@
 1. Read **only** `plans/261210-2240-full-67-phases-plan/phase-NN-*.md` + its cited `openspec/specs/<domain>/spec.md`.
 2. Check visual layout in `design-system/lich-van-nien/MASTER.md` + `preview/screen-<N-1>-*.html`.
 3. Check navigation contract in `docs/screen-navigation-flow.md`.
-4. Build **strictly that 1 screen**, run `.\gradlew.bat :shared:testDebugUnitTest :androidApp:assembleDebug`, and stop.
+4. Build **strictly that 1 screen**, run `.\gradlew.bat detekt :shared:testDebugUnitTest :androidApp:assembleDebug`, and stop.
+
+---
+
+## Git Commit & Branching Convention
+- **Branches:** `phase/XX-<slug>` → PR (Squash & Merge) → `develop` → PR (Merge Commit) → `main` (triggers APK + iOS IPA/APP release build).
+- **Commit & PR Title:** `<type>(<scope>): [P<XX>] <short English summary>` (`feat`, `fix`, `test`, `refactor`, `build`, `ci`, `docs`, `perf`, `chore`), enforced automatically by `.github/workflows/ci-verify.yml`.
