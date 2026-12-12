@@ -25,5 +25,6 @@
 
 ## Git Commit & PR History Rules
 - Follow Conventional Commits: `<type>(<scope>): [P<XX>] <short English summary>` (allowed types: `feat`, `fix`, `test`, `refactor`, `build`, `ci`, `docs`, `perf`, `chore`; omit `[P<XX>]` for cross-phase infra/CI).
+- **PR Size Limit:** Keep every PR `<= 100` changed files and `<= 10,000` changed lines (`+additions/-deletions`); split larger work into smaller PRs (only bootstrap/release PRs with `allow-large-pr` label are exempt).
 - Merge `phase/XX-*` → `develop` using **Squash and merge** (1 clean commit per phase on `develop`).
 - Merge `develop` → `main` using **Create a merge commit** to preserve release milestones.

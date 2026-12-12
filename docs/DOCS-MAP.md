@@ -44,3 +44,4 @@
 ## Git Commit & Branching Convention
 - **Branches:** `phase/XX-<slug>` → PR (Squash & Merge) → `develop` → PR (Merge Commit) → `main` (triggers APK + iOS IPA/APP release build).
 - **Commit & PR Title:** `<type>(<scope>): [P<XX>] <short English summary>` (`feat`, `fix`, `test`, `refactor`, `build`, `ci`, `docs`, `perf`, `chore`), enforced automatically by `.github/workflows/ci-verify.yml`.
+- **PR Size Limit:** `<= 100` changed files and `<= 10,000` changed lines per PR, enforced by `CI / PR Size` (`allow-large-pr` label exempts bootstrap/release PRs only).

@@ -58,9 +58,39 @@ jobs:
           done < <(git log --format="%h %s" "$BASE_SHA..$HEAD_SHA")
           echo "All commit messages and PR title passed Conventional Commits check."
 
+  pr-size:
+    name: PR Size
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify PR is <= 100 files and <= 10,000 lines
+        env:
+          CHANGED_FILES: ${{ github.event.pull_request.changed_files }}
+          ADDITIONS: ${{ github.event.pull_request.additions }}
+          DELETIONS: ${{ github.event.pull_request.deletions }}
+          HAS_EXEMPTION: ${{ contains(github.event.pull_request.labels.*.name, 'allow-large-pr') }}
+        run: |
+          TOTAL_LINES=$((ADDITIONS + DELETIONS))
+          echo "PR stats: files=$CHANGED_FILES (max 100), lines=$TOTAL_LINES (+$ADDITIONS/-$DELETIONS, max 10000)"
+          if [ "$HAS_EXEMPTION" = "true" ]; then
+            echo "::warning::PR Size limit bypassed via 'allow-large-pr' label."
+            exit 0
+          fi
+          FAILED=0
+          if [ "$CHANGED_FILES" -gt 100 ]; then
+            echo "::error::PR changes $CHANGED_FILES files, exceeding the 100-file limit. Split into smaller PRs."
+            FAILED=1
+          fi
+          if [ "$TOTAL_LINES" -gt 10000 ]; then
+            echo "::error::PR changes $TOTAL_LINES lines, exceeding the 10,000-line limit. Split into smaller PRs."
+            FAILED=1
+          fi
+          exit $FAILED
+
   detekt-lint:
     name: Detekt
-    needs: commit-lint
+    needs: [commit-lint, pr-size]
     if: ${{ !failure() && !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -84,7 +114,7 @@ jobs:
 
   unit-tests:
     name: Unit Tests
-    needs: commit-lint
+    needs: [commit-lint, pr-size]
     if: ${{ !failure() && !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -116,7 +146,7 @@ jobs:
 
   android-compile:
     name: Android Compile
-    needs: commit-lint
+    needs: [commit-lint, pr-size]
     if: ${{ !failure() && !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
