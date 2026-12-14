@@ -3,19 +3,19 @@ title: "Lich Van Nien: Full 67-Phase Single-Screen Master Implementation Plan"
 description: "Deliver the entire Lich Van Nien KMP/CMP application across 67 sequential vertical phases (Phase 01 KMP foundation + 66 single-screen phases), each shipping Design spec, HTML preview, minimal domain/data slice, Compose UI, and passing tests."
 status: in-progress
 priority: P1
-branch: main
+branch: develop
 tags: [feature, infra, database, frontend, design]
 blockedBy: []
 blocks: []
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-14
 ---
 
 # Lich Van Nien — Full 67-Phase Master Plan (1 Phase = 1 Screen)
 
 ## Overview
 
-Unified technical plan for **Lich Van Nien** (Kotlin Multiplatform + Compose Multiplatform targeting Android & iOS) aligned 1-to-1 with [docs/roadmap-all-screens.md](../../docs/roadmap-all-screens.md). **Phase 01** established the KMP build matrix and bundled assets (`Completed`). Every phase from **Phase 02 to Phase 67** builds **strictly 1 screen** (66 screens total) as a self-contained vertical slice.
+Unified technical plan for **Lich Van Nien** (Kotlin Multiplatform + Compose Multiplatform targeting Android & iOS) aligned 1-to-1 with [docs/roadmap-all-screens.md](../../docs/roadmap-all-screens.md). **Phase 01** (KMP build matrix & assets) and **Phase 02** (Screen 01 Today Tear-Off + shared viewport-driven `AutoLayout` + Detekt & CI) are `Completed`. Every phase from **Phase 02 to Phase 67** builds **strictly 1 screen** (66 screens total) as a self-contained vertical slice.
 
 ## Delivery Contract (Mandatory for Phases 02–67)
 

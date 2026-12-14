@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P1 (First runnable user-facing screen — `TopDestination.Today`)
-- **Status:** Completed (verified: `:shared:testDebugUnitTest` 44/44 AAA pass, `:androidApp:assembleDebug` BUILD SUCCESSFUL)
+- **Status:** Completed (verified: `:shared:testDebugUnitTest` 48/48 pass including `AutoLayoutTest`, `detekt` clean, `:androidApp:assembleDebug` BUILD SUCCESSFUL, CI green)
 - **Complexity:** L
 - **Blocked By:** Phase 01
 - **Blocks:** Phase 03
@@ -32,9 +32,9 @@
   - Toggleable `12×24` grid + `2×2` forbidden zone overlay (`☰`, `↑`).
   - Prev/Next day swipe simulation, Leap month badge (`Tháng 6 Nhuận`), Taboo day tag (`Tam Nương`), and `TodayToolsSheet` drawer preview.
 - **Design Sign-Off Checklist:**
-  - [ ] Primary text WCAG AA contrast `>= 4.5:1` across `giay-do`, `lich-bloc`, `muc-dem`.
-  - [ ] Zero emojis as icons; vector icons only; `>= 48dp` hit targets on `☰`, `↑`, `"Hôm nay"`, and day steppers.
-  - [ ] No text clipping at `fontScale = 1.3x` or `10.sp` floor violations.
+  - [x] Primary text WCAG AA contrast `>= 4.5:1` across `giay-do`, `lich-bloc`, `muc-dem` (verified by `OkLabAndValidatorTest`).
+  - [x] Zero emojis as icons; vector icons only; `>= 48dp` hit targets on `☰`, `↑`, `"Hôm nay"`, and day steppers (enforced via `AutoLayout.minTouchTarget` & `AutoLayoutTest`).
+  - [x] No text clipping at `fontScale = 1.3x` or `10.sp` floor violations (enforced via `GridRowSolver` Row Growth Law & `AutoLayout.sp()`).
 
 ## Requirements
 ### Functional
@@ -90,6 +90,7 @@ flowchart LR
 - **Create (Theme, Shell & Screen 01 UI):**
   - `c:\Users\PC\Desktop\LichVanNien\shared\src\commonMain\kotlin\app\lichvannien\ui\theme\{LichVanNienTheme,LichTypography,PaperTexture,TornPaper}.kt`
   - `c:\Users\PC\Desktop\LichVanNien\shared\src\commonMain\kotlin\app\lichvannien\ui\common\LichIcons.kt`
+  - `c:\Users\PC\Desktop\LichVanNien\shared\src\commonMain\kotlin\app\lichvannien\ui\layout\AutoLayout.kt` (viewport-driven responsive spacing, sizing, typography scale, tablet `SideNavRail` & `tabletBlocks`)
   - `c:\Users\PC\Desktop\LichVanNien\shared\src\commonMain\kotlin\app\lichvannien\ui\nav\{Destinations,DateJumpState,StartGate,AdaptiveNavChrome,LichVanNienNavHost}.kt`
   - `c:\Users\PC\Desktop\LichVanNien\shared\src\commonMain\kotlin\app\lichvannien\di\AppModule.kt`
   - `c:\Users\PC\Desktop\LichVanNien\shared\src\commonMain\kotlin\app\lichvannien\ui\today\{TodayUiState,TodayViewModel,GridRowSolver,LayoutRenderer,DayComponents,TodayToolsSheet,TodayPane,TodayScreen}.kt`
@@ -98,7 +99,11 @@ flowchart LR
   - `c:\Users\PC\Desktop\LichVanNien\shared\src\commonTest\kotlin\app\lichvannien\data\settings\SettingsRepositoryTest.kt`
   - `c:\Users\PC\Desktop\LichVanNien\shared\src\commonTest\kotlin\app\lichvannien\core\lunar\LunarMathGoldenTest.kt`
   - `c:\Users\PC\Desktop\LichVanNien\shared\src\androidUnitTest\kotlin\app\lichvannien\core\theme\ThemeResolverAndMigrationTest.kt`
+  - `c:\Users\PC\Desktop\LichVanNien\shared\src\commonTest\kotlin\app\lichvannien\ui\layout\AutoLayoutTest.kt`
   - `c:\Users\PC\Desktop\LichVanNien\shared\src\commonTest\kotlin\app\lichvannien\ui\today\{GridRowSolverTest,TodayViewModelTest}.kt`
+- **Create (Quality & CI):**
+  - `c:\Users\PC\Desktop\LichVanNien\config\detekt\detekt.yml`
+  - `c:\Users\PC\Desktop\LichVanNien\.github\workflows\{ci-verify.yml,release-build.yml}`
 
 ## Implementation Steps
 1. **Design First:** Refine `pages/01-today.md` and build `preview/screen-01-today.html`; verify layout, `12×24` forbidden corners, and 3 presets visually.
@@ -116,7 +121,8 @@ flowchart LR
 - [x] Implement core `core.lunar` (`1900..2199` UTC+7) and pass 109,573-day `LunarMathGoldenTest`
 - [x] Implement `core.theme` (`GridMigration`, `OkLab`, 49 builtins) + Compose Theme + Koin + NavShell
 - [x] Implement `TodayScreen` (`12×24` `LayoutRenderer`, `HorizontalPager`, 15 slots, `TodayViewModel`)
-- [x] Pass `GridRowSolverTest`, `TodayViewModelTest`, `:shared:testDebugUnitTest`, and `:androidApp:assembleDebug`
+- [x] Extract shared viewport-driven `AutoLayout` (`ProvideAutoLayout`, `LocalAutoLayout`) for Android & iOS phone/tablet with zero hardcoded UI dimensions
+- [x] Pass `AutoLayoutTest`, `GridRowSolverTest`, `TodayViewModelTest`, `:shared:testDebugUnitTest` (48/48), `detekt`, and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `.\gradlew.bat :shared:testDebugUnitTest` passes `StaticContentRepositoryTest` (`< 100ms`, 74 holidays, zero `app-cu`), `SettingsRepositoryTest`, `LunarMathGoldenTest` (all 109,573 days `1900..2199`, Tết `1968-01-30` & `2026-02-17`, Leap 6/2025, 2033), `ThemeResolverAndMigrationTest` (49/49 themes), `GridRowSolverTest`, and `TodayViewModelTest`.
