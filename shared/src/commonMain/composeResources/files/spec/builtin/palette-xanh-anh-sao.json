@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "id": "palette-xanh-anh-sao",
+  "name": {
+    "vi": "Xanh cổ vịt",
+    "en": "Starlit Green"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Xanh cổ vịt, phối mực tương phản cho tờ lịch.",
+    "en": "Starlit Green with contrasting calendar ink."
+  },
+  "isDark": true,
+  "basedOn": "giay-cu",
+  "topic": "mau-xiaomi",
+  "device": {
+    "platform": "android",
+    "manufacturer": "xiaomi",
+    "models": [
+      "Xiaomi 17 Ultra"
+    ],
+    "priority": 0
+  },
+  "colors": {
+    "paper": "#0A5853",
+    "paperShade": "#044642",
+    "ink": "#F5F6E9",
+    "inkFaint": "#CBDACA",
+    "vermilion": "#FFD09C",
+    "seal": "#FFC9B4",
+    "jade": "#C6E7CF",
+    "gold": "#E6D596",
+    "divider": "#2E726B",
+    "surface": "#0F5D57",
+    "onSurface": "#F5F6E9"
+  },
+  "texture": {
+    "grainAlpha": 0.025,
+    "stainAlpha": 0,
+    "inkBleed": 0.15,
+    "tornEdge": false
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 8
+  }
+}

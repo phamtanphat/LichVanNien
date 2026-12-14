@@ -1,0 +1,193 @@
+{
+  "note": "Ô chứa và danh mục thành phần của màn Hôm nay. Nguồn sự thật DÙNG CHUNG cho app (Kotlin) và web (JS). Xem docs/THEME_FORMAT.md §5. | 2026-08-30: them 'patterns' — hoa van lap do APP VE BANG MA, khong phai anh.",
+  "formatVersion": 1,
+  "screens": {
+    "today": {
+      "slots": [
+        {
+          "id": "header",
+          "min": 0,
+          "max": 2
+        },
+        {
+          "id": "hero",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "id": "lunar",
+          "min": 0,
+          "max": 2
+        },
+        {
+          "id": "info",
+          "min": 0,
+          "max": 7
+        },
+        {
+          "id": "footer",
+          "min": 0,
+          "max": 2
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "day-number",
+      "action": "OPEN_DAY_DETAIL",
+      "slots": [
+        "hero"
+      ]
+    },
+    {
+      "type": "weekday",
+      "action": "NONE",
+      "slots": [
+        "header",
+        "lunar"
+      ]
+    },
+    {
+      "type": "month-year",
+      "action": "GO_TO_DATE",
+      "slots": [
+        "header",
+        "footer"
+      ]
+    },
+    {
+      "type": "lunar-date",
+      "action": "OPEN_DAY_DETAIL",
+      "slots": [
+        "lunar",
+        "info"
+      ]
+    },
+    {
+      "type": "lunar-day-number",
+      "action": "OPEN_DAY_DETAIL",
+      "slots": [
+        "lunar",
+        "info"
+      ]
+    },
+    {
+      "type": "can-chi",
+      "action": "OPEN_DAY_DETAIL",
+      "slots": [
+        "lunar",
+        "info"
+      ]
+    },
+    {
+      "type": "holiday-banner",
+      "action": "OPEN_HOLIDAY",
+      "slots": [
+        "header",
+        "lunar",
+        "info"
+      ]
+    },
+    {
+      "type": "solar-term",
+      "action": "OPEN_DAY_DETAIL",
+      "slots": [
+        "info"
+      ]
+    },
+    {
+      "type": "good-hours",
+      "action": "OPEN_HOURS",
+      "slots": [
+        "info"
+      ]
+    },
+    {
+      "type": "quote",
+      "action": "OPEN_QUOTES",
+      "slots": [
+        "info",
+        "footer"
+      ]
+    },
+    {
+      "type": "event-list",
+      "action": "OPEN_EVENTS",
+      "slots": [
+        "info"
+      ]
+    },
+    {
+      "type": "task-list",
+      "action": "OPEN_TODOS",
+      "slots": [
+        "info"
+      ]
+    },
+    {
+      "type": "image",
+      "action": "NONE",
+      "slots": [
+        "header",
+        "info",
+        "footer"
+      ]
+    },
+    {
+      "type": "divider",
+      "action": "NONE",
+      "slots": [
+        "header",
+        "hero",
+        "lunar",
+        "info",
+        "footer"
+      ]
+    },
+    {
+      "type": "spacer",
+      "action": "NONE",
+      "slots": [
+        "header",
+        "hero",
+        "lunar",
+        "info",
+        "footer"
+      ]
+    }
+  ],
+  "fonts": [
+    "be-vietnam-pro",
+    "playfair-display",
+    "bitter",
+    "dancing-script",
+    "josefin-sans",
+    "lora",
+    "montserrat",
+    "quicksand",
+    "prata",
+    "charm",
+    "pacifico"
+  ],
+  "colorTokens": [
+    "paper",
+    "paperShade",
+    "ink",
+    "inkFaint",
+    "vermilion",
+    "seal",
+    "jade",
+    "gold",
+    "divider",
+    "surface",
+    "onSurface"
+  ],
+  "patterns": [
+    "hoi-van",
+    "song-nuoc",
+    "tram-cham",
+    "mat-vai",
+    "hoa-thi"
+  ]
+}

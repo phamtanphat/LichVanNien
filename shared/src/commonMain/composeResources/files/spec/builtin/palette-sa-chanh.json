@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "palette-sa-chanh",
+  "name": {
+    "vi": "Vàng chanh",
+    "en": "Lemongrass"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Vàng chanh, phối mực tương phản cho tờ lịch.",
+    "en": "Lemongrass with contrasting calendar ink."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "topic": "mau-pixel",
+  "device": {
+    "platform": "android",
+    "manufacturer": "google",
+    "models": [
+      "Pixel 10"
+    ],
+    "priority": 20
+  },
+  "colors": {
+    "paper": "#E6E4A6",
+    "paperShade": "#D2D08A",
+    "ink": "#2A2A14",
+    "inkFaint": "#61603A",
+    "vermilion": "#A03C22",
+    "seal": "#802E18",
+    "jade": "#4E6A3B",
+    "gold": "#8A6C16",
+    "divider": "#C9C67E",
+    "surface": "#F2F0BE",
+    "onSurface": "#2A2A14"
+  },
+  "texture": {
+    "grainAlpha": 0.05,
+    "stainAlpha": 0.03,
+    "inkBleed": 0.35,
+    "tornEdge": false,
+    "pattern": "hoa-thi",
+    "patternAlpha": 0.055,
+    "patternScale": 1.2
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 8
+  }
+}

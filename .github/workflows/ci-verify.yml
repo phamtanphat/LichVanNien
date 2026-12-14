@@ -1,0 +1,169 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [develop, main, master]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
+      - "plans/**"
+      - "design-system/**"
+      - ".gitignore"
+  push:
+    branches: [develop]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
+      - "plans/**"
+      - "design-system/**"
+      - ".gitignore"
+
+# Cancel outdated PR runs immediately when new commits are pushed (saves CI minutes)
+concurrency:
+  group: ci-verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  commit-lint:
+    name: Commit Lint
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify PR Title & Conventional Commits
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          PATTERN='^(feat|fix|test|refactor|build|ci|docs|perf|chore)(\([a-z0-9-]+\))?: .{3,96}$'
+          echo "Checking PR title: $PR_TITLE"
+          if ! echo "$PR_TITLE" | grep -Eq "$PATTERN"; then
+            echo "::error::PR title must match Conventional Commits: <type>(<scope>): [P<XX>] <summary>"
+            exit 1
+          fi
+          while IFS= read -r line; do
+            hash="${line%% *}"
+            subj="${line#* }"
+            if [[ "$subj" == Merge\ * ]]; then continue; fi
+            if ! echo "$subj" | grep -Eq "$PATTERN"; then
+              echo "::error::Commit $hash violates Conventional Commits: $subj"
+              exit 1
+            fi
+          done < <(git log --format="%h %s" "$BASE_SHA..$HEAD_SHA")
+          echo "All commit messages and PR title passed Conventional Commits check."
+
+  pr-size:
+    name: PR Size
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify PR is <= 100 files and <= 10,000 lines
+        env:
+          CHANGED_FILES: ${{ github.event.pull_request.changed_files }}
+          ADDITIONS: ${{ github.event.pull_request.additions }}
+          DELETIONS: ${{ github.event.pull_request.deletions }}
+          HAS_EXEMPTION: ${{ contains(github.event.pull_request.labels.*.name, 'allow-large-pr') }}
+        run: |
+          TOTAL_LINES=$((ADDITIONS + DELETIONS))
+          echo "PR stats: files=$CHANGED_FILES (max 100), lines=$TOTAL_LINES (+$ADDITIONS/-$DELETIONS, max 10000)"
+          if [ "$HAS_EXEMPTION" = "true" ]; then
+            echo "::warning::PR Size limit bypassed via 'allow-large-pr' label."
+            exit 0
+          fi
+          FAILED=0
+          if [ "$CHANGED_FILES" -gt 100 ]; then
+            echo "::error::PR changes $CHANGED_FILES files, exceeding the 100-file limit. Split into smaller PRs."
+            FAILED=1
+          fi
+          if [ "$TOTAL_LINES" -gt 10000 ]; then
+            echo "::error::PR changes $TOTAL_LINES lines, exceeding the 10,000-line limit. Split into smaller PRs."
+            FAILED=1
+          fi
+          exit $FAILED
+
+  detekt-lint:
+    name: Detekt
+    needs: [commit-lint, pr-size]
+    if: ${{ !failure() && !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Set up Gradle with cache
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: ${{ github.ref != 'refs/heads/develop' }}
+
+      - name: Run Detekt (Android, iOS & Shared)
+        run: chmod +x gradlew && ./gradlew detekt --no-daemon --console=plain
+
+  unit-tests:
+    name: Unit Tests
+    needs: [commit-lint, pr-size]
+    if: ${{ !failure() && !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Set up Gradle with cache
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: ${{ github.ref != 'refs/heads/develop' }}
+
+      - name: Run Shared Unit Tests
+        run: chmod +x gradlew && ./gradlew :shared:testDebugUnitTest --no-daemon --console=plain
+
+      - name: Upload test report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unit-test-report
+          path: shared/build/reports/tests/testDebugUnitTest/
+          retention-days: 5
+
+  android-compile:
+    name: Android Compile
+    needs: [commit-lint, pr-size]
+    if: ${{ !failure() && !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Set up Gradle with cache
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: ${{ github.ref != 'refs/heads/develop' }}
+
+      - name: Compile Android App
+        run: chmod +x gradlew && ./gradlew :androidApp:compileDebugKotlin --no-daemon --console=plain

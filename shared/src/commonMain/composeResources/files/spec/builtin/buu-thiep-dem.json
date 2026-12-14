@@ -1,0 +1,15 @@
+{
+  "formatVersion": 2,
+  "id": "buu-thiep-dem",
+  "name": { "vi": "Bưu thiếp đêm", "en": "Postcard Night" },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": { "vi": "Bố cục Bưu thiếp trên nền tối.", "en": "The Postcard layout on a dark ground." },
+  "isDark": true,
+  "basedOn": "buu-thiep",
+  "colors": {
+    "paper": "#18140F", "paperShade": "#201A14", "ink": "#EFE6D6", "inkFaint": "#A69B8C",
+    "vermilion": "#DC7A5E", "seal": "#C9745D", "jade": "#8DB79A", "gold": "#D0AC5C",
+    "divider": "#3B342A", "surface": "#201B16", "onSurface": "#EFE6D6"
+  }
+}

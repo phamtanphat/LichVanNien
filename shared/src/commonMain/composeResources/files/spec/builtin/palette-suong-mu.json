@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "palette-suong-mu",
+  "name": {
+    "vi": "Sương mù",
+    "en": "Fog"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Sương mù, phối mực tương phản cho tờ lịch.",
+    "en": "Fog with contrasting calendar ink."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "topic": "mau-pixel",
+  "device": {
+    "platform": "android",
+    "manufacturer": "google",
+    "models": [
+      "Pixel 11 Pro"
+    ],
+    "priority": 0
+  },
+  "colors": {
+    "paper": "#D2DBD9",
+    "paperShade": "#BDC7C5",
+    "ink": "#23282A",
+    "inkFaint": "#575F61",
+    "vermilion": "#9D4037",
+    "seal": "#822F27",
+    "jade": "#476457",
+    "gold": "#8E7233",
+    "divider": "#B7C2C0",
+    "surface": "#E2E9E8",
+    "onSurface": "#23282A"
+  },
+  "texture": {
+    "grainAlpha": 0.04,
+    "stainAlpha": 0.02,
+    "inkBleed": 0.3,
+    "tornEdge": false,
+    "pattern": "song-nuoc",
+    "patternAlpha": 0.045,
+    "patternScale": 1.5
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 8
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "formatVersion": 2,
+  "id": "poster-dem",
+  "name": { "vi": "Poster đêm", "en": "Poster Night" },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": { "vi": "Bố cục Poster trên nền tối.", "en": "The Poster layout on a dark ground." },
+  "isDark": true,
+  "basedOn": "poster",
+  "colors": {
+    "paper": "#15120F", "paperShade": "#1C1814", "ink": "#F2EBDF", "inkFaint": "#AAA093",
+    "vermilion": "#E0705E", "seal": "#CF6D60", "jade": "#86B597", "gold": "#D2AE5A",
+    "divider": "#3A332B", "surface": "#1E1A16", "onSurface": "#F2EBDF"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "formatVersion": 1,
+  "id": "muc-dem",
+  "name": { "vi": "Mực đêm", "en": "Night Ink" },
+  "author": "Lunaya",
+  "license": "app-builtin",
+  "description": { "vi": "Nền tối, chữ kem, đỏ dịu mắt. Dùng ban đêm." },
+  "isDark": true,
+  "basedOn": "giay-cu",
+  "colors": {
+    "paper": "#1A1714", "paperShade": "#221E1A", "ink": "#EDE4D3", "inkFaint": "#9A9086",
+    "vermilion": "#D7715F", "seal": "#D76E70", "jade": "#7FA88C", "gold": "#C9A227",
+    "divider": "#3A332C", "surface": "#211C18", "onSurface": "#EDE4D3"
+  },
+  "texture": { "grainAlpha": 0.05, "stainAlpha": 0.02, "inkBleed": 0.4, "tornEdge": true }
+}

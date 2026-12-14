@@ -1,0 +1,1435 @@
+{
+ "note": "Dữ liệu gốc từ key 'data' gồm mảng 12 tháng, mỗi phần tử của mỗi tháng là 2 mảng CAN va CHI",
+ "data": [
+  {
+   "can": [
+    [
+     "Trùng Tang"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Trùng Phục"
+    ],
+    [],
+    [],
+    []
+   ],
+   "chi": [
+    [
+     "Thiên Ngục",
+     "Thiên Hỏa (Xấu về lợp nhà)",
+     "Phi Ma Sát",
+     "Lỗ Ban Sát (Kỵ khởi tạo)"
+    ],
+    [
+     "Hoang Vu",
+     "Địa Tặc",
+     "Hỏa Tai",
+     "Nguyệt Hư",
+     "Tứ Thời Cô Quả (Kỵ giá thú)"
+    ],
+    [
+     "Thổ Phủ (Kỵ xây dựng, động thổ)",
+     "Lục Bất Thành (Xấu đối với xây dựng)",
+     "Vãng Vong",
+     "Lôi Công (Xấu với xây dựng nhà cửa)",
+     "Dương Thác"
+    ],
+    [
+     "Chu Tước Hắc Đạo (Kỵ nhập trạch, khai trương)",
+     "Nguyệt Kiến Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     "Thổ Ôn",
+     "Thiên Tặc",
+     "Cửu Không",
+     "Quả Tú (Xấu với giá thú)",
+     "Phủ Đẩu Dát (Kỵ khởi tạo)",
+     "Tam Tang",
+     "Không Phòng (Kỵ giá thú)"
+    ],
+    [
+     "Thiên Cương",
+     "Tiểu Hồng Sa",
+     "Tiểu Hao (Xấu về kinh doanh, cầu tài)",
+     "Hoang Vu",
+     "Nguyệt Hỏa",
+     "Thần Cách (Kỵ tế tự)",
+     "Băng Tiêu Ngọa Hãm",
+     "Sát Chủ",
+     "Nguyệt Hình",
+     "Ngũ Hư"
+    ],
+    [
+     "Đại Hao",
+     "Hoàng Sa (Xấu đối với xuất hành)",
+     "Ngũ Quỷ (Kỵ xuất hành)",
+     "Bạch Hổ (Kỵ mai táng)",
+     "Tội Chỉ"
+    ],
+    [
+     "Thiên Ôn (Kỵ xây dựng)"
+    ],
+    [
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)"
+    ],
+    [
+     "Thiên Lại",
+     "Hoang Vu",
+     "Nhân Cách (Xấu đối với giá thú, khởi tạo)",
+     "Huyền Vũ (Kỵ mai táng)",
+     "Ly Sàng (Kỵ giá thú)"
+    ],
+    [
+     "Thụ Tử",
+     "Nguyệt Yếm Đại Họa",
+     "Cô Thần (Xấu với giá thú)",
+     "Quỷ Khốc (Xấu với tế tự, mai táng)"
+    ],
+    [
+     "Hà Khôi Cẩu Giảo",
+     "Địa Phá (Kỵ xây dựng)"
+    ]
+   ],
+   "can_chi": [
+    [
+     0,
+     2,
+     "Dương Thác"
+    ],
+    [
+     1,
+     3,
+     "Thiên Địa Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     1,
+     7,
+     "Tứ Thời Đại Mộ (Kỵ an táng)"
+    ],
+    [
+     6,
+     10,
+     "Âm Thác"
+    ],
+    [
+     9,
+     3,
+     "Thiên Địa Chính Chuyển (Kỵ động thổ)"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [],
+    [
+     "Trùng Tang"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Trùng Phục"
+    ],
+    [],
+    []
+   ],
+   "chi": [
+    [
+     "Thiên Cương",
+     "Địa Phá (Kỵ xây dựng)",
+     "Địa Tặc",
+     "Băng Tiêu Ngọa Hãm",
+     "Sát Chủ",
+     "Nguyệt Hình",
+     "Tội Chỉ",
+     "Lỗ Ban Sát (Kỵ khởi tạo)"
+    ],
+    [
+     "Hoang Vu",
+     "Cửu Không",
+     "Tứ Thời Cô Quả (Kỵ giá thú)"
+    ],
+    [
+     "Hoàng Sa (Xấu đối với xuất hành)",
+     "Ngũ Quỷ (Kỵ xuất hành)"
+    ],
+    [
+     "Thiên Hỏa (Xấu về lợp nhà)",
+     "Thổ Phủ (Kỵ xây dựng, động thổ)",
+     "Thần Cách (Kỵ tế tự)",
+     "Nguyệt Kiến Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     "Thụ Tử",
+     "Nguyệt Hỏa",
+     "Phủ Đẩu Dát (Kỵ khởi tạo)",
+     "Tam Tang"
+    ],
+    [
+     "Thổ Ôn",
+     "Hoang Vu",
+     "Vãng Vong",
+     "Chu Tước Hắc Đạo (Kỵ nhập trạch, khai trương)",
+     "Câu Trận (Kỵ mai táng)",
+     "Quả Tú (Xấu với giá thú)",
+     "Không Phòng (Kỵ giá thú)"
+    ],
+    [
+     "Thiên Lại",
+     "Tiểu Hao (Xấu về kinh doanh, cầu tài)",
+     "Lục Bất Thành (Xấu đối với xây dựng)",
+     "Hà Khôi Cẩu Giảo"
+    ],
+    [
+     "Đại Hao",
+     "Hỏa Tai",
+     "Nhân Cách (Xấu đối với giá thú, khởi tạo)"
+    ],
+    [
+     "Kiếp Sát",
+     "Bạch Hổ (Kỵ mai táng)"
+    ],
+    [
+     "Tiểu Hồng Sa",
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Hoang Vu",
+     "Thiên Tặc",
+     "Nguyệt Yếm Đại Họa",
+     "Phi Ma Sát",
+     "Ngũ Hư",
+     "Thiên Ngục"
+    ],
+    [
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Thiên Ôn (Kỵ xây dựng)",
+     "Nguyệt Hư",
+     "Quỷ Khốc (Xấu với tế tự, mai táng)"
+    ],
+    [
+     "Cô Thần (Xấu với giá thú)"
+    ]
+   ],
+   "can_chi": [
+    [
+     1,
+     3,
+     "Thiên Địa Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     1,
+     7,
+     "Tứ Thời Đại Mộ (Kỵ an táng)"
+    ],
+    [
+     1,
+     3,
+     "Dương Thác"
+    ],
+    [
+     7,
+     9,
+     "Âm Thác"
+    ],
+    [
+     9,
+     3,
+     "Thiên Địa Chính Chuyển (Kỵ động thổ)"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Trùng Tang",
+     "Trùng Phục"
+    ],
+    [],
+    [],
+    [
+     "Trùng Phục"
+    ],
+    []
+   ],
+   "chi": [
+    [
+     "Hoàng Sa (Xấu đối với xuất hành)",
+     "Cô Thần (Xấu với giá thú)",
+     "Lỗ Ban Sát (Kỵ khởi tạo)",
+     "Không Phòng (Kỵ giá thú)"
+    ],
+    [
+     "Tiểu Hồng Sa",
+     "Địa Phá (Kỵ xây dựng)",
+     "Hoang Vu",
+     "Thần Cách (Kỵ tế tự)",
+     "Băng Tiêu Ngọa Hãm",
+     "Hà Khôi Cẩu Giảo",
+     "Ngũ Hư"
+    ],
+    [
+     "Thiên Tặc",
+     "Hỏa Tai"
+    ],
+    [
+     "Thiên Lại",
+     "Nguyệt Hỏa",
+     "Câu Trận (Kỵ mai táng)",
+     "Nguyệt Kiến Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     "Thổ Phủ (Kỵ xây dựng, động thổ)",
+     "Thiên Ôn (Kỵ xây dựng)",
+     "Ngũ Quỷ (Kỵ xuất hành)",
+     "Nguyệt Hình",
+     "Phủ Đẩu Dát (Kỵ khởi tạo)",
+     "Tam Tang"
+    ],
+    [
+     "Kiếp Sát",
+     "Hoang Vu",
+     "Nhân Cách (Xấu đối với giá thú, khởi tạo)",
+     "Huyền Vũ (Kỵ mai táng)",
+     "Lôi Công (Xấu với xây dựng nhà cửa)"
+    ],
+    [
+     "Thiên Ngục",
+     "Thổ Ôn",
+     "Phi Ma Sát",
+     "Quả Tú (Xấu với giá thú)"
+    ],
+    [
+     "Thiên Cương",
+     "Tiểu Hao (Xấu về kinh doanh, cầu tài)",
+     "Nguyệt Hư",
+     "Chu Tước Hắc Đạo (Kỵ nhập trạch, khai trương)",
+     "Sát Chủ",
+     "Tội Chỉ"
+    ],
+    [
+     "Đại Hao",
+     "Nguyệt Yếm Đại Họa",
+     "Vãng Vong"
+    ],
+    [
+     "Hoang Vu"
+    ],
+    [
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Lục Bất Thành (Xấu đối với xây dựng)",
+     "Cửu Không",
+     "Bạch Hổ (Kỵ mai táng)",
+     "Quỷ Khốc (Xấu với tế tự, mai táng)"
+    ],
+    [
+     "Địa Tặc"
+    ]
+   ],
+   "can_chi": [
+    [
+     0,
+     4,
+     "Dương Thác"
+    ],
+    [
+     1,
+     3,
+     "Thiên Địa Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     1,
+     7,
+     "Tứ Thời Đại Mộ (Kỵ an táng)"
+    ],
+    [
+     6,
+     8,
+     "Âm Thác"
+    ],
+    [
+     9,
+     3,
+     "Thiên Địa Chính Chuyển (Kỵ động thổ)"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [],
+    [],
+    [
+     "Trùng Tang"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Trùng Phục"
+    ],
+    []
+   ],
+   "chi": [
+    [
+     "Thiên Lại",
+     "Hoang Vu",
+     "Bạch Hổ (Kỵ mai táng)"
+    ],
+    [
+     "Câu Trận (Kỵ mai táng)",
+     "Cô Thần (Xấu với giá thú)",
+     "Tội Chỉ"
+    ],
+    [
+     "Thiên Cương",
+     "Kiếp Sát",
+     "Địa Phá (Kỵ xây dựng)",
+     "Thiên Ôn (Kỵ xây dựng)",
+     "Nguyệt Hỏa",
+     "Băng Tiêu Ngọa Hãm",
+     "Thổ Cẩm (Kỵ xây dựng, an táng)",
+     "Ly Sàng (Kỵ giá thú)"
+    ],
+    [
+     "Nhân Cách (Xấu đối với giá thú, khởi tạo)",
+     "Phi Ma Sát",
+     "Huyền Vũ (Kỵ mai táng)",
+     "Sát Chủ",
+     "Lỗ Ban Sát (Kỵ khởi tạo)",
+     "Thiên Ngục"
+    ],
+    [
+     "Hoang Vu",
+     "Nguyệt Hư",
+     "Tứ Thời Cô Quả (Kỵ giá thú)"
+    ],
+    [
+     "Tiểu Hồng Sa",
+     "Thổ Phủ (Kỵ xây dựng, động thổ)",
+     "Thụ Tử",
+     "Lục Bất Thành (Xấu đối với xây dựng)"
+    ],
+    [
+     "Hoàng Sa (Xấu đối với xuất hành)",
+     "Nguyệt Kiến Chuyển Sát (Kỵ động thổ)",
+     "Ly Sàng (Kỵ giá thú)"
+    ],
+    [
+     "Thổ Ôn",
+     "Thiên Tặc",
+     "Nguyệt Yếm Đại Họa",
+     "Cửu Không",
+     "Quả Tú (Xấu với giá thú)",
+     "Phủ Đẩu Dát (Kỵ khởi tạo)",
+     "Tam Tang"
+    ],
+    [
+     "Tiểu Hao (Xấu về kinh doanh, cầu tài)",
+     "Hoang Vu",
+     "Hỏa Tai",
+     "Hà Khôi Cẩu Giảo",
+     "Lôi Công (Xấu với xây dựng nhà cửa)",
+     "Nguyệt Hình",
+     "Ngũ Hư"
+    ],
+    [
+     "Đại Hao",
+     "Ngũ Quỷ (Kỵ xuất hành)",
+     "Chu Tước Hắc Đạo (Kỵ nhập trạch, khai trương)"
+    ],
+    [
+     "Địa Tặc",
+     "Không Phòng (Kỵ giá thú)",
+     "Quỷ Khốc (Xấu với tế tự, mai táng)"
+    ],
+    [
+     "Vãng Vong"
+    ]
+   ],
+   "can_chi": [
+    [
+     2,
+     6,
+     "Thiên Địa Chính Chuyển (Kỵ động thổ)"
+    ],
+    [
+     2,
+     6,
+     "Thiên Địa Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     2,
+     10,
+     "Tứ Thời Đại Mộ (Kỵ an táng)"
+    ],
+    [
+     3,
+     7,
+     "Âm Thác"
+    ],
+    [
+     3,
+     5,
+     "Dương Thác"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [],
+    [],
+    [],
+    [
+     "Trùng Tang"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Trùng Phục"
+    ]
+   ],
+   "chi": [
+    [
+     "Thiên Ngục",
+     "Thiên Hỏa (Xấu về lợp nhà)",
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Thụ Tử",
+     "Hoang Vu",
+     "Thiên Tặc",
+     "Phi Ma Sát",
+     "Ngũ Hư"
+    ],
+    [
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Nguyệt Hỏa",
+     "Nguyệt Hư",
+     "Nhân Cách (Xấu đối với giá thú, khởi tạo)",
+     "Huyền Vũ (Kỵ mai táng)"
+    ],
+    [
+     "Hoàng Sa (Xấu đối với xuất hành)",
+     "Bạch Hổ (Kỵ mai táng)",
+     "Lôi Công (Xấu với xây dựng nhà cửa)",
+     "Cô Thần (Xấu với giá thú)",
+     "Thổ Cẩm (Kỵ xây dựng, an táng)",
+     "Ly Sàng (Kỵ giá thú)"
+    ],
+    [
+     "Địa Phá (Kỵ xây dựng)",
+     "Hỏa Tai",
+     "Ngũ Quỷ (Kỵ xuất hành)",
+     "Băng Tiêu Ngọa Hãm",
+     "Hà Khôi Cẩu Giảo",
+     "Vãng Vong",
+     "Cửu Không"
+    ],
+    [
+     "Hoang Vu",
+     "Tứ Thời Cô Quả (Kỵ giá thú)"
+    ],
+    [],
+    [
+     "Thổ Phủ (Kỵ xây dựng, động thổ)",
+     "Thiên Ôn (Kỵ xây dựng)",
+     "Nguyệt Yếm Đại Họa",
+     "Nguyệt Hình",
+     "Ly Sàng (Kỵ giá thú)"
+    ],
+    [
+     "Câu Trận (Kỵ mai táng)"
+    ],
+    [
+     "Thổ Ôn",
+     "Hoang Vu",
+     "Quả Tú (Xấu với giá thú)",
+     "Sát Chủ",
+     "Tội Chỉ"
+    ],
+    [
+     "Thiên Cương",
+     "Thiên Lại",
+     "Tiểu Hồng Sa",
+     "Tiểu Hao (Xấu về kinh doanh, cầu tài)",
+     "Địa Tặc",
+     "Lục Bất Thành (Xấu đối với xây dựng)",
+     "Thần Cách (Kỵ tế tự)"
+    ],
+    [
+     "Đại Hao",
+     "Quỷ Khốc (Xấu với tế tự, mai táng)"
+    ],
+    []
+   ],
+   "can_chi": [
+    [
+     2,
+     6,
+     "Thiên Địa Chính Chuyển (Kỵ động thổ)"
+    ],
+    [
+     2,
+     6,
+     "Thiên Địa Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     2,
+     10,
+     "Tứ Thời Đại Mộ (Kỵ an táng)"
+    ],
+    [
+     2,
+     6,
+     "Âm Thác"
+    ],
+    [
+     2,
+     6,
+     "Dương Thác"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [],
+    [],
+    [],
+    [],
+    [
+     "Trùng Phục"
+    ],
+    [
+     "Trùng Tang"
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "chi": [
+    [
+     "Thiên Ôn (Kỵ xây dựng)",
+     "Hoang Vu",
+     "Nguyệt Hỏa",
+     "Hoàng Sa (Xấu đối với xuất hành)",
+     "Cửu Không"
+    ],
+    [
+     "Tiểu Hồng Sa",
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Lục Bất Thành (Xấu đối với xây dựng)",
+     "Chu Tước Hắc Đạo (Kỵ nhập trạch, khai trương)",
+     "Nguyệt Hình"
+    ],
+    [
+     "Tội Chỉ",
+     "Thổ Cẩm (Kỵ xây dựng, an táng)",
+     "Ly Sàng (Kỵ giá thú)"
+    ],
+    [
+     "Thiên Hỏa (Xấu về lợp nhà)",
+     "Cô Thần (Xấu với giá thú)",
+     "Lỗ Ban Sát (Kỵ khởi tạo)"
+    ],
+    [
+     "Thiên Cương",
+     "Địa Phá (Kỵ xây dựng)",
+     "Hoang Vu",
+     "Bạch Hổ (Kỵ mai táng)",
+     "Ngũ Hư",
+     "Tứ Thời Cô Quả (Kỵ giá thú)"
+    ],
+    [
+     "Thiên Tặc",
+     "Nguyệt Yếm Đại Họa"
+    ],
+    [
+     "Thiên Lại",
+     "Thụ Tử",
+     "Vãng Vong"
+    ],
+    [
+     "Thổ Phủ (Kỵ xây dựng, động thổ)",
+     "Thần Cách (Kỵ tế tự)",
+     "Huyền Vũ (Kỵ mai táng)",
+     "Không Phòng (Kỵ giá thú)"
+    ],
+    [
+     "Kiếp Sát",
+     "Hoang Vu",
+     "Địa Tặc",
+     "Ngũ Quỷ (Kỵ xuất hành)"
+    ],
+    [
+     "Thổ Ôn",
+     "Hỏa Tai",
+     "Phi Ma Sát",
+     "Câu Trận (Kỵ mai táng)",
+     "Quả Tú (Xấu với giá thú)",
+     "Thiên Ngục"
+    ],
+    [
+     "Tiểu Hao (Xấu về kinh doanh, cầu tài)",
+     "Nguyệt Hư",
+     "Băng Tiêu Ngọa Hãm",
+     "Hà Khôi Cẩu Giảo",
+     "Sát Chủ",
+     "Quỷ Khốc (Xấu với tế tự, mai táng)"
+    ],
+    [
+     "Đại Hao"
+    ]
+   ],
+   "can_chi": [
+    [
+     2,
+     6,
+     "Thiên Địa Chính Chuyển (Kỵ động thổ)"
+    ],
+    [
+     2,
+     6,
+     "Thiên Địa Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     2,
+     10,
+     "Tứ Thời Đại Mộ (Kỵ an táng)"
+    ],
+    [
+     3,
+     5,
+     "Âm Thác"
+    ],
+    [
+     3,
+     7,
+     "Dương Thác"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [
+     "Trùng Phục"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Trùng Tang"
+    ],
+    [],
+    [],
+    []
+   ],
+   "chi": [
+    [
+     "Đại Hao"
+    ],
+    [
+     "Thụ Tử",
+     "Ngũ Quỷ (Kỵ xuất hành)"
+    ],
+    [
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Nguyệt Hình",
+     "Không Phòng (Kỵ giá thú)"
+    ],
+    [
+     "Thiên Lại",
+     "Hoang Vu",
+     "Chu Tước Hắc Đạo (Kỵ nhập trạch, khai trương)"
+    ],
+    [
+     "Hỏa Tai",
+     "Nguyệt Yếm Đại Họa",
+     "Cô Thần (Xấu với giá thú)"
+    ],
+    [
+     "Tiểu Hồng Sa",
+     "Kiếp Sát",
+     "Địa Phá (Kỵ xây dựng)",
+     "Thần Cách (Kỵ tế tự)",
+     "Hà Khôi Cẩu Giảo",
+     "Lôi Công (Xấu với xây dựng nhà cửa)",
+     "Thổ Cẩm (Kỵ xây dựng, an táng)"
+    ],
+    [
+     "Thiên Ngục",
+     "Hoàng Sa (Xấu đối với xuất hành)",
+     "Phi Ma Sát",
+     "Bạch Hổ (Kỵ mai táng)",
+     "Lỗ Ban Sát (Kỵ khởi tạo)"
+    ],
+    [
+     "Hoang Vu",
+     "Địa Tặc",
+     "Nguyệt Hư",
+     "Tứ Thời Cô Quả (Kỵ giá thú)"
+    ],
+    [
+     "Thổ Phủ (Kỵ xây dựng, động thổ)",
+     "Lục Bất Thành (Xấu đối với xây dựng)"
+    ],
+    [
+     "Thiên Ôn (Kỵ xây dựng)",
+     "Nhân Cách (Xấu đối với giá thú, khởi tạo)",
+     "Vãng Vong",
+     "Cửu Không",
+     "Huyền Vũ (Kỵ mai táng)",
+     "Tội Chỉ",
+     "Nguyệt Kiến Chuyển Sát (Kỵ động thổ)",
+     "Phủ Đẩu Dát (Kỵ khởi tạo)"
+    ],
+    [
+     "Thổ Ôn",
+     "Thiên Tặc",
+     "Quả Tú (Xấu với giá thú)",
+     "Tam Tang",
+     "Ly Sàng (Kỵ giá thú)",
+     "Quỷ Khốc (Xấu với tế tự, mai táng)"
+    ],
+    [
+     "Nguyệt Hỏa",
+     "Thiên Cương",
+     "Tiểu Hao (Xấu về kinh doanh, cầu tài)",
+     "Sát Chủ"
+    ]
+   ],
+   "can_chi": [
+    [
+     0,
+     4,
+     "Âm Thác"
+    ],
+    [
+     3,
+     9,
+     "Thiên Địa Chính Chuyển (Kỵ động thổ)"
+    ],
+    [
+     6,
+     8,
+     "Dương Thác"
+    ],
+    [
+     7,
+     9,
+     "Thiên Địa Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     7,
+     1,
+     "Tứ Thời Đại Mộ (Kỵ an táng)"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [],
+    [
+     "Trùng Phục"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Trùng Tang"
+    ],
+    [],
+    []
+   ],
+   "chi": [
+    [
+     "Thiên Lại",
+     "Tiểu Hao (Xấu về kinh doanh, cầu tài)",
+     "Lục Bất Thành (Xấu đối với xây dựng)",
+     "Hà Khôi Cẩu Giảo",
+     "Vãng Vong"
+    ],
+    [
+     "Đại Hao",
+     "Sát Chủ"
+    ],
+    [
+     "Kiếp Sát",
+     "Hoàng Sa (Xấu đối với xuất hành)"
+    ],
+    [
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Hoang Vu",
+     "Thiên Tặc",
+     "Nguyệt Yếm Đại Họa",
+     "Thần Cách (Kỵ tế tự)",
+     "Phi Ma Sát",
+     "Tội Chỉ",
+     "Ngũ Hư",
+     "Không Phòng (Kỵ giá thú)",
+     "Thiên Ngục"
+    ],
+    [
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Nguyệt Hư"
+    ],
+    [
+     "Ngũ Quỷ (Kỵ xuất hành)",
+     "Chu Tước Hắc Đạo (Kỵ nhập trạch, khai trương)",
+     "Câu Trận (Kỵ mai táng)",
+     "Cô Thần (Xấu với giá thú)",
+     "Thổ Cẩm (Kỵ xây dựng, an táng)"
+    ],
+    [
+     "Thiên Cương",
+     "Địa Phá (Kỵ xây dựng)",
+     "Địa Tặc",
+     "Băng Tiêu Ngọa Hãm",
+     "Cửu Không",
+     "Lỗ Ban Sát (Kỵ khởi tạo)"
+    ],
+    [
+     "Thụ Tử",
+     "Hoang Vu",
+     "Nhân Cách (Xấu đối với giá thú, khởi tạo)",
+     "Tứ Thời Cô Quả (Kỵ giá thú)"
+    ],
+    [
+     "Thiên Ôn (Kỵ xây dựng)",
+     "Bạch Hổ (Kỵ mai táng)",
+     "Lôi Công (Xấu với xây dựng nhà cửa)"
+    ],
+    [
+     "Thiên Hỏa (Xấu về lợp nhà)",
+     "Tiểu Hồng Sa",
+     "Thổ Phủ (Kỵ xây dựng, động thổ)",
+     "Nguyệt Hình",
+     "Nguyệt Kiến Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     "Hỏa Tai",
+     "Nguyệt Hỏa",
+     "Tam Tang",
+     "Quỷ Khốc (Xấu với tế tự, mai táng)"
+    ],
+    [
+     "Quả Tú (Xấu với giá thú)",
+     "Thổ Ôn"
+    ]
+   ],
+   "can_chi": [
+    [
+     1,
+     3,
+     "Âm Thác"
+    ],
+    [
+     3,
+     9,
+     "Thiên Địa Chính Chuyển (Kỵ động thổ)"
+    ],
+    [
+     7,
+     9,
+     "Thiên Địa Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     7,
+     1,
+     "Tứ Thời Đại Mộ (Kỵ an táng)"
+    ],
+    [
+     7,
+     9,
+     "Dương Thác"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Trùng Tang",
+     "Trùng Phục"
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "chi": [
+    [
+     "Thiên Ngục",
+     "Thiên Hỏa (Xấu về lợp nhà)",
+     "Thổ Ôn",
+     "Hoàng Sa (Xấu đối với xuất hành)",
+     "Phi Ma Sát",
+     "Ngũ Quỷ (Kỵ xuất hành)",
+     "Quả Tú (Xấu với giá thú)"
+    ],
+    [
+     "Thiên Cương",
+     "Tiểu Hồng Sa",
+     "Tiểu Hao (Xấu về kinh doanh, cầu tài)",
+     "Nguyệt Hư",
+     "Thần Cách (Kỵ tế tự)"
+    ],
+    [
+     "Đại Hao",
+     "Thụ Tử",
+     "Nguyệt Yếm Đại Họa",
+     "Cửu Không",
+     "Lôi Công (Xấu với xây dựng nhà cửa)",
+     "Âm Thác"
+    ],
+    [
+     "Hoang Vu",
+     "Câu Trận (Kỵ mai táng)"
+    ],
+    [
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Lục Bất Thành (Xấu đối với xây dựng)",
+     "Vãng Vong"
+    ],
+    [
+     "Thiên Ôn (Kỵ xây dựng)",
+     "Địa Tặc",
+     "Hỏa Tai",
+     "Nhân Cách (Xấu đối với giá thú, khởi tạo)",
+     "Huyền Vũ (Kỵ mai táng)",
+     "Thổ Cẩm (Kỵ xây dựng, an táng)"
+    ],
+    [
+     "Cô Thần (Xấu với giá thú)",
+     "Sát Chủ",
+     "Không Phòng (Kỵ giá thú)"
+    ],
+    [
+     "Địa Phá (Kỵ xây dựng)",
+     "Hoang Vu",
+     "Băng Tiêu Ngọa Hãm",
+     "Hà Khôi Cẩu Giảo",
+     "Chu Tước Hắc Đạo (Kỵ nhập trạch, khai trương)",
+     "Nguyệt Hình",
+     "Ngũ Hư"
+    ],
+    [
+     "Thiên Tặc"
+    ],
+    [
+     "Thiên Lại",
+     "Nguyệt Hỏa",
+     "Nguyệt Kiến Chuyển Sát (Kỵ động thổ)",
+     "Phủ Đẩu Dát (Kỵ khởi tạo)"
+    ],
+    [
+     "Thổ Phủ (Kỵ xây dựng, động thổ)",
+     "Bạch Hổ (Kỵ mai táng)",
+     "Tội Chỉ",
+     "Quỷ Khốc (Xấu với tế tự, mai táng)"
+    ],
+    []
+   ],
+   "can_chi": [
+    [
+     0,
+     2,
+     "Âm Thác"
+    ],
+    [
+     3,
+     9,
+     "Thiên Địa Chính Chuyển (Kỵ động thổ)"
+    ],
+    [
+     6,
+     10,
+     "Dương Thác"
+    ],
+    [
+     7,
+     9,
+     "Thiên Địa Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     7,
+     1,
+     "Tứ Thời Đại Mộ (Kỵ an táng)"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Trùng Phục",
+     "Trùng Tang"
+    ],
+    []
+   ],
+   "chi": [
+    [
+     "Bạch Hổ (Kỵ mai táng)",
+     "Nguyệt Kiến Chuyển Sát (Kỵ động thổ)",
+     "Phủ Đẩu Dát (Kỵ khởi tạo)"
+    ],
+    [
+     "Thổ Ôn",
+     "Thiên Tặc",
+     "Nguyệt Yếm Đại Họa",
+     "Câu Trận (Kỵ mai táng)",
+     "Quả Tú (Xấu với giá thú)",
+     "Tam Tang"
+    ],
+    [
+     "Tiểu Hao (Xấu về kinh doanh, cầu tài)",
+     "Hoang Vu",
+     "Hà Khôi Cẩu Giảo",
+     "Ngũ Hư"
+    ],
+    [
+     "Thiên Hỏa (Xấu về lợp nhà)",
+     "Đại Hao",
+     "Nhân Cách (Xấu đối với giá thú, khởi tạo)",
+     "Huyền Vũ (Kỵ mai táng)"
+    ],
+    [
+     "Địa Tặc",
+     "Tội Chỉ"
+    ],
+    [
+     "Tiểu Hồng Sa",
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Ly Sàng (Kỵ giá thú)"
+    ],
+    [
+     "Thiên Lại",
+     "Hoang Vu",
+     "Hoàng Sa (Xấu đối với xuất hành)"
+    ],
+    [
+     "Vãng Vong",
+     "Cô Thần (Xấu với giá thú)"
+    ],
+    [
+     "Thiên Cương",
+     "Kiếp Sát",
+     "Địa Phá (Kỵ xây dựng)",
+     "Thụ Tử",
+     "Nguyệt Hỏa",
+     "Băng Tiêu Ngọa Hãm",
+     "Thổ Cẩm (Kỵ xây dựng, an táng)",
+     "Không Phòng (Kỵ giá thú)"
+    ],
+    [
+     "Phi Ma Sát",
+     "Chu Tước Hắc Đạo (Kỵ nhập trạch, khai trương)",
+     "Sát Chủ",
+     "Lỗ Ban Sát (Kỵ khởi tạo)",
+     "Thiên Ngục"
+    ],
+    [
+     "Hoang Vu",
+     "Nguyệt Hư",
+     "Tứ Thời Cô Quả (Kỵ giá thú)",
+     "Quỷ Khốc (Xấu với tế tự, mai táng)"
+    ],
+    [
+     "Thổ Phủ (Kỵ xây dựng, động thổ)"
+    ]
+   ],
+   "can_chi": [
+    [
+     6,
+     0,
+     "Thiên Địa Chính Chuyển (Kỵ động thổ)"
+    ],
+    [
+     8,
+     0,
+     "Thiên Địa Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     8,
+     4,
+     "Tứ Thời Đại Mộ (Kỵ an táng)"
+    ],
+    [
+     9,
+     1,
+     "Âm Thác"
+    ],
+    [
+     9,
+     11,
+     "Dương Thác"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Trùng Phục",
+     "Trùng Tang"
+    ]
+   ],
+   "chi": [
+    [
+     "Thổ Phủ (Kỵ xây dựng, động thổ)",
+     "Thiên Ôn (Kỵ xây dựng)",
+     "Nguyệt Yếm Đại Họa",
+     "Nguyệt Kiến Chuyển Sát (Kỵ động thổ)",
+     "Phủ Đẩu Dát (Kỵ khởi tạo)"
+    ],
+    [
+     "Nhân Cách (Xấu đối với giá thú, khởi tạo)",
+     "Huyền Vũ (Kỵ mai táng)",
+     "Tam Tang"
+    ],
+    [
+     "Thổ Ôn",
+     "Hoang Vu",
+     "Hoàng Sa (Xấu đối với xuất hành)",
+     "Bạch Hổ (Kỵ mai táng)",
+     "Quả Tú (Xấu với giá thú)",
+     "Sát Chủ"
+    ],
+    [
+     "Thiên Cương",
+     "Thiên Lại",
+     "Tiểu Hao (Xấu về kinh doanh, cầu tài)",
+     "Thụ Tử",
+     "Địa Tặc",
+     "Lục Bất Thành (Xấu đối với xây dựng)",
+     "Nguyệt Hình"
+    ],
+    [
+     "Đại Hao"
+    ],
+    [
+     "Kiếp Sát",
+     "Lôi Công (Xấu với xây dựng nhà cửa)",
+     "Ly Sàng (Kỵ giá thú)"
+    ],
+    [
+     "Thiên Ngục",
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Hoang Vu",
+     "Thiên Tặc",
+     "Hỏa Tai",
+     "Phi Ma Sát",
+     "Ngũ Hư"
+    ],
+    [
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Nguyệt Hỏa",
+     "Nguyệt Hư",
+     "Ngũ Quỷ (Kỵ xuất hành)",
+     "Câu Trận (Kỵ mai táng)"
+    ],
+    [
+     "Cửu Không",
+     "Cô Thần (Xấu với giá thú)",
+     "Thổ Cẩm (Kỵ xây dựng, an táng)"
+    ],
+    [
+     "Tiểu Hồng Sa",
+     "Địa Phá (Kỵ xây dựng)",
+     "Thần Cách (Kỵ tế tự)",
+     "Băng Tiêu Ngọa Hãm",
+     "Hà Khôi Cẩu Giảo",
+     "Lỗ Ban Sát (Kỵ khởi tạo)",
+     "Không Phòng (Kỵ giá thú)"
+    ],
+    [
+     "Hoang Vu",
+     "Vãng Vong",
+     "Quỷ Khốc (Xấu với tế tự, mai táng)"
+    ],
+    []
+   ],
+   "can_chi": [
+    [
+     6,
+     0,
+     "Thiên Địa Chính Chuyển (Kỵ động thổ)"
+    ],
+    [
+     8,
+     0,
+     "Thiên Địa Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     8,
+     4,
+     "Tứ Thời Đại Mộ (Kỵ an táng)"
+    ],
+    [
+     8,
+     0,
+     "Âm Thác"
+    ],
+    [
+     8,
+     0,
+     "Dương Thác"
+    ]
+   ]
+  },
+  {
+   "can": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     "Trùng Tang",
+     "Trùng Phục"
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "chi": [
+    [
+     "Thiên Lại",
+     "Hỏa Tai",
+     "Hoàng Sa (Xấu đối với xuất hành)",
+     "Nguyệt Kiến Chuyển Sát (Kỵ động thổ)",
+     "Phủ Đẩu Dát (Kỵ khởi tạo)"
+    ],
+    [
+     "Tiểu Hồng Sa",
+     "Thổ Phủ (Kỵ xây dựng, động thổ)",
+     "Vãng Vong",
+     "Chu Tước Hắc Đạo (Kỵ nhập trạch, khai trương)",
+     "Tam Tang"
+    ],
+    [
+     "Kiếp Sát",
+     "Hoang Vu",
+     "Địa Tặc"
+    ],
+    [
+     "Thổ Ôn",
+     "Thiên Ôn (Kỵ xây dựng)",
+     "Phi Ma Sát",
+     "Quả Tú (Xấu với giá thú)",
+     "Thiên Ngục"
+    ],
+    [
+     "Tiểu Hao (Xấu về kinh doanh, cầu tài)",
+     "Nguyệt Hư",
+     "Băng Tiêu Ngọa Hãm",
+     "Hà Khôi Cẩu Giảo",
+     "Bạch Hổ (Kỵ mai táng)",
+     "Sát Chủ"
+    ],
+    [
+     "Đại Hao",
+     "Cửu Không",
+     "Tội Chỉ",
+     "Ly Sàng (Kỵ giá thú)"
+    ],
+    [
+     "Hoang Vu",
+     "Nguyệt Hỏa"
+    ],
+    [
+     "Nguyệt Phá (Xấu về xây dựng nhà cửa)",
+     "Lục Bất Thành (Xấu đối với xây dựng)",
+     "Thần Cách (Kỵ tế tự)",
+     "Huyền Vũ (Kỵ mai táng)"
+    ],
+    [
+     "Lôi Công (Xấu với xây dựng nhà cửa)",
+     "Thổ Cẩm (Kỵ xây dựng, an táng)"
+    ],
+    [
+     "Thiên Hỏa (Xấu về lợp nhà)",
+     "Thụ Tử",
+     "Câu Trận (Kỵ mai táng)",
+     "Cô Thần (Xấu với giá thú)",
+     "Lỗ Ban Sát (Kỵ khởi tạo)"
+    ],
+    [
+     "Thiên Cương",
+     "Địa Phá (Kỵ xây dựng)",
+     "Hoang Vu",
+     "Ngũ Quỷ (Kỵ xuất hành)",
+     "Ngũ Hư"
+    ],
+    [
+     "Nguyệt Yếm Đại Họa",
+     "Thiên Tặc"
+    ]
+   ],
+   "can_chi": [
+    [
+     6,
+     0,
+     "Thiên Địa Chính Chuyển (Kỵ động thổ)"
+    ],
+    [
+     8,
+     0,
+     "Thiên Địa Chuyển Sát (Kỵ động thổ)"
+    ],
+    [
+     8,
+     4,
+     "Tứ Thời Đại Mộ (Kỵ an táng)"
+    ],
+    [
+     9,
+     11,
+     "Âm Thác"
+    ],
+    [
+     9,
+     1,
+     "Dương Thác"
+    ]
+   ]
+  }
+ ]
+}

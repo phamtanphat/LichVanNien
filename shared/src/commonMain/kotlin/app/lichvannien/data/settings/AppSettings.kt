@@ -1,0 +1,19 @@
+package app.lichvannien.data.settings
+
+enum class DarkModePref {
+    SYSTEM,
+    LIGHT,
+    DARK,
+}
+
+data class AppSettings(
+    val themeId: String = DEFAULT_THEME_ID,
+    val darkModePref: DarkModePref = DarkModePref.SYSTEM,
+    val locale: String = DEFAULT_LOCALE,
+    val pinnedHolidayIds: Set<Int> = emptySet(),
+) {
+    companion object {
+        const val DEFAULT_THEME_ID = "giay-do"
+        const val DEFAULT_LOCALE = "vi"
+    }
+}

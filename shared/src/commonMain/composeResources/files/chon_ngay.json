@@ -1,0 +1,1690 @@
+{
+ "_nguon": "欽定協紀辨方書 (1741) quyển 11・用事, zh.wikisource {{PD-old}}",
+ "_sinh_boi": "python3 tools/data/gen_chon_ngay.py",
+ "_moc_thang": "Thần sát tra theo NGUYỆT KIẾN (tiết khí); sao app tra theo tháng âm.",
+ "viec": [
+  {
+   "id": "gia-thu",
+   "han": "嫁娶",
+   "viet": "GIÁ THÚ (CƯỚI HỎI)",
+   "nen": [
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức",
+     "ten": "Thiên Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức",
+     "ten": "Nguyệt Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức Hợp",
+     "ten": "Thiên Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức Hợp",
+     "ten": "Nguyệt Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Xá",
+     "ten": "Thiên Xá"
+    },
+    {
+     "k": "than_sat",
+     "v": "THIEN_NGUYEN",
+     "ten": "Thiên Nguyện"
+    },
+    {
+     "k": "sao_app",
+     "v": "Tam Hợp",
+     "ten": "Tam Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Hỷ",
+     "ten": "Thiên Hỷ"
+    },
+    {
+     "k": "sao_app",
+     "v": "Lục Hợp",
+     "ten": "Lục Hợp"
+    },
+    {
+     "k": "than_sat",
+     "v": "BAT_TUONG",
+     "ten": "Bất Tương"
+    }
+   ],
+   "kieng": [
+    {
+     "k": "truc",
+     "v": 6,
+     "ten": "trực Phá"
+    },
+    {
+     "k": "truc",
+     "v": 3,
+     "ten": "trực Bình"
+    },
+    {
+     "k": "truc",
+     "v": 9,
+     "ten": "trực Thu"
+    },
+    {
+     "k": "truc",
+     "v": 11,
+     "ten": "trực Bế"
+    },
+    {
+     "k": "sao_app",
+     "v": "Kiếp Sát",
+     "ten": "Kiếp Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "TAI_SAT",
+     "ten": "Tai Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_SAT",
+     "ten": "Nguyệt Sát"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Hình",
+     "ten": "Nguyệt Hình"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_HAI",
+     "ten": "Nguyệt Hại"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_HOA",
+     "ten": "Nguyệt Yếm"
+    },
+    {
+     "k": "than_sat",
+     "v": "YEM_DOI",
+     "ten": "Yếm Đối"
+    },
+    {
+     "k": "than_sat",
+     "v": "DAI_THOI",
+     "ten": "Đại Thời"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Lại",
+     "ten": "Thiên Lại"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_PHE",
+     "ten": "Tứ Phế"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_KY",
+     "ten": "Tứ Kỵ"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_CUNG",
+     "ten": "Tứ Cùng"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGU_MO",
+     "ten": "Ngũ Mộ"
+    },
+    {
+     "k": "sao_app",
+     "v": "Vãng Vong",
+     "ten": "Vãng Vong"
+    },
+    {
+     "k": "than_sat",
+     "v": "BAT_CHUYEN",
+     "ten": "Bát Chuyên"
+    },
+    {
+     "k": "chi",
+     "v": [
+      11
+     ],
+     "ten": "ngày Hợi"
+    }
+   ]
+  },
+  {
+   "id": "khai-truong",
+   "han": "開市",
+   "viet": "KHAI THỊ (KHAI TRƯƠNG)",
+   "nen": [
+    {
+     "k": "than_sat",
+     "v": "THIEN_NGUYEN",
+     "ten": "Thiên Nguyện"
+    },
+    {
+     "k": "sao_app",
+     "v": "Dân Nhật",
+     "ten": "Dân Nhật"
+    },
+    {
+     "k": "truc",
+     "v": 2,
+     "ten": "trực Mãn"
+    },
+    {
+     "k": "truc",
+     "v": 8,
+     "ten": "trực Thành"
+    },
+    {
+     "k": "truc",
+     "v": 10,
+     "ten": "trực Khai"
+    },
+    {
+     "k": "sao_app",
+     "v": "Ngũ Phú",
+     "ten": "Ngũ Phú"
+    }
+   ],
+   "kieng": [
+    {
+     "k": "truc",
+     "v": 6,
+     "ten": "trực Phá"
+    },
+    {
+     "k": "sao_app",
+     "v": "Đại Hao",
+     "ten": "Đại Hao"
+    },
+    {
+     "k": "truc",
+     "v": 3,
+     "ten": "trực Bình"
+    },
+    {
+     "k": "truc",
+     "v": 9,
+     "ten": "trực Thu"
+    },
+    {
+     "k": "truc",
+     "v": 11,
+     "ten": "trực Bế"
+    },
+    {
+     "k": "sao_app",
+     "v": "Kiếp Sát",
+     "ten": "Kiếp Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "TAI_SAT",
+     "ten": "Tai Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_SAT",
+     "ten": "Nguyệt Sát"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Hình",
+     "ten": "Nguyệt Hình"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_HAI",
+     "ten": "Nguyệt Hại"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_HOA",
+     "ten": "Nguyệt Yếm"
+    },
+    {
+     "k": "than_sat",
+     "v": "DAI_THOI",
+     "ten": "Đại Thời"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Lại",
+     "ten": "Thiên Lại"
+    },
+    {
+     "k": "sao_app",
+     "v": "Tiểu Hao",
+     "ten": "Tiểu Hao"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_HAO",
+     "ten": "Tứ Hao"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_PHE",
+     "ten": "Tứ Phế"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_CUNG",
+     "ten": "Tứ Cùng"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGU_MO",
+     "ten": "Ngũ Mộ"
+    },
+    {
+     "k": "sao_app",
+     "v": "Cửu Không",
+     "ten": "Cửu Không"
+    }
+   ]
+  },
+  {
+   "id": "dong-tho",
+   "han": "興造動土",
+   "viet": "HƯNG TẠO ĐỘNG THỔ (xây dựng)",
+   "nen": [
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức",
+     "ten": "Thiên Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức",
+     "ten": "Nguyệt Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức Hợp",
+     "ten": "Thiên Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức Hợp",
+     "ten": "Nguyệt Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Xá",
+     "ten": "Thiên Xá"
+    },
+    {
+     "k": "than_sat",
+     "v": "THIEN_NGUYEN",
+     "ten": "Thiên Nguyện"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Ân",
+     "ten": "Nguyệt Ân"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_TUONG",
+     "ten": "Tứ Tướng"
+    },
+    {
+     "k": "than_sat",
+     "v": "THOI_DUC",
+     "ten": "Thời Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Tam Hợp",
+     "ten": "Tam Hợp"
+    },
+    {
+     "k": "truc",
+     "v": 10,
+     "ten": "trực Khai"
+    }
+   ],
+   "kieng": [
+    {
+     "k": "truc",
+     "v": 0,
+     "ten": "trực Kiến"
+    },
+    {
+     "k": "than_sat",
+     "v": "THO_PHU",
+     "ten": "Thổ Phủ"
+    },
+    {
+     "k": "truc",
+     "v": 6,
+     "ten": "trực Phá"
+    },
+    {
+     "k": "truc",
+     "v": 3,
+     "ten": "trực Bình"
+    },
+    {
+     "k": "truc",
+     "v": 9,
+     "ten": "trực Thu"
+    },
+    {
+     "k": "truc",
+     "v": 11,
+     "ten": "trực Bế"
+    },
+    {
+     "k": "sao_app",
+     "v": "Kiếp Sát",
+     "ten": "Kiếp Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "TAI_SAT",
+     "ten": "Tai Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_SAT",
+     "ten": "Nguyệt Sát"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Hình",
+     "ten": "Nguyệt Hình"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_HOA",
+     "ten": "Nguyệt Yếm"
+    },
+    {
+     "k": "than_sat",
+     "v": "DAI_THOI",
+     "ten": "Đại Thời"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Lại",
+     "ten": "Thiên Lại"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_PHE",
+     "ten": "Tứ Phế"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGU_MO",
+     "ten": "Ngũ Mộ"
+    },
+    {
+     "k": "than_sat",
+     "v": "THO_PHU",
+     "ten": "Thổ Phù"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_NANG",
+     "ten": "Địa Nang"
+    }
+   ]
+  },
+  {
+   "id": "dung-cot",
+   "han": "豎柱上梁",
+   "viet": "Thụ trụ thượng lương (dựng cột, gác đòn dông)",
+   "nen": [
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức",
+     "ten": "Thiên Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức",
+     "ten": "Nguyệt Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức Hợp",
+     "ten": "Thiên Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức Hợp",
+     "ten": "Nguyệt Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Xá",
+     "ten": "Thiên Xá"
+    },
+    {
+     "k": "than_sat",
+     "v": "THIEN_NGUYEN",
+     "ten": "Thiên Nguyện"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Ân",
+     "ten": "Nguyệt Ân"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_TUONG",
+     "ten": "Tứ Tướng"
+    },
+    {
+     "k": "than_sat",
+     "v": "THOI_DUC",
+     "ten": "Thời Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Tam Hợp",
+     "ten": "Tam Hợp"
+    },
+    {
+     "k": "truc",
+     "v": 10,
+     "ten": "trực Khai"
+    }
+   ],
+   "kieng": [
+    {
+     "k": "truc",
+     "v": 0,
+     "ten": "trực Kiến"
+    },
+    {
+     "k": "truc",
+     "v": 6,
+     "ten": "trực Phá"
+    },
+    {
+     "k": "truc",
+     "v": 3,
+     "ten": "trực Bình"
+    },
+    {
+     "k": "truc",
+     "v": 9,
+     "ten": "trực Thu"
+    },
+    {
+     "k": "truc",
+     "v": 11,
+     "ten": "trực Bế"
+    },
+    {
+     "k": "sao_app",
+     "v": "Kiếp Sát",
+     "ten": "Kiếp Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "TAI_SAT",
+     "ten": "Tai Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_SAT",
+     "ten": "Nguyệt Sát"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Hình",
+     "ten": "Nguyệt Hình"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_HOA",
+     "ten": "Nguyệt Yếm"
+    },
+    {
+     "k": "than_sat",
+     "v": "DAI_THOI",
+     "ten": "Đại Thời"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Lại",
+     "ten": "Thiên Lại"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_PHE",
+     "ten": "Tứ Phế"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGU_MO",
+     "ten": "Ngũ Mộ"
+    }
+   ]
+  },
+  {
+   "id": "nhap-trach",
+   "han": "般移",
+   "viet": "Ban di (DỜI NHÀ / chuyển chỗ ở)",
+   "nen": [
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức",
+     "ten": "Thiên Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức",
+     "ten": "Nguyệt Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức Hợp",
+     "ten": "Thiên Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức Hợp",
+     "ten": "Nguyệt Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Xá",
+     "ten": "Thiên Xá"
+    },
+    {
+     "k": "than_sat",
+     "v": "THIEN_NGUYEN",
+     "ten": "Thiên Nguyện"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Ân",
+     "ten": "Nguyệt Ân"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_TUONG",
+     "ten": "Tứ Tướng"
+    },
+    {
+     "k": "than_sat",
+     "v": "THOI_DUC",
+     "ten": "Thời Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Dân Nhật",
+     "ten": "Dân Nhật"
+    },
+    {
+     "k": "sao_app",
+     "v": "Dịch Mã",
+     "ten": "Dịch Mã"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Mã",
+     "ten": "Thiên Mã"
+    },
+    {
+     "k": "truc",
+     "v": 8,
+     "ten": "trực Thành"
+    },
+    {
+     "k": "truc",
+     "v": 10,
+     "ten": "trực Khai"
+    }
+   ],
+   "kieng": [
+    {
+     "k": "truc",
+     "v": 6,
+     "ten": "trực Phá"
+    },
+    {
+     "k": "truc",
+     "v": 3,
+     "ten": "trực Bình"
+    },
+    {
+     "k": "truc",
+     "v": 9,
+     "ten": "trực Thu"
+    },
+    {
+     "k": "truc",
+     "v": 11,
+     "ten": "trực Bế"
+    },
+    {
+     "k": "sao_app",
+     "v": "Kiếp Sát",
+     "ten": "Kiếp Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "TAI_SAT",
+     "ten": "Tai Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_SAT",
+     "ten": "Nguyệt Sát"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Hình",
+     "ten": "Nguyệt Hình"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_HOA",
+     "ten": "Nguyệt Yếm"
+    },
+    {
+     "k": "than_sat",
+     "v": "DAI_THOI",
+     "ten": "Đại Thời"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Lại",
+     "ten": "Thiên Lại"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_PHE",
+     "ten": "Tứ Phế"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGU_MO",
+     "ten": "Ngũ Mộ"
+    },
+    {
+     "k": "than_sat",
+     "v": "QUY_KY",
+     "ten": "Quy Kỵ"
+    },
+    {
+     "k": "sao_app",
+     "v": "Vãng Vong",
+     "ten": "Vãng Vong"
+    }
+   ]
+  },
+  {
+   "id": "xuat-hanh",
+   "han": "行幸遣使",
+   "viet": "Hành hạnh khiển sứ (XUẤT HÀNH)",
+   "nen": [
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức",
+     "ten": "Thiên Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức",
+     "ten": "Nguyệt Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức Hợp",
+     "ten": "Thiên Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức Hợp",
+     "ten": "Nguyệt Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Xá",
+     "ten": "Thiên Xá"
+    },
+    {
+     "k": "than_sat",
+     "v": "THIEN_NGUYEN",
+     "ten": "Thiên Nguyện"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Ân",
+     "ten": "Nguyệt Ân"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_TUONG",
+     "ten": "Tứ Tướng"
+    },
+    {
+     "k": "than_sat",
+     "v": "THOI_DUC",
+     "ten": "Thời Đức"
+    },
+    {
+     "k": "than_sat",
+     "v": "VUONG_NHAT",
+     "ten": "Vương Nhật"
+    },
+    {
+     "k": "sao_app",
+     "v": "Dịch Mã",
+     "ten": "Dịch Mã"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Mã",
+     "ten": "Thiên Mã"
+    },
+    {
+     "k": "truc",
+     "v": 0,
+     "ten": "trực Kiến"
+    },
+    {
+     "k": "than_sat",
+     "v": "CAT_KY",
+     "ten": "Cát Kỳ"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Hỷ",
+     "ten": "Thiên Hỷ"
+    },
+    {
+     "k": "truc",
+     "v": 10,
+     "ten": "trực Khai"
+    }
+   ],
+   "kieng": [
+    {
+     "k": "truc",
+     "v": 6,
+     "ten": "trực Phá"
+    },
+    {
+     "k": "truc",
+     "v": 3,
+     "ten": "trực Bình"
+    },
+    {
+     "k": "truc",
+     "v": 9,
+     "ten": "trực Thu"
+    },
+    {
+     "k": "truc",
+     "v": 11,
+     "ten": "trực Bế"
+    },
+    {
+     "k": "sao_app",
+     "v": "Kiếp Sát",
+     "ten": "Kiếp Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "TAI_SAT",
+     "ten": "Tai Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_SAT",
+     "ten": "Nguyệt Sát"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Hình",
+     "ten": "Nguyệt Hình"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_HOA",
+     "ten": "Nguyệt Yếm"
+    },
+    {
+     "k": "than_sat",
+     "v": "DAI_THOI",
+     "ten": "Đại Thời"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Lại",
+     "ten": "Thiên Lại"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Tặc",
+     "ten": "Thiên Tặc"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_PHE",
+     "ten": "Tứ Phế"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGU_MO",
+     "ten": "Ngũ Mộ"
+    },
+    {
+     "k": "sao_app",
+     "v": "Vãng Vong",
+     "ten": "Vãng Vong"
+    },
+    {
+     "k": "chi",
+     "v": [
+      5
+     ],
+     "ten": "ngày Tỵ"
+    }
+   ]
+  },
+  {
+   "id": "ky-hop-dong",
+   "han": "立劵交易",
+   "viet": "Lập khoán giao dịch (KÝ KẾT, MUA BÁN)",
+   "nen": [
+    {
+     "k": "than_sat",
+     "v": "THIEN_NGUYEN",
+     "ten": "Thiên Nguyện"
+    },
+    {
+     "k": "sao_app",
+     "v": "Dân Nhật",
+     "ten": "Dân Nhật"
+    },
+    {
+     "k": "sao_app",
+     "v": "Tam Hợp",
+     "ten": "Tam Hợp"
+    },
+    {
+     "k": "truc",
+     "v": 2,
+     "ten": "trực Mãn"
+    },
+    {
+     "k": "sao_app",
+     "v": "Lục Hợp",
+     "ten": "Lục Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Ngũ Phú",
+     "ten": "Ngũ Phú"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGU_HOP",
+     "ten": "Ngũ Hợp"
+    }
+   ],
+   "kieng": [
+    {
+     "k": "truc",
+     "v": 6,
+     "ten": "trực Phá"
+    },
+    {
+     "k": "sao_app",
+     "v": "Đại Hao",
+     "ten": "Đại Hao"
+    },
+    {
+     "k": "truc",
+     "v": 3,
+     "ten": "trực Bình"
+    },
+    {
+     "k": "truc",
+     "v": 9,
+     "ten": "trực Thu"
+    },
+    {
+     "k": "sao_app",
+     "v": "Kiếp Sát",
+     "ten": "Kiếp Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "TAI_SAT",
+     "ten": "Tai Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_SAT",
+     "ten": "Nguyệt Sát"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Hình",
+     "ten": "Nguyệt Hình"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_HAI",
+     "ten": "Nguyệt Hại"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_HOA",
+     "ten": "Nguyệt Yếm"
+    },
+    {
+     "k": "than_sat",
+     "v": "DAI_THOI",
+     "ten": "Đại Thời"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Lại",
+     "ten": "Thiên Lại"
+    },
+    {
+     "k": "sao_app",
+     "v": "Tiểu Hao",
+     "ten": "Tiểu Hao"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_HAO",
+     "ten": "Tứ Hao"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_PHE",
+     "ten": "Tứ Phế"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_CUNG",
+     "ten": "Tứ Cùng"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGU_MO",
+     "ten": "Ngũ Mộ"
+    },
+    {
+     "k": "sao_app",
+     "v": "Cửu Không",
+     "ten": "Cửu Không"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGU_LY",
+     "ten": "Ngũ Ly"
+    }
+   ]
+  },
+  {
+   "id": "cau-tai",
+   "han": "納財",
+   "viet": "Nạp tài (thu tiền của)",
+   "nen": [
+    {
+     "k": "sao_app",
+     "v": "Mẫu Thương",
+     "ten": "Mẫu Thương"
+    },
+    {
+     "k": "than_sat",
+     "v": "THIEN_NGUYEN",
+     "ten": "Thiên Nguyện"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Ân",
+     "ten": "Nguyệt Ân"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_TUONG",
+     "ten": "Tứ Tướng"
+    },
+    {
+     "k": "than_sat",
+     "v": "THOI_DUC",
+     "ten": "Thời Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Dân Nhật",
+     "ten": "Dân Nhật"
+    },
+    {
+     "k": "sao_app",
+     "v": "Tam Hợp",
+     "ten": "Tam Hợp"
+    },
+    {
+     "k": "truc",
+     "v": 2,
+     "ten": "trực Mãn"
+    },
+    {
+     "k": "truc",
+     "v": 9,
+     "ten": "trực Thu"
+    },
+    {
+     "k": "sao_app",
+     "v": "Lục Hợp",
+     "ten": "Lục Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Ngũ Phú",
+     "ten": "Ngũ Phú"
+    },
+    {
+     "k": "than_sat",
+     "v": "THIEN_THUONG",
+     "ten": "Thiên Thương"
+    }
+   ],
+   "kieng": [
+    {
+     "k": "truc",
+     "v": 6,
+     "ten": "trực Phá"
+    },
+    {
+     "k": "sao_app",
+     "v": "Đại Hao",
+     "ten": "Đại Hao"
+    },
+    {
+     "k": "truc",
+     "v": 3,
+     "ten": "trực Bình"
+    },
+    {
+     "k": "sao_app",
+     "v": "Kiếp Sát",
+     "ten": "Kiếp Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "TAI_SAT",
+     "ten": "Tai Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_SAT",
+     "ten": "Nguyệt Sát"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Hình",
+     "ten": "Nguyệt Hình"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_HAI",
+     "ten": "Nguyệt Hại"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_HOA",
+     "ten": "Nguyệt Yếm"
+    },
+    {
+     "k": "than_sat",
+     "v": "DAI_THOI",
+     "ten": "Đại Thời"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Lại",
+     "ten": "Thiên Lại"
+    },
+    {
+     "k": "sao_app",
+     "v": "Tiểu Hao",
+     "ten": "Tiểu Hao"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_HAO",
+     "ten": "Tứ Hao"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_PHE",
+     "ten": "Tứ Phế"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_CUNG",
+     "ten": "Tứ Cùng"
+    },
+    {
+     "k": "sao_app",
+     "v": "Cửu Không",
+     "ten": "Cửu Không"
+    }
+   ]
+  },
+  {
+   "id": "an-sang",
+   "han": "安牀",
+   "viet": "An sàng (kê giường)",
+   "nen": [
+    {
+     "k": "truc",
+     "v": 7,
+     "ten": "trực Nguy"
+    }
+   ],
+   "kieng": [
+    {
+     "k": "truc",
+     "v": 6,
+     "ten": "trực Phá"
+    },
+    {
+     "k": "truc",
+     "v": 3,
+     "ten": "trực Bình"
+    },
+    {
+     "k": "truc",
+     "v": 9,
+     "ten": "trực Thu"
+    },
+    {
+     "k": "truc",
+     "v": 11,
+     "ten": "trực Bế"
+    },
+    {
+     "k": "sao_app",
+     "v": "Kiếp Sát",
+     "ten": "Kiếp Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "TAI_SAT",
+     "ten": "Tai Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_SAT",
+     "ten": "Nguyệt Sát"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Hình",
+     "ten": "Nguyệt Hình"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_HOA",
+     "ten": "Nguyệt Yếm"
+    },
+    {
+     "k": "than_sat",
+     "v": "DAI_THOI",
+     "ten": "Đại Thời"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Lại",
+     "ten": "Thiên Lại"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_PHE",
+     "ten": "Tứ Phế"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGU_MO",
+     "ten": "Ngũ Mộ"
+    },
+    {
+     "k": "chi",
+     "v": [
+      8
+     ],
+     "ten": "ngày Thân"
+    }
+   ]
+  },
+  {
+   "id": "te-tu",
+   "han": "祭祀",
+   "viet": "Tế tự (cúng lễ)",
+   "nen": [
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức",
+     "ten": "Thiên Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức",
+     "ten": "Nguyệt Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức Hợp",
+     "ten": "Thiên Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức Hợp",
+     "ten": "Nguyệt Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Xá",
+     "ten": "Thiên Xá"
+    },
+    {
+     "k": "than_sat",
+     "v": "THIEN_NGUYEN",
+     "ten": "Thiên Nguyện"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Ân",
+     "ten": "Nguyệt Ân"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_TUONG",
+     "ten": "Tứ Tướng"
+    },
+    {
+     "k": "than_sat",
+     "v": "THOI_DUC",
+     "ten": "Thời Đức"
+    },
+    {
+     "k": "than_sat",
+     "v": "THIEN_VU",
+     "ten": "Thiên Vu"
+    },
+    {
+     "k": "truc",
+     "v": 10,
+     "ten": "trực Khai"
+    },
+    {
+     "k": "sao_app",
+     "v": "Phổ Hộ",
+     "ten": "Phổ Hộ"
+    },
+    {
+     "k": "sao_app",
+     "v": "Phúc Sinh",
+     "ten": "Phúc Sinh"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thánh Tâm",
+     "ten": "Thánh Tâm"
+    },
+    {
+     "k": "sao_app",
+     "v": "Ích Hậu",
+     "ten": "Ích Hậu"
+    },
+    {
+     "k": "sao_app",
+     "v": "Tục Thế",
+     "ten": "Tục Thế"
+    }
+   ],
+   "kieng": [
+    {
+     "k": "than_sat",
+     "v": "THIEN_CAU",
+     "ten": "Thiên Cẩu"
+    },
+    {
+     "k": "chi",
+     "v": [
+      2
+     ],
+     "ten": "ngày Dần"
+    }
+   ]
+  },
+  {
+   "id": "an-tang",
+   "han": "安葬",
+   "viet": "AN TÁNG (CHÔN CẤT)",
+   "nen": [
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức",
+     "ten": "Thiên Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức",
+     "ten": "Nguyệt Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức Hợp",
+     "ten": "Thiên Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức Hợp",
+     "ten": "Nguyệt Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Xá",
+     "ten": "Thiên Xá"
+    },
+    {
+     "k": "than_sat",
+     "v": "THIEN_NGUYEN",
+     "ten": "Thiên Nguyện"
+    },
+    {
+     "k": "sao_app",
+     "v": "Lục Hợp",
+     "ten": "Lục Hợp"
+    },
+    {
+     "k": "than_sat",
+     "v": "MINH_PHE",
+     "ten": "Minh Phệ"
+    }
+   ],
+   "kieng": [
+    {
+     "k": "truc",
+     "v": 0,
+     "ten": "trực Kiến"
+    },
+    {
+     "k": "truc",
+     "v": 6,
+     "ten": "trực Phá"
+    },
+    {
+     "k": "truc",
+     "v": 3,
+     "ten": "trực Bình"
+    },
+    {
+     "k": "truc",
+     "v": 9,
+     "ten": "trực Thu"
+    },
+    {
+     "k": "sao_app",
+     "v": "Kiếp Sát",
+     "ten": "Kiếp Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "TAI_SAT",
+     "ten": "Tai Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_SAT",
+     "ten": "Nguyệt Sát"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Hình",
+     "ten": "Nguyệt Hình"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_HAI",
+     "ten": "Nguyệt Hại"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_HOA",
+     "ten": "Nguyệt Yếm"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_PHE",
+     "ten": "Tứ Phế"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_KY",
+     "ten": "Tứ Kỵ"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_CUNG",
+     "ten": "Tứ Cùng"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGU_MO",
+     "ten": "Ngũ Mộ"
+    },
+    {
+     "k": "than_sat",
+     "v": "PHUC_NHAT",
+     "ten": "Phục Nhật"
+    },
+    {
+     "k": "than_sat",
+     "v": "TRUNG_NHAT",
+     "ten": "Trùng Nhật"
+    }
+   ]
+  },
+  {
+   "id": "trong-trot",
+   "han": "栽種",
+   "viet": "Tài chủng (trồng trọt)",
+   "nen": [
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức",
+     "ten": "Thiên Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức",
+     "ten": "Nguyệt Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Đức Hợp",
+     "ten": "Thiên Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Đức Hợp",
+     "ten": "Nguyệt Đức Hợp"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Xá",
+     "ten": "Thiên Xá"
+    },
+    {
+     "k": "sao_app",
+     "v": "Mẫu Thương",
+     "ten": "Mẫu Thương"
+    },
+    {
+     "k": "than_sat",
+     "v": "THIEN_NGUYEN",
+     "ten": "Thiên Nguyện"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Ân",
+     "ten": "Nguyệt Ân"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_TUONG",
+     "ten": "Tứ Tướng"
+    },
+    {
+     "k": "than_sat",
+     "v": "THOI_DUC",
+     "ten": "Thời Đức"
+    },
+    {
+     "k": "sao_app",
+     "v": "Dân Nhật",
+     "ten": "Dân Nhật"
+    },
+    {
+     "k": "truc",
+     "v": 10,
+     "ten": "trực Khai"
+    },
+    {
+     "k": "sao_app",
+     "v": "Ngũ Phú",
+     "ten": "Ngũ Phú"
+    }
+   ],
+   "kieng": [
+    {
+     "k": "truc",
+     "v": 0,
+     "ten": "trực Kiến"
+    },
+    {
+     "k": "than_sat",
+     "v": "THO_PHU",
+     "ten": "Thổ Phủ"
+    },
+    {
+     "k": "truc",
+     "v": 6,
+     "ten": "trực Phá"
+    },
+    {
+     "k": "truc",
+     "v": 3,
+     "ten": "trực Bình"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_THAN",
+     "ten": "Tử Thần"
+    },
+    {
+     "k": "sao_app",
+     "v": "Kiếp Sát",
+     "ten": "Kiếp Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "TAI_SAT",
+     "ten": "Tai Sát"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGUYET_SAT",
+     "ten": "Nguyệt Sát"
+    },
+    {
+     "k": "sao_app",
+     "v": "Nguyệt Hình",
+     "ten": "Nguyệt Hình"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_HOA",
+     "ten": "Nguyệt Yếm"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_HOA",
+     "ten": "Địa Hoả"
+    },
+    {
+     "k": "than_sat",
+     "v": "DAI_THOI",
+     "ten": "Đại Thời"
+    },
+    {
+     "k": "sao_app",
+     "v": "Thiên Lại",
+     "ten": "Thiên Lại"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_KHI",
+     "ten": "Tử Khí"
+    },
+    {
+     "k": "than_sat",
+     "v": "TU_PHE",
+     "ten": "Tứ Phế"
+    },
+    {
+     "k": "than_sat",
+     "v": "NGU_MO",
+     "ten": "Ngũ Mộ"
+    },
+    {
+     "k": "than_sat",
+     "v": "CUU_TIEU",
+     "ten": "Cửu Tiêu"
+    },
+    {
+     "k": "than_sat",
+     "v": "THO_PHU",
+     "ten": "Thổ Phù"
+    },
+    {
+     "k": "than_sat",
+     "v": "DIA_NANG",
+     "ten": "Địa Nang"
+    },
+    {
+     "k": "can",
+     "v": [
+      1
+     ],
+     "ten": "ngày Ất"
+    }
+   ]
+  }
+ ]
+}
