@@ -1,0 +1,146 @@
+{
+ "formatVersion": 2,
+ "id": "buu-thiep",
+ "name": {
+  "vi": "Bưu thiếp",
+  "en": "Postcard"
+ },
+ "author": "Lunaya",
+ "license": "app-builtin",
+ "description": {
+  "vi": "Ảnh nửa trên, thông tin ngày nửa dưới trên nền giấy.",
+  "en": "Picture on top, the day on paper below."
+ },
+ "isDark": false,
+ "basedOn": "giay-cu",
+ "colors": {
+  "paper": "#F3EBDC",
+  "paperShade": "#E7DCC8",
+  "ink": "#2B241D",
+  "inkFaint": "#6A5E50",
+  "vermilion": "#A8432F",
+  "seal": "#86321F",
+  "jade": "#4E7157",
+  "gold": "#9C7A33",
+  "divider": "#D6C8B0",
+  "surface": "#F9F4EA",
+  "onSurface": "#2B241D"
+ },
+ "darkVariant": {
+  "paper": "#18140F",
+  "paperShade": "#201A14",
+  "ink": "#EFE6D6",
+  "inkFaint": "#A69B8C",
+  "vermilion": "#DC7A5E",
+  "seal": "#C9745D",
+  "jade": "#8DB79A",
+  "gold": "#D0AC5C",
+  "divider": "#3B342A",
+  "surface": "#201B16",
+  "onSurface": "#EFE6D6"
+ },
+ "typography": {
+  "fontDisplay": "bitter",
+  "fontBody": "be-vietnam-pro"
+ },
+ "texture": {
+  "grainAlpha": 0.08,
+  "stainAlpha": 0.04,
+  "inkBleed": 0.4,
+  "tornEdge": false
+ },
+ "shapes": {
+  "cornerRadius": 6,
+  "borderWidth": 1,
+  "dividerWidth": 1
+ },
+ "layout": {
+  "rows": 24,
+  "phone": [
+   {
+    "type": "day-number",
+    "col": 0,
+    "row": 12,
+    "colSpan": 5,
+    "rowSpan": 5,
+    "style": {
+     "align": "center",
+     "color": "vermilion",
+     "scale": 0.9
+    }
+   },
+   {
+    "type": "weekday",
+    "col": 5,
+    "row": 12,
+    "colSpan": 7,
+    "rowSpan": 2,
+    "style": {
+     "align": "start",
+     "weight": "bold"
+    }
+   },
+   {
+    "type": "month-year",
+    "col": 5,
+    "row": 14,
+    "colSpan": 7,
+    "rowSpan": 1,
+    "style": {
+     "align": "start",
+     "color": "ink"
+    }
+   },
+   {
+    "type": "lunar-date",
+    "col": 5,
+    "row": 15,
+    "colSpan": 7,
+    "rowSpan": 2,
+    "style": {
+     "align": "start"
+    }
+   },
+   {
+    "type": "can-chi",
+    "col": 0,
+    "row": 17,
+    "colSpan": 12,
+    "rowSpan": 2,
+    "style": {
+     "align": "start",
+     "color": "jade",
+     "scale": 1.4
+    }
+   },
+   {
+    "type": "holiday-banner",
+    "col": 0,
+    "row": 19,
+    "colSpan": 12,
+    "rowSpan": 1,
+    "style": {
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "event-list",
+    "col": 0,
+    "row": 20,
+    "colSpan": 12,
+    "rowSpan": 2
+   },
+   {
+    "type": "quote",
+    "col": 0,
+    "row": 22,
+    "colSpan": 12,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "font": "playfair-display"
+    }
+   }
+  ]
+ }
+}

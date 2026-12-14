@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "gio", "nameVi": "Giỗ", "nameEn": "Death anniversary", "dayPickTasks": [],
+    "event": {"repeat": "LUNAR_YEARLY", "reminders": [0, 1440, 10080], "category": "ngay-gio", "nudgeDays": 3},
+    "tasks": [
+      {"textVi": "Báo họ hàng, con cháu ngày giỗ", "textEn": "Tell relatives the date", "daysBefore": 14},
+      {"textVi": "Thăm, sửa sang mộ", "textEn": "Visit and tidy the grave", "daysBefore": 3},
+      {"textVi": "Đặt cỗ hoặc đi chợ nấu cỗ", "textEn": "Order the feast or shop for it", "daysBefore": 2},
+      {"textVi": "Lau dọn bàn thờ", "textEn": "Clean the altar", "daysBefore": 1},
+      {"textVi": "Mua hoa, quả, hương, vàng mã", "textEn": "Buy flowers, fruit, incense and votive paper", "daysBefore": 1},
+      {"textVi": "Cúng giỗ", "textEn": "Hold the offering", "daysBefore": 0, "prayer": "cung-gio"}
+    ]
+  },
+  {
+    "slug": "sinh-nhat", "nameVi": "Sinh nhật", "nameEn": "Birthday", "dayPickTasks": [],
+    "event": {"repeat": "YEARLY", "reminders": [0, 1440], "category": "sinh-nhat"},
+    "tasks": [
+      {"textVi": "Mời khách", "textEn": "Invite guests", "daysBefore": 7},
+      {"textVi": "Đặt chỗ hoặc chuẩn bị tiệc", "textEn": "Book a place or plan the party", "daysBefore": 5},
+      {"textVi": "Mua quà", "textEn": "Buy a present", "daysBefore": 3},
+      {"textVi": "Đặt bánh sinh nhật", "textEn": "Order the birthday cake", "daysBefore": 2}
+    ]
+  },
+  {
+    "slug": "tet", "nameVi": "Tết Nguyên đán", "nameEn": "Lunar New Year", "dayPickTasks": [],
+    "event": {"repeat": "LUNAR_YEARLY", "reminders": [0, 1440, 10080], "category": "gia-dinh", "nudgeDays": 3},
+    "tasks": [
+      {"textVi": "Cúng ông Công ông Táo (23 tháng Chạp)", "textEn": "Kitchen Gods offering (12th month, day 23)", "prayer": "ong-tao"},
+      {"textVi": "Dọn nhà, lau dọn bàn thờ", "textEn": "Clean the house and the altar", "daysBefore": 5},
+      {"textVi": "Mua hoa, mứt, bánh kẹo", "textEn": "Buy flowers, candied fruit and sweets", "daysBefore": 4},
+      {"textVi": "Gói hoặc đặt bánh chưng", "textEn": "Make or order bánh chưng", "daysBefore": 3},
+      {"textVi": "Chuẩn bị tiền mừng tuổi", "textEn": "Prepare lucky money", "daysBefore": 2},
+      {"textVi": "Cúng tất niên", "textEn": "Year-end offering", "daysBefore": 1, "prayer": "tat-nien"},
+      {"textVi": "Cúng giao thừa", "textEn": "New Year's Eve offering", "daysBefore": 1, "prayer": "giao-thua"},
+      {"textVi": "Cúng mùng 1 Tết", "textEn": "First-day offering", "daysBefore": 0, "prayer": "mung-1-tet"}
+    ]
+  },
+  {
+    "slug": "cuoi-hoi", "nameVi": "Cưới hỏi", "nameEn": "Wedding", "dayPickTasks": ["gia-thu"],
+    "event": {"reminders": [0, 1440, 10080], "anniversary": true, "category": "viec-hy", "nudgeDays": 3},
+    "tasks": [
+      {"textVi": "Lễ dạm ngõ", "textEn": "Formal family visit", "daysBefore": 90},
+      {"textVi": "Đặt tiệc cưới", "textEn": "Book the reception", "daysBefore": 60},
+      {"textVi": "Chụp ảnh cưới", "textEn": "Wedding photo shoot", "daysBefore": 45},
+      {"textVi": "May hoặc thuê áo cưới", "textEn": "Get the wedding outfits", "daysBefore": 30},
+      {"textVi": "Mua nhẫn cưới", "textEn": "Buy the rings", "daysBefore": 30},
+      {"textVi": "Đăng ký kết hôn", "textEn": "Register the marriage", "daysBefore": 30},
+      {"textVi": "Gửi thiệp mời", "textEn": "Send the invitations", "daysBefore": 21},
+      {"textVi": "Đặt tráp ăn hỏi", "textEn": "Order the betrothal trays", "daysBefore": 20},
+      {"textVi": "Lễ ăn hỏi", "textEn": "Betrothal ceremony", "daysBefore": 14},
+      {"textVi": "Lễ rước dâu", "textEn": "Wedding procession", "daysBefore": 0}
+    ]
+  },
+  {
+    "slug": "khai-truong", "nameVi": "Khai trương", "nameEn": "Shop opening", "dayPickTasks": ["khai-truong"],
+    "event": {"reminders": [0, 1440], "category": "cong-viec"},
+    "tasks": [
+      {"textVi": "Chọn giờ khai trương, người mở hàng", "textEn": "Pick the opening hour and first customer", "daysBefore": 30},
+      {"textVi": "Làm biển hiệu, trang trí", "textEn": "Put up the sign and decorations", "daysBefore": 7},
+      {"textVi": "Mời khách, đăng thông báo", "textEn": "Invite guests and announce", "daysBefore": 7},
+      {"textVi": "Chuẩn bị mâm cúng", "textEn": "Prepare the offering tray", "daysBefore": 1},
+      {"textVi": "Chuẩn bị lì xì, quà tặng", "textEn": "Prepare lucky money and gifts", "daysBefore": 1},
+      {"textVi": "Cúng khai trương", "textEn": "Opening offering", "daysBefore": 0, "prayer": "khai-truong"}
+    ]
+  },
+  {
+    "slug": "dong-tho", "nameVi": "Động thổ", "nameEn": "Groundbreaking", "dayPickTasks": ["dong-tho"],
+    "event": {"reminders": [0, 1440], "category": "gia-dinh"},
+    "tasks": [
+      {"textVi": "Xin giấy phép xây dựng", "textEn": "Get the building permit", "daysBefore": 60},
+      {"textVi": "Chốt bản vẽ, thuê thợ", "textEn": "Finalise plans and hire builders", "daysBefore": 30},
+      {"textVi": "Chọn người đứng tuổi động thổ", "textEn": "Choose who breaks ground", "daysBefore": 14},
+      {"textVi": "Chuẩn bị mâm cúng", "textEn": "Prepare the offering tray", "daysBefore": 1},
+      {"textVi": "Cúng động thổ", "textEn": "Groundbreaking offering", "daysBefore": 0, "prayer": "dong-tho"}
+    ]
+  },
+  {
+    "slug": "cat-noc", "nameVi": "Dựng cột – cất nóc", "nameEn": "Roof raising", "dayPickTasks": ["dung-cot"],
+    "event": {"reminders": [0, 1440], "category": "gia-dinh"},
+    "tasks": [
+      {"textVi": "Báo thợ, chuẩn bị vật liệu", "textEn": "Brief the builders and get materials", "daysBefore": 7},
+      {"textVi": "Chuẩn bị mâm cúng", "textEn": "Prepare the offering tray", "daysBefore": 1},
+      {"textVi": "Cúng cất nóc", "textEn": "Roof-raising offering", "daysBefore": 0, "prayer": "cat-noc"},
+      {"textVi": "Liên hoan cảm ơn thợ", "textEn": "Thank-you meal for the builders", "daysBefore": 0}
+    ]
+  },
+  {
+    "slug": "nhap-trach", "nameVi": "Nhập trạch", "nameEn": "Moving into a new home", "dayPickTasks": ["nhap-trach"],
+    "event": {"reminders": [0, 1440], "category": "gia-dinh"},
+    "tasks": [
+      {"textVi": "Dọn dẹp nhà mới", "textEn": "Clean the new home", "daysBefore": 3},
+      {"textVi": "Chuyển đồ đạc", "textEn": "Move the furniture", "daysBefore": 1},
+      {"textVi": "Chuẩn bị bếp, gạo, nước, muối", "textEn": "Bring a stove, rice, water and salt", "daysBefore": 1},
+      {"textVi": "Chuẩn bị mâm cúng", "textEn": "Prepare the offering tray", "daysBefore": 1},
+      {"textVi": "Cúng nhập trạch", "textEn": "Move-in offering", "daysBefore": 0, "prayer": "nhap-trach"},
+      {"textVi": "Mời bạn bè tân gia", "textEn": "Housewarming with friends", "daysBefore": 0}
+    ]
+  },
+  {
+    "slug": "day-thang", "nameVi": "Đầy tháng", "nameEn": "One-month offering", "dayPickTasks": [],
+    "event": {"reminders": [0, 1440], "category": "gia-dinh"},
+    "tasks": [
+      {"textVi": "Mời họ hàng, bạn bè", "textEn": "Invite family and friends", "daysBefore": 7},
+      {"textVi": "Đặt xôi, chè, gà cho mâm cúng", "textEn": "Order sticky rice, sweet soup and chicken", "daysBefore": 2},
+      {"textVi": "Chuẩn bị đồ cho bé", "textEn": "Get things ready for the baby", "daysBefore": 1},
+      {"textVi": "Cúng đầy tháng", "textEn": "First-month offering", "daysBefore": 0, "prayer": "cung-day-thang"}
+    ]
+  },
+  {
+    "slug": "thoi-noi", "nameVi": "Thôi nôi", "nameEn": "First birthday offering", "dayPickTasks": [],
+    "event": {"reminders": [0, 1440, 10080], "category": "gia-dinh", "nudgeDays": 3},
+    "tasks": [
+      {"textVi": "Mời họ hàng, bạn bè", "textEn": "Invite family and friends", "daysBefore": 10},
+      {"textVi": "Đặt cỗ hoặc tiệc", "textEn": "Order the feast", "daysBefore": 5},
+      {"textVi": "Đặt xôi, chè, bánh cho mâm cúng", "textEn": "Order sticky rice, sweet soup and cakes", "daysBefore": 2},
+      {"textVi": "Chuẩn bị mâm đồ cho bé chọn", "textEn": "Set out the tray of objects for the baby to pick", "daysBefore": 1},
+      {"textVi": "Cúng thôi nôi", "textEn": "First-birthday offering", "daysBefore": 0, "prayer": "cung-thoi-noi"}
+    ]
+  },
+  {
+    "slug": "ky-niem", "nameVi": "Kỷ niệm", "nameEn": "Anniversary", "dayPickTasks": [],
+    "event": {"reminders": [0, 1440], "anniversary": true, "category": "ca-nhan"},
+    "tasks": [
+      {"textVi": "Đặt chỗ", "textEn": "Make a reservation", "daysBefore": 5},
+      {"textVi": "Chuẩn bị quà", "textEn": "Get a present", "daysBefore": 3}
+    ]
+  }
+]

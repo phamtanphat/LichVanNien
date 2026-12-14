@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "palette-nguyet-thach",
+  "name": {
+    "vi": "Nguyệt thạch",
+    "en": "Moonstone"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Nguyệt thạch, phối mực tương phản cho tờ lịch.",
+    "en": "Moonstone with contrasting calendar ink."
+  },
+  "isDark": true,
+  "basedOn": "giay-cu",
+  "topic": "mau-pixel",
+  "device": {
+    "platform": "android",
+    "manufacturer": "google",
+    "models": [
+      "Pixel 10 Pro"
+    ],
+    "priority": 10
+  },
+  "colors": {
+    "paper": "#39414B",
+    "paperShade": "#2E353E",
+    "ink": "#E9EDF2",
+    "inkFaint": "#B9C1CB",
+    "vermilion": "#E5B78A",
+    "seal": "#ECB2AB",
+    "jade": "#A4C8B8",
+    "gold": "#C9A95F",
+    "divider": "#555F6B",
+    "surface": "#454E59",
+    "onSurface": "#E9EDF2"
+  },
+  "texture": {
+    "grainAlpha": 0.04,
+    "stainAlpha": 0.0,
+    "inkBleed": 0.25,
+    "tornEdge": false,
+    "pattern": "song-nuoc",
+    "patternAlpha": 0.05,
+    "patternScale": 1.4
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 8
+  }
+}

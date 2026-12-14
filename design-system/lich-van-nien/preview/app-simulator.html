@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="giay-do" data-font="inter-modern">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lịch Vạn Niên — Giả lập ứng dụng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Noto+Sans:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./shared-mockup.css">
+  <style>
+    body { display: flex; flex-direction: column; height: 100vh; overflow: hidden; background: var(--shellBg); }
+    .sim-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 10px 18px; background: var(--surface); border-bottom: 1px solid var(--divider);
+      flex-wrap: wrap;
+    }
+    .sim-brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 14px; }
+    .sim-brand .title { font-size: 16px; color: var(--vermilion); letter-spacing: -0.02em; }
+    .sim-intents {
+      display: flex; align-items: center; gap: 6px; padding: 8px 18px;
+      background: var(--paper); border-bottom: 1px solid var(--divider);
+      overflow-x: auto; font-size: 11px;
+    }
+    .sim-main {
+      flex: 1; display: flex; align-items: center; justify-content: center;
+      gap: 24px; padding: 18px 16px; overflow: auto;
+    }
+    .phone-shell {
+      width: 396px; height: 824px; max-height: calc(100vh - 134px);
+      border-radius: 40px; border: 9px solid #26221E;
+      background: var(--paper); box-shadow: var(--shadow);
+      overflow: hidden; position: relative; transition: width 0.2s ease;
+      display: flex; flex-direction: column;
+    }
+    .phone-shell.tablet { width: 720px; border-radius: 26px; }
+    .phone-iframe { width: 100%; height: 100%; border: none; background: var(--paper); display: block; }
+    .sim-trail {
+      width: 260px; max-height: calc(100vh - 134px);
+      background: var(--surface); border: 1px solid var(--divider);
+      border-radius: 18px; padding: 16px; display: flex; flex-direction: column;
+      gap: 10px; overflow-y: auto;
+    }
+    @media (max-width: 900px) { .sim-trail { display: none; } }
+    .crumb {
+      padding: 8px 11px; border-radius: 10px; border: 1px solid var(--divider);
+      background: var(--paper); font-size: 12px; display: flex;
+      align-items: center; justify-content: space-between; cursor: pointer;
+    }
+    .crumb.active { border-color: var(--vermilion); color: var(--vermilion); font-weight: 600; }
+    select.ctrl-select {
+      border: 1px solid var(--divider); background: var(--paper); color: var(--ink);
+      padding: 6px 10px; border-radius: 10px; font-size: 12px; font-family: inherit;
+      max-width: 210px;
+    }
+  </style>
+</head>
+<body>
+  <header class="sim-bar">
+    <div class="sim-brand">
+      <span class="title">Lịch Vạn Niên</span>
+      <span class="tag vermilion tnum" id="curBadge">01 · Hôm nay</span>
+    </div>
+    <div class="ctrl-group">
+      <button class="ctrl-btn" id="btnBack">← Quay lại</button>
+      <select id="jumpSelect" class="ctrl-select" aria-label="Chọn màn hình"></select>
+      <select id="fontSelect" class="ctrl-select" aria-label="Chọn phông chữ">
+        <option value="inter-modern" selected>Font: Hiện đại (Inter)</option>
+        <option value="nunito-soft">Font: Mềm mại (Nunito)</option>
+        <option value="noto-clean">Font: Sắc nét (Noto Sans)</option>
+        <option value="lora-classic">Font: Cổ điển (Lora)</option>
+      </select>
+      <button class="ctrl-btn active" data-t="giay-do">Giấy Dó</button>
+      <button class="ctrl-btn" data-t="lich-bloc">Lịch Bloc</button>
+      <button class="ctrl-btn" data-t="muc-dem">Mực Đêm</button>
+      <button class="ctrl-btn active" data-d="phone">Phone</button>
+      <button class="ctrl-btn" data-d="tablet">Tablet</button>
+    </div>
+  </header>
+
+  <div class="sim-intents">
+    <span class="muted" style="font-weight:600;white-space:nowrap">Mở nhanh:</span>
+    <button class="ctrl-btn" data-jump="61">Giới thiệu</button>
+    <button class="ctrl-btn" data-jump="01">Hôm nay</button>
+    <button class="ctrl-btn" data-jump="02">Lịch tháng</button>
+    <button class="ctrl-btn" data-jump="11">Sự kiện</button>
+    <button class="ctrl-btn" data-jump="05">Cài đặt</button>
+    <button class="ctrl-btn" data-jump="10">Tiện ích</button>
+    <button class="ctrl-btn" data-jump="04">Đổi ngày</button>
+    <button class="ctrl-btn" data-jump="28">Văn khấn</button>
+    <button class="ctrl-btn" data-jump="36">Thước Lỗ Ban</button>
+    <button class="ctrl-btn" data-jump="38">La bàn</button>
+    <button class="ctrl-btn" data-jump="40">Gia phả</button>
+    <button class="ctrl-btn" data-jump="44">Tử Vi</button>
+  </div>
+
+  <main class="sim-main">
+    <div class="phone-shell" id="phoneShell">
+      <iframe id="screenFrame" class="phone-iframe" title="Lịch Vạn Niên"></iframe>
+    </div>
+
+    <aside class="sim-trail">
+      <div>
+        <strong style="font-size:13px">Đường đi hiện tại</strong>
+        <div class="xs muted" style="margin-top:2px">Bấm trực tiếp trên màn hình điện thoại để chuyển trang.</div>
+      </div>
+      <div id="stackList" class="col"></div>
+      <div class="divider"></div>
+      <div id="metaInfo" class="xs muted" style="line-height:1.6"></div>
+    </aside>
+  </main>
+
+  <script>
+    const SCREEN_FILES = {
+      '01': ['02', 'Hôm nay', 'screen-01-today.html'],
+      '02': ['03', 'Lịch tháng', 'screen-02-month.html'],
+      '03': ['04', 'Chi tiết ngày', 'screen-03-day-detail.html'],
+      '04': ['05', 'Đổi ngày', 'screen-04-convert.html'],
+      '05': ['06', 'Cài đặt', 'screen-05-settings.html'],
+      '06': ['07', 'Ngày lễ', 'screen-06-holidays.html'],
+      '07': ['08', 'Giờ tốt', 'screen-07-hours-lookup.html'],
+      '08': ['09', 'Lịch tuần', 'screen-08-week.html'],
+      '09': ['10', 'Lịch năm', 'screen-09-year.html'],
+      '10': ['11', 'Tiện ích', 'screen-10-tools-hub.html'],
+      '11': ['12', 'Sự kiện', 'screen-11-events-tab.html'],
+      '12': ['13', 'Tạo sự kiện', 'screen-12-event-edit.html'],
+      '13': ['14', 'Chi tiết sự kiện', 'screen-13-event-view.html'],
+      '14': ['15', 'Sự kiện đã qua', 'screen-14-past-events.html'],
+      '15': ['16', 'Báo thức', 'screen-15-alarm-clock.html'],
+      '16': ['17', 'Sửa báo thức', 'screen-16-alarm-edit.html'],
+      '17': ['18', 'Ghi chú ngày', 'screen-17-notes.html'],
+      '18': ['19', 'Viết ghi chú', 'screen-18-note-edit.html'],
+      '19': ['20', 'Sổ ký ức', 'screen-19-memory-list.html'],
+      '20': ['21', 'Viết ký ức', 'screen-20-memory-edit.html'],
+      '21': ['22', 'Tìm kiếm', 'screen-21-global-search.html'],
+      '22': ['23', 'Nhập lịch .ics', 'screen-22-event-import.html'],
+      '23': ['24', 'Nguồn lịch ngoài', 'screen-23-calendar-sources.html'],
+      '24': ['25', 'Lịch đã nhập', 'screen-24-imported-events.html'],
+      '25': ['26', 'Danh ngôn', 'screen-25-quotes.html'],
+      '26': ['27', 'Lời chúc', 'screen-26-greetings.html'],
+      '27': ['28', 'Kiến thức lịch', 'screen-27-knowledge.html'],
+      '28': ['29', 'Văn khấn', 'screen-28-van-khan.html'],
+      '29': ['30', 'Soạn văn khấn', 'screen-29-van-khan-edit.html'],
+      '30': ['31', 'Văn tế', 'screen-30-van-te.html'],
+      '31': ['32', 'Lời Phật dạy', 'screen-31-loi-phat-day.html'],
+      '32': ['33', 'Hồ sơ cá nhân', 'screen-32-personal-profile.html'],
+      '33': ['34', 'Xem tuổi hợp', 'screen-33-age-compatibility.html'],
+      '34': ['35', 'Chọn ngày tốt', 'screen-34-auspicious-date-picker.html'],
+      '35': ['36', 'Tuổi làm nhà', 'screen-35-house-building-age.html'],
+      '36': ['37', 'Thước Lỗ Ban', 'screen-36-lo-ban-ruler.html'],
+      '37': ['38', 'Cây phong thủy', 'screen-37-feng-shui-plants.html'],
+      '38': ['39', 'La bàn', 'screen-38-compass.html'],
+      '39': ['40', 'La Kinh 8 vòng', 'screen-39-geomancy.html'],
+      '40': ['41', 'Gia phả', 'screen-40-family-tree.html'],
+      '41': ['42', 'Xưng hô họ hàng', 'screen-41-family-relations.html'],
+      '42': ['43', '12 Cung Hoàng Đạo', 'screen-42-zodiac-signs.html'],
+      '43': ['44', 'Sao hạn Cửu Diệu', 'screen-43-horoscope-cuu-dieu.html'],
+      '44': ['45', 'Lá số Tử Vi', 'screen-44-tu-vi-chart.html'],
+      '45': ['46', 'Tarot', 'screen-45-tarot.html'],
+      '46': ['47', 'Ý nghĩa lá Tarot', 'screen-46-tarot-card.html'],
+      '47': ['48', 'Lịch sử Tarot', 'screen-47-tarot-history.html'],
+      '48': ['49', 'Bói Bài Tây', 'screen-48-playing-cards.html'],
+      '49': ['50', 'Lịch sử Bài Tây', 'screen-49-playing-cards-history.html'],
+      '50': ['51', 'Gieo quẻ Dịch', 'screen-50-i-ching.html'],
+      '51': ['52', 'Thần số học', 'screen-51-numerology.html'],
+      '52': ['53', 'Tướng tay', 'screen-52-palmistry.html'],
+      '53': ['54', 'Giải mộng', 'screen-53-dream-dictionary.html'],
+      '54': ['55', 'Kho giao diện', 'screen-54-theme-gallery.html'],
+      '55': ['56', 'Tùy biến giao diện', 'screen-55-theme-customize.html'],
+      '56': ['57', 'Hình nền', 'screen-56-daily-backgrounds.html'],
+      '57': ['58', 'Chỉnh bố cục lịch', 'screen-57-theme-editor.html'],
+      '58': ['59', 'Xưởng thiệp', 'screen-58-card-hub.html'],
+      '59': ['60', 'Tạo thiệp chúc', 'screen-59-card-maker.html'],
+      '60': ['61', 'Thẻ đếm ngược', 'screen-60-countdown-card.html'],
+      '61': ['62', 'Giới thiệu', 'screen-61-onboarding.html'],
+      '62': ['63', 'Đồng bộ & Bảo mật', 'screen-62-account-and-sync.html'],
+      '63': ['64', 'Mã khôi phục', 'screen-63-recovery-code.html'],
+      '64': ['65', 'Nhập mã khôi phục', 'screen-64-code-entry.html'],
+      '65': ['66', 'Sao lưu dữ liệu', 'screen-65-backup.html'],
+      '66': ['67', 'Giấy phép nguồn mở', 'screen-66-oss-licenses.html']
+    };
+
+    const TOP_TABS = new Set(['01', '02', '11', '05']);
+    const frame = document.getElementById('screenFrame');
+    const jumpSelect = document.getElementById('jumpSelect');
+    const fontSelect = document.getElementById('fontSelect');
+    const stackList = document.getElementById('stackList');
+    const curBadge = document.getElementById('curBadge');
+    const metaInfo = document.getElementById('metaInfo');
+    const phoneShell = document.getElementById('phoneShell');
+
+    let theme = 'giay-do';
+    let font = 'inter-modern';
+    let stack = ['01'];
+
+    Object.entries(SCREEN_FILES).forEach(([id, [, title]]) => {
+      const opt = document.createElement('option');
+      opt.value = id;
+      opt.textContent = `${id}. ${title}`;
+      jumpSelect.appendChild(opt);
+    });
+
+    function loadScreen(id, mode = 'push') {
+      if (!SCREEN_FILES[id]) return;
+      if (mode === 'root' || TOP_TABS.has(id)) {
+        stack = [id];
+      } else if (mode === 'push') {
+        if (stack[stack.length - 1] !== id) stack.push(id);
+      }
+      const [ph, title, file] = SCREEN_FILES[id];
+      frame.src = `./${file}?embed=1&theme=${encodeURIComponent(theme)}&font=${encodeURIComponent(font)}`;
+      curBadge.textContent = `${id} · ${title}`;
+      jumpSelect.value = id;
+      metaInfo.innerHTML = `<strong>${title}</strong><br>Phase ${ph} · <span class="mono">${file}</span>`;
+      renderStack();
+    }
+
+    function popBack() {
+      if (stack.length > 1) {
+        stack.pop();
+        loadScreen(stack[stack.length - 1], 'replace');
+      } else if (stack[0] !== '01') {
+        loadScreen('01', 'root');
+      }
+    }
+
+    function renderStack() {
+      stackList.innerHTML = stack.map((id, i) => {
+        const [, title] = SCREEN_FILES[id];
+        const active = i === stack.length - 1;
+        return `<div class="crumb ${active ? 'active' : ''}" data-sidx="${i}">
+          <span>${title}</span>
+          <span class="xs muted tnum">${id}</span>
+        </div>`;
+      }).join('');
+      stackList.querySelectorAll('[data-sidx]').forEach(el => {
+        el.addEventListener('click', () => {
+          const idx = Number(el.getAttribute('data-sidx'));
+          stack = stack.slice(0, idx + 1);
+          loadScreen(stack[idx], 'replace');
+        });
+      });
+    }
+
+    function setTheme(nextTheme, notifyFrame = true) {
+      theme = nextTheme;
+      document.documentElement.setAttribute('data-theme', theme);
+      document.querySelectorAll('[data-t]').forEach(b => b.classList.toggle('active', b.getAttribute('data-t') === theme));
+      if (notifyFrame && frame.contentWindow) {
+        frame.contentWindow.postMessage({ type: 'LVN_SET_THEME', theme }, '*');
+      }
+    }
+
+    function setFont(nextFont) {
+      font = nextFont;
+      document.documentElement.setAttribute('data-font', font);
+      if (frame.contentWindow) {
+        frame.contentWindow.postMessage({ type: 'LVN_SET_FONT', font }, '*');
+      }
+    }
+
+    window.addEventListener('message', (ev) => {
+      const msg = ev && ev.data;
+      if (!msg || typeof msg !== 'object') return;
+      if (msg.type === 'LVN_NAV' && msg.id) loadScreen(msg.id, 'push');
+      if (msg.type === 'LVN_BACK') popBack();
+      if (msg.type === 'LVN_THEME_CHANGED' && msg.theme) setTheme(msg.theme, false);
+    });
+
+    document.getElementById('btnBack').addEventListener('click', popBack);
+    jumpSelect.addEventListener('change', (e) => loadScreen(e.target.value, 'push'));
+    fontSelect.addEventListener('change', (e) => setFont(e.target.value));
+    document.querySelectorAll('[data-jump]').forEach(b => b.addEventListener('click', () => loadScreen(b.getAttribute('data-jump'), 'root')));
+    document.querySelectorAll('[data-t]').forEach(b => b.addEventListener('click', () => setTheme(b.getAttribute('data-t'), true)));
+    document.querySelectorAll('[data-d]').forEach(b => b.addEventListener('click', () => {
+      const dev = b.getAttribute('data-d');
+      phoneShell.classList.toggle('tablet', dev === 'tablet');
+      document.querySelectorAll('[data-d]').forEach(x => x.classList.toggle('active', x === b));
+    }));
+
+    loadScreen('01', 'root');
+  </script>
+</body>
+</html>

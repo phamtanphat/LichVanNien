@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "id": "palette-do-nhung",
+  "name": {
+    "vi": "Đỏ nhung",
+    "en": "Velvet Red"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Đỏ nhung, phối mực tương phản cho tờ lịch.",
+    "en": "Velvet Red with contrasting calendar ink."
+  },
+  "isDark": true,
+  "basedOn": "giay-cu",
+  "topic": "mau-oppo",
+  "device": {
+    "platform": "android",
+    "manufacturer": "oppo",
+    "models": [
+      "Find X9"
+    ],
+    "priority": 0
+  },
+  "colors": {
+    "paper": "#8A2746",
+    "paperShade": "#731C39",
+    "ink": "#FFF1EC",
+    "inkFaint": "#F0D4DA",
+    "vermilion": "#FFDA96",
+    "seal": "#FFD1C0",
+    "jade": "#CCE3BF",
+    "gold": "#EAD292",
+    "divider": "#AA4F68",
+    "surface": "#A13B5A",
+    "onSurface": "#FFF1EC"
+  },
+  "texture": {
+    "grainAlpha": 0.025,
+    "stainAlpha": 0,
+    "inkBleed": 0.15,
+    "tornEdge": false
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 8
+  }
+}

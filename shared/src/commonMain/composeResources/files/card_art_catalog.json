@@ -1,0 +1,4374 @@
+{
+ "version": 1,
+ "baseUrl": "https://art.vanvolabs.com/v1/",
+ "items": [
+  {
+   "style": "dongho",
+   "holiday": "reunification",
+   "portrait": {
+    "file": "48fc213c15fcebc0e10c0afc936dda9e50ece554e4f684b4b48a2c680af6a147.webp",
+    "sha256": "48fc213c15fcebc0e10c0afc936dda9e50ece554e4f684b4b48a2c680af6a147",
+    "bytes": 201640
+   },
+   "band": {
+    "file": "aaca465257d7c5de31880635551df33bf500d4e76b28d321c83b23892a8a542f.webp",
+    "sha256": "aaca465257d7c5de31880635551df33bf500d4e76b28d321c83b23892a8a542f",
+    "bytes": 159732
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "labour",
+   "portrait": {
+    "file": "d220c19382107f530f770cd4e3ff89a4b0cdd951d04d165d8c169ceb1b1ceb12.webp",
+    "sha256": "d220c19382107f530f770cd4e3ff89a4b0cdd951d04d165d8c169ceb1b1ceb12",
+    "bytes": 124516
+   },
+   "band": {
+    "file": "47c1884a56f2c6fd13eed5faa3e8836b267c025beaad3490b6a6397904a92e93.webp",
+    "sha256": "47c1884a56f2c6fd13eed5faa3e8836b267c025beaad3490b6a6397904a92e93",
+    "bytes": 90498
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "double_fifth",
+   "portrait": {
+    "file": "7859e9f51cfa18514fabe190a9069ed7979f1b21824f78d8218dad4a404f06f7.webp",
+    "sha256": "7859e9f51cfa18514fabe190a9069ed7979f1b21824f78d8218dad4a404f06f7",
+    "bytes": 218808
+   },
+   "band": {
+    "file": "4dae1f2ed7b60e2dede7c79a004913b226b66e60ca49a7908f63446ab48c59e4.webp",
+    "sha256": "4dae1f2ed7b60e2dede7c79a004913b226b66e60ca49a7908f63446ab48c59e4",
+    "bytes": 144734
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "mothers_day",
+   "portrait": {
+    "file": "06d22258375beb643a11ff16f393e39aa477fac28adcedbf22d3a343f21b5e0b.webp",
+    "sha256": "06d22258375beb643a11ff16f393e39aa477fac28adcedbf22d3a343f21b5e0b",
+    "bytes": 177426
+   },
+   "band": {
+    "file": "a07c05e5bbeab62807c3de8ca13ee80d322f24fca1ec41e01788c434e8abf663.webp",
+    "sha256": "a07c05e5bbeab62807c3de8ca13ee80d322f24fca1ec41e01788c434e8abf663",
+    "bytes": 120868
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "fathers_day",
+   "portrait": {
+    "file": "34e3a593ddea8fcc02348f015d85e10188876abd02cfef42b43286b140ad7914.webp",
+    "sha256": "34e3a593ddea8fcc02348f015d85e10188876abd02cfef42b43286b140ad7914",
+    "bytes": 153674
+   },
+   "band": {
+    "file": "b3ae8a987761ede4b3ee858c1f487ed15ae5c8daeaaa4e0849980168bed02775.webp",
+    "sha256": "b3ae8a987761ede4b3ee858c1f487ed15ae5c8daeaaa4e0849980168bed02775",
+    "bytes": 130556
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "vu_lan",
+   "portrait": {
+    "file": "43d521cdf56e9fb54979d8f53a1b7c2b7505e60febffbc6b640ccca348c5cef3.webp",
+    "sha256": "43d521cdf56e9fb54979d8f53a1b7c2b7505e60febffbc6b640ccca348c5cef3",
+    "bytes": 220866
+   },
+   "band": {
+    "file": "3668192a261e025d8eed0f1c06dbd73b22af8228e1e49792369275940bd2d298.webp",
+    "sha256": "3668192a261e025d8eed0f1c06dbd73b22af8228e1e49792369275940bd2d298",
+    "bytes": 161058
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "national_day",
+   "portrait": {
+    "file": "5bf413676275f2e829d6b00f22488d905c8a4c7895301ab2280e84e4a51e80f5.webp",
+    "sha256": "5bf413676275f2e829d6b00f22488d905c8a4c7895301ab2280e84e4a51e80f5",
+    "bytes": 178102
+   },
+   "band": {
+    "file": "8f3c6a91b222d04b2a0240efe6444563a04dc2331652723c2331386bf8a518bb.webp",
+    "sha256": "8f3c6a91b222d04b2a0240efe6444563a04dc2331652723c2331386bf8a518bb",
+    "bytes": 112858
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "vn_womens_day",
+   "portrait": {
+    "file": "f16856d104ce6ad46da77163a3609171b3a1d4059d2abd8def264278bb2abe9d.webp",
+    "sha256": "f16856d104ce6ad46da77163a3609171b3a1d4059d2abd8def264278bb2abe9d",
+    "bytes": 161998
+   },
+   "band": {
+    "file": "4d2a4d51d7adc21dcd725369419b9f63d5f83169b5c564c37733dcad071f7e6b.webp",
+    "sha256": "4d2a4d51d7adc21dcd725369419b9f63d5f83169b5c564c37733dcad071f7e6b",
+    "bytes": 137408
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "kitchen_gods",
+   "portrait": {
+    "file": "5367c17b8adbcef404ae878fddf9b7069fae338823b6cd6490c2c9dc255d0f0b.webp",
+    "sha256": "5367c17b8adbcef404ae878fddf9b7069fae338823b6cd6490c2c9dc255d0f0b",
+    "bytes": 198214
+   },
+   "band": {
+    "file": "62ea65c14a2170d87fb4f7f8853beaba801aca3603a603388d1b47df87169ba1.webp",
+    "sha256": "62ea65c14a2170d87fb4f7f8853beaba801aca3603a603388d1b47df87169ba1",
+    "bytes": 112326
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "lantern_festival",
+   "portrait": {
+    "file": "2c4ba01f197011ef807b33d8ed574deb8f3256df9f465172518a9a3023e87594.webp",
+    "sha256": "2c4ba01f197011ef807b33d8ed574deb8f3256df9f465172518a9a3023e87594",
+    "bytes": 129788
+   },
+   "band": {
+    "file": "bf6e15c88da4ff6976df128607be1b215c2d920690218c8ea009cda62c1105fc.webp",
+    "sha256": "bf6e15c88da4ff6976df128607be1b215c2d920690218c8ea009cda62c1105fc",
+    "bytes": 101792
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "womens_day",
+   "portrait": {
+    "file": "cf2441a2b10ad31387257c25e58d2c937b4aa9371191b4da29487dac0ac477b1.webp",
+    "sha256": "cf2441a2b10ad31387257c25e58d2c937b4aa9371191b4da29487dac0ac477b1",
+    "bytes": 181392
+   },
+   "band": {
+    "file": "076d33fa5e64b374cde5d82f6b7997c8263cf2d8f007daf37b40afb47aa0d0b8.webp",
+    "sha256": "076d33fa5e64b374cde5d82f6b7997c8263cf2d8f007daf37b40afb47aa0d0b8",
+    "bytes": 161722
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "hung_kings",
+   "portrait": {
+    "file": "32e2d5b14bb9658645aec902107407dc1cf50e39eab7407bd34b7504de6d270c.webp",
+    "sha256": "32e2d5b14bb9658645aec902107407dc1cf50e39eab7407bd34b7504de6d270c",
+    "bytes": 210148
+   },
+   "band": {
+    "file": "6b9a536b73ec704b4fb272ad725128c3e30e5d9bc83c2f4b693b0612649ea791.webp",
+    "sha256": "6b9a536b73ec704b4fb272ad725128c3e30e5d9bc83c2f4b693b0612649ea791",
+    "bytes": 163942
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "childrens_day",
+   "portrait": {
+    "file": "f5e2a15ad16869b2c941cb7d2225bc1eea0697155924eb4d03d921cc8137024f.webp",
+    "sha256": "f5e2a15ad16869b2c941cb7d2225bc1eea0697155924eb4d03d921cc8137024f",
+    "bytes": 145088
+   },
+   "band": {
+    "file": "b1b06afafd4eb10f8cc80207bf88bc7aaf7ef522add395b33b37078496e998a9.webp",
+    "sha256": "b1b06afafd4eb10f8cc80207bf88bc7aaf7ef522add395b33b37078496e998a9",
+    "bytes": 90852
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "mid_autumn",
+   "portrait": {
+    "file": "141855eb6104d3ec19376e1e56bb2bc3a1b0660cc81e9da6bc8d2609ba432622.webp",
+    "sha256": "141855eb6104d3ec19376e1e56bb2bc3a1b0660cc81e9da6bc8d2609ba432622",
+    "bytes": 162522
+   },
+   "band": {
+    "file": "a8d65f2119401975f5faeaa35f7ac341f0ffd3a0e530b86e248b730acce5dd16.webp",
+    "sha256": "a8d65f2119401975f5faeaa35f7ac341f0ffd3a0e530b86e248b730acce5dd16",
+    "bytes": 114216
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "teachers_day",
+   "portrait": {
+    "file": "c8c63648095a162015bf39d16b2dca977aab9a74d99796324a19cc7e080ada43.webp",
+    "sha256": "c8c63648095a162015bf39d16b2dca977aab9a74d99796324a19cc7e080ada43",
+    "bytes": 128106
+   },
+   "band": {
+    "file": "4498d4742ce2d5333beeacff42ec5219be683591b148bd0ddebba56959e368de.webp",
+    "sha256": "4498d4742ce2d5333beeacff42ec5219be683591b148bd0ddebba56959e368de",
+    "bytes": 102986
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "christmas",
+   "portrait": {
+    "file": "571a9388d4ef6f7f02ff2b6edfadfee299d1cfcf9de7a9463ac5f31745103a1c.webp",
+    "sha256": "571a9388d4ef6f7f02ff2b6edfadfee299d1cfcf9de7a9463ac5f31745103a1c",
+    "bytes": 174994
+   },
+   "band": {
+    "file": "10baaff3818d537982019353399c4b8a716a8e206d34180596046fcb7abe6359.webp",
+    "sha256": "10baaff3818d537982019353399c4b8a716a8e206d34180596046fcb7abe6359",
+    "bytes": 131860
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "halloween",
+   "portrait": {
+    "file": "7092d883ab55c725a5996ba7eeeac2cd87d67578df3d14886e7787854f1a3ea8.webp",
+    "sha256": "7092d883ab55c725a5996ba7eeeac2cd87d67578df3d14886e7787854f1a3ea8",
+    "bytes": 229712
+   },
+   "band": {
+    "file": "ae25c5865209fe6792e188d5dd45a0e796e4c413d908a61cc0fd475e01c6e56b.webp",
+    "sha256": "ae25c5865209fe6792e188d5dd45a0e796e4c413d908a61cc0fd475e01c6e56b",
+    "bytes": 114278
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "new_year_day",
+   "portrait": {
+    "file": "27bb3862f2238648cbad2c49b043eadb6f47130ccbf104742524a20e72fb0286.webp",
+    "sha256": "27bb3862f2238648cbad2c49b043eadb6f47130ccbf104742524a20e72fb0286",
+    "bytes": 191726
+   },
+   "band": {
+    "file": "a2c0c864fa836e934edd502559b0f8aa685b0b2a8fbf93207b50dabcedc218cc.webp",
+    "sha256": "a2c0c864fa836e934edd502559b0f8aa685b0b2a8fbf93207b50dabcedc218cc",
+    "bytes": 161016
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "valentine",
+   "portrait": {
+    "file": "c5c81c52a4e0bdce14a7bbebffd3e50d5af8d99ef30c4e7c295b7dd926d4eda2.webp",
+    "sha256": "c5c81c52a4e0bdce14a7bbebffd3e50d5af8d99ef30c4e7c295b7dd926d4eda2",
+    "bytes": 168852
+   },
+   "band": {
+    "file": "2b9855a49eba237fa750f19d814a0dda3501ef101d2e3ebad0c6aaa6afe73592.webp",
+    "sha256": "2b9855a49eba237fa750f19d814a0dda3501ef101d2e3ebad0c6aaa6afe73592",
+    "bytes": 115376
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "birthday",
+   "portrait": {
+    "file": "740163ef2f8a0b581409061d3cee6d9e20da54e1e6c68727b03a962a876c5358.webp",
+    "sha256": "740163ef2f8a0b581409061d3cee6d9e20da54e1e6c68727b03a962a876c5358",
+    "bytes": 160308
+   },
+   "band": {
+    "file": "ec2029e9a9d286e72b55553ff5de51cbb584efed53219cf2a7a9436177867792.webp",
+    "sha256": "ec2029e9a9d286e72b55553ff5de51cbb584efed53219cf2a7a9436177867792",
+    "bytes": 60264
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "wedding",
+   "portrait": {
+    "file": "ef1160737901443d6fbe1f53258d4da5326cd16aa07feff2b81fd3e07acd06a5.webp",
+    "sha256": "ef1160737901443d6fbe1f53258d4da5326cd16aa07feff2b81fd3e07acd06a5",
+    "bytes": 192130
+   },
+   "band": {
+    "file": "f157ae6388d5314324234efbe6c4975c0547bd2b23a83f8d64116bd692438289.webp",
+    "sha256": "f157ae6388d5314324234efbe6c4975c0547bd2b23a83f8d64116bd692438289",
+    "bytes": 120052
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "anniversary",
+   "portrait": {
+    "file": "09f9a1f315cb026118198d8fc03875969baf0521b3ff1d42a3c8459e50f8e934.webp",
+    "sha256": "09f9a1f315cb026118198d8fc03875969baf0521b3ff1d42a3c8459e50f8e934",
+    "bytes": 139614
+   },
+   "band": {
+    "file": "57d1666b5889a885aff5388ddfe695ddd166c0118d92e9c6ec9a146d0a3e13d8.webp",
+    "sha256": "57d1666b5889a885aff5388ddfe695ddd166c0118d92e9c6ec9a146d0a3e13d8",
+    "bytes": 96652
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "new_baby",
+   "portrait": {
+    "file": "552f8841cf286c312a7813d9b9237a049d9c9c8ffe714bc08b9b41a9a2fcedf4.webp",
+    "sha256": "552f8841cf286c312a7813d9b9237a049d9c9c8ffe714bc08b9b41a9a2fcedf4",
+    "bytes": 131856
+   },
+   "band": {
+    "file": "44a176aa0cc7ea69922f0c9a3e2f18bb0617f0bcb77ef441ae555b3a1ffd0059.webp",
+    "sha256": "44a176aa0cc7ea69922f0c9a3e2f18bb0617f0bcb77ef441ae555b3a1ffd0059",
+    "bytes": 94624
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "housewarming",
+   "portrait": {
+    "file": "ae92d300fefa0ff1f47ba540d806524f6ea23085f947ca5c13a33c22d4d295f9.webp",
+    "sha256": "ae92d300fefa0ff1f47ba540d806524f6ea23085f947ca5c13a33c22d4d295f9",
+    "bytes": 174200
+   },
+   "band": {
+    "file": "b9252805c52bb222fa4a7297f06dc97ddadffe4eaa964722c5245e3e56ea193b.webp",
+    "sha256": "b9252805c52bb222fa4a7297f06dc97ddadffe4eaa964722c5245e3e56ea193b",
+    "bytes": 68388
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "exam",
+   "portrait": {
+    "file": "002e165e83ad1fb5744c165b521e38270e7345f686c08530196cc14c8240cae3.webp",
+    "sha256": "002e165e83ad1fb5744c165b521e38270e7345f686c08530196cc14c8240cae3",
+    "bytes": 113796
+   },
+   "band": {
+    "file": "1b2674f961cc3ae5f53fcc803942ded7adfd8ecb68fc974846e7155359bcb66e.webp",
+    "sha256": "1b2674f961cc3ae5f53fcc803942ded7adfd8ecb68fc974846e7155359bcb66e",
+    "bytes": 70944
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "graduation",
+   "portrait": {
+    "file": "1faf9b1e0612c1378384b10385e0e301cae1d9812df7dd5c204e6c4f0cc20f67.webp",
+    "sha256": "1faf9b1e0612c1378384b10385e0e301cae1d9812df7dd5c204e6c4f0cc20f67",
+    "bytes": 141116
+   },
+   "band": {
+    "file": "8c3f835defeb0d5d4527e8c796ac012541cc2e6e6615ded2eb4a2ae60ae5134e.webp",
+    "sha256": "8c3f835defeb0d5d4527e8c796ac012541cc2e6e6615ded2eb4a2ae60ae5134e",
+    "bytes": 88034
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "retirement",
+   "portrait": {
+    "file": "7f15e931ec05277e77572e44e025e730575b9aad2f912b31b76acd7a81b0b031.webp",
+    "sha256": "7f15e931ec05277e77572e44e025e730575b9aad2f912b31b76acd7a81b0b031",
+    "bytes": 174690
+   },
+   "band": {
+    "file": "3d443a55de5563be422cdb3c397e2cc733a01bf07541101c7108fb1d5df1d50b.webp",
+    "sha256": "3d443a55de5563be422cdb3c397e2cc733a01bf07541101c7108fb1d5df1d50b",
+    "bytes": 122416
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "get_well",
+   "portrait": {
+    "file": "a5ed321493a7a13e32454635b090f77fe5080f762e2a4ab5379a83a87443a79c.webp",
+    "sha256": "a5ed321493a7a13e32454635b090f77fe5080f762e2a4ab5379a83a87443a79c",
+    "bytes": 186796
+   },
+   "band": {
+    "file": "b033e6fa29d38904a258e61a26c0bb187bfb2d9db00ac779680629a96aa8988f.webp",
+    "sha256": "b033e6fa29d38904a258e61a26c0bb187bfb2d9db00ac779680629a96aa8988f",
+    "bytes": 101070
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "congrats",
+   "portrait": {
+    "file": "93a9a3ab1df68caa9c55b0933a29e736c53a6cc9613aa017b052bddbaa11adba.webp",
+    "sha256": "93a9a3ab1df68caa9c55b0933a29e736c53a6cc9613aa017b052bddbaa11adba",
+    "bytes": 157734
+   },
+   "band": {
+    "file": "383e532bf1f93cb36295568e06ff763becb4533b3b7c6c3fbada5e3f4380c1d6.webp",
+    "sha256": "383e532bf1f93cb36295568e06ff763becb4533b3b7c6c3fbada5e3f4380c1d6",
+    "bytes": 93032
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "love",
+   "portrait": {
+    "file": "d0d3b90478959b4fff025cdf9ff2a4b959ee2b9e5f5ac5ba6d8916e45c025713.webp",
+    "sha256": "d0d3b90478959b4fff025cdf9ff2a4b959ee2b9e5f5ac5ba6d8916e45c025713",
+    "bytes": 153952
+   },
+   "band": {
+    "file": "55798ebf5f5752c9adf8135ac64a42681e57e6091348d05afac236417878e990.webp",
+    "sha256": "55798ebf5f5752c9adf8135ac64a42681e57e6091348d05afac236417878e990",
+    "bytes": 106566
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "friendship",
+   "portrait": {
+    "file": "715abd50f43d2031fc686f48c9cd03e0c528548957ceeb469f35c4d97be5bf1f.webp",
+    "sha256": "715abd50f43d2031fc686f48c9cd03e0c528548957ceeb469f35c4d97be5bf1f",
+    "bytes": 112082
+   },
+   "band": {
+    "file": "8141585e22c7f960a7dba46f0256888cdcd45b8d6a4a948bce36bc7f1a4f8694.webp",
+    "sha256": "8141585e22c7f960a7dba46f0256888cdcd45b8d6a4a948bce36bc7f1a4f8694",
+    "bytes": 81670
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "thank_you",
+   "portrait": {
+    "file": "e5ea347d0764533b6e23c2f3d5fc2c1ed3130488b6a474b5b93a5e22853afee6.webp",
+    "sha256": "e5ea347d0764533b6e23c2f3d5fc2c1ed3130488b6a474b5b93a5e22853afee6",
+    "bytes": 157390
+   },
+   "band": {
+    "file": "5157c89e5a0bf06250c671dd582b99de5f6936633d737acc85a64a1ab8345288.webp",
+    "sha256": "5157c89e5a0bf06250c671dd582b99de5f6936633d737acc85a64a1ab8345288",
+    "bytes": 91472
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "sorry",
+   "portrait": {
+    "file": "6d9bcdaebe200831cd2b1cebc80fe41ceccbdf1e2430d7020061eb707aa473a1.webp",
+    "sha256": "6d9bcdaebe200831cd2b1cebc80fe41ceccbdf1e2430d7020061eb707aa473a1",
+    "bytes": 156708
+   },
+   "band": {
+    "file": "0e9b976708e646b7598a282f283b97be9bba741ab71be2f2027214dc483f4909.webp",
+    "sha256": "0e9b976708e646b7598a282f283b97be9bba741ab71be2f2027214dc483f4909",
+    "bytes": 97340
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "condolence",
+   "portrait": {
+    "file": "4f1b8126bafaa2ce59223c3132e59a5a830cf71920059da2353dd9c71dc38ea7.webp",
+    "sha256": "4f1b8126bafaa2ce59223c3132e59a5a830cf71920059da2353dd9c71dc38ea7",
+    "bytes": 171566
+   },
+   "band": {
+    "file": "3a9d2542ae2f73df8f82a10aa7a4d639f308811e87006d5404708c73e916f272.webp",
+    "sha256": "3a9d2542ae2f73df8f82a10aa7a4d639f308811e87006d5404708c73e916f272",
+    "bytes": 110694
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "travel",
+   "portrait": {
+    "file": "9cb8dfe2ad3fde7ebd9e82d3f9a0f37d74ae348c5b91e1c00ea8c2be37b5541c.webp",
+    "sha256": "9cb8dfe2ad3fde7ebd9e82d3f9a0f37d74ae348c5b91e1c00ea8c2be37b5541c",
+    "bytes": 153324
+   },
+   "band": {
+    "file": "e6995814db82e7fa8bec381ec81083701ac126276e53c971be4214793648069c.webp",
+    "sha256": "e6995814db82e7fa8bec381ec81083701ac126276e53c971be4214793648069c",
+    "bytes": 101224
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "good_luck",
+   "portrait": {
+    "file": "a56b064905bc22f0ac969b765d1dce8a5e2a9c68aa0df362dd2a75da406d0f12.webp",
+    "sha256": "a56b064905bc22f0ac969b765d1dce8a5e2a9c68aa0df362dd2a75da406d0f12",
+    "bytes": 162948
+   },
+   "band": {
+    "file": "2375c0e8711bd971c3f88960e7c8b534ec98930bfe322b873211f0b4a77e9cd3.webp",
+    "sha256": "2375c0e8711bd971c3f88960e7c8b534ec98930bfe322b873211f0b4a77e9cd3",
+    "bytes": 126580
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "grand_opening",
+   "portrait": {
+    "file": "2f2f7714c6b8c626367fafb1b295ee9000331233cd51589f7d16cd087e415c5b.webp",
+    "sha256": "2f2f7714c6b8c626367fafb1b295ee9000331233cd51589f7d16cd087e415c5b",
+    "bytes": 195908
+   },
+   "band": {
+    "file": "0cdcf3c64fb5f5036671cfcd96153bc64719c277f70949a7d1c15fc8cd4a442d.webp",
+    "sha256": "0cdcf3c64fb5f5036671cfcd96153bc64719c277f70949a7d1c15fc8cd4a442d",
+    "bytes": 129620
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "longevity",
+   "portrait": {
+    "file": "160c4d5056da320620e64343a7804ff381cf4659b634392ad94dbafee57a95a6.webp",
+    "sha256": "160c4d5056da320620e64343a7804ff381cf4659b634392ad94dbafee57a95a6",
+    "bytes": 194430
+   },
+   "band": {
+    "file": "8c344e2fa5c1a3bcf79965d3528a324470087cb267b00e1d97357d941ae3ecde.webp",
+    "sha256": "8c344e2fa5c1a3bcf79965d3528a324470087cb267b00e1d97357d941ae3ecde",
+    "bytes": 110710
+   }
+  },
+  {
+   "style": "dongho",
+   "holiday": "weekend",
+   "portrait": {
+    "file": "568d470ac093d8cd6f2c8167879d27e5492879ea676c6686cd7a036609abaa7f.webp",
+    "sha256": "568d470ac093d8cd6f2c8167879d27e5492879ea676c6686cd7a036609abaa7f",
+    "bytes": 186438
+   },
+   "band": {
+    "file": "18c94c2ff09a151797b8fe93a2e1c217098c98361137ce45f8b3b178320f1b22.webp",
+    "sha256": "18c94c2ff09a151797b8fe93a2e1c217098c98361137ce45f8b3b178320f1b22",
+    "bytes": 131326
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "reunification",
+   "portrait": {
+    "file": "a20bab6f0b0fd730e17188de64557af23c9ba88203f57b7a0b72ecd2ee47b0e9.webp",
+    "sha256": "a20bab6f0b0fd730e17188de64557af23c9ba88203f57b7a0b72ecd2ee47b0e9",
+    "bytes": 237888
+   },
+   "band": {
+    "file": "9e73b25fa55529ea856eb7e831e54a51047ebffa2afbce2dfe3fd7bce6c64e87.webp",
+    "sha256": "9e73b25fa55529ea856eb7e831e54a51047ebffa2afbce2dfe3fd7bce6c64e87",
+    "bytes": 172654
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "labour",
+   "portrait": {
+    "file": "0f9dfa996ff25b4353b2677f6189ca37e05e4a2891d2f2cc7785ffbfaf27f1ca.webp",
+    "sha256": "0f9dfa996ff25b4353b2677f6189ca37e05e4a2891d2f2cc7785ffbfaf27f1ca",
+    "bytes": 128368
+   },
+   "band": {
+    "file": "4b9612623afd1ca221b229316a83115b76d57c7b7d6187a92f7922e34ce96606.webp",
+    "sha256": "4b9612623afd1ca221b229316a83115b76d57c7b7d6187a92f7922e34ce96606",
+    "bytes": 96412
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "double_fifth",
+   "portrait": {
+    "file": "7dab5e4b2807ecda1a883eeb0143d75bcabb1c89bb9337481d469c434ce2c599.webp",
+    "sha256": "7dab5e4b2807ecda1a883eeb0143d75bcabb1c89bb9337481d469c434ce2c599",
+    "bytes": 237396
+   },
+   "band": {
+    "file": "2dd1e10be9b27b923830b34f48c9a4756d029d75421121078ad0250d9b84510e.webp",
+    "sha256": "2dd1e10be9b27b923830b34f48c9a4756d029d75421121078ad0250d9b84510e",
+    "bytes": 118264
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "mothers_day",
+   "portrait": {
+    "file": "e9624198f1ecbd2b076970ca9c02d60619b5550c1abf25b0d060a2934873ab08.webp",
+    "sha256": "e9624198f1ecbd2b076970ca9c02d60619b5550c1abf25b0d060a2934873ab08",
+    "bytes": 106510
+   },
+   "band": {
+    "file": "f93ea957ec5e30e005ac24188ef212b5d2b73a781291cd7ddbd8078d1cc4c23e.webp",
+    "sha256": "f93ea957ec5e30e005ac24188ef212b5d2b73a781291cd7ddbd8078d1cc4c23e",
+    "bytes": 116846
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "fathers_day",
+   "portrait": {
+    "file": "802217701516484cddb940ab89e0661fbe2f6a5a784c10c6be0f292f8e08266d.webp",
+    "sha256": "802217701516484cddb940ab89e0661fbe2f6a5a784c10c6be0f292f8e08266d",
+    "bytes": 218034
+   },
+   "band": {
+    "file": "0f1dc736892f9bfc095540d70f59b1fcafa9722f4d4b6a91b3f07ee765b3150f.webp",
+    "sha256": "0f1dc736892f9bfc095540d70f59b1fcafa9722f4d4b6a91b3f07ee765b3150f",
+    "bytes": 140460
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "vu_lan",
+   "portrait": {
+    "file": "a0c8d1b1785361f0710cd485767caa21a979541ceb704a1e98f33a3376c5d928.webp",
+    "sha256": "a0c8d1b1785361f0710cd485767caa21a979541ceb704a1e98f33a3376c5d928",
+    "bytes": 177348
+   },
+   "band": {
+    "file": "bc97d997cb337b8d85db949dff14eee35a3f8f7871c83cf395e1a1bf2a796fe3.webp",
+    "sha256": "bc97d997cb337b8d85db949dff14eee35a3f8f7871c83cf395e1a1bf2a796fe3",
+    "bytes": 141934
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "national_day",
+   "portrait": {
+    "file": "1334ab4ed9bdce666579c8ee90d9a0a67907cada859c7675e109ae2efb5b5e1b.webp",
+    "sha256": "1334ab4ed9bdce666579c8ee90d9a0a67907cada859c7675e109ae2efb5b5e1b",
+    "bytes": 160928
+   },
+   "band": {
+    "file": "21ddd23177ed6958c11a539449b7df14a204b12ddbf8ee969c18fc94760455cb.webp",
+    "sha256": "21ddd23177ed6958c11a539449b7df14a204b12ddbf8ee969c18fc94760455cb",
+    "bytes": 113256
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "vn_womens_day",
+   "portrait": {
+    "file": "379c8463caab243e6e88d811960d0d1200dda7ee3cadd930eece3635f9baf58e.webp",
+    "sha256": "379c8463caab243e6e88d811960d0d1200dda7ee3cadd930eece3635f9baf58e",
+    "bytes": 186122
+   },
+   "band": {
+    "file": "8bab1328591685e0526eabceebbd13252e6847547ff84b5ece2bf6db77082c8c.webp",
+    "sha256": "8bab1328591685e0526eabceebbd13252e6847547ff84b5ece2bf6db77082c8c",
+    "bytes": 137164
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "kitchen_gods",
+   "portrait": {
+    "file": "c649e69b93c6e42aaf101cbb96871ac325315601d0f48ddae0ef3058cd19a605.webp",
+    "sha256": "c649e69b93c6e42aaf101cbb96871ac325315601d0f48ddae0ef3058cd19a605",
+    "bytes": 171440
+   },
+   "band": {
+    "file": "c6a1a875c3869a0b2f7cea80cba622ec2b5d525dd2c1bae6efc2cb0758317333.webp",
+    "sha256": "c6a1a875c3869a0b2f7cea80cba622ec2b5d525dd2c1bae6efc2cb0758317333",
+    "bytes": 104710
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "lantern_festival",
+   "portrait": {
+    "file": "79a342c6d1f03043d948dcabbd8636b6d73a53fd9deccb4c3743a589841fa7d2.webp",
+    "sha256": "79a342c6d1f03043d948dcabbd8636b6d73a53fd9deccb4c3743a589841fa7d2",
+    "bytes": 108610
+   },
+   "band": {
+    "file": "bdd70fd0b983d73970f600be3446e5704680febb6a7e9606391872d66df7c7f3.webp",
+    "sha256": "bdd70fd0b983d73970f600be3446e5704680febb6a7e9606391872d66df7c7f3",
+    "bytes": 89770
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "womens_day",
+   "portrait": {
+    "file": "1e373647617d149387dfe4877d9660826ae4d0fc7a02e7108aa6fef06bd1149d.webp",
+    "sha256": "1e373647617d149387dfe4877d9660826ae4d0fc7a02e7108aa6fef06bd1149d",
+    "bytes": 176856
+   },
+   "band": {
+    "file": "7d061e932e67f11a8203f35dbc303e0200e1f82e53a74695d2591a04559acc19.webp",
+    "sha256": "7d061e932e67f11a8203f35dbc303e0200e1f82e53a74695d2591a04559acc19",
+    "bytes": 149586
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "hung_kings",
+   "portrait": {
+    "file": "c0ff11c1f7e6fc2b3f460d0e3686077cf89ddd600765b9ba06c6dbc8b85b74d4.webp",
+    "sha256": "c0ff11c1f7e6fc2b3f460d0e3686077cf89ddd600765b9ba06c6dbc8b85b74d4",
+    "bytes": 192262
+   },
+   "band": {
+    "file": "f8172cb174b1ee84e00f17e4880b50c7e8eed429bcb19416687ccc7abb04f4b4.webp",
+    "sha256": "f8172cb174b1ee84e00f17e4880b50c7e8eed429bcb19416687ccc7abb04f4b4",
+    "bytes": 128882
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "childrens_day",
+   "portrait": {
+    "file": "c4d762780afcea79cb3901540baf3608fd38181f1ad525594cf17c0bae46f0d2.webp",
+    "sha256": "c4d762780afcea79cb3901540baf3608fd38181f1ad525594cf17c0bae46f0d2",
+    "bytes": 111184
+   },
+   "band": {
+    "file": "91cb1f671515e180881f69c69fdf6dfbf7e6e380008fc43b8a46b1b6035a4912.webp",
+    "sha256": "91cb1f671515e180881f69c69fdf6dfbf7e6e380008fc43b8a46b1b6035a4912",
+    "bytes": 84872
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "mid_autumn",
+   "portrait": {
+    "file": "106b0073688bdaba5d52d70e024ae2c843101dfd5a8935552cdec6bc26794e23.webp",
+    "sha256": "106b0073688bdaba5d52d70e024ae2c843101dfd5a8935552cdec6bc26794e23",
+    "bytes": 112360
+   },
+   "band": {
+    "file": "ec426753d6be8e7f27dedd3aa6bca182365c985566cc91f4e47f33fde030e1b4.webp",
+    "sha256": "ec426753d6be8e7f27dedd3aa6bca182365c985566cc91f4e47f33fde030e1b4",
+    "bytes": 131152
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "teachers_day",
+   "portrait": {
+    "file": "e55527707c986ef1df8ee5c6ae9e92d5a9ea9be8e50da25d79c884de7dd99ba7.webp",
+    "sha256": "e55527707c986ef1df8ee5c6ae9e92d5a9ea9be8e50da25d79c884de7dd99ba7",
+    "bytes": 131270
+   },
+   "band": {
+    "file": "ebf553ed77818a586db140808551d39cf915c32ef40abff8c90006dcbbe40a60.webp",
+    "sha256": "ebf553ed77818a586db140808551d39cf915c32ef40abff8c90006dcbbe40a60",
+    "bytes": 83124
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "christmas",
+   "portrait": {
+    "file": "edc722759be55842ba8f749b14a579ae0b84810d7599a2894b00a347f23bbc2f.webp",
+    "sha256": "edc722759be55842ba8f749b14a579ae0b84810d7599a2894b00a347f23bbc2f",
+    "bytes": 138054
+   },
+   "band": {
+    "file": "26345bcc592c146ce3cd031c6a4c64e6dd50826afea932777eb906e9794ee689.webp",
+    "sha256": "26345bcc592c146ce3cd031c6a4c64e6dd50826afea932777eb906e9794ee689",
+    "bytes": 125296
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "halloween",
+   "portrait": {
+    "file": "d6785d8563e33f2138e6e839a57418195464839c1d6bffb767c5e0f8bd306cd6.webp",
+    "sha256": "d6785d8563e33f2138e6e839a57418195464839c1d6bffb767c5e0f8bd306cd6",
+    "bytes": 139276
+   },
+   "band": {
+    "file": "beec8f4cd31e174d85bd85226cbc48ec2abdcff89b82622da4d50bdb835e700e.webp",
+    "sha256": "beec8f4cd31e174d85bd85226cbc48ec2abdcff89b82622da4d50bdb835e700e",
+    "bytes": 130596
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "new_year_day",
+   "portrait": {
+    "file": "40ffef9d145290b88c764a0b259ffdd3f212f5100cf226fdaa0a008fa1ba85c3.webp",
+    "sha256": "40ffef9d145290b88c764a0b259ffdd3f212f5100cf226fdaa0a008fa1ba85c3",
+    "bytes": 235618
+   },
+   "band": {
+    "file": "69296191d80d1907b887928977edd342e693c213b4baf5c2f023d48acd1de8e4.webp",
+    "sha256": "69296191d80d1907b887928977edd342e693c213b4baf5c2f023d48acd1de8e4",
+    "bytes": 162296
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "valentine",
+   "portrait": {
+    "file": "7700ae688f30dd191aed8b234242c3c084b1650e938fc0286c07d616e01a22a1.webp",
+    "sha256": "7700ae688f30dd191aed8b234242c3c084b1650e938fc0286c07d616e01a22a1",
+    "bytes": 214582
+   },
+   "band": {
+    "file": "5d831d840f2c8a6790e705349ec5c34c93a64b2bb90bf4e1f8d80d38a80f66de.webp",
+    "sha256": "5d831d840f2c8a6790e705349ec5c34c93a64b2bb90bf4e1f8d80d38a80f66de",
+    "bytes": 146280
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "birthday",
+   "portrait": {
+    "file": "c1b4341ab51302edab5044a242d8db068d28c82031aab1a4db504d8de0777298.webp",
+    "sha256": "c1b4341ab51302edab5044a242d8db068d28c82031aab1a4db504d8de0777298",
+    "bytes": 143170
+   },
+   "band": {
+    "file": "f4f127ed21b55264350ba49844837d522600928e86dc8d640aee69e41d67744d.webp",
+    "sha256": "f4f127ed21b55264350ba49844837d522600928e86dc8d640aee69e41d67744d",
+    "bytes": 82126
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "wedding",
+   "portrait": {
+    "file": "98dbb023bf6f6732a2e7045366067f25a23af0b78db2b0f0cd4183f2bb57ab20.webp",
+    "sha256": "98dbb023bf6f6732a2e7045366067f25a23af0b78db2b0f0cd4183f2bb57ab20",
+    "bytes": 181748
+   },
+   "band": {
+    "file": "841aed43e7de0572804f7910542968d6ea5b9eae486b696284708ba1b9081561.webp",
+    "sha256": "841aed43e7de0572804f7910542968d6ea5b9eae486b696284708ba1b9081561",
+    "bytes": 129850
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "anniversary",
+   "portrait": {
+    "file": "c580cba03560aafa5cfa3f726c8bffdfeeb1e147b861d9b3f619aff1acc41d7c.webp",
+    "sha256": "c580cba03560aafa5cfa3f726c8bffdfeeb1e147b861d9b3f619aff1acc41d7c",
+    "bytes": 144150
+   },
+   "band": {
+    "file": "1a1b0b0c82e01ac61e15b24565b3123ab74002fa62e9eb3aedf4724133ec394d.webp",
+    "sha256": "1a1b0b0c82e01ac61e15b24565b3123ab74002fa62e9eb3aedf4724133ec394d",
+    "bytes": 98412
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "new_baby",
+   "portrait": {
+    "file": "ec9d60cfb5052bf73b08d6607d55151c185e622e13295323100c1c3c2bafafa5.webp",
+    "sha256": "ec9d60cfb5052bf73b08d6607d55151c185e622e13295323100c1c3c2bafafa5",
+    "bytes": 93378
+   },
+   "band": {
+    "file": "a65b591d85c6b64a65ba065f41ce2203ddb37aad67f3e551751e2c4b804cc096.webp",
+    "sha256": "a65b591d85c6b64a65ba065f41ce2203ddb37aad67f3e551751e2c4b804cc096",
+    "bytes": 71312
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "housewarming",
+   "portrait": {
+    "file": "1cce518e54cb2307b08ca953768e2f4d71b7a9d6a79f11ec5b553d8d4923e0b6.webp",
+    "sha256": "1cce518e54cb2307b08ca953768e2f4d71b7a9d6a79f11ec5b553d8d4923e0b6",
+    "bytes": 199304
+   },
+   "band": {
+    "file": "227619942768365e63d1691327b476cebaac16acef5a130c54c8df0c70614ae1.webp",
+    "sha256": "227619942768365e63d1691327b476cebaac16acef5a130c54c8df0c70614ae1",
+    "bytes": 153564
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "exam",
+   "portrait": {
+    "file": "e67d7650698bcfa2e71e3cef40d562a3e140fdfbf862351b1e84fbd31718b5f3.webp",
+    "sha256": "e67d7650698bcfa2e71e3cef40d562a3e140fdfbf862351b1e84fbd31718b5f3",
+    "bytes": 108980
+   },
+   "band": {
+    "file": "99ab9db9a9bbe64143b70bbe171833e10e4ffc2c202b114e0f81f17ed196aef0.webp",
+    "sha256": "99ab9db9a9bbe64143b70bbe171833e10e4ffc2c202b114e0f81f17ed196aef0",
+    "bytes": 91284
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "graduation",
+   "portrait": {
+    "file": "f5adf1455261795eee7c48dfa821a440ad790cc07428caae83ce4c861ef8418a.webp",
+    "sha256": "f5adf1455261795eee7c48dfa821a440ad790cc07428caae83ce4c861ef8418a",
+    "bytes": 119766
+   },
+   "band": {
+    "file": "26575090cbd74c7d28c68fb69f0327b2087ef7316d443515145eba89a3e2ecfe.webp",
+    "sha256": "26575090cbd74c7d28c68fb69f0327b2087ef7316d443515145eba89a3e2ecfe",
+    "bytes": 75318
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "retirement",
+   "portrait": {
+    "file": "49b793cc601abf88cd89b70f7d7d0a59939600738568eae85970f7fddab0513e.webp",
+    "sha256": "49b793cc601abf88cd89b70f7d7d0a59939600738568eae85970f7fddab0513e",
+    "bytes": 206460
+   },
+   "band": {
+    "file": "04b5e5f6be67c0c08d1285876646af1ee2a8d72d7121896f495de6e36b457239.webp",
+    "sha256": "04b5e5f6be67c0c08d1285876646af1ee2a8d72d7121896f495de6e36b457239",
+    "bytes": 152766
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "get_well",
+   "portrait": {
+    "file": "e873dd386a3176e3de00ba11e68a3d4642a0bd66e221eda03e55c4f478de23a6.webp",
+    "sha256": "e873dd386a3176e3de00ba11e68a3d4642a0bd66e221eda03e55c4f478de23a6",
+    "bytes": 109950
+   },
+   "band": {
+    "file": "b9e52664c493fdfcd774d330b452b39b705454c2c6939fffebc5f7740ca753bb.webp",
+    "sha256": "b9e52664c493fdfcd774d330b452b39b705454c2c6939fffebc5f7740ca753bb",
+    "bytes": 99420
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "congrats",
+   "portrait": {
+    "file": "1bbc50c92d870504e1409e56f189c39190be14e284d2169b476a24cb3f6aee7e.webp",
+    "sha256": "1bbc50c92d870504e1409e56f189c39190be14e284d2169b476a24cb3f6aee7e",
+    "bytes": 78958
+   },
+   "band": {
+    "file": "f03c26b68c61da17ca00cd6c2918fd52f8bd7cd63d69f7b5720c74cdac0c16db.webp",
+    "sha256": "f03c26b68c61da17ca00cd6c2918fd52f8bd7cd63d69f7b5720c74cdac0c16db",
+    "bytes": 70520
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "love",
+   "portrait": {
+    "file": "8a1c9711196f0c41188cc6b20d5ce92c983ef257a179cca82752c104ad399840.webp",
+    "sha256": "8a1c9711196f0c41188cc6b20d5ce92c983ef257a179cca82752c104ad399840",
+    "bytes": 112768
+   },
+   "band": {
+    "file": "46fabcf3cc6fd134c4ea06a2fa0d7ad450e2969b1848fa8d14c38520b17b1acf.webp",
+    "sha256": "46fabcf3cc6fd134c4ea06a2fa0d7ad450e2969b1848fa8d14c38520b17b1acf",
+    "bytes": 103746
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "friendship",
+   "portrait": {
+    "file": "3c5c371ff314faff635b29c568677e87b8d866db90ca1a9b3c0fbae84b635ff3.webp",
+    "sha256": "3c5c371ff314faff635b29c568677e87b8d866db90ca1a9b3c0fbae84b635ff3",
+    "bytes": 74062
+   },
+   "band": {
+    "file": "3ff44307310106f8e45c6381c0bf974742316167a4688f2f9f519c5cb256a1ec.webp",
+    "sha256": "3ff44307310106f8e45c6381c0bf974742316167a4688f2f9f519c5cb256a1ec",
+    "bytes": 59678
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "thank_you",
+   "portrait": {
+    "file": "6be7d9e74637822fb3f527eab59298cde64cb96313a22be2afaed61ad6348a03.webp",
+    "sha256": "6be7d9e74637822fb3f527eab59298cde64cb96313a22be2afaed61ad6348a03",
+    "bytes": 107950
+   },
+   "band": {
+    "file": "7e267462fdc6a54d7d7feaf8aae9beca83b09158d34fea43c349e270652ca1ac.webp",
+    "sha256": "7e267462fdc6a54d7d7feaf8aae9beca83b09158d34fea43c349e270652ca1ac",
+    "bytes": 104782
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "sorry",
+   "portrait": {
+    "file": "c34e58461469a20a065c1b83a746206fdb5b9be527cb2d14353c144744a56230.webp",
+    "sha256": "c34e58461469a20a065c1b83a746206fdb5b9be527cb2d14353c144744a56230",
+    "bytes": 92604
+   },
+   "band": {
+    "file": "479d75d71781fee67badacbfa786c9442c56d0d45fbc086bfe35cba408a2a187.webp",
+    "sha256": "479d75d71781fee67badacbfa786c9442c56d0d45fbc086bfe35cba408a2a187",
+    "bytes": 69366
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "condolence",
+   "portrait": {
+    "file": "614d16aca4bff0d1ab03ae847cdef585cbeba2d90389154e247cfeba68b892db.webp",
+    "sha256": "614d16aca4bff0d1ab03ae847cdef585cbeba2d90389154e247cfeba68b892db",
+    "bytes": 121856
+   },
+   "band": {
+    "file": "b641ee696e4895fc82e280585a132bb176f4ffefdea8ab17581ff0e86b85e6e7.webp",
+    "sha256": "b641ee696e4895fc82e280585a132bb176f4ffefdea8ab17581ff0e86b85e6e7",
+    "bytes": 103520
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "travel",
+   "portrait": {
+    "file": "66b081bb4e98b4e9f9b2f16809afba4fc2714bf772b2ea1cdac7dcc8fa3428a6.webp",
+    "sha256": "66b081bb4e98b4e9f9b2f16809afba4fc2714bf772b2ea1cdac7dcc8fa3428a6",
+    "bytes": 133542
+   },
+   "band": {
+    "file": "b2e0a9f1d6629dc0bf2a9e4904744b7411ff6215b5fa39a9a0006673d647a81a.webp",
+    "sha256": "b2e0a9f1d6629dc0bf2a9e4904744b7411ff6215b5fa39a9a0006673d647a81a",
+    "bytes": 81148
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "good_luck",
+   "portrait": {
+    "file": "ae6a992753828705320d2c1804030ec7446255a2bb0618a860bc256d6e644334.webp",
+    "sha256": "ae6a992753828705320d2c1804030ec7446255a2bb0618a860bc256d6e644334",
+    "bytes": 157644
+   },
+   "band": {
+    "file": "aa9815337e0b9a9307a58d430c5a9b3ddf9448ba2b1ce1a4608d76eacbd7278e.webp",
+    "sha256": "aa9815337e0b9a9307a58d430c5a9b3ddf9448ba2b1ce1a4608d76eacbd7278e",
+    "bytes": 113984
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "grand_opening",
+   "portrait": {
+    "file": "1da1e6e918023b826370a030a0d5673adf8a75757981277405201e7c94954f0f.webp",
+    "sha256": "1da1e6e918023b826370a030a0d5673adf8a75757981277405201e7c94954f0f",
+    "bytes": 216180
+   },
+   "band": {
+    "file": "d800018bef493a91e620e9296622bb8d8b7f105af3b66f0609e55127d2ffab8c.webp",
+    "sha256": "d800018bef493a91e620e9296622bb8d8b7f105af3b66f0609e55127d2ffab8c",
+    "bytes": 143080
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "longevity",
+   "portrait": {
+    "file": "704b095a1867515cdfa7e7c92bae96a479519a88df8aa2dbb8b4fc9d70e23206.webp",
+    "sha256": "704b095a1867515cdfa7e7c92bae96a479519a88df8aa2dbb8b4fc9d70e23206",
+    "bytes": 201232
+   },
+   "band": {
+    "file": "9d2e84e2b1b2eae9c95c1a157714dd64535f6d98828404eb25b4899502480c01.webp",
+    "sha256": "9d2e84e2b1b2eae9c95c1a157714dd64535f6d98828404eb25b4899502480c01",
+    "bytes": 140712
+   }
+  },
+  {
+   "style": "lacquer",
+   "holiday": "weekend",
+   "portrait": {
+    "file": "6a028ce01d063022058667ef5081010490478307e67262b1975aa0b096a1f373.webp",
+    "sha256": "6a028ce01d063022058667ef5081010490478307e67262b1975aa0b096a1f373",
+    "bytes": 153540
+   },
+   "band": {
+    "file": "a2a2a8948517a083c38962c8c39bee917a5168a332ecd647b07da8b87010ea3c.webp",
+    "sha256": "a2a2a8948517a083c38962c8c39bee917a5168a332ecd647b07da8b87010ea3c",
+    "bytes": 138358
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "reunification",
+   "portrait": {
+    "file": "de6d926de9f20a83f64d5e0188c1d2322bb68da6ec7831fde393e5a508c4912a.webp",
+    "sha256": "de6d926de9f20a83f64d5e0188c1d2322bb68da6ec7831fde393e5a508c4912a",
+    "bytes": 140392
+   },
+   "band": {
+    "file": "dee7596303898830599928ab329048f0ba7ddc1058dc741386ee51cc71d2ba13.webp",
+    "sha256": "dee7596303898830599928ab329048f0ba7ddc1058dc741386ee51cc71d2ba13",
+    "bytes": 122888
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "labour",
+   "portrait": {
+    "file": "a777c76462957fd30617b9eee3843af9ef0efa3fffc7702947ba27949d6de0ff.webp",
+    "sha256": "a777c76462957fd30617b9eee3843af9ef0efa3fffc7702947ba27949d6de0ff",
+    "bytes": 98214
+   },
+   "band": {
+    "file": "3d4ede75b10a5516370baeaf6b33ef7ce97aaa0bcc25d71d9d7111555996c03c.webp",
+    "sha256": "3d4ede75b10a5516370baeaf6b33ef7ce97aaa0bcc25d71d9d7111555996c03c",
+    "bytes": 64722
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "double_fifth",
+   "portrait": {
+    "file": "b7f3f960d5d1d9bd3d3b9fe826e6015d6cffec31570bbedfea00641f8bb58242.webp",
+    "sha256": "b7f3f960d5d1d9bd3d3b9fe826e6015d6cffec31570bbedfea00641f8bb58242",
+    "bytes": 125596
+   },
+   "band": {
+    "file": "4690371764197068d193602816c0fdd147068591bd93950c719131c8efb92d70.webp",
+    "sha256": "4690371764197068d193602816c0fdd147068591bd93950c719131c8efb92d70",
+    "bytes": 92012
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "mothers_day",
+   "portrait": {
+    "file": "966dec2698d70a2b1290b1601f231c3bd5062bc708066c81db6e1b5951ee8f8d.webp",
+    "sha256": "966dec2698d70a2b1290b1601f231c3bd5062bc708066c81db6e1b5951ee8f8d",
+    "bytes": 70820
+   },
+   "band": {
+    "file": "5e4f7a6f640cbb2b133e434d9dced282438fd5ab1ece64e64543b329540879a0.webp",
+    "sha256": "5e4f7a6f640cbb2b133e434d9dced282438fd5ab1ece64e64543b329540879a0",
+    "bytes": 61586
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "fathers_day",
+   "portrait": {
+    "file": "b2c464941ce868616d6be5f97b1ff66941fc4016d7f4f5ce616a10d204dffc47.webp",
+    "sha256": "b2c464941ce868616d6be5f97b1ff66941fc4016d7f4f5ce616a10d204dffc47",
+    "bytes": 136284
+   },
+   "band": {
+    "file": "6ea770afa1a740fbf614da168b4d97a1b8be19c058196119cc567ec4e569248a.webp",
+    "sha256": "6ea770afa1a740fbf614da168b4d97a1b8be19c058196119cc567ec4e569248a",
+    "bytes": 89828
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "vu_lan",
+   "portrait": {
+    "file": "428a5202a894eab6e61076ecc85551a9b374cbd9193680ab7a4c4981b54b4605.webp",
+    "sha256": "428a5202a894eab6e61076ecc85551a9b374cbd9193680ab7a4c4981b54b4605",
+    "bytes": 109512
+   },
+   "band": {
+    "file": "a782a1200fe1cb125bfa49173a53c52f693b40c4444b1e2794db75b39406b6c6.webp",
+    "sha256": "a782a1200fe1cb125bfa49173a53c52f693b40c4444b1e2794db75b39406b6c6",
+    "bytes": 77218
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "national_day",
+   "portrait": {
+    "file": "a4a5f83e7237abbd2d109d73c8f98afb14dfe5fb2756544157714f5a47e416ec.webp",
+    "sha256": "a4a5f83e7237abbd2d109d73c8f98afb14dfe5fb2756544157714f5a47e416ec",
+    "bytes": 109518
+   },
+   "band": {
+    "file": "5cf6227fcc9b36958af60268264474275ae3b6982af54f256d2a98ecc5474e1e.webp",
+    "sha256": "5cf6227fcc9b36958af60268264474275ae3b6982af54f256d2a98ecc5474e1e",
+    "bytes": 86592
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "vn_womens_day",
+   "portrait": {
+    "file": "0f59e712b25afb91d3416825906962965a76bc817adb2be8781a4bea06a53f70.webp",
+    "sha256": "0f59e712b25afb91d3416825906962965a76bc817adb2be8781a4bea06a53f70",
+    "bytes": 114638
+   },
+   "band": {
+    "file": "0bfe45566eb7d200b7ce8dc46a3ad7f10d3d87a1e75196340c9248db842c7214.webp",
+    "sha256": "0bfe45566eb7d200b7ce8dc46a3ad7f10d3d87a1e75196340c9248db842c7214",
+    "bytes": 98502
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "kitchen_gods",
+   "portrait": {
+    "file": "1e168ec53fcd6c7ba51fd7e058ea508e498de9e70939c798684c71c3eb204014.webp",
+    "sha256": "1e168ec53fcd6c7ba51fd7e058ea508e498de9e70939c798684c71c3eb204014",
+    "bytes": 80868
+   },
+   "band": {
+    "file": "ef877e868fd0fa1812846f54cff4f5e711ac308b72728a31edeaf8af69e4c39f.webp",
+    "sha256": "ef877e868fd0fa1812846f54cff4f5e711ac308b72728a31edeaf8af69e4c39f",
+    "bytes": 46212
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "lantern_festival",
+   "portrait": {
+    "file": "b0c836187e51ad656ea045f31a19058c2dd8d4a8dd1d04b98d07b1556a0edd84.webp",
+    "sha256": "b0c836187e51ad656ea045f31a19058c2dd8d4a8dd1d04b98d07b1556a0edd84",
+    "bytes": 94932
+   },
+   "band": {
+    "file": "88a07f0ccb3cd2295a13b2065d3649006839dcf79f69bd541c7ecb6243547504.webp",
+    "sha256": "88a07f0ccb3cd2295a13b2065d3649006839dcf79f69bd541c7ecb6243547504",
+    "bytes": 72536
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "womens_day",
+   "portrait": {
+    "file": "fa5f0bccc3e91d912c89955cf13056d8827f1f223d935bb05f48bd906abd1844.webp",
+    "sha256": "fa5f0bccc3e91d912c89955cf13056d8827f1f223d935bb05f48bd906abd1844",
+    "bytes": 125148
+   },
+   "band": {
+    "file": "2c228c5d46303be4f9dab6648844c2465b88ec8449ed77054129c3d0574f6f78.webp",
+    "sha256": "2c228c5d46303be4f9dab6648844c2465b88ec8449ed77054129c3d0574f6f78",
+    "bytes": 116002
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "hung_kings",
+   "portrait": {
+    "file": "c6da699e1ce3b7d9abf9f90310aab726d3295f598cdb3dab904d5c4f412ba5e1.webp",
+    "sha256": "c6da699e1ce3b7d9abf9f90310aab726d3295f598cdb3dab904d5c4f412ba5e1",
+    "bytes": 196336
+   },
+   "band": {
+    "file": "ec2abcad43c781243fce2d9cbc52ad7872934dba0e5d7f134b403e3795d0a7e7.webp",
+    "sha256": "ec2abcad43c781243fce2d9cbc52ad7872934dba0e5d7f134b403e3795d0a7e7",
+    "bytes": 119898
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "childrens_day",
+   "portrait": {
+    "file": "4e7ce08ea7a18891b3282c27b58d893d46066670c868cee2603411165ebf2a2a.webp",
+    "sha256": "4e7ce08ea7a18891b3282c27b58d893d46066670c868cee2603411165ebf2a2a",
+    "bytes": 100422
+   },
+   "band": {
+    "file": "96540d828e0aafc5c2d5f00ce499e62ddcd5eeaf313df92894b5f761e099eaf3.webp",
+    "sha256": "96540d828e0aafc5c2d5f00ce499e62ddcd5eeaf313df92894b5f761e099eaf3",
+    "bytes": 73930
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "mid_autumn",
+   "portrait": {
+    "file": "51eac837b016143c379d6a9109df2a6415a0ad5fab952ca9cdfe7d8354438c55.webp",
+    "sha256": "51eac837b016143c379d6a9109df2a6415a0ad5fab952ca9cdfe7d8354438c55",
+    "bytes": 113414
+   },
+   "band": {
+    "file": "e2d5b56561c9c9c45e569a0aeb403a242ab4d673be326ed3e508306ec9b13b95.webp",
+    "sha256": "e2d5b56561c9c9c45e569a0aeb403a242ab4d673be326ed3e508306ec9b13b95",
+    "bytes": 81292
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "teachers_day",
+   "portrait": {
+    "file": "6a571ea164490327f4f3bb0e5bcac4cc668ba3eb017aa22791ad342c431a5651.webp",
+    "sha256": "6a571ea164490327f4f3bb0e5bcac4cc668ba3eb017aa22791ad342c431a5651",
+    "bytes": 66954
+   },
+   "band": {
+    "file": "923d4bdd0781bde21f3a9d8279045f948074925b2bc4d84fb749acf78836dd2c.webp",
+    "sha256": "923d4bdd0781bde21f3a9d8279045f948074925b2bc4d84fb749acf78836dd2c",
+    "bytes": 61832
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "christmas",
+   "portrait": {
+    "file": "d60d38fe118511b6da6e844055a38026afd5616b4e0e4d9b4c9bb5f810553ffc.webp",
+    "sha256": "d60d38fe118511b6da6e844055a38026afd5616b4e0e4d9b4c9bb5f810553ffc",
+    "bytes": 159940
+   },
+   "band": {
+    "file": "8e97940278271320e73c5ca66b7014eee30db2a81c2f4951b51222b1004bd24c.webp",
+    "sha256": "8e97940278271320e73c5ca66b7014eee30db2a81c2f4951b51222b1004bd24c",
+    "bytes": 93930
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "halloween",
+   "portrait": {
+    "file": "be38da72652ef9c979b1743bcc3bea33822b0eeb2a7c6191d4495ec3964ac96e.webp",
+    "sha256": "be38da72652ef9c979b1743bcc3bea33822b0eeb2a7c6191d4495ec3964ac96e",
+    "bytes": 108600
+   },
+   "band": {
+    "file": "f5953e7189321cb7e7d94d860774d33985f6b615ccd7fa639531a695b16af9e8.webp",
+    "sha256": "f5953e7189321cb7e7d94d860774d33985f6b615ccd7fa639531a695b16af9e8",
+    "bytes": 86552
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "new_year_day",
+   "portrait": {
+    "file": "a721bfa353f4f0fa989500bbe8730ad138e4dd148ab8f7f13ecae5b9defd1984.webp",
+    "sha256": "a721bfa353f4f0fa989500bbe8730ad138e4dd148ab8f7f13ecae5b9defd1984",
+    "bytes": 188476
+   },
+   "band": {
+    "file": "b88631f9745be93c73847849a363186294904b2d1796faed087abd30019a92f4.webp",
+    "sha256": "b88631f9745be93c73847849a363186294904b2d1796faed087abd30019a92f4",
+    "bytes": 153638
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "valentine",
+   "portrait": {
+    "file": "824b66ccd92456148d255275f687640c638c7cf7303bdaeafad6240c271eec33.webp",
+    "sha256": "824b66ccd92456148d255275f687640c638c7cf7303bdaeafad6240c271eec33",
+    "bytes": 93492
+   },
+   "band": {
+    "file": "4b17450d1f4770d45be48ba4ba0895cbe34bebe17d47603a911d5d495c0f4f27.webp",
+    "sha256": "4b17450d1f4770d45be48ba4ba0895cbe34bebe17d47603a911d5d495c0f4f27",
+    "bytes": 69242
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "birthday",
+   "portrait": {
+    "file": "b74b91e96bf5f32baf8c55c034d1fcebe572fe0ac66855928a206ab3545251d2.webp",
+    "sha256": "b74b91e96bf5f32baf8c55c034d1fcebe572fe0ac66855928a206ab3545251d2",
+    "bytes": 105528
+   },
+   "band": {
+    "file": "845bba505bb250357a89604adf30107197a127828c3bc71ebcf1c5c487d45dfa.webp",
+    "sha256": "845bba505bb250357a89604adf30107197a127828c3bc71ebcf1c5c487d45dfa",
+    "bytes": 59580
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "wedding",
+   "portrait": {
+    "file": "422d3f07082e19b9a2413546df2e7f1cbc7d1688f6e583b12126d0b64593cef8.webp",
+    "sha256": "422d3f07082e19b9a2413546df2e7f1cbc7d1688f6e583b12126d0b64593cef8",
+    "bytes": 103156
+   },
+   "band": {
+    "file": "91f0fade7aaabbecb89f108f83cc1e99acc1e3be9160bbec36ceeeb38b8743f7.webp",
+    "sha256": "91f0fade7aaabbecb89f108f83cc1e99acc1e3be9160bbec36ceeeb38b8743f7",
+    "bytes": 67722
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "anniversary",
+   "portrait": {
+    "file": "87aab4d3ce4a3aa2eb4bca9ad8bdcd08edecbde2a7c4f4d79df26a1cffc7f58d.webp",
+    "sha256": "87aab4d3ce4a3aa2eb4bca9ad8bdcd08edecbde2a7c4f4d79df26a1cffc7f58d",
+    "bytes": 74606
+   },
+   "band": {
+    "file": "f80c0fbe3df330a5c13ffd13c30eddd8959b8cb98913be35d79d2f6754390a20.webp",
+    "sha256": "f80c0fbe3df330a5c13ffd13c30eddd8959b8cb98913be35d79d2f6754390a20",
+    "bytes": 63764
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "new_baby",
+   "portrait": {
+    "file": "3ce0b605ff394f133eadcddfb0e1f047d598775327d14cc15fc4ab92cc181666.webp",
+    "sha256": "3ce0b605ff394f133eadcddfb0e1f047d598775327d14cc15fc4ab92cc181666",
+    "bytes": 62168
+   },
+   "band": {
+    "file": "1a691a6010c47770c17b7e89119da73511c2c144878aa81a4b5cba4cf0352812.webp",
+    "sha256": "1a691a6010c47770c17b7e89119da73511c2c144878aa81a4b5cba4cf0352812",
+    "bytes": 49658
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "housewarming",
+   "portrait": {
+    "file": "2a925d7ff8e354930199ba38f3232f559833da034bcc49762f5b8dec6a21a77a.webp",
+    "sha256": "2a925d7ff8e354930199ba38f3232f559833da034bcc49762f5b8dec6a21a77a",
+    "bytes": 93710
+   },
+   "band": {
+    "file": "9b6223b141be52f0520ad805db112c7f5c1540f48116f9b9a7f5760e2d14030d.webp",
+    "sha256": "9b6223b141be52f0520ad805db112c7f5c1540f48116f9b9a7f5760e2d14030d",
+    "bytes": 43740
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "exam",
+   "portrait": {
+    "file": "48af5d2d2f33e4ac19a36c157f902c608861f52830ed994e7fe321cec3c96955.webp",
+    "sha256": "48af5d2d2f33e4ac19a36c157f902c608861f52830ed994e7fe321cec3c96955",
+    "bytes": 67746
+   },
+   "band": {
+    "file": "cf1dd77f029d1dc11d9addcff0d7024b6b09f8b4b75c91e4633c34db254bc69f.webp",
+    "sha256": "cf1dd77f029d1dc11d9addcff0d7024b6b09f8b4b75c91e4633c34db254bc69f",
+    "bytes": 48344
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "graduation",
+   "portrait": {
+    "file": "305bd575f9779008b0ce6a45f9e31adacbdb2fe97a93e02e22bbb21a9cb9f4a2.webp",
+    "sha256": "305bd575f9779008b0ce6a45f9e31adacbdb2fe97a93e02e22bbb21a9cb9f4a2",
+    "bytes": 154688
+   },
+   "band": {
+    "file": "13ff121f9d82a34fbefbec7fb2660d63bf6747f084a985fcb7a09196c0648bc5.webp",
+    "sha256": "13ff121f9d82a34fbefbec7fb2660d63bf6747f084a985fcb7a09196c0648bc5",
+    "bytes": 70460
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "retirement",
+   "portrait": {
+    "file": "9157a76e1553ad53c321ba48118df0b9a2aaa623d883f738cca51574057c7eff.webp",
+    "sha256": "9157a76e1553ad53c321ba48118df0b9a2aaa623d883f738cca51574057c7eff",
+    "bytes": 126952
+   },
+   "band": {
+    "file": "002255396188225c63c2972786cf19cc332b4273bde3995bff44d3818984d91d.webp",
+    "sha256": "002255396188225c63c2972786cf19cc332b4273bde3995bff44d3818984d91d",
+    "bytes": 70006
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "get_well",
+   "portrait": {
+    "file": "22b1ea3a9f41b1a611fe0d96b6ad470fe94bc83506dfca47bff66a85e95b29a9.webp",
+    "sha256": "22b1ea3a9f41b1a611fe0d96b6ad470fe94bc83506dfca47bff66a85e95b29a9",
+    "bytes": 53320
+   },
+   "band": {
+    "file": "57e3b104ce0f70471329568d04545be31bd41fda51622e21c0c1e82efe9fbeb8.webp",
+    "sha256": "57e3b104ce0f70471329568d04545be31bd41fda51622e21c0c1e82efe9fbeb8",
+    "bytes": 56564
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "congrats",
+   "portrait": {
+    "file": "c4ee5d98db5a1dce4533b2f4c3461bf9b08ffb3b7b2e995888b341659542ad7a.webp",
+    "sha256": "c4ee5d98db5a1dce4533b2f4c3461bf9b08ffb3b7b2e995888b341659542ad7a",
+    "bytes": 119316
+   },
+   "band": {
+    "file": "d9074e3d8c1ed87c71af0a3f780eb9d384623586145cf680a035aff3badd6c92.webp",
+    "sha256": "d9074e3d8c1ed87c71af0a3f780eb9d384623586145cf680a035aff3badd6c92",
+    "bytes": 93394
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "love",
+   "portrait": {
+    "file": "d139395b9dd0544b12153c4316619ccff965bf166d23ea32ae8369584f915e27.webp",
+    "sha256": "d139395b9dd0544b12153c4316619ccff965bf166d23ea32ae8369584f915e27",
+    "bytes": 84468
+   },
+   "band": {
+    "file": "6eb544b6762d97ad0a5e2334fe8a0c59ec38fd3194fe92bed0287e5b00857701.webp",
+    "sha256": "6eb544b6762d97ad0a5e2334fe8a0c59ec38fd3194fe92bed0287e5b00857701",
+    "bytes": 64136
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "friendship",
+   "portrait": {
+    "file": "a165981c2b3eb8620c5ce2b6e4d354bda2d136c8ec8837bf67974c811c286498.webp",
+    "sha256": "a165981c2b3eb8620c5ce2b6e4d354bda2d136c8ec8837bf67974c811c286498",
+    "bytes": 81874
+   },
+   "band": {
+    "file": "aecf26e247b8fb245c759ec5b4b1028f748afe07e64d290950800808ff5975ad.webp",
+    "sha256": "aecf26e247b8fb245c759ec5b4b1028f748afe07e64d290950800808ff5975ad",
+    "bytes": 53244
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "thank_you",
+   "portrait": {
+    "file": "7e0879f43c02f0bab940c3f2fdc4b3bbba3385f57987d4653896cae5dd6d4174.webp",
+    "sha256": "7e0879f43c02f0bab940c3f2fdc4b3bbba3385f57987d4653896cae5dd6d4174",
+    "bytes": 101580
+   },
+   "band": {
+    "file": "4336a506d51b77d40f85a10984394889225d0a3273e30acf304eaaa2a194cb9d.webp",
+    "sha256": "4336a506d51b77d40f85a10984394889225d0a3273e30acf304eaaa2a194cb9d",
+    "bytes": 67904
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "sorry",
+   "portrait": {
+    "file": "fceffc6e8fcd35bfdb003ef0a611578391687856cac6f3584f90b19b81c2f25a.webp",
+    "sha256": "fceffc6e8fcd35bfdb003ef0a611578391687856cac6f3584f90b19b81c2f25a",
+    "bytes": 49090
+   },
+   "band": {
+    "file": "bf16ac1f0e9bd43af2355c5892480c8915c74c834c6870fa21c215c39811ca8e.webp",
+    "sha256": "bf16ac1f0e9bd43af2355c5892480c8915c74c834c6870fa21c215c39811ca8e",
+    "bytes": 42576
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "condolence",
+   "portrait": {
+    "file": "2335823e2a9434fb6c0e62732a66f77571fb5c98a350ae6ccc6a061003a39d01.webp",
+    "sha256": "2335823e2a9434fb6c0e62732a66f77571fb5c98a350ae6ccc6a061003a39d01",
+    "bytes": 92910
+   },
+   "band": {
+    "file": "38241cd9748f5b7aedba44244914bd7dd353829293ef5def1bae67884ff2e0c8.webp",
+    "sha256": "38241cd9748f5b7aedba44244914bd7dd353829293ef5def1bae67884ff2e0c8",
+    "bytes": 72966
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "travel",
+   "portrait": {
+    "file": "cbb2476a7c62269cf489fac198276a3479eb8b0e615dc54c9dc3a8337c2925bf.webp",
+    "sha256": "cbb2476a7c62269cf489fac198276a3479eb8b0e615dc54c9dc3a8337c2925bf",
+    "bytes": 95450
+   },
+   "band": {
+    "file": "725cc1b5d194612a669c30b18385da8112c30bd1da3c23be966dbcadbfc3d5d0.webp",
+    "sha256": "725cc1b5d194612a669c30b18385da8112c30bd1da3c23be966dbcadbfc3d5d0",
+    "bytes": 68188
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "good_luck",
+   "portrait": {
+    "file": "310dc254c95b9d39b4153d072f0e57c5da9c40fd167ff03cb47b02c38a6731bc.webp",
+    "sha256": "310dc254c95b9d39b4153d072f0e57c5da9c40fd167ff03cb47b02c38a6731bc",
+    "bytes": 110304
+   },
+   "band": {
+    "file": "56d726d629fe7bc6d7ed14807a630065751cb447f2febab066e0e1b546cfe264.webp",
+    "sha256": "56d726d629fe7bc6d7ed14807a630065751cb447f2febab066e0e1b546cfe264",
+    "bytes": 87810
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "grand_opening",
+   "portrait": {
+    "file": "6e5b3547a8c0aba1809ace1068f0ceab872806ea2ac37b45bcd8a5a12f19cb8e.webp",
+    "sha256": "6e5b3547a8c0aba1809ace1068f0ceab872806ea2ac37b45bcd8a5a12f19cb8e",
+    "bytes": 159254
+   },
+   "band": {
+    "file": "e9afabb6aabd1705b3ba396232e3c3e7143fe9876580933b440529a046d921bc.webp",
+    "sha256": "e9afabb6aabd1705b3ba396232e3c3e7143fe9876580933b440529a046d921bc",
+    "bytes": 99446
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "longevity",
+   "portrait": {
+    "file": "b61b0031814ebbcac51522c9ddec8f6fb3a6c383603994cc31e8b3b295c42892.webp",
+    "sha256": "b61b0031814ebbcac51522c9ddec8f6fb3a6c383603994cc31e8b3b295c42892",
+    "bytes": 127798
+   },
+   "band": {
+    "file": "3e23ba3e1d5c993c02611f6c525370606c918ecab7f5a81d1b13a79fa5edc256.webp",
+    "sha256": "3e23ba3e1d5c993c02611f6c525370606c918ecab7f5a81d1b13a79fa5edc256",
+    "bytes": 93466
+   }
+  },
+  {
+   "style": "papercut",
+   "holiday": "weekend",
+   "portrait": {
+    "file": "ee8663f90027f89f6e2a83497ef6682eeb1f50378d7f221ef9f12418557242ba.webp",
+    "sha256": "ee8663f90027f89f6e2a83497ef6682eeb1f50378d7f221ef9f12418557242ba",
+    "bytes": 134998
+   },
+   "band": {
+    "file": "7a14782661ca7bac4df421814ee1b588a8aef3392a2b877d6a2bc9f4d0883e9c.webp",
+    "sha256": "7a14782661ca7bac4df421814ee1b588a8aef3392a2b877d6a2bc9f4d0883e9c",
+    "bytes": 113152
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "reunification",
+   "portrait": {
+    "file": "c7f01f74d3725f2157c3620fe86cfd0ac7b9856f2374ebed3cb36347b9520121.webp",
+    "sha256": "c7f01f74d3725f2157c3620fe86cfd0ac7b9856f2374ebed3cb36347b9520121",
+    "bytes": 241704
+   },
+   "band": {
+    "file": "f62955f28640c8baa1562329784425f4ac24a9804f6e31b328b755c4d5591fbb.webp",
+    "sha256": "f62955f28640c8baa1562329784425f4ac24a9804f6e31b328b755c4d5591fbb",
+    "bytes": 136628
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "labour",
+   "portrait": {
+    "file": "99b52182dea7213c89f24c73f29833048dd0661bc7486c717ef481545ebe7183.webp",
+    "sha256": "99b52182dea7213c89f24c73f29833048dd0661bc7486c717ef481545ebe7183",
+    "bytes": 104028
+   },
+   "band": {
+    "file": "35ee71374c83b06839ca0c5defa78f6c2220f63f9900050d80ae9e1787f30049.webp",
+    "sha256": "35ee71374c83b06839ca0c5defa78f6c2220f63f9900050d80ae9e1787f30049",
+    "bytes": 77220
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "double_fifth",
+   "portrait": {
+    "file": "ed1c1e691710c2d49c5223caaf4f08bc70e01e185e072083f46be267b67e75b6.webp",
+    "sha256": "ed1c1e691710c2d49c5223caaf4f08bc70e01e185e072083f46be267b67e75b6",
+    "bytes": 119672
+   },
+   "band": {
+    "file": "96014af1059fe6d0dfb0c8d9d1eb50abda4d093c38066a0af5368cc9ab3b37e0.webp",
+    "sha256": "96014af1059fe6d0dfb0c8d9d1eb50abda4d093c38066a0af5368cc9ab3b37e0",
+    "bytes": 114136
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "mothers_day",
+   "portrait": {
+    "file": "4967713ea076010beb980fe74252eb84ed22cb5b4957724339c1c4f761a6264f.webp",
+    "sha256": "4967713ea076010beb980fe74252eb84ed22cb5b4957724339c1c4f761a6264f",
+    "bytes": 124848
+   },
+   "band": {
+    "file": "5a3618c5088fb0cd73ab181a259a40bd303c713e77fd4611af69a6ea09a6dc19.webp",
+    "sha256": "5a3618c5088fb0cd73ab181a259a40bd303c713e77fd4611af69a6ea09a6dc19",
+    "bytes": 88258
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "fathers_day",
+   "portrait": {
+    "file": "182bc661255aad4445c7765120d80f975ff9fc2901aee5007b39abc9831f2162.webp",
+    "sha256": "182bc661255aad4445c7765120d80f975ff9fc2901aee5007b39abc9831f2162",
+    "bytes": 228828
+   },
+   "band": {
+    "file": "af1912ee91c92477a31ea50611149e6e4e50a1e7fbfec6a5fd7bfd74c4fff691.webp",
+    "sha256": "af1912ee91c92477a31ea50611149e6e4e50a1e7fbfec6a5fd7bfd74c4fff691",
+    "bytes": 112604
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "vu_lan",
+   "portrait": {
+    "file": "fe62d2b6353d6809cd825bb20fae80854ea8a7a57df7b22db44530c195c4b02e.webp",
+    "sha256": "fe62d2b6353d6809cd825bb20fae80854ea8a7a57df7b22db44530c195c4b02e",
+    "bytes": 162508
+   },
+   "band": {
+    "file": "a8f89028e7e7f5e6c45c42b0ec980f543f9a49ea414916b658301fecbf339734.webp",
+    "sha256": "a8f89028e7e7f5e6c45c42b0ec980f543f9a49ea414916b658301fecbf339734",
+    "bytes": 118028
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "national_day",
+   "portrait": {
+    "file": "3c863badd66926664907dadbb82fbb70e7c9467c654e3a2a107d05a60b2b5789.webp",
+    "sha256": "3c863badd66926664907dadbb82fbb70e7c9467c654e3a2a107d05a60b2b5789",
+    "bytes": 173022
+   },
+   "band": {
+    "file": "244338eb2cfd34d5f1f43f9578c3eb46cf5fdf3a0c34982f990c967b5ce351ad.webp",
+    "sha256": "244338eb2cfd34d5f1f43f9578c3eb46cf5fdf3a0c34982f990c967b5ce351ad",
+    "bytes": 132206
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "vn_womens_day",
+   "portrait": {
+    "file": "4661471ee94a74c874a73ae410a34591d7c80f6d46919749b0c383f714c28500.webp",
+    "sha256": "4661471ee94a74c874a73ae410a34591d7c80f6d46919749b0c383f714c28500",
+    "bytes": 190598
+   },
+   "band": {
+    "file": "3c7a83d80219d394c0dec169d737ea63bd19a5d4b41453144a6da3c277bc8d19.webp",
+    "sha256": "3c7a83d80219d394c0dec169d737ea63bd19a5d4b41453144a6da3c277bc8d19",
+    "bytes": 122196
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "kitchen_gods",
+   "portrait": {
+    "file": "6bc0e423248bce48b15fa802b6bfe19197d263d8de621e6252d6ea7ed1a631a7.webp",
+    "sha256": "6bc0e423248bce48b15fa802b6bfe19197d263d8de621e6252d6ea7ed1a631a7",
+    "bytes": 114720
+   },
+   "band": {
+    "file": "643104686afedbb61f97edac6853b799af52e76e64ad8a14c4eba78bbec7acae.webp",
+    "sha256": "643104686afedbb61f97edac6853b799af52e76e64ad8a14c4eba78bbec7acae",
+    "bytes": 85684
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "lantern_festival",
+   "portrait": {
+    "file": "3e7a3b7d4bfb9f63d73383ac09f4f6a16e52daf3df25f58466630f9d9f7a3f07.webp",
+    "sha256": "3e7a3b7d4bfb9f63d73383ac09f4f6a16e52daf3df25f58466630f9d9f7a3f07",
+    "bytes": 157128
+   },
+   "band": {
+    "file": "e7e75462c39958db6424f1105994582a14073ead175128321682a55d9a89895c.webp",
+    "sha256": "e7e75462c39958db6424f1105994582a14073ead175128321682a55d9a89895c",
+    "bytes": 122146
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "womens_day",
+   "portrait": {
+    "file": "c93c9b468470b38a021a18eca04b6927cd1525d781ad0814cac8d98dbd95d5a6.webp",
+    "sha256": "c93c9b468470b38a021a18eca04b6927cd1525d781ad0814cac8d98dbd95d5a6",
+    "bytes": 172462
+   },
+   "band": {
+    "file": "853c677db43298c75208ee313668df36bd99d4f8350da1e0e511b6625c72817b.webp",
+    "sha256": "853c677db43298c75208ee313668df36bd99d4f8350da1e0e511b6625c72817b",
+    "bytes": 128746
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "hung_kings",
+   "portrait": {
+    "file": "1997e2b5a96675ba9cf7f710010a47536d08194974e4db8663133f40a438d8bb.webp",
+    "sha256": "1997e2b5a96675ba9cf7f710010a47536d08194974e4db8663133f40a438d8bb",
+    "bytes": 241216
+   },
+   "band": {
+    "file": "11093c8a39e50ed5293e54c7d30d580eb12d7e517f9e23ecbb12888ca9f66645.webp",
+    "sha256": "11093c8a39e50ed5293e54c7d30d580eb12d7e517f9e23ecbb12888ca9f66645",
+    "bytes": 139784
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "childrens_day",
+   "portrait": {
+    "file": "be6fad2fd712d3027141bec4a8f0f26598c7f33c101434e50ac73460b13a1b9b.webp",
+    "sha256": "be6fad2fd712d3027141bec4a8f0f26598c7f33c101434e50ac73460b13a1b9b",
+    "bytes": 126946
+   },
+   "band": {
+    "file": "4c996d872e45e532a5abf29276601c4db9953bcb53b67a7d79859e3c1eb93960.webp",
+    "sha256": "4c996d872e45e532a5abf29276601c4db9953bcb53b67a7d79859e3c1eb93960",
+    "bytes": 105276
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "mid_autumn",
+   "portrait": {
+    "file": "35cdb72818e90c8490db9f42515c44d8b6ae91899eab9f282e5107373cd6d257.webp",
+    "sha256": "35cdb72818e90c8490db9f42515c44d8b6ae91899eab9f282e5107373cd6d257",
+    "bytes": 161630
+   },
+   "band": {
+    "file": "d9a6a7c4a447ac9e05f4fb27c339955cba1d4d8ee6cbc3172914d11d410a1b76.webp",
+    "sha256": "d9a6a7c4a447ac9e05f4fb27c339955cba1d4d8ee6cbc3172914d11d410a1b76",
+    "bytes": 114542
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "teachers_day",
+   "portrait": {
+    "file": "42877f6db71484945ec0dddd548323a88a7ab7779535b2b2547c7421d76c1348.webp",
+    "sha256": "42877f6db71484945ec0dddd548323a88a7ab7779535b2b2547c7421d76c1348",
+    "bytes": 135044
+   },
+   "band": {
+    "file": "f0a04754588c6f0fee108c5419c6cfa5b638c333aaac8a7f129d1329babd5b31.webp",
+    "sha256": "f0a04754588c6f0fee108c5419c6cfa5b638c333aaac8a7f129d1329babd5b31",
+    "bytes": 102322
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "christmas",
+   "portrait": {
+    "file": "b7ee7edce81b9e607483b92a00b1da83d60736429b941962b3957d3be237143a.webp",
+    "sha256": "b7ee7edce81b9e607483b92a00b1da83d60736429b941962b3957d3be237143a",
+    "bytes": 197916
+   },
+   "band": {
+    "file": "c63297c6fa5a9eaf814abf33d291ded09af96d647d54ca9667a28400b6b97c9b.webp",
+    "sha256": "c63297c6fa5a9eaf814abf33d291ded09af96d647d54ca9667a28400b6b97c9b",
+    "bytes": 103288
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "halloween",
+   "portrait": {
+    "file": "945dd1be35a6454efd18de87f08bebf9eaa21428d2471b5f7030327259a29c9a.webp",
+    "sha256": "945dd1be35a6454efd18de87f08bebf9eaa21428d2471b5f7030327259a29c9a",
+    "bytes": 127412
+   },
+   "band": {
+    "file": "f43b65eb2bc0787cc96e07870e14946a2c78db5d271bc2faaffc9bdda97c612b.webp",
+    "sha256": "f43b65eb2bc0787cc96e07870e14946a2c78db5d271bc2faaffc9bdda97c612b",
+    "bytes": 110376
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "new_year_day",
+   "portrait": {
+    "file": "ee5b00d499dbc5443847378749d6c8edb11c34dda7d7cfe4493108990513508c.webp",
+    "sha256": "ee5b00d499dbc5443847378749d6c8edb11c34dda7d7cfe4493108990513508c",
+    "bytes": 258612
+   },
+   "band": {
+    "file": "4026bc09569ee59f76e9f6b86395f159e00bf886c22e89dd0011215fd91f7ff1.webp",
+    "sha256": "4026bc09569ee59f76e9f6b86395f159e00bf886c22e89dd0011215fd91f7ff1",
+    "bytes": 166246
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "valentine",
+   "portrait": {
+    "file": "609ec094de5191fd63b1d38c14aeae6679efe9be8bf53d59940c20e95eb059bf.webp",
+    "sha256": "609ec094de5191fd63b1d38c14aeae6679efe9be8bf53d59940c20e95eb059bf",
+    "bytes": 170304
+   },
+   "band": {
+    "file": "2dba8728b7ce32c132414ac0ed9c3a54024fba2570cb6332f749dd12b95be8eb.webp",
+    "sha256": "2dba8728b7ce32c132414ac0ed9c3a54024fba2570cb6332f749dd12b95be8eb",
+    "bytes": 120560
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "birthday",
+   "portrait": {
+    "file": "fab11eadfbbb79bef05329c445cac630077e91002095ebc0533ea1c3cb0b9799.webp",
+    "sha256": "fab11eadfbbb79bef05329c445cac630077e91002095ebc0533ea1c3cb0b9799",
+    "bytes": 131738
+   },
+   "band": {
+    "file": "b15f3637486b035e7c70c2c24c630b151eb3290da768eb99de29a38713d2a0db.webp",
+    "sha256": "b15f3637486b035e7c70c2c24c630b151eb3290da768eb99de29a38713d2a0db",
+    "bytes": 73180
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "wedding",
+   "portrait": {
+    "file": "ba641a731663404322177797a5f1a2e6c12b5b25a185fd631ad28ffd5581c069.webp",
+    "sha256": "ba641a731663404322177797a5f1a2e6c12b5b25a185fd631ad28ffd5581c069",
+    "bytes": 181880
+   },
+   "band": {
+    "file": "b0848153a566cc08b0ad2822ca54c3e8c4b58f3ef65f91c8bbed911155f73268.webp",
+    "sha256": "b0848153a566cc08b0ad2822ca54c3e8c4b58f3ef65f91c8bbed911155f73268",
+    "bytes": 123316
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "anniversary",
+   "portrait": {
+    "file": "2c0e14d4b370af267a2dd9fec8e6eba0b29178fd4794ff2c496d9855245b2613.webp",
+    "sha256": "2c0e14d4b370af267a2dd9fec8e6eba0b29178fd4794ff2c496d9855245b2613",
+    "bytes": 164386
+   },
+   "band": {
+    "file": "dc744779aa9162184ad558908ce0ff06d7018ccdcd9795229f9d9c1925327d50.webp",
+    "sha256": "dc744779aa9162184ad558908ce0ff06d7018ccdcd9795229f9d9c1925327d50",
+    "bytes": 110154
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "new_baby",
+   "portrait": {
+    "file": "53f4c1c06cee31043e6302f5fa6ebfe7dcf80b6ba06a881ea116e72f163a206b.webp",
+    "sha256": "53f4c1c06cee31043e6302f5fa6ebfe7dcf80b6ba06a881ea116e72f163a206b",
+    "bytes": 97674
+   },
+   "band": {
+    "file": "48fde9821255770a4a0eb77b3a0f2f2c377bfc5e134bdc8c511a002e12644f35.webp",
+    "sha256": "48fde9821255770a4a0eb77b3a0f2f2c377bfc5e134bdc8c511a002e12644f35",
+    "bytes": 74696
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "housewarming",
+   "portrait": {
+    "file": "ea00ee15b5ceae3ebda297d5de579a9629ff877bde5a6cf6888e0729c9f1459c.webp",
+    "sha256": "ea00ee15b5ceae3ebda297d5de579a9629ff877bde5a6cf6888e0729c9f1459c",
+    "bytes": 186738
+   },
+   "band": {
+    "file": "ef7825ea19fbe810cf97e9713796b9847e00044d01c3243ca4da69ad04ebbef5.webp",
+    "sha256": "ef7825ea19fbe810cf97e9713796b9847e00044d01c3243ca4da69ad04ebbef5",
+    "bytes": 104544
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "exam",
+   "portrait": {
+    "file": "01a21c30498cc3d9c2c3413b8da2fec36b2976ef72c1ac93b934480b14c00185.webp",
+    "sha256": "01a21c30498cc3d9c2c3413b8da2fec36b2976ef72c1ac93b934480b14c00185",
+    "bytes": 169080
+   },
+   "band": {
+    "file": "3a990a7dd0e0819c9dcb12388dd50fa0159b7e3c4d958957c734e6428e54b930.webp",
+    "sha256": "3a990a7dd0e0819c9dcb12388dd50fa0159b7e3c4d958957c734e6428e54b930",
+    "bytes": 98966
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "graduation",
+   "portrait": {
+    "file": "4ededa1ba1fc3deb84d3b295cb373b84fc4cf45020bc614f008c11a32ed825b7.webp",
+    "sha256": "4ededa1ba1fc3deb84d3b295cb373b84fc4cf45020bc614f008c11a32ed825b7",
+    "bytes": 155496
+   },
+   "band": {
+    "file": "8ab3dfc8815675f5ee88b5d70310dec7d38b51d6709443b9fb1aa0594afec815.webp",
+    "sha256": "8ab3dfc8815675f5ee88b5d70310dec7d38b51d6709443b9fb1aa0594afec815",
+    "bytes": 123612
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "retirement",
+   "portrait": {
+    "file": "93f7a7ee51b89be4bcc964af2d4ed67dcfc93d33de81f264d8a2977af78a2b5a.webp",
+    "sha256": "93f7a7ee51b89be4bcc964af2d4ed67dcfc93d33de81f264d8a2977af78a2b5a",
+    "bytes": 200206
+   },
+   "band": {
+    "file": "b33b49af330baa70d7d3276f0f98ad8897b9893cf874481d29c8d4d873bd0a8e.webp",
+    "sha256": "b33b49af330baa70d7d3276f0f98ad8897b9893cf874481d29c8d4d873bd0a8e",
+    "bytes": 150030
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "get_well",
+   "portrait": {
+    "file": "e268058121aafd454e04ca41949449d2dd47d4a0750a6b0f981f1518fece04ec.webp",
+    "sha256": "e268058121aafd454e04ca41949449d2dd47d4a0750a6b0f981f1518fece04ec",
+    "bytes": 140028
+   },
+   "band": {
+    "file": "10268793665f573ee9e5decd8b7ec63575bcdeb8a278a5500e09c3c173e6ae9d.webp",
+    "sha256": "10268793665f573ee9e5decd8b7ec63575bcdeb8a278a5500e09c3c173e6ae9d",
+    "bytes": 86966
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "congrats",
+   "portrait": {
+    "file": "c3e34d749c62ed8e39c8c3e3975b08d298cb081dc45447d7b2da3737ae554736.webp",
+    "sha256": "c3e34d749c62ed8e39c8c3e3975b08d298cb081dc45447d7b2da3737ae554736",
+    "bytes": 183340
+   },
+   "band": {
+    "file": "9b8d3b3e05f3a69684e29d65e403f94b4bfa7aef6d5c4d93e165a8c084efde9d.webp",
+    "sha256": "9b8d3b3e05f3a69684e29d65e403f94b4bfa7aef6d5c4d93e165a8c084efde9d",
+    "bytes": 115586
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "love",
+   "portrait": {
+    "file": "21a5ca1e26b99e16efd52de74d304bb4b130d61dc2c713c96f4a76c15b2dd90f.webp",
+    "sha256": "21a5ca1e26b99e16efd52de74d304bb4b130d61dc2c713c96f4a76c15b2dd90f",
+    "bytes": 107504
+   },
+   "band": {
+    "file": "7bd18567d9b0fa2bbc14e8ed20848324ddccbfd97ddf3081ac75706945294967.webp",
+    "sha256": "7bd18567d9b0fa2bbc14e8ed20848324ddccbfd97ddf3081ac75706945294967",
+    "bytes": 74818
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "friendship",
+   "portrait": {
+    "file": "5c04d5814be041f7929489a4a81b6185e79e0f293fddce341bd9529e8422fa86.webp",
+    "sha256": "5c04d5814be041f7929489a4a81b6185e79e0f293fddce341bd9529e8422fa86",
+    "bytes": 117580
+   },
+   "band": {
+    "file": "234caabaadbf7db6882b79c05ac907f271ee49ccfdf0b1f6183b95924caf9d89.webp",
+    "sha256": "234caabaadbf7db6882b79c05ac907f271ee49ccfdf0b1f6183b95924caf9d89",
+    "bytes": 81998
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "thank_you",
+   "portrait": {
+    "file": "b9d79adec4f9d0281e2f21bbda0ebfecfcc169185f659c379595c0cdad7cf8b8.webp",
+    "sha256": "b9d79adec4f9d0281e2f21bbda0ebfecfcc169185f659c379595c0cdad7cf8b8",
+    "bytes": 148648
+   },
+   "band": {
+    "file": "83feb1d04b0118c8d57ad8e4a88e3c69cc698a84412b0d252a18e90d6d71186e.webp",
+    "sha256": "83feb1d04b0118c8d57ad8e4a88e3c69cc698a84412b0d252a18e90d6d71186e",
+    "bytes": 88636
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "sorry",
+   "portrait": {
+    "file": "7edaff133d1965a81a8e7ad45b5d59f0f5d53f8dbbb430ad098da8dd1509a3d4.webp",
+    "sha256": "7edaff133d1965a81a8e7ad45b5d59f0f5d53f8dbbb430ad098da8dd1509a3d4",
+    "bytes": 144898
+   },
+   "band": {
+    "file": "bd957b55a1ce7d1d00e023f8249aadb1bf9b37577068daed65a6364904f28025.webp",
+    "sha256": "bd957b55a1ce7d1d00e023f8249aadb1bf9b37577068daed65a6364904f28025",
+    "bytes": 109980
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "condolence",
+   "portrait": {
+    "file": "c43d46225d5d46980b9a896b88b6f16647fb81def30009d17def9bd77e0336cf.webp",
+    "sha256": "c43d46225d5d46980b9a896b88b6f16647fb81def30009d17def9bd77e0336cf",
+    "bytes": 148466
+   },
+   "band": {
+    "file": "619c6fe5d681efbbbfe940db5d6f3179319ab8efa56d7ac443ec37eb8590d11d.webp",
+    "sha256": "619c6fe5d681efbbbfe940db5d6f3179319ab8efa56d7ac443ec37eb8590d11d",
+    "bytes": 99978
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "travel",
+   "portrait": {
+    "file": "1eeb6f0f5cb5baff29952613020a6acfb05fa1e61019b2f51063613e8dfa9e49.webp",
+    "sha256": "1eeb6f0f5cb5baff29952613020a6acfb05fa1e61019b2f51063613e8dfa9e49",
+    "bytes": 137276
+   },
+   "band": {
+    "file": "0932829476ac10e81e626d955c6155ddd98999f78c832b0170ac9374a4289a8f.webp",
+    "sha256": "0932829476ac10e81e626d955c6155ddd98999f78c832b0170ac9374a4289a8f",
+    "bytes": 103986
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "good_luck",
+   "portrait": {
+    "file": "b54c3ac8baf5d1912b480302d1fc397e56ba25a9380d21ea79bef81dc442c011.webp",
+    "sha256": "b54c3ac8baf5d1912b480302d1fc397e56ba25a9380d21ea79bef81dc442c011",
+    "bytes": 199540
+   },
+   "band": {
+    "file": "08433acf623378e31cc7b64f5a2b9ee0ddf526637ea9301b80272f2386dc5422.webp",
+    "sha256": "08433acf623378e31cc7b64f5a2b9ee0ddf526637ea9301b80272f2386dc5422",
+    "bytes": 135172
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "grand_opening",
+   "portrait": {
+    "file": "f7933cbd3e8d285bab5501b74c0eeac99bed2bb63cb8c60d1a926d62478e20d9.webp",
+    "sha256": "f7933cbd3e8d285bab5501b74c0eeac99bed2bb63cb8c60d1a926d62478e20d9",
+    "bytes": 215006
+   },
+   "band": {
+    "file": "ea684afe1d1231b80ee2fe3f96dcf0c26b3fbfd4a196b5192daa7a8e9a9e79f2.webp",
+    "sha256": "ea684afe1d1231b80ee2fe3f96dcf0c26b3fbfd4a196b5192daa7a8e9a9e79f2",
+    "bytes": 146426
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "longevity",
+   "portrait": {
+    "file": "8d149cf3b7c378ff82de3995b41fc666ff6f23fd45e28c69dd7d2fde2aed61ff.webp",
+    "sha256": "8d149cf3b7c378ff82de3995b41fc666ff6f23fd45e28c69dd7d2fde2aed61ff",
+    "bytes": 231762
+   },
+   "band": {
+    "file": "cf6abd4cb64544d02e43aeeeb47af728b75e5ec1335daa30c7d9ee04c4253ad0.webp",
+    "sha256": "cf6abd4cb64544d02e43aeeeb47af728b75e5ec1335daa30c7d9ee04c4253ad0",
+    "bytes": 158956
+   }
+  },
+  {
+   "style": "art_deco",
+   "holiday": "weekend",
+   "portrait": {
+    "file": "04ac24882cceb8afdfa897b3a483e5a54ef361a6e93eab93a027dcb9839a3d22.webp",
+    "sha256": "04ac24882cceb8afdfa897b3a483e5a54ef361a6e93eab93a027dcb9839a3d22",
+    "bytes": 188898
+   },
+   "band": {
+    "file": "a6bf6faa569069cdfc396e1df8c64a431fe94d53ed18a22f1d8a0fb35d45b431.webp",
+    "sha256": "a6bf6faa569069cdfc396e1df8c64a431fe94d53ed18a22f1d8a0fb35d45b431",
+    "bytes": 132814
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "reunification",
+   "portrait": {
+    "file": "e8ea9560b1ed106a4cf8ad2c66a80bc11fee36713434ba07d871dd2532d1c8e0.webp",
+    "sha256": "e8ea9560b1ed106a4cf8ad2c66a80bc11fee36713434ba07d871dd2532d1c8e0",
+    "bytes": 188784
+   },
+   "band": {
+    "file": "18a45b6047558a9bf4002ae9987dca48e799712915d94e9d378f102fe85f6be7.webp",
+    "sha256": "18a45b6047558a9bf4002ae9987dca48e799712915d94e9d378f102fe85f6be7",
+    "bytes": 158404
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "labour",
+   "portrait": {
+    "file": "ff7c9ec0af17d81b007eb8a73fe095980b641616589357a1c4a43ce0b0c77592.webp",
+    "sha256": "ff7c9ec0af17d81b007eb8a73fe095980b641616589357a1c4a43ce0b0c77592",
+    "bytes": 86392
+   },
+   "band": {
+    "file": "2741a965749bf52b4528bccc8399b922f1a27aa3d51215a817debabf31885444.webp",
+    "sha256": "2741a965749bf52b4528bccc8399b922f1a27aa3d51215a817debabf31885444",
+    "bytes": 68446
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "double_fifth",
+   "portrait": {
+    "file": "762f65e6b075a2fa9fe8fc7726564ea307ce2f7d124c145b69185cce3260e718.webp",
+    "sha256": "762f65e6b075a2fa9fe8fc7726564ea307ce2f7d124c145b69185cce3260e718",
+    "bytes": 141192
+   },
+   "band": {
+    "file": "65ebaf4512b0c995d333f8b48d3748299accddda8851186cd8c36bfcbcdc5a65.webp",
+    "sha256": "65ebaf4512b0c995d333f8b48d3748299accddda8851186cd8c36bfcbcdc5a65",
+    "bytes": 102336
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "mothers_day",
+   "portrait": {
+    "file": "ea5f3d9361ac6a04615530bdf1bf4e7881a25d93f95ec3f14e39e532bad6cdc9.webp",
+    "sha256": "ea5f3d9361ac6a04615530bdf1bf4e7881a25d93f95ec3f14e39e532bad6cdc9",
+    "bytes": 105444
+   },
+   "band": {
+    "file": "b411e86078964d7e49e792bb56e3e7740f4d4abe6ecd32c4a87384b2bbb3d746.webp",
+    "sha256": "b411e86078964d7e49e792bb56e3e7740f4d4abe6ecd32c4a87384b2bbb3d746",
+    "bytes": 73626
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "fathers_day",
+   "portrait": {
+    "file": "cd7fafd4d7b67d9398c68691c2998d507c8cc2deb5bce33d059d62c2d1f231c8.webp",
+    "sha256": "cd7fafd4d7b67d9398c68691c2998d507c8cc2deb5bce33d059d62c2d1f231c8",
+    "bytes": 104658
+   },
+   "band": {
+    "file": "691fef97c3221bf499f1b5424401d7f5c192a8f39234c07909a167a060a47f2e.webp",
+    "sha256": "691fef97c3221bf499f1b5424401d7f5c192a8f39234c07909a167a060a47f2e",
+    "bytes": 80258
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "vu_lan",
+   "portrait": {
+    "file": "f07391fdde35041f2715e9bdd4109b488265623ecf4bfa2313b4a5d7f0a1dd68.webp",
+    "sha256": "f07391fdde35041f2715e9bdd4109b488265623ecf4bfa2313b4a5d7f0a1dd68",
+    "bytes": 138428
+   },
+   "band": {
+    "file": "c6be693f58b75384295fb344d640819d4c102214c7c701651b096e40b38b2681.webp",
+    "sha256": "c6be693f58b75384295fb344d640819d4c102214c7c701651b096e40b38b2681",
+    "bytes": 155834
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "national_day",
+   "portrait": {
+    "file": "c9032cfbde06c86def9da0f82730ee70f04d7369a5f731526f8ca251b3d35596.webp",
+    "sha256": "c9032cfbde06c86def9da0f82730ee70f04d7369a5f731526f8ca251b3d35596",
+    "bytes": 123034
+   },
+   "band": {
+    "file": "54fd4e8350ff69fd4e53a9e9f69c0b4c81b23231117a5bc0cf4e8110b49034d9.webp",
+    "sha256": "54fd4e8350ff69fd4e53a9e9f69c0b4c81b23231117a5bc0cf4e8110b49034d9",
+    "bytes": 96752
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "vn_womens_day",
+   "portrait": {
+    "file": "bb434cd4a321684fa1d76c4b40c935ab99dc57782852a88b26e9180813e7920a.webp",
+    "sha256": "bb434cd4a321684fa1d76c4b40c935ab99dc57782852a88b26e9180813e7920a",
+    "bytes": 141704
+   },
+   "band": {
+    "file": "8276511b7561d0435745679ec55ac9194e61b6e268b2ac294a15e766692169c2.webp",
+    "sha256": "8276511b7561d0435745679ec55ac9194e61b6e268b2ac294a15e766692169c2",
+    "bytes": 110302
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "kitchen_gods",
+   "portrait": {
+    "file": "97d38922a4ffcccfe325fdfbc709ba32258bdca530e86b2cf649dcd63a577014.webp",
+    "sha256": "97d38922a4ffcccfe325fdfbc709ba32258bdca530e86b2cf649dcd63a577014",
+    "bytes": 116908
+   },
+   "band": {
+    "file": "97592a750f76a272d4b2303835913f905165c0e62e15f57192f50989413f9a5d.webp",
+    "sha256": "97592a750f76a272d4b2303835913f905165c0e62e15f57192f50989413f9a5d",
+    "bytes": 81746
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "lantern_festival",
+   "portrait": {
+    "file": "292f9bfba01f1f185c939746fb430d1f6465ce7233a952d0f759b8b9f5d8fe29.webp",
+    "sha256": "292f9bfba01f1f185c939746fb430d1f6465ce7233a952d0f759b8b9f5d8fe29",
+    "bytes": 108520
+   },
+   "band": {
+    "file": "9fbfafa77e7d8c536026a16a7533532050ebbb8bea2128cd4e626d6b8da03b13.webp",
+    "sha256": "9fbfafa77e7d8c536026a16a7533532050ebbb8bea2128cd4e626d6b8da03b13",
+    "bytes": 65990
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "womens_day",
+   "portrait": {
+    "file": "2a4226a76154f816e5d53280ba14dda591e6b617cd9942ad0a77df570e47ca54.webp",
+    "sha256": "2a4226a76154f816e5d53280ba14dda591e6b617cd9942ad0a77df570e47ca54",
+    "bytes": 129268
+   },
+   "band": {
+    "file": "597aaeff6bcc02cced97e36e0f1832f81b54cf48da0a5da58a6bcb27e711f215.webp",
+    "sha256": "597aaeff6bcc02cced97e36e0f1832f81b54cf48da0a5da58a6bcb27e711f215",
+    "bytes": 142838
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "hung_kings",
+   "portrait": {
+    "file": "0d89b1775c689072a26f7a3bd398f3a9e6ebac9d2396a623378090f20fcc6337.webp",
+    "sha256": "0d89b1775c689072a26f7a3bd398f3a9e6ebac9d2396a623378090f20fcc6337",
+    "bytes": 122736
+   },
+   "band": {
+    "file": "843c600eee4baff12a5b0e7022888eec2a5c70590d6936970ba1bab37fc8afe2.webp",
+    "sha256": "843c600eee4baff12a5b0e7022888eec2a5c70590d6936970ba1bab37fc8afe2",
+    "bytes": 173478
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "childrens_day",
+   "portrait": {
+    "file": "dffab5510b32d657e01221deb318cee8ddbf681857344c39d4d80174dfd265ed.webp",
+    "sha256": "dffab5510b32d657e01221deb318cee8ddbf681857344c39d4d80174dfd265ed",
+    "bytes": 91782
+   },
+   "band": {
+    "file": "dd2f9f2a4a03161d605b6d8155cc064b16a03e8f53b4aa8152cc5aeb3f4dc383.webp",
+    "sha256": "dd2f9f2a4a03161d605b6d8155cc064b16a03e8f53b4aa8152cc5aeb3f4dc383",
+    "bytes": 76066
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "mid_autumn",
+   "portrait": {
+    "file": "880cf206922281d766dc84689d4a38a8aa18e242536d991f77759e877b299cb4.webp",
+    "sha256": "880cf206922281d766dc84689d4a38a8aa18e242536d991f77759e877b299cb4",
+    "bytes": 104818
+   },
+   "band": {
+    "file": "ca342c815f76494196b89152e2a4eb6724d411b88d22e083af0f1629e003a549.webp",
+    "sha256": "ca342c815f76494196b89152e2a4eb6724d411b88d22e083af0f1629e003a549",
+    "bytes": 74778
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "teachers_day",
+   "portrait": {
+    "file": "264c820da02eaf3d73a797296dc125da9e14845fcf97bd1f39a3e1c85564572d.webp",
+    "sha256": "264c820da02eaf3d73a797296dc125da9e14845fcf97bd1f39a3e1c85564572d",
+    "bytes": 82422
+   },
+   "band": {
+    "file": "7fad801395a161cfe51b51e33a19837b8ce7f518aafdf24018271f46ecf96235.webp",
+    "sha256": "7fad801395a161cfe51b51e33a19837b8ce7f518aafdf24018271f46ecf96235",
+    "bytes": 74750
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "christmas",
+   "portrait": {
+    "file": "528f4c409557ee85ea6c418fdc296daebc9f123c9bae28a5a5b9a93700aca450.webp",
+    "sha256": "528f4c409557ee85ea6c418fdc296daebc9f123c9bae28a5a5b9a93700aca450",
+    "bytes": 121412
+   },
+   "band": {
+    "file": "3b79400195b3fdaa1adc434b5d526b27086bccd264cf76fb53fb2354a824dc43.webp",
+    "sha256": "3b79400195b3fdaa1adc434b5d526b27086bccd264cf76fb53fb2354a824dc43",
+    "bytes": 107578
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "halloween",
+   "portrait": {
+    "file": "f0c03ae8919b52bffd672c3debd66ee61a0cff8148f346c1cc8ceb18daa126b1.webp",
+    "sha256": "f0c03ae8919b52bffd672c3debd66ee61a0cff8148f346c1cc8ceb18daa126b1",
+    "bytes": 183358
+   },
+   "band": {
+    "file": "606ad6219e940ad397b79d9d61eb3f9454fc3492cdde59b00c7517b1a282443f.webp",
+    "sha256": "606ad6219e940ad397b79d9d61eb3f9454fc3492cdde59b00c7517b1a282443f",
+    "bytes": 92804
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "new_year_day",
+   "portrait": {
+    "file": "0d2649c86d5fe047f70985f745cef26f4d8d51e7aaa10a62695729b647510273.webp",
+    "sha256": "0d2649c86d5fe047f70985f745cef26f4d8d51e7aaa10a62695729b647510273",
+    "bytes": 159910
+   },
+   "band": {
+    "file": "ac8380c76d490625c47cd690285cd979ecd2f4991cfdc2c60146a4fbab31eaae.webp",
+    "sha256": "ac8380c76d490625c47cd690285cd979ecd2f4991cfdc2c60146a4fbab31eaae",
+    "bytes": 157406
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "valentine",
+   "portrait": {
+    "file": "243bcecf0d346b19ae967b7ba76092de259bcdf1f01b2cefbb3d9110914b6712.webp",
+    "sha256": "243bcecf0d346b19ae967b7ba76092de259bcdf1f01b2cefbb3d9110914b6712",
+    "bytes": 127276
+   },
+   "band": {
+    "file": "c76d943f17f42afe9efa0bd9fefd9be4e393ac779bd037d311a6e656dd7b472f.webp",
+    "sha256": "c76d943f17f42afe9efa0bd9fefd9be4e393ac779bd037d311a6e656dd7b472f",
+    "bytes": 73620
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "birthday",
+   "portrait": {
+    "file": "10bc7f10bbb245ecbb85f25117e8788c6d5e04b598945aeb6ee4c850623a2a5a.webp",
+    "sha256": "10bc7f10bbb245ecbb85f25117e8788c6d5e04b598945aeb6ee4c850623a2a5a",
+    "bytes": 95686
+   },
+   "band": {
+    "file": "5e3f4cb761a21a7aa656f9ede4beb01bf944c12f913322e5fac5ed7392a50cda.webp",
+    "sha256": "5e3f4cb761a21a7aa656f9ede4beb01bf944c12f913322e5fac5ed7392a50cda",
+    "bytes": 65946
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "wedding",
+   "portrait": {
+    "file": "3174fbb71d2c2b1039fdf84a9c8c8a2b68847b49e2c7481784233272fa5e6afe.webp",
+    "sha256": "3174fbb71d2c2b1039fdf84a9c8c8a2b68847b49e2c7481784233272fa5e6afe",
+    "bytes": 121284
+   },
+   "band": {
+    "file": "09b18cc57e85f59cbfae01916b47df2d2ebf1af84da200ed28a208f8e5ca9123.webp",
+    "sha256": "09b18cc57e85f59cbfae01916b47df2d2ebf1af84da200ed28a208f8e5ca9123",
+    "bytes": 96076
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "anniversary",
+   "portrait": {
+    "file": "90eef38afb36f8b21cdf31ff9eb8ec1c5d04ccdcea83af1d6b1ec605b575fd79.webp",
+    "sha256": "90eef38afb36f8b21cdf31ff9eb8ec1c5d04ccdcea83af1d6b1ec605b575fd79",
+    "bytes": 97808
+   },
+   "band": {
+    "file": "e4613335a0d3507e3579186bf84099663d5501cf4a260cd64a84cf484680404c.webp",
+    "sha256": "e4613335a0d3507e3579186bf84099663d5501cf4a260cd64a84cf484680404c",
+    "bytes": 72060
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "new_baby",
+   "portrait": {
+    "file": "ba85fb344b683cabd4d845fa55fb26b7e78851917e083b2fc99e2e53dc245b84.webp",
+    "sha256": "ba85fb344b683cabd4d845fa55fb26b7e78851917e083b2fc99e2e53dc245b84",
+    "bytes": 67590
+   },
+   "band": {
+    "file": "cad4f87b93f4b151f32685c3f3798bb80340df1548cb8f55fd8100b069b1fde3.webp",
+    "sha256": "cad4f87b93f4b151f32685c3f3798bb80340df1548cb8f55fd8100b069b1fde3",
+    "bytes": 50974
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "housewarming",
+   "portrait": {
+    "file": "2c3e9ed0c63a3d56833b4be3512347639e24f907e65946010c053de3e7e263f0.webp",
+    "sha256": "2c3e9ed0c63a3d56833b4be3512347639e24f907e65946010c053de3e7e263f0",
+    "bytes": 66172
+   },
+   "band": {
+    "file": "6cb7ca9c9d901816b5e0c4f073eee43c14e8f65a058b417d02486345f302dde4.webp",
+    "sha256": "6cb7ca9c9d901816b5e0c4f073eee43c14e8f65a058b417d02486345f302dde4",
+    "bytes": 49136
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "exam",
+   "portrait": {
+    "file": "487d036b6821ca616d178e147e9aacb314b5624c636da6151bf881b96769cd78.webp",
+    "sha256": "487d036b6821ca616d178e147e9aacb314b5624c636da6151bf881b96769cd78",
+    "bytes": 72766
+   },
+   "band": {
+    "file": "b79c132c11f281e4ca70d5125739658aedf400ea4c2929e289ae0c0108e7f227.webp",
+    "sha256": "b79c132c11f281e4ca70d5125739658aedf400ea4c2929e289ae0c0108e7f227",
+    "bytes": 55032
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "graduation",
+   "portrait": {
+    "file": "c8abfe083c5bc0ed05d7bf6a33bada1f0f47f4719e95dfae8fcc7b94b7da9f91.webp",
+    "sha256": "c8abfe083c5bc0ed05d7bf6a33bada1f0f47f4719e95dfae8fcc7b94b7da9f91",
+    "bytes": 78468
+   },
+   "band": {
+    "file": "48ac1419d085bafd220c16f6ffc96bb8847db004c0e90d9918a02473533ca8c4.webp",
+    "sha256": "48ac1419d085bafd220c16f6ffc96bb8847db004c0e90d9918a02473533ca8c4",
+    "bytes": 61376
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "retirement",
+   "portrait": {
+    "file": "8bb724b9f092090fd7366e2ef700dcfd82901d8443ca9addd77a4be381203a22.webp",
+    "sha256": "8bb724b9f092090fd7366e2ef700dcfd82901d8443ca9addd77a4be381203a22",
+    "bytes": 128354
+   },
+   "band": {
+    "file": "8e6d70992efb75adb478f5882fc56097140abece963149a42bad8455665c71f8.webp",
+    "sha256": "8e6d70992efb75adb478f5882fc56097140abece963149a42bad8455665c71f8",
+    "bytes": 98570
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "get_well",
+   "portrait": {
+    "file": "c3663a1de37e554329515b90b30f8266d77c95f282f6f64f700617ff8ed8caef.webp",
+    "sha256": "c3663a1de37e554329515b90b30f8266d77c95f282f6f64f700617ff8ed8caef",
+    "bytes": 94330
+   },
+   "band": {
+    "file": "2d46f9b55e5414651e9ec0be83d3e582e620d4071f7cc1de76ae7964ed01444f.webp",
+    "sha256": "2d46f9b55e5414651e9ec0be83d3e582e620d4071f7cc1de76ae7964ed01444f",
+    "bytes": 79248
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "congrats",
+   "portrait": {
+    "file": "d92e30825e3894399d020657831aaafad38246084085be9c18b8b6347a70d2fe.webp",
+    "sha256": "d92e30825e3894399d020657831aaafad38246084085be9c18b8b6347a70d2fe",
+    "bytes": 97214
+   },
+   "band": {
+    "file": "0289ff5fd3cb9e7d518e615c0be2ff43b4b2e97cd98f3fc3ea7aef75122388d4.webp",
+    "sha256": "0289ff5fd3cb9e7d518e615c0be2ff43b4b2e97cd98f3fc3ea7aef75122388d4",
+    "bytes": 77872
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "love",
+   "portrait": {
+    "file": "8fd698444848a28c714df6f0cb3cef05e6bd0aabf4eb89c8208cd68cc9c4dc79.webp",
+    "sha256": "8fd698444848a28c714df6f0cb3cef05e6bd0aabf4eb89c8208cd68cc9c4dc79",
+    "bytes": 77242
+   },
+   "band": {
+    "file": "6dc3abba6c85f009cb4b53efad0d36449ffcd8e88c589684ef647276c8def1e2.webp",
+    "sha256": "6dc3abba6c85f009cb4b53efad0d36449ffcd8e88c589684ef647276c8def1e2",
+    "bytes": 61740
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "friendship",
+   "portrait": {
+    "file": "562e04d816111a51b98b16ad9a654b704fb3189f85756ff72256ee599df38f03.webp",
+    "sha256": "562e04d816111a51b98b16ad9a654b704fb3189f85756ff72256ee599df38f03",
+    "bytes": 79336
+   },
+   "band": {
+    "file": "a2699464b867cc1378979bb7d894ada9d5aa889d55d1963b0d43f001d5305df1.webp",
+    "sha256": "a2699464b867cc1378979bb7d894ada9d5aa889d55d1963b0d43f001d5305df1",
+    "bytes": 57088
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "thank_you",
+   "portrait": {
+    "file": "069706c7248109c723a81958ae9a58407bcdd87660840d35f0b4f63ed3dacd3d.webp",
+    "sha256": "069706c7248109c723a81958ae9a58407bcdd87660840d35f0b4f63ed3dacd3d",
+    "bytes": 100700
+   },
+   "band": {
+    "file": "9d91ccc2836b94842538499495591617bf0a3fb1258ef38c549d891a220500f5.webp",
+    "sha256": "9d91ccc2836b94842538499495591617bf0a3fb1258ef38c549d891a220500f5",
+    "bytes": 83580
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "sorry",
+   "portrait": {
+    "file": "f317c50a2c69337dc21c4c7059320a09c4e74bb003a1c14e327103ea79c4593e.webp",
+    "sha256": "f317c50a2c69337dc21c4c7059320a09c4e74bb003a1c14e327103ea79c4593e",
+    "bytes": 65490
+   },
+   "band": {
+    "file": "e4a2081dd3f337303ff9c03960ef9c53e10cf2516aef01711ef0e848a6b7a303.webp",
+    "sha256": "e4a2081dd3f337303ff9c03960ef9c53e10cf2516aef01711ef0e848a6b7a303",
+    "bytes": 63368
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "condolence",
+   "portrait": {
+    "file": "998463e3cccc3ed3f23d67f4726578b8dd40ab5737241642ad6d3107e7225922.webp",
+    "sha256": "998463e3cccc3ed3f23d67f4726578b8dd40ab5737241642ad6d3107e7225922",
+    "bytes": 144582
+   },
+   "band": {
+    "file": "4bca61cff0ae2db984aba073f9416137439d75ffcfcce9bf85e57bedfdb135c3.webp",
+    "sha256": "4bca61cff0ae2db984aba073f9416137439d75ffcfcce9bf85e57bedfdb135c3",
+    "bytes": 119322
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "travel",
+   "portrait": {
+    "file": "6fce72f018709988653d8733a587d443f1b6fee33f86e3091bf970a5103a8afe.webp",
+    "sha256": "6fce72f018709988653d8733a587d443f1b6fee33f86e3091bf970a5103a8afe",
+    "bytes": 110334
+   },
+   "band": {
+    "file": "7a250f642b5ee6522cb954221fe6bf81ae43869d6a72b329af149bf9972d1437.webp",
+    "sha256": "7a250f642b5ee6522cb954221fe6bf81ae43869d6a72b329af149bf9972d1437",
+    "bytes": 77330
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "good_luck",
+   "portrait": {
+    "file": "b88fba634373540c5ff72213d29b7d5a43d73655f957f5aba4e4eef1628b6642.webp",
+    "sha256": "b88fba634373540c5ff72213d29b7d5a43d73655f957f5aba4e4eef1628b6642",
+    "bytes": 121816
+   },
+   "band": {
+    "file": "4fa37546802b872f4e7ef66bd43429e9d5d24cb6720ec6972795d60416ac05d5.webp",
+    "sha256": "4fa37546802b872f4e7ef66bd43429e9d5d24cb6720ec6972795d60416ac05d5",
+    "bytes": 76566
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "grand_opening",
+   "portrait": {
+    "file": "723bb57ecdcb461818fc826e1c69ca24b32ca7781db4178c85468e16e7bc0ce2.webp",
+    "sha256": "723bb57ecdcb461818fc826e1c69ca24b32ca7781db4178c85468e16e7bc0ce2",
+    "bytes": 126448
+   },
+   "band": {
+    "file": "3a901236c4d0d02e6493e86ca4f2d3160650ebd2efc50c867393b69afc411722.webp",
+    "sha256": "3a901236c4d0d02e6493e86ca4f2d3160650ebd2efc50c867393b69afc411722",
+    "bytes": 71728
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "longevity",
+   "portrait": {
+    "file": "04be869bab237ecde7fe9a25a6d137b8003bfceb92816d731f2289c6b304e695.webp",
+    "sha256": "04be869bab237ecde7fe9a25a6d137b8003bfceb92816d731f2289c6b304e695",
+    "bytes": 72968
+   },
+   "band": {
+    "file": "07700d1f3c514a6c7d34cc226d587b07ce6baad9b7c5e96ec7814b2df6881b9f.webp",
+    "sha256": "07700d1f3c514a6c7d34cc226d587b07ce6baad9b7c5e96ec7814b2df6881b9f",
+    "bytes": 56594
+   }
+  },
+  {
+   "style": "stained_glass",
+   "holiday": "weekend",
+   "portrait": {
+    "file": "0ab89a9f9dc36c98a4aaad908cf6601e02dea76f762d3b7792e227f159c9155b.webp",
+    "sha256": "0ab89a9f9dc36c98a4aaad908cf6601e02dea76f762d3b7792e227f159c9155b",
+    "bytes": 63266
+   },
+   "band": {
+    "file": "81ff2de36bc50c5f5e5c1841cc5da7031dcdae545da00d29ac6e66867d25720c.webp",
+    "sha256": "81ff2de36bc50c5f5e5c1841cc5da7031dcdae545da00d29ac6e66867d25720c",
+    "bytes": 48950
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "reunification",
+   "portrait": {
+    "file": "2ed743bd5be879927717d2ebd060c3916ad3e64147c7a662d1e4552c75bb4e10.webp",
+    "sha256": "2ed743bd5be879927717d2ebd060c3916ad3e64147c7a662d1e4552c75bb4e10",
+    "bytes": 190462
+   },
+   "band": {
+    "file": "8b06c1d17a063d601f0796bcc2b4af65748a9f7c282451d220f4df8f4a3035bc.webp",
+    "sha256": "8b06c1d17a063d601f0796bcc2b4af65748a9f7c282451d220f4df8f4a3035bc",
+    "bytes": 153270
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "labour",
+   "portrait": {
+    "file": "849611aa7f24a6779fa1b650bb8f7eb1a997c8b2de90e603ee40ecef4c0fbfd0.webp",
+    "sha256": "849611aa7f24a6779fa1b650bb8f7eb1a997c8b2de90e603ee40ecef4c0fbfd0",
+    "bytes": 87584
+   },
+   "band": {
+    "file": "c517e025a2a249c85cf925b60de6252c30fc32db6a9c996191e5b39cfac294e5.webp",
+    "sha256": "c517e025a2a249c85cf925b60de6252c30fc32db6a9c996191e5b39cfac294e5",
+    "bytes": 58536
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "double_fifth",
+   "portrait": {
+    "file": "f790865265615bbceba0705ce5049395a4b3f7777f4a90e1e08275ab2245bfd4.webp",
+    "sha256": "f790865265615bbceba0705ce5049395a4b3f7777f4a90e1e08275ab2245bfd4",
+    "bytes": 152548
+   },
+   "band": {
+    "file": "af6fc4b0baea7a0c5e2bbbc252d9e810f213150c2fac1b7b29157e35481690cd.webp",
+    "sha256": "af6fc4b0baea7a0c5e2bbbc252d9e810f213150c2fac1b7b29157e35481690cd",
+    "bytes": 131904
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "mothers_day",
+   "portrait": {
+    "file": "aaba2413e20032702e9aac79cfdf05d8fe0b734260fc72723b6e208bf1e0c4ae.webp",
+    "sha256": "aaba2413e20032702e9aac79cfdf05d8fe0b734260fc72723b6e208bf1e0c4ae",
+    "bytes": 67710
+   },
+   "band": {
+    "file": "338f759ffc5ba0bf9c0d3bdd2c5a711d862797303d3dac166bfa9de45c43cd45.webp",
+    "sha256": "338f759ffc5ba0bf9c0d3bdd2c5a711d862797303d3dac166bfa9de45c43cd45",
+    "bytes": 71066
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "fathers_day",
+   "portrait": {
+    "file": "3c57f307f0b0ec9de384352ef603e38ff283945e9af58bf2c49f39af04eeb206.webp",
+    "sha256": "3c57f307f0b0ec9de384352ef603e38ff283945e9af58bf2c49f39af04eeb206",
+    "bytes": 173528
+   },
+   "band": {
+    "file": "0a55066e5c35a8ca6b79d069745a057bcf7370eb321c5b818b758613a62bce17.webp",
+    "sha256": "0a55066e5c35a8ca6b79d069745a057bcf7370eb321c5b818b758613a62bce17",
+    "bytes": 106726
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "vu_lan",
+   "portrait": {
+    "file": "b8b356398a4b20818ad83a3f6f169151c132ea6874adcc4dd783cb54c861edb9.webp",
+    "sha256": "b8b356398a4b20818ad83a3f6f169151c132ea6874adcc4dd783cb54c861edb9",
+    "bytes": 120924
+   },
+   "band": {
+    "file": "663e699a08bd622dfc1dde2c6854ac87a337896ff304c108231dc8f2379d5f47.webp",
+    "sha256": "663e699a08bd622dfc1dde2c6854ac87a337896ff304c108231dc8f2379d5f47",
+    "bytes": 184706
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "national_day",
+   "portrait": {
+    "file": "fc430436517999e4825b290767e4cdf54d48b3a9ea24606a85d7487499433414.webp",
+    "sha256": "fc430436517999e4825b290767e4cdf54d48b3a9ea24606a85d7487499433414",
+    "bytes": 166680
+   },
+   "band": {
+    "file": "d6bbb4fd78e065ec0521404d0538dd4d54a66d27e2812e497d1b6bdb9ead27b6.webp",
+    "sha256": "d6bbb4fd78e065ec0521404d0538dd4d54a66d27e2812e497d1b6bdb9ead27b6",
+    "bytes": 138518
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "vn_womens_day",
+   "portrait": {
+    "file": "eeadf7e5b3505aec518e7a1f9b938e465ebe4f7c50578c38d316808c121c9f9b.webp",
+    "sha256": "eeadf7e5b3505aec518e7a1f9b938e465ebe4f7c50578c38d316808c121c9f9b",
+    "bytes": 163396
+   },
+   "band": {
+    "file": "daf8915d104d0c299474044e40eebfe09ff7f458d1acbab24da30323c90627ea.webp",
+    "sha256": "daf8915d104d0c299474044e40eebfe09ff7f458d1acbab24da30323c90627ea",
+    "bytes": 239760
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "kitchen_gods",
+   "portrait": {
+    "file": "070b660a09b8e222550c0c17099b0490d57e0f303ca0df5a7e64d709f3c9b518.webp",
+    "sha256": "070b660a09b8e222550c0c17099b0490d57e0f303ca0df5a7e64d709f3c9b518",
+    "bytes": 113130
+   },
+   "band": {
+    "file": "2d15c1e40ab15e4ef5f6d259a4ae8a730508656b8d9d437e7b274d55513c347c.webp",
+    "sha256": "2d15c1e40ab15e4ef5f6d259a4ae8a730508656b8d9d437e7b274d55513c347c",
+    "bytes": 40108
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "lantern_festival",
+   "portrait": {
+    "file": "f448d6fb2b7bb9f81699966731bce8b8634c9c053bb8e67d539698a038fa16f2.webp",
+    "sha256": "f448d6fb2b7bb9f81699966731bce8b8634c9c053bb8e67d539698a038fa16f2",
+    "bytes": 91266
+   },
+   "band": {
+    "file": "4ace717d91663c4b159c0676b18aa4b2a58ea4cfb9b865485c0898467cf04204.webp",
+    "sha256": "4ace717d91663c4b159c0676b18aa4b2a58ea4cfb9b865485c0898467cf04204",
+    "bytes": 101248
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "womens_day",
+   "portrait": {
+    "file": "a0a83c028c46420576eb85b8c660277a6d81535e4b35659574dcd509817c6e7d.webp",
+    "sha256": "a0a83c028c46420576eb85b8c660277a6d81535e4b35659574dcd509817c6e7d",
+    "bytes": 201280
+   },
+   "band": {
+    "file": "f7e324bb6734fcc6c7da9dda6c5750103bcfa0388e45500bdf7be594c4e7708b.webp",
+    "sha256": "f7e324bb6734fcc6c7da9dda6c5750103bcfa0388e45500bdf7be594c4e7708b",
+    "bytes": 156520
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "hung_kings",
+   "portrait": {
+    "file": "6b3863a6c77e3212259c475ddcbc62e4d1fbfaa24c8cf19e75ce17e8b93d891d.webp",
+    "sha256": "6b3863a6c77e3212259c475ddcbc62e4d1fbfaa24c8cf19e75ce17e8b93d891d",
+    "bytes": 237020
+   },
+   "band": {
+    "file": "233e6814067ea84946579c6d98e853ffad68f21c63c470fdd2974f6c2309d0f6.webp",
+    "sha256": "233e6814067ea84946579c6d98e853ffad68f21c63c470fdd2974f6c2309d0f6",
+    "bytes": 169536
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "childrens_day",
+   "portrait": {
+    "file": "9a170942764dd751756980efb4334e4cc5b3b021814aa44311d97dcb86c7070a.webp",
+    "sha256": "9a170942764dd751756980efb4334e4cc5b3b021814aa44311d97dcb86c7070a",
+    "bytes": 74546
+   },
+   "band": {
+    "file": "14246f3bf5e1f7bf5b1e9e156f0d56861131c1759c0e7db9f3ae0ade061c6bcb.webp",
+    "sha256": "14246f3bf5e1f7bf5b1e9e156f0d56861131c1759c0e7db9f3ae0ade061c6bcb",
+    "bytes": 76472
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "mid_autumn",
+   "portrait": {
+    "file": "7e119ca98a1895d3cdd5bfc16874387f6549e709d9e029354f80889f88562374.webp",
+    "sha256": "7e119ca98a1895d3cdd5bfc16874387f6549e709d9e029354f80889f88562374",
+    "bytes": 140982
+   },
+   "band": {
+    "file": "961750054dd4f0cf5c2202aa770268e455772b270a9d68a271a38d04b4a8827b.webp",
+    "sha256": "961750054dd4f0cf5c2202aa770268e455772b270a9d68a271a38d04b4a8827b",
+    "bytes": 73356
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "teachers_day",
+   "portrait": {
+    "file": "677b7464196ce4ae1856a1a896649d1a9f28d7880e0fbc3f4e3c6722a1fcd8ce.webp",
+    "sha256": "677b7464196ce4ae1856a1a896649d1a9f28d7880e0fbc3f4e3c6722a1fcd8ce",
+    "bytes": 98438
+   },
+   "band": {
+    "file": "928f04ca1938f9c4968e5837161cb9402a1ccae2028e5c3498bbf8b791aac295.webp",
+    "sha256": "928f04ca1938f9c4968e5837161cb9402a1ccae2028e5c3498bbf8b791aac295",
+    "bytes": 151498
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "christmas",
+   "portrait": {
+    "file": "374e2d0667b47a40c62fcde8e55ccd97714a4542f3e19b94bbd8f2f27a526cee.webp",
+    "sha256": "374e2d0667b47a40c62fcde8e55ccd97714a4542f3e19b94bbd8f2f27a526cee",
+    "bytes": 126976
+   },
+   "band": {
+    "file": "e215cb10254a3174db0f52df671601178bbb76ef40c672ae345c759cf9afabcc.webp",
+    "sha256": "e215cb10254a3174db0f52df671601178bbb76ef40c672ae345c759cf9afabcc",
+    "bytes": 79092
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "halloween",
+   "portrait": {
+    "file": "c3aaf6c5bbd568b6804da997891c1baef75798b8aa8d97cd045d6286aa7906d6.webp",
+    "sha256": "c3aaf6c5bbd568b6804da997891c1baef75798b8aa8d97cd045d6286aa7906d6",
+    "bytes": 125052
+   },
+   "band": {
+    "file": "5a3ab6186f3809f47d9429fa750a48372d0d71e476b029f0bfa83c1cdd60b2a6.webp",
+    "sha256": "5a3ab6186f3809f47d9429fa750a48372d0d71e476b029f0bfa83c1cdd60b2a6",
+    "bytes": 88324
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "new_year_day",
+   "portrait": {
+    "file": "acc53030c53dbad85fa8410e0757e781bdf976cc63070a9e5ce9e5c3c72ca2e8.webp",
+    "sha256": "acc53030c53dbad85fa8410e0757e781bdf976cc63070a9e5ce9e5c3c72ca2e8",
+    "bytes": 217556
+   },
+   "band": {
+    "file": "c603ab9aa220ac45dfc1acb7844f5992d1c2c76442b0f2b90e12c3ac66076102.webp",
+    "sha256": "c603ab9aa220ac45dfc1acb7844f5992d1c2c76442b0f2b90e12c3ac66076102",
+    "bytes": 161772
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "valentine",
+   "portrait": {
+    "file": "351b859d112be3293a9ae00719976057b96567b15e19a641deaa9d309ea27edd.webp",
+    "sha256": "351b859d112be3293a9ae00719976057b96567b15e19a641deaa9d309ea27edd",
+    "bytes": 140146
+   },
+   "band": {
+    "file": "2f8969264230a82f0123d7979f3d9134d36e42e575cd60007cd72883e0d55ffe.webp",
+    "sha256": "2f8969264230a82f0123d7979f3d9134d36e42e575cd60007cd72883e0d55ffe",
+    "bytes": 119780
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "birthday",
+   "portrait": {
+    "file": "8861a07f17b314666794530f8039e2b865cfb488319646334e7614df33e46197.webp",
+    "sha256": "8861a07f17b314666794530f8039e2b865cfb488319646334e7614df33e46197",
+    "bytes": 111334
+   },
+   "band": {
+    "file": "7f10d65f0b5e25575b482459e38a3498d9c3ad9a1a3ae87e77c044d2572b5e5f.webp",
+    "sha256": "7f10d65f0b5e25575b482459e38a3498d9c3ad9a1a3ae87e77c044d2572b5e5f",
+    "bytes": 77380
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "wedding",
+   "portrait": {
+    "file": "2b99cf029a218151c13fa65ffc2d23da82faf46494a5c8e670706be8b4778f17.webp",
+    "sha256": "2b99cf029a218151c13fa65ffc2d23da82faf46494a5c8e670706be8b4778f17",
+    "bytes": 200208
+   },
+   "band": {
+    "file": "65da16914b78cd9e832893d10b3a96d62874caa83be6ba3f75b4433f66c2c9d7.webp",
+    "sha256": "65da16914b78cd9e832893d10b3a96d62874caa83be6ba3f75b4433f66c2c9d7",
+    "bytes": 136836
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "anniversary",
+   "portrait": {
+    "file": "2c7c31eea5bc0af951860a6ea4f9ba57e0254139971263340a40b6ca73c2bda3.webp",
+    "sha256": "2c7c31eea5bc0af951860a6ea4f9ba57e0254139971263340a40b6ca73c2bda3",
+    "bytes": 101442
+   },
+   "band": {
+    "file": "523bf893967160ef05598367fa2eddb41dbda62d3748a7051c3593a292ddc65b.webp",
+    "sha256": "523bf893967160ef05598367fa2eddb41dbda62d3748a7051c3593a292ddc65b",
+    "bytes": 98034
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "new_baby",
+   "portrait": {
+    "file": "fcc377382bf8de3e423b4f36348aae97feadb3adc03661d7789cc9c2822b5c34.webp",
+    "sha256": "fcc377382bf8de3e423b4f36348aae97feadb3adc03661d7789cc9c2822b5c34",
+    "bytes": 46966
+   },
+   "band": {
+    "file": "f6efef380509aad6ecf7abe88d3537bc1748d11d78b0f79406edf918a94f9cab.webp",
+    "sha256": "f6efef380509aad6ecf7abe88d3537bc1748d11d78b0f79406edf918a94f9cab",
+    "bytes": 49788
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "housewarming",
+   "portrait": {
+    "file": "05aee5ad5eb112babb9932dcf8dd3264487622f1a4f7f4b18932ba0593a8596a.webp",
+    "sha256": "05aee5ad5eb112babb9932dcf8dd3264487622f1a4f7f4b18932ba0593a8596a",
+    "bytes": 145094
+   },
+   "band": {
+    "file": "85e71ffb2032ab77a2bc6189a973f72efe7ff2ecd5e27106ff32a8e61378ab8f.webp",
+    "sha256": "85e71ffb2032ab77a2bc6189a973f72efe7ff2ecd5e27106ff32a8e61378ab8f",
+    "bytes": 74274
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "exam",
+   "portrait": {
+    "file": "8d1bf72cebbc246afab9606d8259aa5c504fcd3cf2630f9fe6066ee9c70e8d2f.webp",
+    "sha256": "8d1bf72cebbc246afab9606d8259aa5c504fcd3cf2630f9fe6066ee9c70e8d2f",
+    "bytes": 86400
+   },
+   "band": {
+    "file": "419eb10f500ff81972f3efe7620d904fd9763d0874e906f2c2bffaab7836acd0.webp",
+    "sha256": "419eb10f500ff81972f3efe7620d904fd9763d0874e906f2c2bffaab7836acd0",
+    "bytes": 65372
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "graduation",
+   "portrait": {
+    "file": "c3b15d857cf5f43ab4859b323804faf45e80b32876bf43b629ca0faaebeb31ed.webp",
+    "sha256": "c3b15d857cf5f43ab4859b323804faf45e80b32876bf43b629ca0faaebeb31ed",
+    "bytes": 150418
+   },
+   "band": {
+    "file": "c38d8ef5102be4554fc398874908d20aac9d827ad2a7921b3815998d0f27fb20.webp",
+    "sha256": "c38d8ef5102be4554fc398874908d20aac9d827ad2a7921b3815998d0f27fb20",
+    "bytes": 107620
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "retirement",
+   "portrait": {
+    "file": "646a8fc9ae1e1bbe6e90b8202f1cdb8b529dec4dbb9f7c0b939be10a9bd49690.webp",
+    "sha256": "646a8fc9ae1e1bbe6e90b8202f1cdb8b529dec4dbb9f7c0b939be10a9bd49690",
+    "bytes": 202676
+   },
+   "band": {
+    "file": "effbae0f83fb041c1ae578b0edfbbf45d3d76b7bf998955b30924ee30a81fe34.webp",
+    "sha256": "effbae0f83fb041c1ae578b0edfbbf45d3d76b7bf998955b30924ee30a81fe34",
+    "bytes": 154288
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "get_well",
+   "portrait": {
+    "file": "30cd45ea8840de66e3d67a5c1b9e275e5477d3ad398fcc21e6eb7d5134de68a9.webp",
+    "sha256": "30cd45ea8840de66e3d67a5c1b9e275e5477d3ad398fcc21e6eb7d5134de68a9",
+    "bytes": 98780
+   },
+   "band": {
+    "file": "864fb0b2cd8f25a6a131d7eb25fe9f62e37eb457db60aed91a05516f5096a7b8.webp",
+    "sha256": "864fb0b2cd8f25a6a131d7eb25fe9f62e37eb457db60aed91a05516f5096a7b8",
+    "bytes": 78348
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "congrats",
+   "portrait": {
+    "file": "2e9cd38cda535e54bd2efaa0ddb505e5302ee64414cb247aa41996be793eaa1f.webp",
+    "sha256": "2e9cd38cda535e54bd2efaa0ddb505e5302ee64414cb247aa41996be793eaa1f",
+    "bytes": 105180
+   },
+   "band": {
+    "file": "654f94400c16132f53ac0e610d6e8bf18492a2fa842fae92309211e04f9b8a90.webp",
+    "sha256": "654f94400c16132f53ac0e610d6e8bf18492a2fa842fae92309211e04f9b8a90",
+    "bytes": 83634
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "love",
+   "portrait": {
+    "file": "95356c6cfbb6bca80673bbcfbb6ff3154196b0e62638c44147d14cfbf52723dc.webp",
+    "sha256": "95356c6cfbb6bca80673bbcfbb6ff3154196b0e62638c44147d14cfbf52723dc",
+    "bytes": 55232
+   },
+   "band": {
+    "file": "6944dc9903e2e8e156069663db1bdd7b5aca75865693153abe508974dae0bb9a.webp",
+    "sha256": "6944dc9903e2e8e156069663db1bdd7b5aca75865693153abe508974dae0bb9a",
+    "bytes": 52056
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "friendship",
+   "portrait": {
+    "file": "f1e3275effc19b7c1f9edc433df35491ae6623d9628b8c5d7bdd6a8b5e8f8099.webp",
+    "sha256": "f1e3275effc19b7c1f9edc433df35491ae6623d9628b8c5d7bdd6a8b5e8f8099",
+    "bytes": 73984
+   },
+   "band": {
+    "file": "8cda5b7982ac3c8385dc1680d5c07b8e22bd19f70a3217b84c7ed9b6ec865b68.webp",
+    "sha256": "8cda5b7982ac3c8385dc1680d5c07b8e22bd19f70a3217b84c7ed9b6ec865b68",
+    "bytes": 55504
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "thank_you",
+   "portrait": {
+    "file": "be4c410be0952bf73ea34bc6bcd40d239ef70a4debf24ce356c16bbc3cc4fa1c.webp",
+    "sha256": "be4c410be0952bf73ea34bc6bcd40d239ef70a4debf24ce356c16bbc3cc4fa1c",
+    "bytes": 98014
+   },
+   "band": {
+    "file": "f146f7c28e36d1a26273af94a90b4b9f78a67b64007617819e1be0c1748ee9b2.webp",
+    "sha256": "f146f7c28e36d1a26273af94a90b4b9f78a67b64007617819e1be0c1748ee9b2",
+    "bytes": 75200
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "sorry",
+   "portrait": {
+    "file": "0511a1e00b596a09d3c652ee6b1c3bb560a635d53a90274f40772709907f0335.webp",
+    "sha256": "0511a1e00b596a09d3c652ee6b1c3bb560a635d53a90274f40772709907f0335",
+    "bytes": 60972
+   },
+   "band": {
+    "file": "5aec27c47c14c713d8e55024f8eca358892bd84fbe71c877259116dc62169556.webp",
+    "sha256": "5aec27c47c14c713d8e55024f8eca358892bd84fbe71c877259116dc62169556",
+    "bytes": 62318
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "condolence",
+   "portrait": {
+    "file": "b0218f46e68bde697425723bf16d5ca73ff83cfd18eb80521b8046b444e24044.webp",
+    "sha256": "b0218f46e68bde697425723bf16d5ca73ff83cfd18eb80521b8046b444e24044",
+    "bytes": 114970
+   },
+   "band": {
+    "file": "f3063d25913b8c01ffa04615069387bca5eaea21a90dc10fe600b7bd017067a4.webp",
+    "sha256": "f3063d25913b8c01ffa04615069387bca5eaea21a90dc10fe600b7bd017067a4",
+    "bytes": 109336
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "travel",
+   "portrait": {
+    "file": "b894d344a320c88a34de3cc803d682744e3d87c00620e1bb15019e6ca358038e.webp",
+    "sha256": "b894d344a320c88a34de3cc803d682744e3d87c00620e1bb15019e6ca358038e",
+    "bytes": 109060
+   },
+   "band": {
+    "file": "fcd86e920200b1fdd04e564521a6d4ba6176b74f172c1eb76b0a89921aa63f49.webp",
+    "sha256": "fcd86e920200b1fdd04e564521a6d4ba6176b74f172c1eb76b0a89921aa63f49",
+    "bytes": 76776
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "good_luck",
+   "portrait": {
+    "file": "ada662e0b8e0d692acae0a36798170b7487e3255713727d91cacfa7dd29cbec9.webp",
+    "sha256": "ada662e0b8e0d692acae0a36798170b7487e3255713727d91cacfa7dd29cbec9",
+    "bytes": 122502
+   },
+   "band": {
+    "file": "4aff5657c278347313284d62c44dd8c638a962c4cbf85e0b1da72d8065dfd49e.webp",
+    "sha256": "4aff5657c278347313284d62c44dd8c638a962c4cbf85e0b1da72d8065dfd49e",
+    "bytes": 88256
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "grand_opening",
+   "portrait": {
+    "file": "d7f73ee7d3824e3ea5f5f62a3cfb9ea3c1e0bf2927aa4fb3d5d0af6974521afd.webp",
+    "sha256": "d7f73ee7d3824e3ea5f5f62a3cfb9ea3c1e0bf2927aa4fb3d5d0af6974521afd",
+    "bytes": 91516
+   },
+   "band": {
+    "file": "93ff5061ad29a1225fbfc46fba409d07af8b3fcba2530d39e157440f2e9693aa.webp",
+    "sha256": "93ff5061ad29a1225fbfc46fba409d07af8b3fcba2530d39e157440f2e9693aa",
+    "bytes": 67216
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "longevity",
+   "portrait": {
+    "file": "d3af70e5154a2ba23330b3186cbb6e113bb8926e7c454cd1a95dbc615ff61ee3.webp",
+    "sha256": "d3af70e5154a2ba23330b3186cbb6e113bb8926e7c454cd1a95dbc615ff61ee3",
+    "bytes": 56864
+   },
+   "band": {
+    "file": "e50f1e0fadf8374a9704654ff3079807f4dc77bfa0d2a1d32746d3a254933e8a.webp",
+    "sha256": "e50f1e0fadf8374a9704654ff3079807f4dc77bfa0d2a1d32746d3a254933e8a",
+    "bytes": 52338
+   }
+  },
+  {
+   "style": "mosaic",
+   "holiday": "weekend",
+   "portrait": {
+    "file": "80830a9e1e9f904b7a05d02e3120b653d4f186c8168f552b769bb7f1841d89c8.webp",
+    "sha256": "80830a9e1e9f904b7a05d02e3120b653d4f186c8168f552b769bb7f1841d89c8",
+    "bytes": 90880
+   },
+   "band": {
+    "file": "e58269f00e8c8bb4837bc93458d08f722f122219ccb40bfc5b35c7f23a759ae0.webp",
+    "sha256": "e58269f00e8c8bb4837bc93458d08f722f122219ccb40bfc5b35c7f23a759ae0",
+    "bytes": 58634
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "reunification",
+   "portrait": {
+    "file": "9120183440a0505aa102c838e748283aaf8bd147953b42bedf8df54b8b680f1f.webp",
+    "sha256": "9120183440a0505aa102c838e748283aaf8bd147953b42bedf8df54b8b680f1f",
+    "bytes": 129698
+   },
+   "band": {
+    "file": "f46d95c17b188a1549e93ac671712317bd70488a3553d9f6e79934daa1e19d61.webp",
+    "sha256": "f46d95c17b188a1549e93ac671712317bd70488a3553d9f6e79934daa1e19d61",
+    "bytes": 90174
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "labour",
+   "portrait": {
+    "file": "0664c482c77fc4bfd990e809c952813ab3dc841bcaf3b6c0fd6c281c3cf9a39c.webp",
+    "sha256": "0664c482c77fc4bfd990e809c952813ab3dc841bcaf3b6c0fd6c281c3cf9a39c",
+    "bytes": 54366
+   },
+   "band": {
+    "file": "dbb481c2701c5640e39d80268679fe7d68be0da822457d9c6e27579fd301f440.webp",
+    "sha256": "dbb481c2701c5640e39d80268679fe7d68be0da822457d9c6e27579fd301f440",
+    "bytes": 46240
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "double_fifth",
+   "portrait": {
+    "file": "0f65047feb6b43d36a05e2db86ff62f2204711ad5ead38b650fc1d19ef47023d.webp",
+    "sha256": "0f65047feb6b43d36a05e2db86ff62f2204711ad5ead38b650fc1d19ef47023d",
+    "bytes": 62672
+   },
+   "band": {
+    "file": "ecf7fc4d7baf0f2023bb9cf29e15fedc1dd6f1f565aafa37a5f6e023be682bd5.webp",
+    "sha256": "ecf7fc4d7baf0f2023bb9cf29e15fedc1dd6f1f565aafa37a5f6e023be682bd5",
+    "bytes": 48446
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "mothers_day",
+   "portrait": {
+    "file": "5db828c21b597857d595a3d4d1b6b54fd75790e95cfb56528cdd9777afe9bf24.webp",
+    "sha256": "5db828c21b597857d595a3d4d1b6b54fd75790e95cfb56528cdd9777afe9bf24",
+    "bytes": 62144
+   },
+   "band": {
+    "file": "578bc73b0147b975c18eca85080aaa6d63674c6d56d8e5f9b9c52afca9f962dc.webp",
+    "sha256": "578bc73b0147b975c18eca85080aaa6d63674c6d56d8e5f9b9c52afca9f962dc",
+    "bytes": 41678
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "fathers_day",
+   "portrait": {
+    "file": "8b440cea97382b351d616330b89ff79ca2c11e28be70243674ffc78c4475448b.webp",
+    "sha256": "8b440cea97382b351d616330b89ff79ca2c11e28be70243674ffc78c4475448b",
+    "bytes": 71024
+   },
+   "band": {
+    "file": "167532c32cf6930d04318e7702c5b66680e53ef6ee362beaf1c9c984b67111eb.webp",
+    "sha256": "167532c32cf6930d04318e7702c5b66680e53ef6ee362beaf1c9c984b67111eb",
+    "bytes": 52834
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "vu_lan",
+   "portrait": {
+    "file": "96be6ad715884428b233e04163b5b141f12d5a80b3ad59ca334ac863d32e9fe1.webp",
+    "sha256": "96be6ad715884428b233e04163b5b141f12d5a80b3ad59ca334ac863d32e9fe1",
+    "bytes": 49322
+   },
+   "band": {
+    "file": "3832781ff86c07354c4be8c3acec257d77047a5eb6645755ca094849e1d56874.webp",
+    "sha256": "3832781ff86c07354c4be8c3acec257d77047a5eb6645755ca094849e1d56874",
+    "bytes": 46930
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "national_day",
+   "portrait": {
+    "file": "862dde339874282ece9b53e8479519849bd5041745f1af796aa2f4a5350ef17e.webp",
+    "sha256": "862dde339874282ece9b53e8479519849bd5041745f1af796aa2f4a5350ef17e",
+    "bytes": 88086
+   },
+   "band": {
+    "file": "ee61465ee53e11519c9608567236377cdba38c5497e47e935b7d7ba83981389c.webp",
+    "sha256": "ee61465ee53e11519c9608567236377cdba38c5497e47e935b7d7ba83981389c",
+    "bytes": 58624
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "vn_womens_day",
+   "portrait": {
+    "file": "984904e8f2d3a9b1d4b7c3043c9cf4acb618945471dfdb9a6e1f4cf9568246df.webp",
+    "sha256": "984904e8f2d3a9b1d4b7c3043c9cf4acb618945471dfdb9a6e1f4cf9568246df",
+    "bytes": 61400
+   },
+   "band": {
+    "file": "52fc6475c5adc5fa1dd5d11f38394294222aeb800f9e7d5b1871c73fdeaa7d94.webp",
+    "sha256": "52fc6475c5adc5fa1dd5d11f38394294222aeb800f9e7d5b1871c73fdeaa7d94",
+    "bytes": 49192
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "kitchen_gods",
+   "portrait": {
+    "file": "81b0033294699d188a7de37c2ea16e1e6e9458a0b2e3b9d09fd5db0251a047ad.webp",
+    "sha256": "81b0033294699d188a7de37c2ea16e1e6e9458a0b2e3b9d09fd5db0251a047ad",
+    "bytes": 45752
+   },
+   "band": {
+    "file": "ad18215f1d1aff271a2f3d05324cbc5e821372f2ea3a17ac9c7f7f0e9067f34e.webp",
+    "sha256": "ad18215f1d1aff271a2f3d05324cbc5e821372f2ea3a17ac9c7f7f0e9067f34e",
+    "bytes": 35992
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "lantern_festival",
+   "portrait": {
+    "file": "70353dfebbdcd68f85b57432327a79c1efafaae0ed1425bfbc566a427802679c.webp",
+    "sha256": "70353dfebbdcd68f85b57432327a79c1efafaae0ed1425bfbc566a427802679c",
+    "bytes": 45802
+   },
+   "band": {
+    "file": "d4a120b8566d180fa959c6dbbfcb6b8434d4f865265d46d5657f02c10909a0bb.webp",
+    "sha256": "d4a120b8566d180fa959c6dbbfcb6b8434d4f865265d46d5657f02c10909a0bb",
+    "bytes": 40132
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "womens_day",
+   "portrait": {
+    "file": "16edf98ce967cdf08c4155f25aedf05ba64cda8f18bce600cd335bbbd713a831.webp",
+    "sha256": "16edf98ce967cdf08c4155f25aedf05ba64cda8f18bce600cd335bbbd713a831",
+    "bytes": 78970
+   },
+   "band": {
+    "file": "96573a898bd3f8a3e0aa2379c9ca1593567617b63d653fb6dce9eb31f01799b1.webp",
+    "sha256": "96573a898bd3f8a3e0aa2379c9ca1593567617b63d653fb6dce9eb31f01799b1",
+    "bytes": 65530
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "hung_kings",
+   "portrait": {
+    "file": "6ab3a075f166d3e6be55b4e0ad749370e7bfb9a2cffcaa9eb12f5f75627e6ed6.webp",
+    "sha256": "6ab3a075f166d3e6be55b4e0ad749370e7bfb9a2cffcaa9eb12f5f75627e6ed6",
+    "bytes": 148350
+   },
+   "band": {
+    "file": "32cd0a23067758e04745542af315cb04c3e090b5e09a6e065ec15b778e190299.webp",
+    "sha256": "32cd0a23067758e04745542af315cb04c3e090b5e09a6e065ec15b778e190299",
+    "bytes": 32108
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "childrens_day",
+   "portrait": {
+    "file": "c4093157b79f111f8935dbf8d23be6702aa5f52aa24e811f91ea65e1b18ceda3.webp",
+    "sha256": "c4093157b79f111f8935dbf8d23be6702aa5f52aa24e811f91ea65e1b18ceda3",
+    "bytes": 68198
+   },
+   "band": {
+    "file": "78c36a7caa8a714edf775bf75a58adb7d94c1772f2079dd7192a2c9ba1b619b5.webp",
+    "sha256": "78c36a7caa8a714edf775bf75a58adb7d94c1772f2079dd7192a2c9ba1b619b5",
+    "bytes": 47102
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "mid_autumn",
+   "portrait": {
+    "file": "91724d8906986d6c7be8b4b3b81d983445fa2ccf42b135ec3a721e37491a43a1.webp",
+    "sha256": "91724d8906986d6c7be8b4b3b81d983445fa2ccf42b135ec3a721e37491a43a1",
+    "bytes": 75752
+   },
+   "band": {
+    "file": "f94e3f1a25464ed69725069858da7870220859f6b3fc8554fe754774926dfaa7.webp",
+    "sha256": "f94e3f1a25464ed69725069858da7870220859f6b3fc8554fe754774926dfaa7",
+    "bytes": 48562
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "teachers_day",
+   "portrait": {
+    "file": "a429c2425834a695dffe0380f52949db2975a08fec1a3426750610618ad5440c.webp",
+    "sha256": "a429c2425834a695dffe0380f52949db2975a08fec1a3426750610618ad5440c",
+    "bytes": 54802
+   },
+   "band": {
+    "file": "edeceba4bea6bf42df9e08ce342094468927f91902e901364b4e2844a6ab8124.webp",
+    "sha256": "edeceba4bea6bf42df9e08ce342094468927f91902e901364b4e2844a6ab8124",
+    "bytes": 37828
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "christmas",
+   "portrait": {
+    "file": "fd92e412b8c5a91af1c1fa3261a00062aa849c6e74bf78f5150ba9b3f7e6dd02.webp",
+    "sha256": "fd92e412b8c5a91af1c1fa3261a00062aa849c6e74bf78f5150ba9b3f7e6dd02",
+    "bytes": 103372
+   },
+   "band": {
+    "file": "6170cd88bab6a9f0eccd516483dbdc27f08971c6f57b9de8adeaf173bcc0ffd9.webp",
+    "sha256": "6170cd88bab6a9f0eccd516483dbdc27f08971c6f57b9de8adeaf173bcc0ffd9",
+    "bytes": 76598
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "halloween",
+   "portrait": {
+    "file": "cb78d07a15515750b2149f46cbccb1d25f8bb992db35528a41aa38a0c4fc8084.webp",
+    "sha256": "cb78d07a15515750b2149f46cbccb1d25f8bb992db35528a41aa38a0c4fc8084",
+    "bytes": 72446
+   },
+   "band": {
+    "file": "9a7faf25a2f17a110e5c517dcc21938e0ab0ced6b4bf308f3b7082c2827bb3af.webp",
+    "sha256": "9a7faf25a2f17a110e5c517dcc21938e0ab0ced6b4bf308f3b7082c2827bb3af",
+    "bytes": 50250
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "new_year_day",
+   "portrait": {
+    "file": "6daac415744dae89905fac5df7ded2e9cf5eba52a797b6787d64579b0dda8475.webp",
+    "sha256": "6daac415744dae89905fac5df7ded2e9cf5eba52a797b6787d64579b0dda8475",
+    "bytes": 155982
+   },
+   "band": {
+    "file": "7bfea62b42523b33c73e419891e77d6e975a1e61a8f463e4f0439b66d053052c.webp",
+    "sha256": "7bfea62b42523b33c73e419891e77d6e975a1e61a8f463e4f0439b66d053052c",
+    "bytes": 120474
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "valentine",
+   "portrait": {
+    "file": "7bfe19a04dca53fa6490e7cc2c063bfacc1d6ed05eac0c12e9a4bb3c42cfc438.webp",
+    "sha256": "7bfe19a04dca53fa6490e7cc2c063bfacc1d6ed05eac0c12e9a4bb3c42cfc438",
+    "bytes": 74982
+   },
+   "band": {
+    "file": "2a3aa8b175baf03d28e48151f368de3930af979924ae3c7daaf78d873e371152.webp",
+    "sha256": "2a3aa8b175baf03d28e48151f368de3930af979924ae3c7daaf78d873e371152",
+    "bytes": 51286
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "birthday",
+   "portrait": {
+    "file": "aaff10af9ec373e13ae4f6cb0091f09bea185d47e3bde3bb22ad3ba01071dc95.webp",
+    "sha256": "aaff10af9ec373e13ae4f6cb0091f09bea185d47e3bde3bb22ad3ba01071dc95",
+    "bytes": 50488
+   },
+   "band": {
+    "file": "6e1df9e3a29380b8939b31508537ac70083f8e308e597bb9daaefe95d1108370.webp",
+    "sha256": "6e1df9e3a29380b8939b31508537ac70083f8e308e597bb9daaefe95d1108370",
+    "bytes": 34848
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "wedding",
+   "portrait": {
+    "file": "75db47b16e0f7a81349c0bd9bfc1c1616e27523eda0aae139784d9dee1cc5fcf.webp",
+    "sha256": "75db47b16e0f7a81349c0bd9bfc1c1616e27523eda0aae139784d9dee1cc5fcf",
+    "bytes": 66704
+   },
+   "band": {
+    "file": "2462c52fa2372b67c2e37123e9b8683672951dae3d47385d7003ac079db7af37.webp",
+    "sha256": "2462c52fa2372b67c2e37123e9b8683672951dae3d47385d7003ac079db7af37",
+    "bytes": 52708
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "anniversary",
+   "portrait": {
+    "file": "b3edc62f5a5b258b9b07a1b47466ff823f21a4d29b02f6967d55f0140a70fe54.webp",
+    "sha256": "b3edc62f5a5b258b9b07a1b47466ff823f21a4d29b02f6967d55f0140a70fe54",
+    "bytes": 52412
+   },
+   "band": {
+    "file": "60d25c78b653254ee867d8d23eabd701b51a59720b36247dd65a9d418f2cdfd3.webp",
+    "sha256": "60d25c78b653254ee867d8d23eabd701b51a59720b36247dd65a9d418f2cdfd3",
+    "bytes": 37716
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "new_baby",
+   "portrait": {
+    "file": "013c2be3ed761377733d182629bd0007d7c13952ec3ab29769def71189a38f73.webp",
+    "sha256": "013c2be3ed761377733d182629bd0007d7c13952ec3ab29769def71189a38f73",
+    "bytes": 34472
+   },
+   "band": {
+    "file": "fd5ca04a6158e7f1d499eb2fb648b1409dc58f58fc92317a76b0a9b13041ea9d.webp",
+    "sha256": "fd5ca04a6158e7f1d499eb2fb648b1409dc58f58fc92317a76b0a9b13041ea9d",
+    "bytes": 27904
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "housewarming",
+   "portrait": {
+    "file": "95de2992518205d4f227fb515e90255f3233bd2b7ba7a4830a05b429347fa3d3.webp",
+    "sha256": "95de2992518205d4f227fb515e90255f3233bd2b7ba7a4830a05b429347fa3d3",
+    "bytes": 47034
+   },
+   "band": {
+    "file": "21f147677b07515cc27db05419bf54c4d7e3b5fbca62b9996c98f8fb4adc6726.webp",
+    "sha256": "21f147677b07515cc27db05419bf54c4d7e3b5fbca62b9996c98f8fb4adc6726",
+    "bytes": 22598
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "exam",
+   "portrait": {
+    "file": "7dcc3f55e82cb37a778cd285a29f270675269450751d7b343932b09c2c6ac698.webp",
+    "sha256": "7dcc3f55e82cb37a778cd285a29f270675269450751d7b343932b09c2c6ac698",
+    "bytes": 36536
+   },
+   "band": {
+    "file": "c5310dcd035d2c1a9d6ac0ce4207204c772f2bd0336febf23864c2b23dc08ba4.webp",
+    "sha256": "c5310dcd035d2c1a9d6ac0ce4207204c772f2bd0336febf23864c2b23dc08ba4",
+    "bytes": 25538
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "graduation",
+   "portrait": {
+    "file": "a8190fbd38b76910ac19f5870c9211a4f964059f7d7ee4ed828a5a1be8533b49.webp",
+    "sha256": "a8190fbd38b76910ac19f5870c9211a4f964059f7d7ee4ed828a5a1be8533b49",
+    "bytes": 60208
+   },
+   "band": {
+    "file": "0405cf0824260f3118b661282944d3eefbc9a5b5fe7b0ff1dff1d039c69047ab.webp",
+    "sha256": "0405cf0824260f3118b661282944d3eefbc9a5b5fe7b0ff1dff1d039c69047ab",
+    "bytes": 54824
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "retirement",
+   "portrait": {
+    "file": "7e7913db8f49c81a44d64b806132cc0f1d3bb447ceaadc999c5750af689c5a9f.webp",
+    "sha256": "7e7913db8f49c81a44d64b806132cc0f1d3bb447ceaadc999c5750af689c5a9f",
+    "bytes": 52988
+   },
+   "band": {
+    "file": "493119910b82ff09717a9b20ae23ad259f2529ec4240565bd2cdaad105910c02.webp",
+    "sha256": "493119910b82ff09717a9b20ae23ad259f2529ec4240565bd2cdaad105910c02",
+    "bytes": 39790
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "get_well",
+   "portrait": {
+    "file": "d97379576245d50bad67d86f9df2d4d6a6f274c4aa54d58af02e092631725349.webp",
+    "sha256": "d97379576245d50bad67d86f9df2d4d6a6f274c4aa54d58af02e092631725349",
+    "bytes": 46964
+   },
+   "band": {
+    "file": "24b7587bc137bf850698db44bb6cd915f32444b66cb711d5f6efba1499c3f56f.webp",
+    "sha256": "24b7587bc137bf850698db44bb6cd915f32444b66cb711d5f6efba1499c3f56f",
+    "bytes": 33200
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "congrats",
+   "portrait": {
+    "file": "2c72aa90e0f887a07914910de2ba8ff0e35048cd9b31be1ce401474afe0e46c7.webp",
+    "sha256": "2c72aa90e0f887a07914910de2ba8ff0e35048cd9b31be1ce401474afe0e46c7",
+    "bytes": 52726
+   },
+   "band": {
+    "file": "b104be1b6144b07ae38d5b16e152a0b21ba72267690cb455a04527636ea7f141.webp",
+    "sha256": "b104be1b6144b07ae38d5b16e152a0b21ba72267690cb455a04527636ea7f141",
+    "bytes": 44588
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "love",
+   "portrait": {
+    "file": "c372c7980bed5c4a89bf0c868ce8f467cf39afb0206805ccb813eff9528b591c.webp",
+    "sha256": "c372c7980bed5c4a89bf0c868ce8f467cf39afb0206805ccb813eff9528b591c",
+    "bytes": 35076
+   },
+   "band": {
+    "file": "7c5da29822d6948b0fb417f7008ca9f36ba7e2e474dc09d00bbe4f450b5d056d.webp",
+    "sha256": "7c5da29822d6948b0fb417f7008ca9f36ba7e2e474dc09d00bbe4f450b5d056d",
+    "bytes": 22888
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "friendship",
+   "portrait": {
+    "file": "005e982c456cb659929e55da0d68f0696ba654036609b514774b250b7ced8d71.webp",
+    "sha256": "005e982c456cb659929e55da0d68f0696ba654036609b514774b250b7ced8d71",
+    "bytes": 42520
+   },
+   "band": {
+    "file": "d301049c812cd53226b981a1579a8f66e4307e391ca8eea9c2923b66186d5ccb.webp",
+    "sha256": "d301049c812cd53226b981a1579a8f66e4307e391ca8eea9c2923b66186d5ccb",
+    "bytes": 33316
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "thank_you",
+   "portrait": {
+    "file": "bab9dda5ba0476bcbcde41e334a73e2fbde7f4684338ab2860102747ed0f5073.webp",
+    "sha256": "bab9dda5ba0476bcbcde41e334a73e2fbde7f4684338ab2860102747ed0f5073",
+    "bytes": 59122
+   },
+   "band": {
+    "file": "54206d752fa9aef8e014d071dc92c564e38f9a3aa5ea9c16b8107240a0203d72.webp",
+    "sha256": "54206d752fa9aef8e014d071dc92c564e38f9a3aa5ea9c16b8107240a0203d72",
+    "bytes": 36956
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "sorry",
+   "portrait": {
+    "file": "783e5c9fcbc484cf59dbaa9e820c489d0628e4b2519f91893dca7716efca6655.webp",
+    "sha256": "783e5c9fcbc484cf59dbaa9e820c489d0628e4b2519f91893dca7716efca6655",
+    "bytes": 41218
+   },
+   "band": {
+    "file": "353b9804d079f9071aa426728830366e7fa4559a57b2b8369bda1f41b71ea3d5.webp",
+    "sha256": "353b9804d079f9071aa426728830366e7fa4559a57b2b8369bda1f41b71ea3d5",
+    "bytes": 32894
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "condolence",
+   "portrait": {
+    "file": "a3ea7a43f78c36cced85f776875c99fc65fa7dcc7611733566c48119ecb826d7.webp",
+    "sha256": "a3ea7a43f78c36cced85f776875c99fc65fa7dcc7611733566c48119ecb826d7",
+    "bytes": 54318
+   },
+   "band": {
+    "file": "928d6574a3e0a2b23b190bfca7b8b63c85fcc2f5657a081f7647ba848d2f18f5.webp",
+    "sha256": "928d6574a3e0a2b23b190bfca7b8b63c85fcc2f5657a081f7647ba848d2f18f5",
+    "bytes": 38094
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "travel",
+   "portrait": {
+    "file": "3d2d754ea32f0c6f318dc4aa161943a65ccfb07fb3a81123a57265fed51f165e.webp",
+    "sha256": "3d2d754ea32f0c6f318dc4aa161943a65ccfb07fb3a81123a57265fed51f165e",
+    "bytes": 48756
+   },
+   "band": {
+    "file": "ff171fe56518ee8df46d8f77c1b2550577394ca3661046f5307123074822e942.webp",
+    "sha256": "ff171fe56518ee8df46d8f77c1b2550577394ca3661046f5307123074822e942",
+    "bytes": 38840
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "good_luck",
+   "portrait": {
+    "file": "8fe23d8cc45cc77fc11fe983578da5618aabc927a8631ac064d10f577643092b.webp",
+    "sha256": "8fe23d8cc45cc77fc11fe983578da5618aabc927a8631ac064d10f577643092b",
+    "bytes": 54210
+   },
+   "band": {
+    "file": "822c6b5a294ff46b90ec1bb90436151ada871f8a70b331d575a9ebed202481d2.webp",
+    "sha256": "822c6b5a294ff46b90ec1bb90436151ada871f8a70b331d575a9ebed202481d2",
+    "bytes": 40736
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "grand_opening",
+   "portrait": {
+    "file": "75bdcc475908daf1d3919d512c67288049c8d0d06ad508e59fb150f07e3ac5f7.webp",
+    "sha256": "75bdcc475908daf1d3919d512c67288049c8d0d06ad508e59fb150f07e3ac5f7",
+    "bytes": 67260
+   },
+   "band": {
+    "file": "e19bb5ef96103e529d791e677e92e32dbff809ecab6c37cd0b338c3572803ef4.webp",
+    "sha256": "e19bb5ef96103e529d791e677e92e32dbff809ecab6c37cd0b338c3572803ef4",
+    "bytes": 49450
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "longevity",
+   "portrait": {
+    "file": "9d1e4ca5e47b814e0af7e9d999cd9aea26f970b2c8d6901af150b58774b39bc1.webp",
+    "sha256": "9d1e4ca5e47b814e0af7e9d999cd9aea26f970b2c8d6901af150b58774b39bc1",
+    "bytes": 68946
+   },
+   "band": {
+    "file": "ab465bd8d012e26550e6d46af50fb951f22a957a88d8ef055c529f7cae9ae7ac.webp",
+    "sha256": "ab465bd8d012e26550e6d46af50fb951f22a957a88d8ef055c529f7cae9ae7ac",
+    "bytes": 51296
+   }
+  },
+  {
+   "style": "modern",
+   "holiday": "weekend",
+   "portrait": {
+    "file": "1cf2e226ed226b441c394c1eb6d5d8296b6d34e6117c34907e56415cc59585f7.webp",
+    "sha256": "1cf2e226ed226b441c394c1eb6d5d8296b6d34e6117c34907e56415cc59585f7",
+    "bytes": 91908
+   },
+   "band": {
+    "file": "c19e769494aabfd6c3779c17a150209229337bbe9a8af38258c1c9bafc1e14ef.webp",
+    "sha256": "c19e769494aabfd6c3779c17a150209229337bbe9a8af38258c1c9bafc1e14ef",
+    "bytes": 68082
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "reunification",
+   "portrait": {
+    "file": "c3b4f235502f0008defd5a661f458ea69339134af56b7d49ba45ef93f686c0cf.webp",
+    "sha256": "c3b4f235502f0008defd5a661f458ea69339134af56b7d49ba45ef93f686c0cf",
+    "bytes": 245522
+   },
+   "band": {
+    "file": "01e7e9d591a68cd36373d7c4b8c2d8ce64f2a11df15fe7ea23b0dfb2d3e752b9.webp",
+    "sha256": "01e7e9d591a68cd36373d7c4b8c2d8ce64f2a11df15fe7ea23b0dfb2d3e752b9",
+    "bytes": 166430
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "labour",
+   "portrait": {
+    "file": "53a768735b56ea0ae00623f8b747703666f616863cef3451398f35e19cbbdb99.webp",
+    "sha256": "53a768735b56ea0ae00623f8b747703666f616863cef3451398f35e19cbbdb99",
+    "bytes": 95564
+   },
+   "band": {
+    "file": "1ce34a619bcb7c6f1ff268893683a3c4b72ee05a89c46190f5a1222383335327.webp",
+    "sha256": "1ce34a619bcb7c6f1ff268893683a3c4b72ee05a89c46190f5a1222383335327",
+    "bytes": 65202
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "double_fifth",
+   "portrait": {
+    "file": "fefdc1b04410626809dae0b77178438a8859f86e49266bc79f2ff4c8f746041b.webp",
+    "sha256": "fefdc1b04410626809dae0b77178438a8859f86e49266bc79f2ff4c8f746041b",
+    "bytes": 162146
+   },
+   "band": {
+    "file": "cc6a11b34a3634687eb9e0be47ee6ccc6760c2e44b60878cfc49d9f4c7207150.webp",
+    "sha256": "cc6a11b34a3634687eb9e0be47ee6ccc6760c2e44b60878cfc49d9f4c7207150",
+    "bytes": 105484
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "mothers_day",
+   "portrait": {
+    "file": "4a343a5656226bd1d59dcffc9f6e3f94919cbbaf77ce46b2dff168dcf0f74d76.webp",
+    "sha256": "4a343a5656226bd1d59dcffc9f6e3f94919cbbaf77ce46b2dff168dcf0f74d76",
+    "bytes": 137426
+   },
+   "band": {
+    "file": "5f761094f841f34af83ddda9de4724fedf248b7f95013fa9dfed7b8285a1cabc.webp",
+    "sha256": "5f761094f841f34af83ddda9de4724fedf248b7f95013fa9dfed7b8285a1cabc",
+    "bytes": 96084
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "fathers_day",
+   "portrait": {
+    "file": "3a5f21bcd35252965b7e9a6b1e4c5d001272aeef8e7553af39df3f355cca8594.webp",
+    "sha256": "3a5f21bcd35252965b7e9a6b1e4c5d001272aeef8e7553af39df3f355cca8594",
+    "bytes": 154208
+   },
+   "band": {
+    "file": "d757cd770e4212e825198f3e61dab929971ef41128117f19ca62a4799b4c9c7c.webp",
+    "sha256": "d757cd770e4212e825198f3e61dab929971ef41128117f19ca62a4799b4c9c7c",
+    "bytes": 102994
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "vu_lan",
+   "portrait": {
+    "file": "599eb807bd26637842a056f4159654a6749a05f870f9375721376a361c7725d7.webp",
+    "sha256": "599eb807bd26637842a056f4159654a6749a05f870f9375721376a361c7725d7",
+    "bytes": 196444
+   },
+   "band": {
+    "file": "0f556c826266ff773dd9940f06070034818ff9c4019bee3ed9fbade81cc4155c.webp",
+    "sha256": "0f556c826266ff773dd9940f06070034818ff9c4019bee3ed9fbade81cc4155c",
+    "bytes": 168228
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "national_day",
+   "portrait": {
+    "file": "c1dd38589ef5c041de98f1fb9ec1ef1badd57dc4c19d172881e17c03a37a1068.webp",
+    "sha256": "c1dd38589ef5c041de98f1fb9ec1ef1badd57dc4c19d172881e17c03a37a1068",
+    "bytes": 232962
+   },
+   "band": {
+    "file": "44a8d55bca0df60f296551e7abd68efc75de9fe875c624d58402f0d41d2b74f2.webp",
+    "sha256": "44a8d55bca0df60f296551e7abd68efc75de9fe875c624d58402f0d41d2b74f2",
+    "bytes": 141588
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "vn_womens_day",
+   "portrait": {
+    "file": "f0cedbbf3efc2fe1a601b5989adf5ece94da87ef6692f36b5341dc27333247a2.webp",
+    "sha256": "f0cedbbf3efc2fe1a601b5989adf5ece94da87ef6692f36b5341dc27333247a2",
+    "bytes": 163238
+   },
+   "band": {
+    "file": "a1e0a2a722277dc70ec99b1c90b54a20e5e3e2edc5c4f7fca3ec98ba1ad0783b.webp",
+    "sha256": "a1e0a2a722277dc70ec99b1c90b54a20e5e3e2edc5c4f7fca3ec98ba1ad0783b",
+    "bytes": 150732
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "kitchen_gods",
+   "portrait": {
+    "file": "9b220d761328dc84c2ded841d6c46c306aebf934f5279da8bb08303ae535ad0f.webp",
+    "sha256": "9b220d761328dc84c2ded841d6c46c306aebf934f5279da8bb08303ae535ad0f",
+    "bytes": 152224
+   },
+   "band": {
+    "file": "5e1339fcf1327bd46bec5914e5c2b93b9edd147763cf3e5623110e7caf8ab5ce.webp",
+    "sha256": "5e1339fcf1327bd46bec5914e5c2b93b9edd147763cf3e5623110e7caf8ab5ce",
+    "bytes": 107538
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "lantern_festival",
+   "portrait": {
+    "file": "afea86d0e92c4803eb84e6a0c907c4eb1fdadf6f231d7577823069b8fc7ceb14.webp",
+    "sha256": "afea86d0e92c4803eb84e6a0c907c4eb1fdadf6f231d7577823069b8fc7ceb14",
+    "bytes": 113874
+   },
+   "band": {
+    "file": "5bf22ce9b02f17801127b11c6c5bd645d1fa59c37a022597ae1ad9394a1c3d2e.webp",
+    "sha256": "5bf22ce9b02f17801127b11c6c5bd645d1fa59c37a022597ae1ad9394a1c3d2e",
+    "bytes": 74844
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "womens_day",
+   "portrait": {
+    "file": "fdf65b01fedf24b9d20c18e1d0d26fa104ed1ea6bb736e03cdf4844d1cca9015.webp",
+    "sha256": "fdf65b01fedf24b9d20c18e1d0d26fa104ed1ea6bb736e03cdf4844d1cca9015",
+    "bytes": 176548
+   },
+   "band": {
+    "file": "354d54bbad54fbdf66dddc815bf2d7f80a60f1bc3ccfac7a866b226796ce2330.webp",
+    "sha256": "354d54bbad54fbdf66dddc815bf2d7f80a60f1bc3ccfac7a866b226796ce2330",
+    "bytes": 131892
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "hung_kings",
+   "portrait": {
+    "file": "14ee341cbdc959b4eb560ffa6d346d76086c74f14b65b186efdd64aa0577fb9f.webp",
+    "sha256": "14ee341cbdc959b4eb560ffa6d346d76086c74f14b65b186efdd64aa0577fb9f",
+    "bytes": 148744
+   },
+   "band": {
+    "file": "2f9f5188dca786e160a5f2ab488f6d6789fee6bef0e83da796b17367670cf58f.webp",
+    "sha256": "2f9f5188dca786e160a5f2ab488f6d6789fee6bef0e83da796b17367670cf58f",
+    "bytes": 110368
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "childrens_day",
+   "portrait": {
+    "file": "624225a3341d0743915fca7cbac2397f464c2496bed2a0c0d39807626d3023e3.webp",
+    "sha256": "624225a3341d0743915fca7cbac2397f464c2496bed2a0c0d39807626d3023e3",
+    "bytes": 112826
+   },
+   "band": {
+    "file": "c6afdbb9f470c392a23c7e11fd4e65949e65fd9211b64ee60643001ee6905cb5.webp",
+    "sha256": "c6afdbb9f470c392a23c7e11fd4e65949e65fd9211b64ee60643001ee6905cb5",
+    "bytes": 67846
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "mid_autumn",
+   "portrait": {
+    "file": "a9d3bff1750da1b39b4add98d660f74f262e38efb2ce13cdcfee25b059fe1f0b.webp",
+    "sha256": "a9d3bff1750da1b39b4add98d660f74f262e38efb2ce13cdcfee25b059fe1f0b",
+    "bytes": 136594
+   },
+   "band": {
+    "file": "e51d38bcf300858ed49471e44e3069ad935e06adf4034999b03f631bd3412806.webp",
+    "sha256": "e51d38bcf300858ed49471e44e3069ad935e06adf4034999b03f631bd3412806",
+    "bytes": 89948
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "teachers_day",
+   "portrait": {
+    "file": "31d241d62d43c97356bc792b78674af7940126ce77b9ae9670452f3716d7c877.webp",
+    "sha256": "31d241d62d43c97356bc792b78674af7940126ce77b9ae9670452f3716d7c877",
+    "bytes": 133154
+   },
+   "band": {
+    "file": "53f8837db30fef27b4582e66887162e5b62d513d956bc14b95f03a800da693ac.webp",
+    "sha256": "53f8837db30fef27b4582e66887162e5b62d513d956bc14b95f03a800da693ac",
+    "bytes": 115638
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "christmas",
+   "portrait": {
+    "file": "c0b4836f2b45fc9a84ec4a56b2800900ff9456f54be084d2ae5cfa50ba30f9dc.webp",
+    "sha256": "c0b4836f2b45fc9a84ec4a56b2800900ff9456f54be084d2ae5cfa50ba30f9dc",
+    "bytes": 175720
+   },
+   "band": {
+    "file": "e3c3362a9743cea2509a6726ac8403d877457a48f47ad16ebb39da8b17fff885.webp",
+    "sha256": "e3c3362a9743cea2509a6726ac8403d877457a48f47ad16ebb39da8b17fff885",
+    "bytes": 136628
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "halloween",
+   "portrait": {
+    "file": "d46a54e48e21db33ed23eb84fc493a3d1dc7f12dbb74a48e12a6cda32b998925.webp",
+    "sha256": "d46a54e48e21db33ed23eb84fc493a3d1dc7f12dbb74a48e12a6cda32b998925",
+    "bytes": 148630
+   },
+   "band": {
+    "file": "8e776b835334ad0edf721a1a15b3f800627d941ec38d4d66e9475b43135b52cb.webp",
+    "sha256": "8e776b835334ad0edf721a1a15b3f800627d941ec38d4d66e9475b43135b52cb",
+    "bytes": 112610
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "new_year_day",
+   "portrait": {
+    "file": "c284150ca8ab813faa3610d324e5602fff4a0503b00bf4b630815425c84dd59a.webp",
+    "sha256": "c284150ca8ab813faa3610d324e5602fff4a0503b00bf4b630815425c84dd59a",
+    "bytes": 203250
+   },
+   "band": {
+    "file": "dd558230ba4a0822ac3bddbd178bc20f388b18820e5f14cf2dc458262e2fb6a3.webp",
+    "sha256": "dd558230ba4a0822ac3bddbd178bc20f388b18820e5f14cf2dc458262e2fb6a3",
+    "bytes": 169412
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "valentine",
+   "portrait": {
+    "file": "d81632ea84fcbf60809b856c6ebcfe9c35e5e8e49aa72a9ff983a20bd63454ad.webp",
+    "sha256": "d81632ea84fcbf60809b856c6ebcfe9c35e5e8e49aa72a9ff983a20bd63454ad",
+    "bytes": 180460
+   },
+   "band": {
+    "file": "41260d005a309b5f01e69d469221b769db1dc71549ece528d3754fd04e287d00.webp",
+    "sha256": "41260d005a309b5f01e69d469221b769db1dc71549ece528d3754fd04e287d00",
+    "bytes": 95440
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "birthday",
+   "portrait": {
+    "file": "9c9e4ad461269b3575c6cc984a34397e4477233a8d0bfab57338b475980cf9c7.webp",
+    "sha256": "9c9e4ad461269b3575c6cc984a34397e4477233a8d0bfab57338b475980cf9c7",
+    "bytes": 126000
+   },
+   "band": {
+    "file": "4716e9d7474b746656ceae56882fea35fbf83ab092f2c6188d1b84776667a539.webp",
+    "sha256": "4716e9d7474b746656ceae56882fea35fbf83ab092f2c6188d1b84776667a539",
+    "bytes": 80478
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "wedding",
+   "portrait": {
+    "file": "c35e1b3176d63876f84a75d928ec8810dd1267db76c42711b664afc8cb12b5fe.webp",
+    "sha256": "c35e1b3176d63876f84a75d928ec8810dd1267db76c42711b664afc8cb12b5fe",
+    "bytes": 156172
+   },
+   "band": {
+    "file": "8ec1c90bd21328b7b9457d43c09635f743e9a6e41418b0c1120167cc3e7c6dd6.webp",
+    "sha256": "8ec1c90bd21328b7b9457d43c09635f743e9a6e41418b0c1120167cc3e7c6dd6",
+    "bytes": 127210
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "anniversary",
+   "portrait": {
+    "file": "22eb5767a90f8ee83a7e9919b26df267644689f1d42012702b6d66bd10742f9b.webp",
+    "sha256": "22eb5767a90f8ee83a7e9919b26df267644689f1d42012702b6d66bd10742f9b",
+    "bytes": 103560
+   },
+   "band": {
+    "file": "ea963efd9e9c896cbcaf91a1ff07712896329c03b09e9590388d2b9e380d52da.webp",
+    "sha256": "ea963efd9e9c896cbcaf91a1ff07712896329c03b09e9590388d2b9e380d52da",
+    "bytes": 79734
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "new_baby",
+   "portrait": {
+    "file": "5202da5745f974023cfbfca993e3ff06fdbe2ac76435ea5761cd6927e7e34c64.webp",
+    "sha256": "5202da5745f974023cfbfca993e3ff06fdbe2ac76435ea5761cd6927e7e34c64",
+    "bytes": 60226
+   },
+   "band": {
+    "file": "78b01f5397f6adff7eb0ddc53210cfb71d9e2e368b914a63e19ae3c90a0f72e0.webp",
+    "sha256": "78b01f5397f6adff7eb0ddc53210cfb71d9e2e368b914a63e19ae3c90a0f72e0",
+    "bytes": 58282
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "housewarming",
+   "portrait": {
+    "file": "27ad1dc605e115c9657591a273cea8ba3aba2a2ad2035a8dee0ee8a13fd3ab86.webp",
+    "sha256": "27ad1dc605e115c9657591a273cea8ba3aba2a2ad2035a8dee0ee8a13fd3ab86",
+    "bytes": 136710
+   },
+   "band": {
+    "file": "eb5ea831b58c147d1c879a27e9d79c41ba78dd07eab28b396cca022bc5d06624.webp",
+    "sha256": "eb5ea831b58c147d1c879a27e9d79c41ba78dd07eab28b396cca022bc5d06624",
+    "bytes": 75214
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "exam",
+   "portrait": {
+    "file": "2e72634e59f146ae4f4ed1e5a1a4ec09d9e3d3e94afccfcc942ba9bf947ff290.webp",
+    "sha256": "2e72634e59f146ae4f4ed1e5a1a4ec09d9e3d3e94afccfcc942ba9bf947ff290",
+    "bytes": 111390
+   },
+   "band": {
+    "file": "9f980d055ab4b56e88e230f6ef1233d4ede30751edc70827ac714a90e9cdf0cc.webp",
+    "sha256": "9f980d055ab4b56e88e230f6ef1233d4ede30751edc70827ac714a90e9cdf0cc",
+    "bytes": 85158
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "graduation",
+   "portrait": {
+    "file": "bc4047ad289fd25e34eab44402604963a81108d664b5ead91b002c1f96a96688.webp",
+    "sha256": "bc4047ad289fd25e34eab44402604963a81108d664b5ead91b002c1f96a96688",
+    "bytes": 113888
+   },
+   "band": {
+    "file": "8a91cc12a2f613328e7b5fa08d7e287a01619113b121535fb681ca95812747e2.webp",
+    "sha256": "8a91cc12a2f613328e7b5fa08d7e287a01619113b121535fb681ca95812747e2",
+    "bytes": 76164
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "retirement",
+   "portrait": {
+    "file": "97d0fd7c62b6bde9ac9a0f9e3927e15b0e3f1a07b308a420c2a28738738d0f41.webp",
+    "sha256": "97d0fd7c62b6bde9ac9a0f9e3927e15b0e3f1a07b308a420c2a28738738d0f41",
+    "bytes": 201046
+   },
+   "band": {
+    "file": "b1817ff3c8a24a19e4cfaa870d274190a1ee84d37982d27d140c49511e938fff.webp",
+    "sha256": "b1817ff3c8a24a19e4cfaa870d274190a1ee84d37982d27d140c49511e938fff",
+    "bytes": 155138
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "get_well",
+   "portrait": {
+    "file": "e6fe3f116cf23bea790add9c5a0799c478d27b2bbf04fccdbb77810b7703138f.webp",
+    "sha256": "e6fe3f116cf23bea790add9c5a0799c478d27b2bbf04fccdbb77810b7703138f",
+    "bytes": 112954
+   },
+   "band": {
+    "file": "bee671e3e5b82e1b2119b2bae21da18b21c40e5efdb7402d052d21d4970be72e.webp",
+    "sha256": "bee671e3e5b82e1b2119b2bae21da18b21c40e5efdb7402d052d21d4970be72e",
+    "bytes": 83862
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "congrats",
+   "portrait": {
+    "file": "d587e0e48b88d78d82ce305644eae0606184275fdd3e032741df852d2d051a14.webp",
+    "sha256": "d587e0e48b88d78d82ce305644eae0606184275fdd3e032741df852d2d051a14",
+    "bytes": 115102
+   },
+   "band": {
+    "file": "84992334c55141cabd63cce43b0bb4d018efa68c1f0ea65f89b0ffbe2868b5e1.webp",
+    "sha256": "84992334c55141cabd63cce43b0bb4d018efa68c1f0ea65f89b0ffbe2868b5e1",
+    "bytes": 85638
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "love",
+   "portrait": {
+    "file": "dc0e1595fef9a122ec3a4fd67b839c6bb65c26134f2366de9abb60751fe2c19b.webp",
+    "sha256": "dc0e1595fef9a122ec3a4fd67b839c6bb65c26134f2366de9abb60751fe2c19b",
+    "bytes": 94154
+   },
+   "band": {
+    "file": "31c2d4bf75db9971350e7bedaff1c7217a02fdeddc84ad251b9cc5cfde54783c.webp",
+    "sha256": "31c2d4bf75db9971350e7bedaff1c7217a02fdeddc84ad251b9cc5cfde54783c",
+    "bytes": 96300
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "friendship",
+   "portrait": {
+    "file": "2ec9de2d426a3c05e922df47738a71ebb63922c21f32d6b9ecc7cdffd6663603.webp",
+    "sha256": "2ec9de2d426a3c05e922df47738a71ebb63922c21f32d6b9ecc7cdffd6663603",
+    "bytes": 66458
+   },
+   "band": {
+    "file": "6d8ab9eb2bfe456b8a0df2a2f539f824a08b51fa407f6b71007133dc39e50e8b.webp",
+    "sha256": "6d8ab9eb2bfe456b8a0df2a2f539f824a08b51fa407f6b71007133dc39e50e8b",
+    "bytes": 55698
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "thank_you",
+   "portrait": {
+    "file": "9de537cb51154e3c1b711e198411f38e1c740715d7a509fb90c4258a86d3fde9.webp",
+    "sha256": "9de537cb51154e3c1b711e198411f38e1c740715d7a509fb90c4258a86d3fde9",
+    "bytes": 129558
+   },
+   "band": {
+    "file": "81a1a2afcde3ecce84cea0b0d3b7d6f40f76dda9a72b51c0efb7df3d00355630.webp",
+    "sha256": "81a1a2afcde3ecce84cea0b0d3b7d6f40f76dda9a72b51c0efb7df3d00355630",
+    "bytes": 63004
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "sorry",
+   "portrait": {
+    "file": "e35cee2bd7602dc6ff7fe3cdcb50aae51953b1439d7c9e151a0fa1d7a9725b36.webp",
+    "sha256": "e35cee2bd7602dc6ff7fe3cdcb50aae51953b1439d7c9e151a0fa1d7a9725b36",
+    "bytes": 93624
+   },
+   "band": {
+    "file": "ee1174e38188aa2be100268bb6540ca7667f5c312315e7ff4cb449171ea73ea9.webp",
+    "sha256": "ee1174e38188aa2be100268bb6540ca7667f5c312315e7ff4cb449171ea73ea9",
+    "bytes": 70574
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "condolence",
+   "portrait": {
+    "file": "b57d01432de2f40192931c238150097bbd6c70ffe721ae6acfa1abfc15360a7f.webp",
+    "sha256": "b57d01432de2f40192931c238150097bbd6c70ffe721ae6acfa1abfc15360a7f",
+    "bytes": 116608
+   },
+   "band": {
+    "file": "13fadfdc4a9044aab4a988a2682bd2bb4b90bf1904b641cbb6227cdcdb6429d5.webp",
+    "sha256": "13fadfdc4a9044aab4a988a2682bd2bb4b90bf1904b641cbb6227cdcdb6429d5",
+    "bytes": 98224
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "travel",
+   "portrait": {
+    "file": "d03adda6179b31a0c15ad6d7ac19afb3b637d8937b0a4bb468d63384372deb64.webp",
+    "sha256": "d03adda6179b31a0c15ad6d7ac19afb3b637d8937b0a4bb468d63384372deb64",
+    "bytes": 133712
+   },
+   "band": {
+    "file": "a82757db92b6db9b54c5f8ab2ec2bef85e145934ba0dcb3f7fc0aef9275b3764.webp",
+    "sha256": "a82757db92b6db9b54c5f8ab2ec2bef85e145934ba0dcb3f7fc0aef9275b3764",
+    "bytes": 101446
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "good_luck",
+   "portrait": {
+    "file": "eb6955edba5bb9c22748a5fc3a1d380c3b3fb12705ce8f090d9dc030aec4eebc.webp",
+    "sha256": "eb6955edba5bb9c22748a5fc3a1d380c3b3fb12705ce8f090d9dc030aec4eebc",
+    "bytes": 189002
+   },
+   "band": {
+    "file": "9e3661bc2ad76917c161217b743ca6274d7a4b2b4a09f17bde33ec1d748cd6b8.webp",
+    "sha256": "9e3661bc2ad76917c161217b743ca6274d7a4b2b4a09f17bde33ec1d748cd6b8",
+    "bytes": 132780
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "grand_opening",
+   "portrait": {
+    "file": "1e88ac1c72b5b09218552e69db13ad1960469b3045207a8ce8a1ee1e5109dc59.webp",
+    "sha256": "1e88ac1c72b5b09218552e69db13ad1960469b3045207a8ce8a1ee1e5109dc59",
+    "bytes": 163720
+   },
+   "band": {
+    "file": "d392b157d1f0b30ad0f17cf13342dcf966e460e87a20c3d76af20aba6e58620d.webp",
+    "sha256": "d392b157d1f0b30ad0f17cf13342dcf966e460e87a20c3d76af20aba6e58620d",
+    "bytes": 121170
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "longevity",
+   "portrait": {
+    "file": "d420082e1dfddb92dd631dcdbbe4b525fce2f592443be2d3d8582cbda4e77770.webp",
+    "sha256": "d420082e1dfddb92dd631dcdbbe4b525fce2f592443be2d3d8582cbda4e77770",
+    "bytes": 185242
+   },
+   "band": {
+    "file": "cc949e61433fd95becaac64d8bcfcf71a0177416a8c8b01aa574b1ea59f39f29.webp",
+    "sha256": "cc949e61433fd95becaac64d8bcfcf71a0177416a8c8b01aa574b1ea59f39f29",
+    "bytes": 130750
+   }
+  },
+  {
+   "style": "embroidery",
+   "holiday": "weekend",
+   "portrait": {
+    "file": "c1ddd783c41a84e5c8fef3d3bf48704a305c05e86f82e27782ec1cd478a2b10a.webp",
+    "sha256": "c1ddd783c41a84e5c8fef3d3bf48704a305c05e86f82e27782ec1cd478a2b10a",
+    "bytes": 237190
+   },
+   "band": {
+    "file": "98dedfbddfc633a6611696a85f8e16651c355efe2263f7924c9bebe549e30d72.webp",
+    "sha256": "98dedfbddfc633a6611696a85f8e16651c355efe2263f7924c9bebe549e30d72",
+    "bytes": 148550
+   }
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "palette-tim-tham",
+  "name": {
+    "vi": "Tía Đậm",
+    "en": "Deep Purple"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Tía Đậm, phối mực tương phản cho tờ lịch.",
+    "en": "Deep Purple with contrasting calendar ink."
+  },
+  "isDark": true,
+  "basedOn": "giay-cu",
+  "topic": "mau-iphone",
+  "device": {
+    "platform": "ios",
+    "manufacturer": "apple",
+    "models": [
+      "iPhone 14 Pro"
+    ],
+    "priority": 40
+  },
+  "colors": {
+    "paper": "#413853",
+    "paperShade": "#362E46",
+    "ink": "#EDE7F3",
+    "inkFaint": "#C0B6CD",
+    "vermilion": "#E8A7BE",
+    "seal": "#D8ACC4",
+    "jade": "#A0C1AB",
+    "gold": "#D8B874",
+    "divider": "#574D6B",
+    "surface": "#4A4060",
+    "onSurface": "#EDE7F3"
+  },
+  "texture": {
+    "grainAlpha": 0.05,
+    "stainAlpha": 0,
+    "inkBleed": 0.25,
+    "tornEdge": false,
+    "pattern": "mat-vai",
+    "patternAlpha": 0.05,
+    "patternScale": 1.2
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 10
+  }
+}

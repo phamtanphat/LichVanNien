@@ -1,0 +1,109 @@
+{
+  "note": "Luật mà JSON Schema KHÔNG diễn đạt được. Cả app (Kotlin) và web (JS) đọc file này. ⚠️ Khoảng kẹp KHÔNG được đưa vào schema — app KẸP giá trị vượt biên chứ không từ chối, để maximum trong schema thì web sẽ từ chối file mà app nhận. Xem docs/THEME_EDITOR_WEB.md §2.2. | 2026-08-30: theme chuyển sang gói nén .lunayatheme (ZIP); vẫn nhận JSON trần. Trần chống zip bomb và path traversal ở limits.archive*.",
+  "formatVersion": 1,
+  "limits": {
+    "fileBytes": 2097152,
+    "idMaxLength": 128,
+    "nameMaxLength": 60,
+    "authorMaxLength": 60,
+    "descriptionMaxLength": 200,
+    "maxImages": 2,
+    "jsonMaxDepth": 32,
+    "archiveBytes": 2097152,
+    "archiveUncompressedBytes": 8388608,
+    "archiveMaxEntries": 8,
+    "manifestBytes": 262144,
+    "archiveEntryNamePattern": "^(theme\\.json|assets/[a-z0-9._-]{1,64})$",
+    "archiveMaxEntryBytes": 4194304
+  },
+  "clamps": {
+    "typography.scale.dayNumber": {
+      "min": 0.7,
+      "max": 1.4
+    },
+    "typography.scale.body": {
+      "min": 0.7,
+      "max": 1.4
+    },
+    "texture.grainAlpha": {
+      "min": 0.0,
+      "max": 0.25
+    },
+    "texture.stainAlpha": {
+      "min": 0.0,
+      "max": 0.25
+    },
+    "texture.inkBleed": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "shapes.cornerRadius": {
+      "min": 0,
+      "max": 24
+    },
+    "shapes.borderWidth": {
+      "min": 0,
+      "max": 4
+    },
+    "shapes.dividerWidth": {
+      "min": 0,
+      "max": 4
+    },
+    "component.style.scale": {
+      "min": 0.7,
+      "max": 1.4
+    },
+    "component.style.opacity": {
+      "min": 0.2,
+      "max": 1.0
+    },
+    "texture.patternAlpha": {
+      "min": 0.0,
+      "max": 0.12
+    },
+    "texture.patternScale": {
+      "min": 0.5,
+      "max": 2.5
+    }
+  },
+  "contrast": {
+    "note": "Tỉ số tương phản WCAG giữa ink và paper.",
+    "pass": 4.5,
+    "warn": 3.0
+  },
+  "errorCodes": {
+    "ERR_FORMAT_VERSION_UNSUPPORTED": "formatVersion lớn hơn bản app hiểu",
+    "ERR_MISSING_REQUIRED": "Thiếu trường bắt buộc",
+    "ERR_ID_INVALID": "id sai định dạng hoặc quá dài",
+    "ERR_COLOR_FORMAT": "Màu không phải #RRGGBB hoặc #AARRGGBB",
+    "ERR_TOO_LARGE": "File vượt giới hạn dung lượng",
+    "ERR_BASEDON_UNKNOWN": "basedOn trỏ tới theme dựng sẵn không tồn tại",
+    "ERR_SLOT_UNKNOWN": "Tên ô chứa không có trong slots.json",
+    "ERR_SLOT_OVERFLOW": "Ô chứa vượt số thành phần cho phép",
+    "ERR_HERO_EMPTY": "Ô hero bắt buộc có đúng 1 thành phần",
+    "ERR_COMPONENT_NOT_ALLOWED_IN_SLOT": "Loại thành phần không được phép trong ô này",
+    "ERR_TOO_MANY_IMAGES": "Vượt số ảnh cho phép",
+    "WARN_CONTRAST_LOW": "Tương phản ink/paper dưới 4.5:1",
+    "WARN_CONTRAST_VERY_LOW": "Tương phản ink/paper dưới 3.0:1 — rất khó đọc",
+    "WARN_COMPONENT_UNKNOWN": "Loại thành phần không biết — đã bỏ qua",
+    "WARN_FONT_SLUG_UNKNOWN": "Slug font không biết — dùng font mặc định",
+    "WARN_VALUE_CLAMPED": "Giá trị vượt biên — đã kẹp lại",
+    "ERR_ARCHIVE_INVALID": "Gói nén hỏng hoặc không đọc được",
+    "ERR_ARCHIVE_ENTRY_NAME": "Tên mục trong gói không nằm trong danh sách cho phép",
+    "ERR_ARCHIVE_TOO_MANY_ENTRIES": "Gói có quá nhiều mục",
+    "ERR_ARCHIVE_UNCOMPRESSED_TOO_LARGE": "Tổng cỡ sau giải nén vượt trần",
+    "ERR_MANIFEST_MISSING": "Gói thiếu theme.json",
+    "ERR_ARCHIVE_ENTRY_TOO_LARGE": "Một mục giải nén vượt trần (chặn khi đọc, không tin cỡ khai trong zip)",
+    "ERR_IMAGE_SRC_UNKNOWN": "Thành phần image trỏ tới khoá không có trong images",
+    "ERR_IMAGE_SOURCE_INVALID": "Nguồn ảnh không phải assets/<tên> hay data: base64",
+    "ERR_IMAGE_TOO_LARGE": "Ảnh quá 4096 điểm ảnh mỗi cạnh hoặc quá 16 triệu điểm ảnh",
+    "WARN_IMAGE_SRC_MISSING": "Thành phần image không khai src — sẽ không vẽ gì",
+    "ERR_GRID_MISSING_POSITION": "Khối thiếu col/row — bố cục v2 đòi toạ độ lưới",
+    "ERR_GRID_OUT_OF_BOUNDS": "Khối nằm ngoài lưới sau khi đã kẹp",
+    "ERR_GRID_FORBIDDEN_CELL": "Khối chạm ô cấm — vùng hai nút góc vẽ đè lên",
+    "ERR_GRID_OVERLAP": "Khối chồng lên khối khai trước nó",
+    "ERR_GRID_TOO_MANY": "Vượt số khối tối đa của lưới",
+    "ERR_GRID_TABLET_ONLY": "Khai layout.tablet mà thiếu layout.phone — theme không chọn được trên máy hẹp",
+    "ERR_GRID_IMAGE_TEXT_LOW": "Khối có chữ trong layout.imagePhone nằm dưới dải chữ (10/24 chiều cao) — đè lên ảnh"
+  }
+}

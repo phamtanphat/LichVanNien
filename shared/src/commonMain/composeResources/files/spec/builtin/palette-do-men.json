@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "id": "palette-do-men",
+  "name": {
+    "vi": "Đỏ men",
+    "en": "Glazed Red"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Đỏ men, phối mực tương phản cho tờ lịch.",
+    "en": "Glazed Red with contrasting calendar ink."
+  },
+  "isDark": true,
+  "basedOn": "giay-cu",
+  "topic": "mau-huawei",
+  "device": {
+    "platform": "android",
+    "manufacturer": "huawei",
+    "models": [
+      "Pura 80 Pro"
+    ],
+    "priority": 0
+  },
+  "colors": {
+    "paper": "#6B1424",
+    "paperShade": "#530D1A",
+    "ink": "#FFF2E7",
+    "inkFaint": "#E6C3BF",
+    "vermilion": "#FFD78A",
+    "seal": "#FFB6A6",
+    "jade": "#C5DEBB",
+    "gold": "#EED09C",
+    "divider": "#8C3544",
+    "surface": "#832B39",
+    "onSurface": "#FFF2E7"
+  },
+  "texture": {
+    "grainAlpha": 0.02,
+    "stainAlpha": 0,
+    "inkBleed": 0.15,
+    "tornEdge": false
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 8
+  }
+}

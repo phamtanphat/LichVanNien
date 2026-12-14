@@ -1,31 +1,20 @@
-This is a Kotlin Multiplatform project targeting Android, iOS.
+# Lịch Vạn Niên
 
-* [/iosApp](./iosApp/iosApp) contains an iOS application. Even if you’re sharing your UI with Compose Multiplatform,
-  you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
+Vietnamese perpetual calendar built with Kotlin Multiplatform and Compose Multiplatform (Android + iOS), offline-first.
 
-* [/shared](./shared/src) is for code that will be shared across your Compose Multiplatform applications.
-  It contains several subfolders:
-  - [commonMain](./shared/src/commonMain/kotlin) is for code that’s common for all targets.
-  - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name.
-    For example, if you want to use Apple’s CoreCrypto for the iOS part of your Kotlin app,
-    the [iosMain](./shared/src/iosMain/kotlin) folder would be the right place for such calls.
-    Similarly, if you want to edit the Desktop (JVM) specific part, the [jvmMain](./shared/src/jvmMain/kotlin)
-    folder is the appropriate location.
+## Modules
+- `shared/` — common code (`commonMain`) plus `androidMain` / `iosMain`; UI, engines, data.
+- `androidApp/` — Android entry point (`MainActivity`).
+- `iosApp/` — SwiftUI host. The Xcode project must be generated on macOS (see `iosApp/README.md`).
+- `starter-kit/` — reference schema, static data, theme specs (copied into `shared/.../composeResources/files`).
+- `openspec/`, `docs/`, `design-system/`, `plans/` — 3-pillar documentation (**Business · Design · Logic**); start at [docs/DOCS-MAP.md](./docs/DOCS-MAP.md).
 
-### Running the apps
+## Prerequisites
+- JDK 21, Android SDK with platform 35 (`local.properties` with `sdk.dir`, not committed).
 
-Use the run configurations provided by the run widget in your IDE's toolbar. You can also use these commands and options:
-
-- Android app: `./gradlew :androidApp:assembleDebug`
-- iOS app: open the [/iosApp](./iosApp) directory in Xcode and run it from there.
-
-### Running tests
-
-Use the run button in your IDE's editor gutter, or run tests using Gradle tasks:
-
-- Android tests: `./gradlew :shared:testAndroidHostTest`
-- iOS tests: `./gradlew :shared:iosSimulatorArm64Test`
-
----
-
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
+## Build and test
+```powershell
+.\gradlew.bat :shared:testDebugUnitTest
+.\gradlew.bat :androidApp:assembleDebug
+```
+iOS targets only compile on macOS; on Windows they are skipped.

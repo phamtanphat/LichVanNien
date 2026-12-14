@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "palette-bang-song",
+  "name": {
+    "vi": "Băng Thanh",
+    "en": "Glacier"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Băng Thanh, phối mực tương phản cho tờ lịch.",
+    "en": "Glacier with contrasting calendar ink."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "topic": "mau-iphone",
+  "device": {
+    "platform": "ios",
+    "manufacturer": "apple",
+    "models": [
+      "iPhone 18 Pro"
+    ],
+    "priority": 0
+  },
+  "colors": {
+    "paper": "#E6F0F5",
+    "paperShade": "#D2E2EA",
+    "ink": "#1E2A31",
+    "inkFaint": "#5B6D78",
+    "vermilion": "#A8443A",
+    "seal": "#83322A",
+    "jade": "#4A735F",
+    "gold": "#94743A",
+    "divider": "#C2D6E0",
+    "surface": "#F2F8FB",
+    "onSurface": "#1E2A31"
+  },
+  "texture": {
+    "grainAlpha": 0.04,
+    "stainAlpha": 0.02,
+    "inkBleed": 0.3,
+    "tornEdge": false,
+    "pattern": "song-nuoc",
+    "patternAlpha": 0.05,
+    "patternScale": 1.4
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 10
+  }
+}

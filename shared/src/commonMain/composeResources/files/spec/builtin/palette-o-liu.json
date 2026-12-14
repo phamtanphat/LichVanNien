@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "id": "palette-o-liu",
+  "name": {
+    "vi": "Ô liu",
+    "en": "Olive"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Ô liu, phối mực tương phản cho tờ lịch.",
+    "en": "Olive with contrasting calendar ink."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "topic": "mau-pixel",
+  "device": {
+    "platform": "android",
+    "manufacturer": "google",
+    "models": [
+      "Pixel 11 Pro"
+    ],
+    "priority": 0
+  },
+  "colors": {
+    "paper": "#CBCEA9",
+    "paperShade": "#B5B990",
+    "ink": "#262A18",
+    "inkFaint": "#52573B",
+    "vermilion": "#8F3A25",
+    "seal": "#7F2F1B",
+    "jade": "#435B37",
+    "gold": "#8A6C1E",
+    "divider": "#ADB287",
+    "surface": "#DCDFBF",
+    "onSurface": "#262A18"
+  },
+  "texture": {
+    "grainAlpha": 0.05,
+    "stainAlpha": 0.03,
+    "inkBleed": 0.35,
+    "tornEdge": false,
+    "pattern": "mat-vai",
+    "patternAlpha": 0.05,
+    "patternScale": 1.2
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 8
+  }
+}

@@ -1,0 +1,196 @@
+{
+ "formatVersion": 2,
+ "id": "toi-gian",
+ "name": {
+  "vi": "Tối giản",
+  "en": "Minimal"
+ },
+ "author": "Lunaya",
+ "license": "app-builtin",
+ "description": {
+  "vi": "Không ảnh, hai số thật lớn, rất ít chữ.",
+  "en": "No picture, two large numbers, few words."
+ },
+ "isDark": false,
+ "basedOn": "giay-cu",
+ "colors": {
+  "paper": "#F7F6F3",
+  "paperShade": "#ECEBE7",
+  "ink": "#16171A",
+  "inkFaint": "#5C5F66",
+  "vermilion": "#C2412D",
+  "seal": "#9E3424",
+  "jade": "#3D6B5A",
+  "gold": "#8A7440",
+  "divider": "#DCDAD5",
+  "surface": "#FFFFFF",
+  "onSurface": "#16171A"
+ },
+ "darkVariant": {
+  "paper": "#121315",
+  "paperShade": "#191A1D",
+  "ink": "#EEEEEC",
+  "inkFaint": "#A1A3A8",
+  "vermilion": "#EE6F57",
+  "seal": "#D06E5E",
+  "jade": "#86BFA9",
+  "gold": "#CDB27A",
+  "divider": "#2C2E33",
+  "surface": "#1A1B1E",
+  "onSurface": "#EEEEEC"
+ },
+ "typography": {
+  "fontDisplay": "be-vietnam-pro",
+  "fontBody": "be-vietnam-pro"
+ },
+ "texture": {
+  "grainAlpha": 0.0,
+  "stainAlpha": 0.0,
+  "inkBleed": 0.0,
+  "tornEdge": false
+ },
+ "shapes": {
+  "cornerRadius": 12,
+  "borderWidth": 0,
+  "dividerWidth": 1
+ },
+ "layout": {
+  "rows": 24,
+  "phone": [
+   {
+    "type": "weekday",
+    "col": 2,
+    "row": 0,
+    "colSpan": 8,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "color": "inkFaint"
+    }
+   },
+   {
+    "type": "day-number",
+    "col": 0,
+    "row": 3,
+    "colSpan": 12,
+    "rowSpan": 8,
+    "style": {
+     "align": "center",
+     "weight": "bold"
+    }
+   },
+   {
+    "type": "month-year",
+    "col": 0,
+    "row": 11,
+    "colSpan": 12,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "color": "inkFaint"
+    }
+   },
+   {
+    "type": "lunar-day-number",
+    "col": 2,
+    "row": 14,
+    "colSpan": 8,
+    "rowSpan": 6,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "lunar-date",
+    "col": 0,
+    "row": 20,
+    "colSpan": 12,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "color": "inkFaint"
+    }
+   },
+   {
+    "type": "holiday-banner",
+    "col": 0,
+    "row": 22,
+    "colSpan": 12,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   }
+  ],
+  "imagePhone": [
+   {
+    "type": "weekday",
+    "col": 2,
+    "row": 0,
+    "colSpan": 8,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "color": "inkFaint"
+    }
+   },
+   {
+    "type": "holiday-banner",
+    "col": 2,
+    "row": 1,
+    "colSpan": 8,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "day-number",
+    "col": 0,
+    "row": 2,
+    "colSpan": 12,
+    "rowSpan": 4,
+    "style": {
+     "align": "center",
+     "weight": "bold"
+    }
+   },
+   {
+    "type": "month-year",
+    "col": 0,
+    "row": 6,
+    "colSpan": 12,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "color": "inkFaint"
+    }
+   },
+   {
+    "type": "lunar-day-number",
+    "col": 3,
+    "row": 7,
+    "colSpan": 6,
+    "rowSpan": 2,
+    "style": {
+     "align": "center",
+     "color": "vermilion"
+    }
+   },
+   {
+    "type": "lunar-date",
+    "col": 0,
+    "row": 9,
+    "colSpan": 12,
+    "rowSpan": 1,
+    "style": {
+     "align": "center",
+     "color": "inkFaint"
+    }
+   }
+  ]
+ }
+}

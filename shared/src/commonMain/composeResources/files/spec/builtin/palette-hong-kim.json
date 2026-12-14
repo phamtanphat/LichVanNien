@@ -1,0 +1,53 @@
+{
+  "formatVersion": 1,
+  "id": "palette-hong-kim",
+  "name": {
+    "vi": "Vàng hồng",
+    "en": "Pink Gold"
+  },
+  "author": "Lunaya",
+  "license": "CC0-1.0",
+  "description": {
+    "vi": "Vàng hồng, phối mực tương phản cho tờ lịch.",
+    "en": "Pink Gold with contrasting calendar ink."
+  },
+  "isDark": false,
+  "basedOn": "giay-cu",
+  "topic": "mau-galaxy",
+  "device": {
+    "platform": "android",
+    "manufacturer": "samsung",
+    "models": [
+      "SM-S948",
+      "Galaxy S26 Ultra"
+    ],
+    "priority": 0
+  },
+  "colors": {
+    "paper": "#EDD5C6",
+    "paperShade": "#D9BBA8",
+    "ink": "#2E2119",
+    "inkFaint": "#6B564A",
+    "vermilion": "#A03E2F",
+    "seal": "#822F22",
+    "jade": "#50634F",
+    "gold": "#97722C",
+    "divider": "#D3B7A4",
+    "surface": "#F7E6DA",
+    "onSurface": "#2E2119"
+  },
+  "texture": {
+    "grainAlpha": 0.05,
+    "stainAlpha": 0.03,
+    "inkBleed": 0.35,
+    "tornEdge": false,
+    "pattern": "mat-vai",
+    "patternAlpha": 0.05,
+    "patternScale": 1.1
+  },
+  "shapes": {
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "cornerRadius": 12
+  }
+}
