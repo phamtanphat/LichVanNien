@@ -20,6 +20,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import app.lichvannien.ui.layout.LocalAutoLayout
+import app.lichvannien.ui.month.MonthScreen
+import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.theme.LocalLichTheme
 import app.lichvannien.ui.today.TodayScreen
 import app.lichvannien.ui.today.TodayViewModel
@@ -27,6 +29,7 @@ import app.lichvannien.ui.today.TodayViewModel
 @Composable
 fun LichVanNienNavHost(
     todayViewModel: TodayViewModel,
+    monthViewModel: MonthViewModel,
     dateJumpState: DateJumpState,
     modifier: Modifier = Modifier,
 ) {
@@ -43,9 +46,13 @@ fun LichVanNienNavHost(
                 dateJumpState = dateJumpState,
             )
 
-            TopDestination.Month -> UpcomingPhaseStub(
-                title = "Lịch Tháng",
-                subtitle = "Màn hình Lịch Tháng song song Dương – Âm sẽ ra mắt ở Phase 03.",
+            TopDestination.Month -> MonthScreen(
+                viewModel = monthViewModel,
+                dateJumpState = dateJumpState,
+                onJumpToTodayTab = { targetDate ->
+                    dateJumpState.requestJump(targetDate)
+                    selectedTab = TopDestination.Today
+                },
             )
 
             TopDestination.Events -> UpcomingPhaseStub(

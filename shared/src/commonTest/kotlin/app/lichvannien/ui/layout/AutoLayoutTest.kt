@@ -19,6 +19,7 @@ class AutoLayoutTest {
         assertFalse(layout.isTablet)
         assertFalse(layout.useSideNavRail)
         assertFalse(layout.useTabletBlocks)
+        assertFalse(layout.useTwoPaneSplit)
         assertEquals(0.dp, layout.navRailWidth)
         assertEquals(360.dp, layout.contentMaxWidth)
         assertTrue(layout.minTouchTarget >= 48.dp)

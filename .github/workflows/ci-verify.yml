@@ -134,14 +134,14 @@ jobs:
           cache-read-only: ${{ github.ref != 'refs/heads/develop' }}
 
       - name: Run Shared Unit Tests
-        run: chmod +x gradlew && ./gradlew :shared:testDebugUnitTest --no-daemon --console=plain
+        run: chmod +x gradlew && ./gradlew :shared:testAndroidHostTest --no-daemon --console=plain
 
       - name: Upload test report on failure
         if: failure()
         uses: actions/upload-artifact@v4
         with:
           name: unit-test-report
-          path: shared/build/reports/tests/testDebugUnitTest/
+          path: shared/build/reports/tests/testAndroidHostTest/
           retention-days: 5
 
   android-compile:

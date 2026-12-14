@@ -2,11 +2,15 @@ package app.lichvannien.di
 
 import app.lichvannien.core.lunar.LunarAlmanac
 import app.lichvannien.core.theme.ThemeRepository
+import app.lichvannien.data.db.DayUserItemsRepository
+import app.lichvannien.data.db.DayUserItemsSource
+import app.lichvannien.data.db.createLichVanNienDb
 import app.lichvannien.data.settings.SettingsRepository
 import app.lichvannien.data.settings.createSettingsDataStore
 import app.lichvannien.data.staticdata.ComposeResourceByteReader
 import app.lichvannien.data.staticdata.ResourceByteReader
 import app.lichvannien.data.staticdata.StaticContentRepository
+import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
 import app.lichvannien.ui.today.TodayViewModel
 import org.koin.core.context.startKoin
@@ -21,10 +25,19 @@ val appModule: Module = module {
     single { StaticContentRepository(get()) }
     single { createSettingsDataStore() }
     single { SettingsRepository(get()) }
+    single { createLichVanNienDb() }
+    single<DayUserItemsSource> { DayUserItemsRepository(get()) }
     single { LunarAlmanac(get()) }
     single { ThemeRepository(get()) }
     single { DateJumpState() }
     viewModel { TodayViewModel(almanac = get(), settingsRepository = get()) }
+    viewModel {
+        MonthViewModel(
+            almanac = get(),
+            staticContent = get(),
+            userItemsSource = get(),
+        )
+    }
 }
 
 fun initKoin(appDeclaration: KoinAppDeclaration = {}) {
