@@ -1,0 +1,84 @@
+-- Day notes and todos (2 tables, 1 index) matching SQLite v36 baseline.
+
+CREATE TABLE IF NOT EXISTS day_note (
+    id         TEXT    NOT NULL PRIMARY KEY,
+    date_key   TEXT    NOT NULL,
+    content    TEXT    NOT NULL,
+    updated_at INTEGER NOT NULL,
+    deleted    INTEGER NOT NULL DEFAULT 0,
+    format     TEXT    DEFAULT NULL
+);
+
+CREATE TABLE IF NOT EXISTS todo (
+    id                   TEXT    NOT NULL PRIMARY KEY,
+    title                TEXT    NOT NULL,
+    notes                TEXT    DEFAULT NULL,
+    is_all_day           INTEGER NOT NULL DEFAULT 1,
+    due_utc              INTEGER NOT NULL,
+    all_day_date         TEXT    DEFAULT NULL,
+    is_lunar             INTEGER NOT NULL DEFAULT 0,
+    lunar_day            INTEGER DEFAULT NULL,
+    lunar_month          INTEGER DEFAULT NULL,
+    lunar_leap           INTEGER NOT NULL DEFAULT 0,
+    repeat_rule          TEXT    NOT NULL DEFAULT 'NONE',
+    repeat_days          INTEGER DEFAULT NULL,
+    repeat_until_days    INTEGER DEFAULT NULL,
+    reminder_min         INTEGER DEFAULT NULL,
+    category_id          TEXT    DEFAULT NULL,
+    done_for             TEXT    DEFAULT NULL,
+    updated_at           INTEGER NOT NULL,
+    deleted              INTEGER NOT NULL DEFAULT 0,
+    excluded_occurrences TEXT    DEFAULT NULL
+);
+
+CREATE INDEX IF NOT EXISTS day_note_date ON day_note(date_key);
+
+-- P0 Queries
+
+noteForDateKey:
+SELECT *
+FROM day_note
+WHERE deleted = 0
+  AND date_key = :dateKey
+ORDER BY updated_at DESC
+LIMIT 1;
+
+notesForDateRange:
+SELECT *
+FROM day_note
+WHERE deleted = 0
+  AND date_key >= :fromDate
+  AND date_key <= :toDate
+ORDER BY date_key ASC;
+
+todosForDate:
+SELECT *
+FROM todo
+WHERE deleted = 0
+  AND (
+    all_day_date = :dateKey
+    OR (all_day_date IS NULL AND due_utc >= :fromUtc AND due_utc < :toUtc)
+  )
+ORDER BY due_utc ASC;
+
+todosInRange:
+SELECT *
+FROM todo
+WHERE deleted = 0
+  AND (
+    (all_day_date IS NOT NULL AND all_day_date >= :fromDate AND all_day_date <= :toDate)
+    OR (all_day_date IS NULL AND due_utc >= :fromUtc AND due_utc < :toUtc)
+  )
+ORDER BY due_utc ASC;
+
+insertDayNote:
+INSERT OR REPLACE INTO day_note(id, date_key, content, updated_at, deleted, format)
+VALUES (?, ?, ?, ?, ?, ?);
+
+insertTodo:
+INSERT OR REPLACE INTO todo(
+    id, title, notes, is_all_day, due_utc, all_day_date,
+    is_lunar, lunar_day, lunar_month, lunar_leap, repeat_rule,
+    repeat_days, repeat_until_days, reminder_min, category_id,
+    done_for, updated_at, deleted, excluded_occurrences
+) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);

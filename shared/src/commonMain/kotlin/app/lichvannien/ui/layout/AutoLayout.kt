@@ -50,6 +50,9 @@ data class AutoLayout(
     val fontScaleMultiplier: Float,
     val useSideNavRail: Boolean,
     val useTabletBlocks: Boolean,
+    val useTwoPaneSplit: Boolean,
+    val primaryPaneWeight: Float,
+    val secondaryPaneWeight: Float,
     val contentMaxWidth: Dp,
     val navRailWidth: Dp,
     val navBarCornerRadius: Dp,
@@ -94,7 +97,10 @@ data class AutoLayout(
     companion object {
         private const val REFERENCE_WIDTH_DP = 390f
         private const val MEDIUM_WIDTH_BREAKPOINT_DP = 600f
+        private const val TWO_PANE_WIDTH_BREAKPOINT_DP = 720f
         private const val EXPANDED_WIDTH_BREAKPOINT_DP = 840f
+        private const val PRIMARY_PANE_WEIGHT = 0.55f
+        private const val SECONDARY_PANE_WEIGHT = 0.45f
         private const val MEDIUM_HEIGHT_BREAKPOINT_DP = 480f
         private const val EXPANDED_HEIGHT_BREAKPOINT_DP = 900f
         private const val MIN_TOUCH_TARGET_DP = 48f
@@ -132,6 +138,7 @@ data class AutoLayout(
 
             val useSideNavRail = widthClass != WindowWidthClass.Compact
             val useTabletBlocks = widthClass != WindowWidthClass.Compact
+            val useTwoPaneSplit = widthDp >= TWO_PANE_WIDTH_BREAKPOINT_DP
 
             val navRailWidthDp = when (widthClass) {
                 WindowWidthClass.Compact -> 0f
@@ -162,6 +169,9 @@ data class AutoLayout(
                 fontScaleMultiplier = fontScaleMultiplier,
                 useSideNavRail = useSideNavRail,
                 useTabletBlocks = useTabletBlocks,
+                useTwoPaneSplit = useTwoPaneSplit,
+                primaryPaneWeight = PRIMARY_PANE_WEIGHT,
+                secondaryPaneWeight = SECONDARY_PANE_WEIGHT,
                 contentMaxWidth = contentMaxWidthDp.dp,
                 navRailWidth = navRailWidthDp.dp,
                 navBarCornerRadius = scaled(24f),

@@ -1,8 +1,4 @@
-# Shared Detekt configuration for Kotlin Multiplatform (commonMain, androidMain, iosMain, androidApp)
-build:
-  maxIssues: 0
-  excludeCorrectable: false
-
+# Shared Detekt 2.0 configuration for Kotlin Multiplatform (commonMain, androidMain, iosMain, androidApp)
 config:
   validation: true
   warningsAsErrors: false
@@ -11,22 +7,22 @@ complexity:
   active: true
   CyclomaticComplexMethod:
     active: true
-    threshold: 25
+    allowedComplexity: 25
   LongMethod:
     active: true
-    threshold: 160
+    allowedLines: 160
   LongParameterList:
     active: true
-    functionThreshold: 10
-    constructorThreshold: 10
+    allowedFunctionParameters: 10
+    allowedConstructorParameters: 10
   NestedBlockDepth:
     active: true
-    threshold: 5
+    allowedDepth: 5
   TooManyFunctions:
     active: true
-    thresholdInFiles: 25
-    thresholdInClasses: 25
-    thresholdInObjects: 25
+    allowedFunctionsPerFile: 25
+    allowedFunctionsPerClass: 25
+    allowedFunctionsPerObject: 25
 
 empty-blocks:
   active: true
@@ -66,10 +62,12 @@ style:
   ThrowsCount:
     active: true
     max: 4
-  UnusedImports:
+  UnusedImport:
     active: true
-  UnusedPrivateMember:
+  UnusedPrivateFunction:
     active: true
     ignoreAnnotated: ['Preview']
+  UnusedPrivateProperty:
+    active: true
   WildcardImport:
     active: true
