@@ -1,0 +1,38 @@
+-- Traditional prayers, plan templates, and divination draws (4 tables, 1 index) matching SQLite v36 baseline.
+
+CREATE TABLE IF NOT EXISTS plan_template (
+    id         TEXT    NOT NULL PRIMARY KEY,
+    name       TEXT    NOT NULL,
+    items      TEXT    NOT NULL DEFAULT '[]',
+    hidden     INTEGER NOT NULL DEFAULT 0,
+    sort_order INTEGER NOT NULL DEFAULT 0,
+    updated_at INTEGER NOT NULL,
+    deleted    INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS plan_template_event (
+    template_id TEXT NOT NULL PRIMARY KEY,
+    event       TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS prayer (
+    id         TEXT    NOT NULL PRIMARY KEY,
+    title      TEXT    NOT NULL,
+    body       TEXT    NOT NULL,
+    occasion   TEXT    NOT NULL DEFAULT '',
+    sort_order INTEGER NOT NULL DEFAULT 0,
+    updated_at INTEGER NOT NULL,
+    deleted    INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS tarot_draw (
+    id         TEXT    NOT NULL PRIMARY KEY,
+    julian_day INTEGER NOT NULL,
+    kieu_trai  INTEGER NOT NULL,
+    vi_tri     INTEGER NOT NULL,
+    slug       TEXT    NOT NULL,
+    reversed   INTEGER NOT NULL DEFAULT 0,
+    drawn_at   INTEGER NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS tarot_draw_day_idx ON tarot_draw(julian_day DESC);

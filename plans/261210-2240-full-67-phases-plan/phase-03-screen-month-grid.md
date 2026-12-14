@@ -11,7 +11,7 @@
 
 ## Overview
 - **Priority:** P1 (Second runnable screen — `TopDestination.Month`)
-- **Status:** Pending
+- **Status:** Completed (verified: `:shared:generateCommonMainLichVanNienDbInterface`, `detekt` 0 issues, `:shared:testDebugUnitTest` 56/56 pass including `SqlDelightSchemaTest`, `BuildMonthGridTest`, `MonthViewModelTest`, `:androidApp:assembleDebug` BUILD SUCCESSFUL)
 - **Complexity:** M
 - **Blocked By:** Phase 02
 - **Blocks:** Phase 04
@@ -26,9 +26,9 @@
 - **Design Spec:** Verify/refine `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\02-month.md` (56.dp header, `10.sp` floor lunar subscript, `5.dp` `jade` Hoàng Đạo dot, `gold`/`vermilion` holiday/event bar, `DayEventsPanel`, tablet `55%/45%` split).
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-02-month.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) with interactive month stepping, leap-month (`6/2025`) view toggle, cell selection updating `DayEventsPanel`, and 3 theme presets (`giay-do`, `lich-bloc`, `muc-dem`).
 - **Design Sign-Off Checklist:**
-  - [ ] Lunar subscript respects `10.sp` minimum floor; Solar numerals use `tabular-nums`.
-  - [ ] Color is never the sole auspicious indicator (`contentDescription` + shape/panel label).
-  - [ ] Tablet (`>= 720.dp`) renders Grid (`55%`) + `DayEventsPanel` (`45%`) side-by-side.
+  - [x] Lunar subscript respects `10.sp` minimum floor; Solar numerals use `tabular-nums`.
+  - [x] Color is never the sole auspicious indicator (`contentDescription` + shape/panel label).
+  - [x] Tablet (`>= 720.dp`) renders Grid (`55%`) + `DayEventsPanel` (`45%`) side-by-side via `AutoLayout.useTwoPaneSplit`.
 
 ## Requirements
 ### Functional
@@ -82,10 +82,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-02-month.html`); refine `pages/02-month.md` only if edge cases arise during coding
-- [ ] Author 5 SQLDelight `.sq` files (27 tables, `event_meta_full`, 11 indexes) & platform drivers
-- [ ] Pass `SqlDelightSchemaTest` (schema parity + FK constraint check)
-- [ ] Implement `BuildMonthGrid`, `MonthViewModel`, `MonthPane`, `DayEventsPanel`, `MonthScreen`
-- [ ] Wire `TopDestination.Month` live and pass `BuildMonthGridTest`, `MonthViewModelTest`, `:androidApp:assembleDebug`
+- [x] Author 5 SQLDelight `.sq` files (27 tables, `event_meta_full`, 11 indexes) & platform drivers
+- [x] Pass `SqlDelightSchemaTest` (schema parity + FK constraint check)
+- [x] Implement `BuildMonthGrid`, `MonthViewModel`, `MonthPane`, `DayEventsPanel`, `MonthScreen`
+- [x] Wire `TopDestination.Month` live and pass `BuildMonthGridTest`, `MonthViewModelTest`, `detekt`, `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `.\gradlew.bat :shared:testDebugUnitTest` passes `SqlDelightSchemaTest` (27 tables, 1 view, 11 indexes), `BuildMonthGridTest` (`< 5ms`), and `MonthViewModelTest`.

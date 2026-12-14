@@ -1,0 +1,68 @@
+-- External calendar feeds and sync state (4 tables, 2 indexes) matching SQLite v36 baseline.
+
+CREATE TABLE IF NOT EXISTS calendar_source (
+    id            TEXT    NOT NULL PRIMARY KEY,
+    url           TEXT    NOT NULL,
+    name          TEXT    NOT NULL,
+    floating_zone TEXT    NOT NULL,
+    enabled       INTEGER NOT NULL DEFAULT 1,
+    revision      INTEGER NOT NULL DEFAULT 1,
+    raw_content   TEXT,
+    last_refresh  INTEGER,
+    deleted       INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS imported_occurrence (
+    source_id        TEXT    NOT NULL REFERENCES calendar_source(id),
+    uid              TEXT    NOT NULL,
+    recurrence_id    TEXT    NOT NULL,
+    title            TEXT    NOT NULL,
+    location         TEXT,
+    notes            TEXT,
+    start_utc        INTEGER NOT NULL,
+    end_utc          INTEGER NOT NULL,
+    is_all_day       INTEGER NOT NULL,
+    reminder_minutes INTEGER,
+    start_civil_date TEXT,
+    end_civil_date   TEXT,
+    alarm_json       TEXT,
+    PRIMARY KEY(source_id, uid, recurrence_id)
+);
+
+CREATE TABLE IF NOT EXISTS calendar_cache_window (
+    source_id TEXT    NOT NULL REFERENCES calendar_source(id),
+    from_utc  INTEGER NOT NULL,
+    to_utc    INTEGER NOT NULL,
+    PRIMARY KEY(source_id, from_utc, to_utc)
+);
+
+CREATE TABLE IF NOT EXISTS sync_state (
+    target        TEXT    NOT NULL PRIMARY KEY,
+    last_sync_utc INTEGER,
+    last_error    TEXT,
+    cursor        TEXT
+);
+
+CREATE UNIQUE INDEX IF NOT EXISTS calendar_source_url_idx ON calendar_source(url) WHERE deleted = 0;
+CREATE INDEX IF NOT EXISTS imported_occurrence_start_idx ON imported_occurrence(start_utc, end_utc);
+
+-- P0 Queries
+
+importedOccurrencesInUtcRange:
+SELECT *
+FROM imported_occurrence
+WHERE start_utc < :toUtc
+  AND end_utc >= :fromUtc
+ORDER BY start_utc ASC;
+
+insertCalendarSource:
+INSERT OR REPLACE INTO calendar_source(
+    id, url, name, floating_zone, enabled, revision, raw_content, last_refresh, deleted
+) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?);
+
+insertImportedOccurrence:
+INSERT OR REPLACE INTO imported_occurrence(
+    source_id, uid, recurrence_id, title, location, notes,
+    start_utc, end_utc, is_all_day, reminder_minutes,
+    start_civil_date, end_civil_date, alarm_json
+) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);

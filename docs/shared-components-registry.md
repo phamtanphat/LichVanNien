@@ -8,7 +8,7 @@
 ## 1. Responsive AutoLayout (`app.lichvannien.ui.layout`)
 | Symbol | File | Purpose & Usage |
 |---|---|---|
-| `AutoLayout` | `ui/layout/AutoLayout.kt` | Viewport-driven responsive metrics (`WindowWidthClass`, `WindowHeightClass`, `isTablet`, `isLandscape`, `scaleFactor`, `fontScaleMultiplier`, `contentMaxWidth`, `navRailWidth`, `spaceXs..spaceXl`, `cardCornerRadius`, `surfaceCornerRadius`, `pillCornerRadius`, `minTouchTarget >= 48.dp`, `dp(base)`, `sp(base)` with `>= 10.sp` floor). |
+| `AutoLayout` | `ui/layout/AutoLayout.kt` | Viewport-driven responsive metrics (`WindowWidthClass`, `WindowHeightClass`, `isTablet`, `isLandscape`, `useTwoPaneSplit`, `primaryPaneWeight`/`secondaryPaneWeight`, `scaleFactor`, `fontScaleMultiplier`, `contentMaxWidth`, `navRailWidth`, `spaceXs..spaceXl`, `cardCornerRadius`, `surfaceCornerRadius`, `pillCornerRadius`, `minTouchTarget >= 48.dp`, `dp(base)`, `sp(base)` with `>= 10.sp` floor). |
 | `ProvideAutoLayout` | `ui/layout/AutoLayout.kt` | Root `BoxWithConstraints` host (already mounted inside `AdaptiveNavChrome`). |
 | `LocalAutoLayout` | `ui/layout/AutoLayout.kt` | `CompositionLocal` available in every screen: `val layout = LocalAutoLayout.current`. **Never hardcode screen/widget dp or sp literals** in feature UIs. |
 
@@ -23,7 +23,7 @@
 ## 3. Common UI & Navigation Shell (`app.lichvannien.ui.common` & `ui.nav`)
 | Symbol | File | Purpose & Usage |
 |---|---|---|
-| `LichIcons` | `ui/common/LichIcons.kt` | Shared vector icon set (`CalendarToday`, `CalendarMonth`, `Events`, `Settings`, `Menu`, `Share`, `ChevronLeft`, `ChevronRight`, `Clock`, `Palette`, ...). Add new icons here; never use emojis as icons. |
+| `LichIcons` | `ui/common/LichIcons.kt` | Shared vector icon set (`CalendarToday`, `CalendarMonth`, `Events`, `Settings`, `Menu`, `Share`, `ChevronLeft`, `ChevronRight`, `Clock`, `Close`, `Palette`, `SwapHoriz`, `Plus`). Add new icons here; never use emojis as icons. |
 | `AdaptiveNavChrome` | `ui/nav/AdaptiveNavChrome.kt` | Root chrome switching `FloatingNavBar` (Compact) ↔ `SideNavRail` (Medium/Expanded) via `LocalAutoLayout`. |
 | `LichVanNienNavHost` / `Destinations` | `ui/nav/LichVanNienNavHost.kt`, `Destinations.kt` | App navigation graph and route definitions (`TopDestination`, sub-destinations). |
 | `DateJumpState` | `ui/nav/DateJumpState.kt` | Shared state bus for cross-tab date jumps (e.g., Month / Converter → Today). |
@@ -43,6 +43,9 @@
 ## 5. Data, Settings, DI & Platform Bridges (`data.*`, `di`, `perf`, `platform`)
 | Symbol | File | Purpose & Usage |
 |---|---|---|
+| `LichVanNienDb` / `DatabaseDriverFactory` | `data/db/DatabaseDriverFactory.kt` + `sqldelight/app/lichvannien/db/*.sq` | SQLDelight v36 persistence (27 tables, `event_meta_full` view, 11 indexes, `PRAGMA foreign_keys = ON` on Android/iOS). |
+| `DayUserItemsSource` / `DayUserItemsRepository` | `data/db/DayUserItemsRepository.kt` | Aggregates user events (solar + lunar), todos, and day notes per date/month for calendar badges and day panels. |
+| `YearMonthKey` / `BuildMonthGrid` | `ui/month/BuildMonthGrid.kt` | Monday-first 42-cell dual Solar–Lunar month grid builder (`1900-01..2199-12`) with leap-month (`1/6N`) labels and lunar subtitle. |
 | `StaticContentRepository` | `data/staticdata/StaticContentRepository.kt` | Cached JSON loader for `holidays.json`, `quotes.json` (auto-filters `"source": "app-cu"`), `nhi_thap_bat_tu.json`, `sao_tot.json`, `sao_xau.json`. |
 | `ResourceByteReader` | `data/staticdata/ResourceByteReader.kt` | Multiplatform `composeResources/files/` reader (runtime `Res.readBytes`, JVM filesystem override in unit tests). |
 | `SettingsRepository` / `AppSettings` | `data/settings/SettingsRepository.kt`, `AppSettings.kt` | DataStore Preferences stored in `NoBackup` path (`themeId`, `darkModePref`, `locale`, `pinnedHolidayIds`). |

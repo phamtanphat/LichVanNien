@@ -1,0 +1,156 @@
+-- Event domain tables (10 tables, 1 view, 6 indexes) matching SQLite v36 baseline.
+
+CREATE TABLE IF NOT EXISTS event (
+    id                   TEXT    NOT NULL PRIMARY KEY,
+    title                TEXT    NOT NULL,
+    location             TEXT,
+    notes                TEXT,
+    is_all_day           INTEGER NOT NULL DEFAULT 0,
+    start_utc            INTEGER NOT NULL,
+    end_utc              INTEGER,
+    is_lunar             INTEGER NOT NULL DEFAULT 0,
+    lunar_day            INTEGER,
+    lunar_month          INTEGER,
+    lunar_leap           INTEGER,
+    repeat_rule          TEXT    NOT NULL DEFAULT 'NONE',
+    reminder_min         INTEGER,
+    category_id          TEXT,
+    system_event_id      TEXT,
+    updated_at           INTEGER NOT NULL,
+    deleted              INTEGER NOT NULL DEFAULT 0,
+    member_id            TEXT    DEFAULT NULL,
+    all_day_date         TEXT    DEFAULT NULL,
+    repeat_days          INTEGER DEFAULT NULL,
+    repeat_until_days    INTEGER DEFAULT NULL,
+    excluded_occurrences TEXT    DEFAULT NULL,
+    series_id            TEXT    DEFAULT NULL,
+    original_occurrence  TEXT    DEFAULT NULL
+);
+
+CREATE TABLE IF NOT EXISTS event_category (
+    id          TEXT    NOT NULL PRIMARY KEY,
+    name        TEXT    NOT NULL,
+    color_argb  INTEGER NOT NULL,
+    sort_order  INTEGER NOT NULL DEFAULT 0,
+    is_builtin  INTEGER NOT NULL DEFAULT 0,
+    updated_at  INTEGER NOT NULL DEFAULT 0,
+    deleted     INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS event_meta (
+    event_id    TEXT    NOT NULL PRIMARY KEY,
+    repeat_nth  INTEGER DEFAULT NULL,
+    reminders   TEXT    DEFAULT NULL,
+    anniversary INTEGER NOT NULL DEFAULT 0,
+    updated_at  INTEGER NOT NULL,
+    deleted     INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS event_nudge (
+    event_id TEXT    NOT NULL PRIMARY KEY,
+    days     INTEGER NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS event_month_day (
+    event_id TEXT    NOT NULL PRIMARY KEY,
+    day      INTEGER NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS event_countdown (
+    event_id TEXT NOT NULL PRIMARY KEY
+);
+
+CREATE TABLE IF NOT EXISTS event_auto_reminders (
+    event_id  TEXT NOT NULL PRIMARY KEY,
+    reminders TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS event_reminder_alarm (
+    event_id TEXT NOT NULL PRIMARY KEY
+);
+
+CREATE TABLE IF NOT EXISTS event_checklist_item (
+    id         TEXT    NOT NULL PRIMARY KEY,
+    event_id   TEXT    NOT NULL,
+    text       TEXT    NOT NULL,
+    sort_order INTEGER NOT NULL DEFAULT 0,
+    done_for   TEXT    DEFAULT NULL,
+    updated_at INTEGER NOT NULL,
+    deleted    INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS checklist_item_meta (
+    item_id     TEXT    NOT NULL PRIMARY KEY,
+    offset_days INTEGER DEFAULT NULL,
+    assignee    TEXT    DEFAULT NULL,
+    prayer_id   TEXT    DEFAULT NULL,
+    updated_at  INTEGER NOT NULL,
+    deleted     INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE VIEW IF NOT EXISTS event_meta_full AS
+SELECT m.*,
+       n.days AS nudge_days,
+       d.day AS month_day,
+       CASE WHEN c.event_id IS NULL THEN 0 ELSE 1 END AS countdown,
+       a.reminders AS auto_reminders,
+       CASE WHEN r.event_id IS NULL THEN 0 ELSE 1 END AS reminder_alarm
+FROM event_meta m
+LEFT JOIN event_nudge n ON n.event_id = m.event_id
+LEFT JOIN event_month_day d ON d.event_id = m.event_id
+LEFT JOIN event_countdown c ON c.event_id = m.event_id
+LEFT JOIN event_auto_reminders a ON a.event_id = m.event_id
+LEFT JOIN event_reminder_alarm r ON r.event_id = m.event_id;
+
+CREATE INDEX IF NOT EXISTS checklist_event_idx ON event_checklist_item(event_id) WHERE deleted = 0;
+CREATE INDEX IF NOT EXISTS event_start_idx ON event(start_utc) WHERE deleted = 0;
+CREATE INDEX IF NOT EXISTS event_lunar_idx ON event(lunar_month, lunar_day) WHERE is_lunar = 1 AND deleted = 0;
+CREATE INDEX IF NOT EXISTS event_sync_idx ON event(updated_at);
+CREATE INDEX IF NOT EXISTS event_member_idx ON event(member_id) WHERE member_id IS NOT NULL AND deleted = 0;
+CREATE INDEX IF NOT EXISTS event_series_idx ON event(series_id) WHERE series_id IS NOT NULL AND deleted = 0;
+
+-- P0 Queries
+
+eventsInUtcRange:
+SELECT *
+FROM event
+WHERE deleted = 0
+  AND is_lunar = 0
+  AND start_utc >= :fromUtc
+  AND start_utc < :toUtc
+ORDER BY start_utc ASC;
+
+eventsForAllDayDateRange:
+SELECT *
+FROM event
+WHERE deleted = 0
+  AND is_lunar = 0
+  AND all_day_date IS NOT NULL
+  AND all_day_date >= :fromDate
+  AND all_day_date <= :toDate
+ORDER BY all_day_date ASC, start_utc ASC;
+
+lunarEventsForMonthDay:
+SELECT *
+FROM event
+WHERE deleted = 0
+  AND is_lunar = 1
+  AND lunar_month = :lunarMonth
+  AND lunar_day = :lunarDay
+ORDER BY start_utc ASC;
+
+allActiveLunarEvents:
+SELECT *
+FROM event
+WHERE deleted = 0
+  AND is_lunar = 1
+ORDER BY lunar_month ASC, lunar_day ASC;
+
+insertEvent:
+INSERT OR REPLACE INTO event(
+    id, title, location, notes, is_all_day, start_utc, end_utc,
+    is_lunar, lunar_day, lunar_month, lunar_leap, repeat_rule,
+    reminder_min, category_id, system_event_id, updated_at, deleted,
+    member_id, all_day_date, repeat_days, repeat_until_days,
+    excluded_occurrences, series_id, original_occurrence
+) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);

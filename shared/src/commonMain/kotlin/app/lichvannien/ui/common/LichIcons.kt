@@ -144,4 +144,24 @@ object LichIcons {
             }
         }
     }
+
+    val SwapHoriz: ImageVector by lazy {
+        icon("SwapHoriz") {
+            path(stroke = stroke, strokeLineWidth = 1.9f, strokeLineCap = StrokeCap.Round, strokeLineJoin = StrokeJoin.Round) {
+                moveTo(7f, 8f); lineTo(19f, 8f)
+                moveTo(15f, 4f); lineTo(19f, 8f); lineTo(15f, 12f)
+                moveTo(17f, 16f); lineTo(5f, 16f)
+                moveTo(9f, 12f); lineTo(5f, 16f); lineTo(9f, 20f)
+            }
+        }
+    }
+
+    val Plus: ImageVector by lazy {
+        icon("Plus") {
+            path(stroke = stroke, strokeLineWidth = 2f, strokeLineCap = StrokeCap.Round) {
+                moveTo(12f, 5f); lineTo(12f, 19f)
+                moveTo(5f, 12f); lineTo(19f, 12f)
+            }
+        }
+    }
 }
