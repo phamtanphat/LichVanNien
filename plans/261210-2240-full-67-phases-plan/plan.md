@@ -22,7 +22,7 @@ Unified technical plan for **Lich Van Nien** (Kotlin Multiplatform + Compose Mul
 1. **One Screen Per Phase:** Never build or scaffold a second screen ahead of its assigned phase.
 2. **Approved Design Baseline (Already Completed):** All **66 standalone HTML mockups** (`design-system/lich-van-nien/preview/screen-01..66.html`), the interactive iframe simulator (`preview/app-simulator.html`), the entry mind map (`preview/screen-flow-mindmap.md`), and the v3 Calm Modern Heritage design system (`MASTER.md` — **`Inter` default sans-serif**, airy `20.dp` cards, soft segmented controls, short natural Vietnamese UI copy) are **approved**. Each phase implements directly from its approved HTML mockup (only refining `pages/XX-<slug>.md` if edge-case specs arise).
 3. **Minimal Domain/Data/Platform Slice:** Fold prerequisites (SQLite queries, algorithms, `expect/actual` bridges, authored JSON content) into the **first screen phase** that needs them.
-4. **Live UI + Verified Build:** Wire into `LichVanNienNavHost` + Koin `AppModule`, and pass `.\gradlew.bat :shared:testDebugUnitTest :androidApp:assembleDebug`.
+4. **Live UI + Verified Build:** Wire into `LichVanNienNavHost` + Koin `AppModule`, and pass `.\gradlew.bat detekt :shared:testAndroidHostTest :androidApp:assembleDebug`.
 5. **5-Phase Scope Review Gate:** Pause every 5 phases (`6, 11, 16, 21, 26, 31, 36, 41, 46, 51, 56, 61, 67`) to audit scope against `docs/roadmap-all-screens.md` and lock upcoming decisions (`D1..D7`).
 
 ## Phases
@@ -99,5 +99,5 @@ Unified technical plan for **Lich Van Nien** (Kotlin Multiplatform + Compose Mul
 
 ## Dependencies & Decision Gates
 
-- **Host & Build Baseline:** Windows 10 x86_64, JDK `21.0.13.1`, Android SDK `compileSdk = 35` (`minSdk = 26`, `targetSdk = 35`), Gradle `8.11.1`, Kotlin `2.1.20`, CMP `1.7.3`; `iosMain` kept compile-clean every phase.
+- **Host & Build Baseline:** Windows 10 x86_64, JDK `21`, Android SDK `compileSdk = 35` (`minSdk = 26`, `targetSdk = 35`, build-tools `36.0.0`), Gradle `9.3.1`, AGP `9.1.1` (`com.android.kotlin.multiplatform.library`), Kotlin `2.2.21`, CMP `1.10.0`, SQLDelight `2.3.2`, Detekt `2.0.0-alpha.8`; `iosMain` kept compile-clean every phase.
 - **Decisions Locked Before Entry:** `D2` (Lunar leap/day-30 recurrence) before **Phase 13**; `D5` (`.ics` parser engine) before **Phase 23**; `D6` (Backend/AI/CDN offline-first vs self-hosted) before **Phases 20, 46, 57, 60, 63**; `D7` (Original editorial copy rewrite) before **Phases 26–28, 32, 38, 43, 47, 52–54**; `D3` (Age scoring & Tết/Lập Xuân boundary) before **Phases 34, 36**; `D4` (Tử Vi school) before **Phase 45**; `D1` (`dayNotes` AAD collection name) before **Phase 63**.
