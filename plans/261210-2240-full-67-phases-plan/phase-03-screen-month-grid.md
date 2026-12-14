@@ -11,7 +11,7 @@
 
 ## Overview
 - **Priority:** P1 (Second runnable screen — `TopDestination.Month`)
-- **Status:** Completed (verified: `:shared:generateCommonMainLichVanNienDbInterface`, `detekt` 0 issues, `:shared:testDebugUnitTest` 56/56 pass including `SqlDelightSchemaTest`, `BuildMonthGridTest`, `MonthViewModelTest`, `:androidApp:assembleDebug` BUILD SUCCESSFUL)
+- **Status:** Completed (verified on AGP `9.1.1` + Gradle `9.3.1` + SQLDelight `2.3.2`: `detekt` 2.0 0 issues, `:shared:testAndroidHostTest` 56/56 pass including `SqlDelightSchemaTest`, `BuildMonthGridTest`, `MonthViewModelTest`, `:androidApp:assembleDebug` BUILD SUCCESSFUL)
 - **Complexity:** M
 - **Blocked By:** Phase 02
 - **Blocks:** Phase 04

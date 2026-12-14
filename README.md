@@ -14,7 +14,8 @@ Vietnamese perpetual calendar built with Kotlin Multiplatform and Compose Multip
 
 ## Build and test
 ```powershell
-.\gradlew.bat :shared:testDebugUnitTest
+.\gradlew.bat detekt
+.\gradlew.bat :shared:testAndroidHostTest
 .\gradlew.bat :androidApp:assembleDebug
 ```
 iOS targets only compile on macOS; on Windows they are skipped.
