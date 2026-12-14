@@ -12,6 +12,8 @@
 
 ## Design System & Theme Engine
 - **Zero hardcoded colors** (`Color(0x...)`) inside `ui/today/` and feature screens; always read from `LocalLichTheme.current.colors`.
+- **Zero hardcoded screen/widget dimensions:** always read responsive spacing, radii, touch targets, `contentMaxWidth`, and font scaling from `LocalAutoLayout.current` (`ui/layout/AutoLayout.kt`).
+- **Reuse existing shared modules:** check `docs/shared-components-registry.md` before creating new helpers, icons, lunar calculations, or repositories; append new shared primitives there in the same PR.
 - Respect `slots.v2.json` forbidden `2×2` top-corner zones (`(0..1, 0..1)` & `(10..11, 0..1)`), `>= 48.dp` touch targets, vector icons only (no emojis as UI icons), and dynamic row growth so Vietnamese diacritics never clip at `fontScale >= 1.3x`.
 - Default UI typography is **Inter** (`inter` registered in `slots.v2.json`), with tabular numerals (`tnum`) for calendar numbers.
 

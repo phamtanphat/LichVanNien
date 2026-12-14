@@ -28,6 +28,7 @@
 | Document | Purpose |
 |---|---|
 | [docs/screen-navigation-flow.md](./screen-navigation-flow.md) | Authoritative Navigation Flow logic: `StartGate`, Deep Links, `DateJumpState`, Back-stack rules, and 66-screen Transition Matrix. |
+| [docs/shared-components-registry.md](./shared-components-registry.md) | Index of already-implemented shared modules (`AutoLayout`, Theme, `LichIcons`, Lunar engine, Data/DI) to reuse across all phases. |
 | [plans/261210-2240-full-67-phases-plan/plan.md](../plans/261210-2240-full-67-phases-plan/plan.md) | Active 67-Phase Technical Execution Plan (`phase-01`..`phase-67`, verified 0 dependency/schema defects). |
 | [starter-kit/db/schema-latest.sql](../starter-kit/db/schema-latest.sql) | Canonical SQLite / SQLDelight v36 schema (27 tables, 1 view `event_meta_full`, 11 indexes). |
 
@@ -36,8 +37,8 @@
 ## Quick Rule for AI Vibe-Coding Any Phase `N`
 1. Read **only** `plans/261210-2240-full-67-phases-plan/phase-NN-*.md` + its cited `openspec/specs/<domain>/spec.md`.
 2. Check visual layout in `design-system/lich-van-nien/MASTER.md` + `preview/screen-<N-1>-*.html`.
-3. Check navigation contract in `docs/screen-navigation-flow.md`.
-4. Build **strictly that 1 screen**, run `.\gradlew.bat detekt :shared:testDebugUnitTest :androidApp:assembleDebug`, and stop.
+3. Check navigation contract in `docs/screen-navigation-flow.md` and existing reusable classes in `docs/shared-components-registry.md` (always reuse `LocalAutoLayout`, `LocalLichTheme`, `LichIcons`, `core.lunar`, etc. instead of duplicating).
+4. Build **strictly that 1 screen**, update `docs/shared-components-registry.md` if you added new shared modules, run `.\gradlew.bat detekt :shared:testDebugUnitTest :androidApp:assembleDebug`, and stop.
 
 ---
 
