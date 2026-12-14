@@ -1,6 +1,8 @@
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+
 plugins {
     alias(libs.plugins.kotlinMultiplatform)
-    alias(libs.plugins.androidLibrary)
+    alias(libs.plugins.androidKotlinMultiplatformLibrary)
     alias(libs.plugins.composeMultiplatform)
     alias(libs.plugins.composeCompiler)
     alias(libs.plugins.kotlinSerialization)
@@ -9,11 +11,24 @@ plugins {
 }
 
 kotlin {
-    androidTarget {
-        compilations.all {
-            kotlinOptions { jvmTarget = "17" }
+    android {
+        namespace = "app.lichvannien.shared"
+        compileSdk = 35
+        minSdk = 26
+
+        androidResources.enable = true
+
+        withHostTestBuilder {}
+
+        compilations.configureEach {
+            compileTaskProvider.configure {
+                compilerOptions {
+                    jvmTarget.set(JvmTarget.JVM_17)
+                }
+            }
         }
     }
+
     listOf(
         iosX64(),
         iosArm64(),
@@ -53,10 +68,8 @@ kotlin {
             implementation(libs.koin.android)
             implementation(libs.sqldelight.android)
         }
-        val androidUnitTest by getting {
-            dependencies {
-                implementation(libs.sqldelight.sqlite.driver)
-            }
+        getByName("androidHostTest").dependencies {
+            implementation(libs.sqldelight.sqlite.driver)
         }
         iosMain.dependencies {
             implementation(libs.sqldelight.native)
@@ -70,16 +83,6 @@ sqldelight {
             packageName.set("app.lichvannien.db")
             dialect("app.cash.sqldelight:sqlite-3-38-dialect:${libs.versions.sqldelight.get()}")
         }
-    }
-}
-
-android {
-    namespace = "app.lichvannien.shared"
-    compileSdk = 35
-    defaultConfig { minSdk = 26 }
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
     }
 }
 
