@@ -24,7 +24,7 @@
 ### Core calendar
 | Phase | Screen (Route) | Cluster | Cx | Needs | Notes |
 |---|---|---|---|---|---|
-| 2 | Today tear-off (`TopDestination.Today`) | 01 | L | 1 | Brings: lunar engine, theme v1→v2 migration, nav shell, DataStore |
+| 2 | Today tear-off (`TopDestination.Today`) | 01 | L | 1 | **Completed** — lunar engine, theme v1→v2 migration, nav shell, `AutoLayout`, DataStore, Detekt & CI |
 | 3 | Month dual grid (`TopDestination.Month`) | 01 | M | 2 | Brings: SQLDelight v36 (all 27 tables) |
 | 4 | Day detail (`DayDetailDestination`) | 01 | L | 3 | Brings: full almanac, 28 mansions, stars |
 | 5 | Converter (`ConvertDestination`) | 01 | M | 4 | ConvertResult validation, date math |
