@@ -8,13 +8,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.Layout
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Constraints
-import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.Dp
 import app.lichvannien.core.lunar.DayAlmanac
 import app.lichvannien.core.theme.GridBlock
+import app.lichvannien.ui.layout.LocalAutoLayout
 
 /**
  * Renders a `12×24` theme layout using [GridRowSolver] so every row grows dynamically
- * with measured content height (`rowMinHeightDp = 16.dp`).
+ * with measured content height derived from [LocalAutoLayout.gridRowMinHeight].
  */
 @Composable
 fun LayoutRenderer(
@@ -23,10 +24,10 @@ fun LayoutRenderer(
     onBlockClick: (GridBlock) -> Unit,
     modifier: Modifier = Modifier,
     cols: Int = 12,
-    rowMinHeightDp: Int = 16,
+    rowMinHeight: Dp = LocalAutoLayout.current.gridRowMinHeight,
 ) {
     val density = LocalDensity.current
-    val rowMinHeightPx = with(density) { rowMinHeightDp.dp.roundToPx() }
+    val rowMinHeightPx = with(density) { rowMinHeight.roundToPx() }
 
     Layout(
         modifier = modifier.fillMaxWidth(),

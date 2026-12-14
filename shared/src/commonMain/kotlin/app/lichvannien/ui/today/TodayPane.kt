@@ -20,11 +20,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
 import app.lichvannien.core.lunar.DayAlmanac
 import app.lichvannien.core.lunar.IsoDate
 import app.lichvannien.core.theme.GridBlock
 import app.lichvannien.perf.PerfTierDetector
+import app.lichvannien.ui.layout.LocalAutoLayout
 import app.lichvannien.ui.theme.LocalLichTheme
 import app.lichvannien.ui.theme.paperTexture
 import app.lichvannien.ui.theme.tornPaperTopEdge
@@ -37,6 +37,7 @@ fun TodayPane(
     modifier: Modifier = Modifier,
 ) {
     val themeState = LocalLichTheme.current
+    val layout = LocalAutoLayout.current
     val colors = themeState.colors
     val texture = themeState.theme.texture
     val perfTier = remember { PerfTierDetector.detect() }
@@ -47,8 +48,19 @@ fun TodayPane(
         dayAlmanac = loadAlmanac(date)
     }
 
-    val blocks = remember(themeState.theme.id, themeState.theme.phoneBlocks) {
-        themeState.theme.phoneBlocks.ifEmpty { defaultCalmBlocks() }
+    val blocks = remember(
+        themeState.theme.id,
+        themeState.theme.phoneBlocks,
+        themeState.theme.tabletBlocks,
+        layout.useTabletBlocks,
+    ) {
+        val preferred = if (layout.useTabletBlocks) {
+            themeState.theme.tabletBlocks?.takeIf { it.isNotEmpty() }
+                ?: themeState.theme.phoneBlocks
+        } else {
+            themeState.theme.phoneBlocks
+        }
+        preferred.ifEmpty { defaultCalmBlocks() }
     }
 
     Box(
@@ -74,17 +86,21 @@ fun TodayPane(
         } else {
             Column(
                 modifier = Modifier
-                    .widthIn(max = 560.dp)
+                    .widthIn(max = layout.contentMaxWidth)
                     .fillMaxWidth()
                     .verticalScroll(rememberScrollState())
-                    .padding(horizontal = 16.dp, vertical = 14.dp),
+                    .padding(
+                        horizontal = layout.screenHorizontalPadding,
+                        vertical = layout.screenVerticalPadding,
+                    ),
             ) {
                 LayoutRenderer(
                     blocks = blocks,
                     almanac = data,
                     onBlockClick = onBlockClick,
+                    rowMinHeight = layout.gridRowMinHeight,
                 )
-                Spacer(Modifier.height(24.dp))
+                Spacer(Modifier.height(layout.bottomOverlayClearance))
             }
         }
     }

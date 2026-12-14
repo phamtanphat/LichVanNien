@@ -21,8 +21,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
 import app.lichvannien.ui.common.LichIcons
+import app.lichvannien.ui.layout.LocalAutoLayout
 import app.lichvannien.ui.theme.LocalLichTheme
 
 private data class QuickThemeOption(
@@ -46,6 +46,7 @@ fun TodayToolsSheet(
     onDismiss: () -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
@@ -55,18 +56,18 @@ fun TodayToolsSheet(
         Column(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 20.dp, vertical = 8.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
+                .padding(horizontal = layout.dp(20f), vertical = layout.spaceSm),
+            verticalArrangement = Arrangement.spacedBy(layout.spaceMd),
         ) {
             Row(
                 verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                horizontalArrangement = Arrangement.spacedBy(layout.spaceSm),
             ) {
                 Icon(
                     imageVector = LichIcons.Palette,
                     contentDescription = null,
                     tint = colors.vermilion,
-                    modifier = Modifier.size(20.dp),
+                    modifier = Modifier.size(layout.cornerActionIconSize),
                 )
                 Text(
                     text = "Giao diện tờ lịch",
@@ -78,23 +79,23 @@ fun TodayToolsSheet(
             QUICK_THEME_OPTIONS.forEach { opt ->
                 val selected = activeThemeId == opt.id
                 Surface(
-                    shape = RoundedCornerShape(16.dp),
+                    shape = RoundedCornerShape(layout.cardCornerRadius),
                     color = if (selected) colors.vermilion.copy(alpha = 0.10f) else colors.paper,
                     border = BorderStroke(
-                        width = if (selected) 1.5.dp else 1.dp,
+                        width = if (selected) layout.selectedBorderStrokeWidth else layout.borderStrokeWidth,
                         color = if (selected) colors.vermilion else colors.divider,
                     ),
                     modifier = Modifier
                         .fillMaxWidth()
-                        .defaultMinSize(minHeight = 52.dp)
+                        .defaultMinSize(minHeight = layout.dp(52f).coerceAtLeast(layout.minTouchTarget))
                         .clickable { onSelectTheme(opt.id) },
                 ) {
                     Row(
-                        modifier = Modifier.padding(horizontal = 16.dp, vertical = 12.dp),
+                        modifier = Modifier.padding(horizontal = layout.spaceLg, vertical = layout.spaceMd),
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                        Column(verticalArrangement = Arrangement.spacedBy(layout.dp(2f))) {
                             Text(
                                 text = opt.label,
                                 style = MaterialTheme.typography.titleSmall,
@@ -118,26 +119,26 @@ fun TodayToolsSheet(
             }
 
             Surface(
-                shape = RoundedCornerShape(16.dp),
+                shape = RoundedCornerShape(layout.cardCornerRadius),
                 color = colors.paperShade.copy(alpha = 0.7f),
                 modifier = Modifier
                     .fillMaxWidth()
-                    .defaultMinSize(minHeight = 48.dp)
+                    .defaultMinSize(minHeight = layout.minTouchTarget)
                     .clickable {
                         onJumpToday()
                         onDismiss()
                     },
             ) {
                 Row(
-                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 12.dp),
+                    modifier = Modifier.padding(horizontal = layout.spaceLg, vertical = layout.spaceMd),
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    horizontalArrangement = Arrangement.spacedBy(layout.dp(10f)),
                 ) {
                     Icon(
                         imageVector = LichIcons.CalendarToday,
                         contentDescription = null,
                         tint = colors.ink,
-                        modifier = Modifier.size(18.dp),
+                        modifier = Modifier.size(layout.dp(18f)),
                     )
                     Text(
                         text = "Về ngày Hôm nay",
@@ -147,7 +148,7 @@ fun TodayToolsSheet(
                 }
             }
 
-            Spacer(Modifier.height(16.dp))
+            Spacer(Modifier.height(layout.spaceLg))
         }
     }
 }

@@ -5,7 +5,6 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -29,8 +28,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.unit.dp
 import app.lichvannien.ui.common.LichIcons
+import app.lichvannien.ui.layout.LocalAutoLayout
+import app.lichvannien.ui.layout.ProvideAutoLayout
 import app.lichvannien.ui.theme.LocalLichTheme
 
 @Composable
@@ -42,13 +42,12 @@ fun AdaptiveNavChrome(
 ) {
     val colors = LocalLichTheme.current.colors
 
-    BoxWithConstraints(
+    ProvideAutoLayout(
         modifier = modifier
             .fillMaxSize()
             .background(colors.paper),
-    ) {
-        val isTablet = maxWidth >= 600.dp
-        if (isTablet) {
+    ) { layout ->
+        if (layout.useSideNavRail) {
             Row(modifier = Modifier.fillMaxSize()) {
                 SideNavRail(
                     selectedTab = selectedTab,
@@ -78,23 +77,27 @@ private fun FloatingNavBar(
     onSelectTab: (TopDestination) -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     Box(
         modifier = Modifier
             .fillMaxWidth()
             .navigationBarsPadding()
-            .padding(horizontal = 16.dp, vertical = 10.dp),
+            .padding(
+                horizontal = layout.navBarHorizontalPadding,
+                vertical = layout.navBarVerticalPadding,
+            ),
         contentAlignment = Alignment.Center,
     ) {
         Surface(
-            shape = RoundedCornerShape(24.dp),
+            shape = RoundedCornerShape(layout.navBarCornerRadius),
             color = colors.surface,
-            border = BorderStroke(1.dp, colors.divider.copy(alpha = 0.7f)),
-            shadowElevation = 4.dp,
+            border = BorderStroke(layout.borderStrokeWidth, colors.divider.copy(alpha = 0.7f)),
+            shadowElevation = layout.spaceXs,
         ) {
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(horizontal = 8.dp, vertical = 6.dp),
+                    .padding(horizontal = layout.spaceSm, vertical = layout.dp(6f)),
                 horizontalArrangement = Arrangement.SpaceEvenly,
                 verticalAlignment = Alignment.CenterVertically,
             ) {
@@ -119,14 +122,15 @@ private fun SideNavRail(
     onSelectTab: (TopDestination) -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     Column(
         modifier = Modifier
             .fillMaxHeight()
-            .width(88.dp)
+            .width(layout.navRailWidth)
             .background(colors.surface)
             .statusBarsPadding()
-            .padding(vertical = 20.dp, horizontal = 8.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
+            .padding(vertical = layout.surfaceCornerRadius, horizontal = layout.spaceSm),
+        verticalArrangement = Arrangement.spacedBy(layout.spaceMd),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         TopDestination.entries.forEach { dest ->
@@ -151,16 +155,20 @@ private fun NavBarItem(
     modifier: Modifier = Modifier,
 ) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     val tint = if (selected) colors.vermilion else colors.inkFaint
     val bg = if (selected) colors.vermilion.copy(alpha = 0.10f) else colors.surface.copy(alpha = 0f)
 
     Column(
         modifier = modifier
-            .defaultMinSize(minWidth = 48.dp, minHeight = 48.dp)
-            .clip(RoundedCornerShape(16.dp))
+            .defaultMinSize(
+                minWidth = layout.minTouchTarget,
+                minHeight = layout.minTouchTarget,
+            )
+            .clip(RoundedCornerShape(layout.navItemCornerRadius))
             .background(bg)
             .clickable(role = Role.Tab, onClick = onClick)
-            .padding(vertical = 6.dp, horizontal = 4.dp),
+            .padding(vertical = layout.dp(6f), horizontal = layout.spaceXs),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center,
     ) {
@@ -168,7 +176,7 @@ private fun NavBarItem(
             imageVector = icon,
             contentDescription = label,
             tint = tint,
-            modifier = Modifier.size(22.dp),
+            modifier = Modifier.size(layout.navItemIconSize),
         )
         Text(
             text = label,

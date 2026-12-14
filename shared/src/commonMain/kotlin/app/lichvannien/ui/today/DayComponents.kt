@@ -36,6 +36,7 @@ import app.lichvannien.core.lunar.DayAlmanac
 import app.lichvannien.core.lunar.DayQuality
 import app.lichvannien.core.theme.GridBlock
 import app.lichvannien.ui.common.LichIcons
+import app.lichvannien.ui.layout.LocalAutoLayout
 import app.lichvannien.ui.theme.LocalLichTheme
 import app.lichvannien.ui.theme.resolveFontFamily
 
@@ -79,7 +80,8 @@ private fun rememberSlotStyle(block: GridBlock): SlotStyleContext {
 
 /**
  * Renders all 15 component types declared in `slots.v2.json`.
- * Strictly zero hardcoded colors — all colors derive from [LocalLichTheme].
+ * Strictly zero hardcoded colors or screen-size literals — colors derive from [LocalLichTheme]
+ * and spacing/typography scales derive from [LocalAutoLayout].
  */
 @Composable
 fun DaySlotComponent(
@@ -89,6 +91,7 @@ fun DaySlotComponent(
 ) {
     val ctx = rememberSlotStyle(block)
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     val baseMod = modifier
         .fillMaxWidth()
         .alpha(block.opacity)
@@ -106,57 +109,61 @@ fun DaySlotComponent(
         "good-hours" -> GoodHoursSlot(almanac, baseMod)
         "quote" -> QuoteSlot(almanac, ctx, baseMod)
         "event-list" -> EventListSlot(baseMod)
-        "task-list" -> Spacer(modifier = Modifier.height(2.dp))
+        "task-list" -> Spacer(modifier = Modifier.height(layout.dp(2f)))
         "divider" -> HorizontalDivider(
-            modifier = baseMod.padding(vertical = 6.dp, horizontal = 12.dp),
+            modifier = baseMod.padding(vertical = layout.dp(6f), horizontal = layout.spaceMd),
             thickness = block.thicknessDp.dp,
             color = ctx.explicitColor ?: colors.divider,
         )
-        "image", "spacer" -> Spacer(modifier = baseMod.height(8.dp))
+        "image", "spacer" -> Spacer(modifier = baseMod.height(layout.spaceSm))
     }
 }
 
 @Composable
 private fun MonthYearSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: Modifier) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     Text(
         text = "THÁNG ${almanac.solar.month}, ${almanac.solar.year}",
         style = MaterialTheme.typography.labelMedium.copy(
             fontFamily = ctx.fontFamily ?: MaterialTheme.typography.labelMedium.fontFamily,
             fontWeight = ctx.fontWeight ?: FontWeight.SemiBold,
-            fontSize = (13f * ctx.scale).coerceAtLeast(10f).sp,
+            fontSize = layout.sp(13f * ctx.scale),
         ),
         color = ctx.explicitColor ?: colors.inkFaint,
         textAlign = ctx.textAlign,
-        modifier = modifier.padding(vertical = 4.dp),
+        modifier = modifier.padding(vertical = layout.spaceXs),
     )
 }
 
 @Composable
 private fun WeekdaySlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: Modifier) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     val color = ctx.explicitColor ?: if (almanac.solar.isSunday) colors.vermilion else colors.ink
     Text(
         text = almanac.solar.weekdayVi().uppercase(),
         style = MaterialTheme.typography.titleMedium.copy(
             fontFamily = ctx.fontFamily ?: MaterialTheme.typography.titleMedium.fontFamily,
             fontWeight = ctx.fontWeight ?: FontWeight.SemiBold,
-            fontSize = (15f * ctx.scale).coerceAtLeast(10f).sp,
+            fontSize = layout.sp(15f * ctx.scale),
             letterSpacing = 1.2.sp,
         ),
         color = color,
         textAlign = ctx.textAlign,
-        modifier = modifier.padding(vertical = 2.dp),
+        modifier = modifier.padding(vertical = layout.dp(2f)),
     )
 }
 
 @Composable
 private fun DayNumberSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: Modifier) {
     val themeState = LocalLichTheme.current
+    val layout = LocalAutoLayout.current
     val colors = themeState.colors
     val isRedDay = almanac.solar.isSunday || almanac.holidays.any { it.isHoliday }
     val color = ctx.explicitColor ?: if (isRedDay) colors.vermilion else colors.ink
-    val sizeSp = (96f * ctx.scale * themeState.theme.typography.dayNumberScale).coerceIn(52f, 136f)
+    val rawSp = 96f * ctx.scale * themeState.theme.typography.dayNumberScale * layout.fontScaleMultiplier
+    val sizeSp = rawSp.coerceIn(52f, 152f)
     Text(
         text = almanac.solar.day.toString().padStart(2, '0'),
         style = MaterialTheme.typography.displayLarge.copy(
@@ -167,28 +174,29 @@ private fun DayNumberSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: 
         ),
         color = color,
         textAlign = ctx.textAlign,
-        modifier = modifier.padding(vertical = 4.dp),
+        modifier = modifier.padding(vertical = layout.spaceXs),
     )
 }
 
 @Composable
 private fun LunarDayNumberSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: Modifier) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     Surface(
-        shape = RoundedCornerShape(16.dp),
+        shape = RoundedCornerShape(layout.cardCornerRadius),
         color = colors.surface,
-        border = BorderStroke(1.dp, colors.divider),
-        modifier = modifier.padding(4.dp),
+        border = BorderStroke(layout.borderStrokeWidth, colors.divider),
+        modifier = modifier.padding(layout.spaceXs),
     ) {
         Column(
-            modifier = Modifier.padding(horizontal = 10.dp, vertical = 10.dp),
+            modifier = Modifier.padding(horizontal = layout.dp(10f), vertical = layout.dp(10f)),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Text(
                 text = almanac.lunar.day.toString().padStart(2, '0'),
                 style = MaterialTheme.typography.displayMedium.copy(
-                    fontSize = (36f * ctx.scale).coerceAtLeast(24f).sp,
-                    lineHeight = (40f * ctx.scale).coerceAtLeast(28f).sp,
+                    fontSize = layout.sp(36f * ctx.scale, minSp = 24f),
+                    lineHeight = layout.sp(40f * ctx.scale, minSp = 28f),
                 ),
                 color = ctx.explicitColor ?: colors.ink,
             )
@@ -204,15 +212,16 @@ private fun LunarDayNumberSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modif
 @Composable
 private fun LunarDateSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: Modifier) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     Column(
-        modifier = modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+        modifier = modifier.padding(horizontal = layout.spaceSm, vertical = layout.spaceXs),
         horizontalAlignment = ctx.horizontalAlign,
     ) {
         Text(
             text = "${almanac.lunar.formatShortVi()} · ${almanac.fourPillars.year.label}",
             style = MaterialTheme.typography.titleMedium.copy(
                 fontFamily = ctx.fontFamily ?: MaterialTheme.typography.titleMedium.fontFamily,
-                fontSize = (16f * ctx.scale).coerceAtLeast(11f).sp,
+                fontSize = layout.sp(16f * ctx.scale, minSp = 11f),
             ),
             color = ctx.explicitColor ?: colors.ink,
             textAlign = ctx.textAlign,
@@ -229,26 +238,27 @@ private fun LunarDateSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: 
 @Composable
 private fun CanChiSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: Modifier) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     val isHoangDao = almanac.trucAndTaboo.dayQuality == DayQuality.HOANG_DAO
     val qualityLabel = if (isHoangDao) "Hoàng Đạo" else "Hắc Đạo"
     val qualityColor = if (isHoangDao) colors.jade else colors.inkFaint
     Column(
-        modifier = modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+        modifier = modifier.padding(horizontal = layout.spaceSm, vertical = layout.spaceXs),
         horizontalAlignment = ctx.horizontalAlign,
-        verticalArrangement = Arrangement.spacedBy(4.dp),
+        verticalArrangement = Arrangement.spacedBy(layout.spaceXs),
     ) {
         Text(
             text = "Ngày ${almanac.fourPillars.day.label} · Tháng ${almanac.fourPillars.month.label} · Trực ${almanac.trucAndTaboo.trucName}",
             style = MaterialTheme.typography.bodyMedium.copy(
                 fontFamily = ctx.fontFamily ?: MaterialTheme.typography.bodyMedium.fontFamily,
-                fontSize = (13.5f * ctx.scale).coerceAtLeast(10f).sp,
+                fontSize = layout.sp(13.5f * ctx.scale),
                 fontWeight = FontWeight.Medium,
             ),
             color = ctx.explicitColor ?: colors.jade,
             textAlign = ctx.textAlign,
         )
         Row(
-            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            horizontalArrangement = Arrangement.spacedBy(layout.dp(6f)),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             SmallTagPill(
@@ -270,25 +280,26 @@ private fun CanChiSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: Mod
 @Composable
 private fun HolidayBannerSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: Modifier) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     val primaryHoliday = almanac.holidays.firstOrNull()
     if (primaryHoliday == null) {
-        Spacer(modifier = Modifier.height(2.dp))
+        Spacer(modifier = Modifier.height(layout.dp(2f)))
         return
     }
     Box(
-        modifier = modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+        modifier = modifier.padding(horizontal = layout.spaceSm, vertical = layout.spaceXs),
         contentAlignment = Alignment.Center,
     ) {
         Surface(
-            shape = RoundedCornerShape(999.dp),
+            shape = RoundedCornerShape(layout.pillCornerRadius),
             color = colors.vermilion.copy(alpha = 0.11f),
-            border = BorderStroke(1.dp, colors.vermilion.copy(alpha = 0.3f)),
+            border = BorderStroke(layout.borderStrokeWidth, colors.vermilion.copy(alpha = 0.3f)),
         ) {
             Text(
                 text = primaryHoliday.name,
                 style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.SemiBold),
                 color = ctx.explicitColor ?: colors.vermilion,
-                modifier = Modifier.padding(horizontal = 14.dp, vertical = 6.dp),
+                modifier = Modifier.padding(horizontal = layout.dp(14f), vertical = layout.dp(6f)),
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
@@ -299,15 +310,16 @@ private fun HolidayBannerSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifi
 @Composable
 private fun SolarTermSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: Modifier) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     val suffix = if (almanac.solarTerm.isTransitionDay) " · Khởi tiết" else ""
     Text(
         text = "Tiết ${almanac.solarTerm.nameVi}$suffix",
         style = MaterialTheme.typography.labelMedium.copy(
-            fontSize = (12.5f * ctx.scale).coerceAtLeast(10f).sp,
+            fontSize = layout.sp(12.5f * ctx.scale),
         ),
         color = ctx.explicitColor ?: colors.inkFaint,
         textAlign = ctx.textAlign,
-        modifier = modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+        modifier = modifier.padding(horizontal = layout.spaceSm, vertical = layout.spaceXs),
     )
 }
 
@@ -315,25 +327,26 @@ private fun SolarTermSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: 
 @Composable
 private fun GoodHoursSlot(almanac: DayAlmanac, modifier: Modifier) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     Surface(
-        shape = RoundedCornerShape(20.dp),
+        shape = RoundedCornerShape(layout.surfaceCornerRadius),
         color = colors.surface,
-        border = BorderStroke(1.dp, colors.divider.copy(alpha = 0.7f)),
-        modifier = modifier.padding(vertical = 6.dp),
+        border = BorderStroke(layout.borderStrokeWidth, colors.divider.copy(alpha = 0.7f)),
+        modifier = modifier.padding(vertical = layout.dp(6f)),
     ) {
         Column(
-            modifier = Modifier.padding(14.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp),
+            modifier = Modifier.padding(layout.dp(14f)),
+            verticalArrangement = Arrangement.spacedBy(layout.spaceSm),
         ) {
             Row(
                 verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                horizontalArrangement = Arrangement.spacedBy(layout.dp(6f)),
             ) {
                 Icon(
                     imageVector = LichIcons.Clock,
                     contentDescription = null,
                     tint = colors.jade,
-                    modifier = Modifier.size(16.dp),
+                    modifier = Modifier.size(layout.spaceLg),
                 )
                 Text(
                     text = "Giờ Hoàng Đạo",
@@ -342,8 +355,8 @@ private fun GoodHoursSlot(almanac: DayAlmanac, modifier: Modifier) {
                 )
             }
             FlowRow(
-                horizontalArrangement = Arrangement.spacedBy(6.dp),
-                verticalArrangement = Arrangement.spacedBy(6.dp),
+                horizontalArrangement = Arrangement.spacedBy(layout.dp(6f)),
+                verticalArrangement = Arrangement.spacedBy(layout.dp(6f)),
             ) {
                 almanac.goodHours.forEach { slot ->
                     SmallTagPill(
@@ -360,19 +373,20 @@ private fun GoodHoursSlot(almanac: DayAlmanac, modifier: Modifier) {
 @Composable
 private fun QuoteSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: Modifier) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     val quote = almanac.quote ?: return
     Column(
-        modifier = modifier.padding(horizontal = 12.dp, vertical = 8.dp),
+        modifier = modifier.padding(horizontal = layout.spaceMd, vertical = layout.spaceSm),
         horizontalAlignment = ctx.horizontalAlign,
-        verticalArrangement = Arrangement.spacedBy(4.dp),
+        verticalArrangement = Arrangement.spacedBy(layout.spaceXs),
     ) {
         Text(
             text = "“${quote.text}”",
             style = MaterialTheme.typography.bodyMedium.copy(
                 fontFamily = ctx.fontFamily ?: MaterialTheme.typography.bodyMedium.fontFamily,
                 fontStyle = FontStyle.Italic,
-                fontSize = (13.5f * ctx.scale).coerceAtLeast(10f).sp,
-                lineHeight = 20.sp,
+                fontSize = layout.sp(13.5f * ctx.scale),
+                lineHeight = layout.sp(20f),
             ),
             color = ctx.explicitColor ?: colors.ink,
             textAlign = ctx.textAlign,
@@ -393,14 +407,15 @@ private fun QuoteSlot(almanac: DayAlmanac, ctx: SlotStyleContext, modifier: Modi
 @Composable
 private fun EventListSlot(modifier: Modifier) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     Surface(
-        shape = RoundedCornerShape(16.dp),
+        shape = RoundedCornerShape(layout.cardCornerRadius),
         color = colors.surface.copy(alpha = 0.7f),
-        border = BorderStroke(1.dp, colors.divider.copy(alpha = 0.5f)),
-        modifier = modifier.padding(vertical = 4.dp),
+        border = BorderStroke(layout.borderStrokeWidth, colors.divider.copy(alpha = 0.5f)),
+        modifier = modifier.padding(vertical = layout.spaceXs),
     ) {
         Row(
-            modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp),
+            modifier = Modifier.padding(horizontal = layout.dp(14f), vertical = layout.dp(10f)),
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically,
         ) {
@@ -424,10 +439,11 @@ private fun SmallTagPill(
     textColor: Color,
     bgColor: Color,
 ) {
+    val layout = LocalAutoLayout.current
     Box(
         modifier = Modifier
-            .background(bgColor, RoundedCornerShape(999.dp))
-            .padding(horizontal = 10.dp, vertical = 4.dp),
+            .background(bgColor, RoundedCornerShape(layout.pillCornerRadius))
+            .padding(horizontal = layout.dp(10f), vertical = layout.spaceXs),
     ) {
         Text(
             text = text,

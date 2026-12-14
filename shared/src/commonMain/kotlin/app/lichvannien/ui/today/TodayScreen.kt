@@ -8,9 +8,11 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.shape.CircleShape
@@ -32,9 +34,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.unit.dp
 import app.lichvannien.core.lunar.IsoDate
 import app.lichvannien.ui.common.LichIcons
+import app.lichvannien.ui.layout.LocalAutoLayout
 import app.lichvannien.ui.nav.DateJumpState
 import app.lichvannien.ui.theme.LocalLichTheme
 import kotlinx.coroutines.flow.distinctUntilChanged
@@ -49,6 +51,7 @@ fun TodayScreen(
     val uiState by viewModel.uiState.collectAsState()
     val pendingJump by dateJumpState.pendingDate.collectAsState()
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     val scope = rememberCoroutineScope()
 
     val pagerState = rememberPagerState(
@@ -105,32 +108,38 @@ fun TodayScreen(
             )
         }
 
-        // Top-Start ☰ button (occupies forbidden zone cols 0..1, rows 0..1)
-        CornerActionButton(
-            icon = LichIcons.Menu,
-            contentDescription = "Mở tùy chọn tờ lịch",
-            onClick = viewModel::openToolsSheet,
+        // Top corner controls anchored to the centered content width so they stay aligned on tablets
+        Box(
             modifier = Modifier
-                .align(Alignment.TopStart)
-                .padding(12.dp),
-        )
+                .align(Alignment.TopCenter)
+                .widthIn(max = layout.contentMaxWidth)
+                .fillMaxWidth()
+                .padding(layout.cornerActionInset),
+        ) {
+            CornerActionButton(
+                icon = LichIcons.Menu,
+                contentDescription = "Mở tùy chọn tờ lịch",
+                onClick = viewModel::openToolsSheet,
+                modifier = Modifier.align(Alignment.TopStart),
+            )
 
-        // Top-End ↑ Share button (occupies forbidden zone cols 10..11, rows 0..1)
-        CornerActionButton(
-            icon = LichIcons.Share,
-            contentDescription = "Chia sẻ tờ lịch",
-            onClick = viewModel::openShareDialog,
-            modifier = Modifier
-                .align(Alignment.TopEnd)
-                .padding(12.dp),
-        )
+            CornerActionButton(
+                icon = LichIcons.Share,
+                contentDescription = "Chia sẻ tờ lịch",
+                onClick = viewModel::openShareDialog,
+                modifier = Modifier.align(Alignment.TopEnd),
+            )
+        }
 
         // Bottom day stepper + "Hôm nay" jump pill when scrolled away from today
         Row(
             modifier = Modifier
                 .align(Alignment.BottomCenter)
-                .padding(horizontal = 16.dp, vertical = 10.dp),
-            horizontalArrangement = Arrangement.spacedBy(10.dp),
+                .padding(
+                    horizontal = layout.spaceLg,
+                    vertical = layout.navBarVerticalPadding,
+                ),
+            horizontalArrangement = Arrangement.spacedBy(layout.dp(10f)),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             CornerActionButton(
@@ -143,11 +152,11 @@ fun TodayScreen(
             )
             if (!uiState.isViewingToday) {
                 Surface(
-                    shape = RoundedCornerShape(999.dp),
+                    shape = RoundedCornerShape(layout.pillCornerRadius),
                     color = colors.vermilion,
                     modifier = Modifier
-                        .defaultMinSize(minHeight = 48.dp)
-                        .clip(RoundedCornerShape(999.dp))
+                        .defaultMinSize(minHeight = layout.minTouchTarget)
+                        .clip(RoundedCornerShape(layout.pillCornerRadius))
                         .clickable(role = Role.Button) {
                             val todayPage = uiState.todayDate.toPagerIndex()
                             scope.launch { pagerState.animateScrollToPage(todayPage) }
@@ -155,7 +164,10 @@ fun TodayScreen(
                         },
                 ) {
                     Box(
-                        modifier = Modifier.padding(horizontal = 18.dp, vertical = 12.dp),
+                        modifier = Modifier.padding(
+                            horizontal = layout.dp(18f),
+                            vertical = layout.spaceMd,
+                        ),
                         contentAlignment = Alignment.Center,
                     ) {
                         Text(
@@ -248,13 +260,14 @@ private fun CornerActionButton(
     modifier: Modifier = Modifier,
 ) {
     val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
     Surface(
         shape = CircleShape,
         color = colors.surface.copy(alpha = 0.92f),
-        border = BorderStroke(1.dp, colors.divider.copy(alpha = 0.8f)),
-        shadowElevation = 2.dp,
+        border = BorderStroke(layout.borderStrokeWidth, colors.divider.copy(alpha = 0.8f)),
+        shadowElevation = layout.dp(2f),
         modifier = modifier
-            .size(48.dp)
+            .size(layout.cornerActionSize)
             .clip(CircleShape)
             .clickable(role = Role.Button, onClick = onClick),
     ) {
@@ -263,7 +276,7 @@ private fun CornerActionButton(
                 imageVector = icon,
                 contentDescription = contentDescription,
                 tint = colors.ink,
-                modifier = Modifier.size(20.dp),
+                modifier = Modifier.size(layout.cornerActionIconSize),
             )
         }
     }
