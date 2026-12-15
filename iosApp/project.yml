@@ -27,6 +27,7 @@ targets:
           - "$(inherited)"
           - "-framework"
           - "Shared"
+          - "-lsqlite3"
     preBuildScripts:
       - name: Compile KMP Shared Framework
         basedOnDependencyAnalysis: false

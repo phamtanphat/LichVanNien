@@ -46,6 +46,7 @@ import kotlinx.coroutines.launch
 fun TodayScreen(
     viewModel: TodayViewModel,
     dateJumpState: DateJumpState,
+    onOpenDayDetail: (IsoDate) -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -96,12 +97,10 @@ fun TodayScreen(
                 loadAlmanac = viewModel::loadAlmanac,
                 onBlockClick = { block ->
                     when (block.type) {
-                        "day-number", "lunar-date", "lunar-day-number", "can-chi", "solar-term" ->
-                            viewModel.showNotice("Chi tiết ngày sẽ mở ở Phase 04.")
-                        "good-hours" ->
-                            viewModel.showNotice("Tra cứu Giờ Hoàng Đạo chi tiết sẽ mở ở Phase 08.")
+                        "day-number", "lunar-date", "lunar-day-number", "can-chi", "solar-term", "good-hours" ->
+                            onOpenDayDetail(date)
                         "month-year" ->
-                            viewModel.showNotice("Chọn ngày nhanh sẽ mở ở Phase 06.")
+                            viewModel.showNotice("Chọn ngày nhanh sẽ mở ở Phase 05.")
                         else -> Unit
                     }
                 },

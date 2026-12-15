@@ -76,6 +76,22 @@ data class IsoDate(
         fun fromPagerIndex(index: Int): IsoDate =
             LunarMath.jdToDate(MIN_JDN + index.coerceIn(0, TOTAL_DAYS - 1))
 
+        fun parseIsoOrNull(raw: String): IsoDate? {
+            val parts = raw.trim().split("-")
+            if (parts.size != 3) return null
+            val y = parts[0].toIntOrNull()
+            val m = parts[1].toIntOrNull()
+            val d = parts[2].toIntOrNull()
+            if (y == null || m == null || d == null) return null
+            if (m !in 1..12 || d !in 1..31) return null
+            val normalized = LunarMath.jdToDate(IsoDate(y, m, d).jdn)
+            return if (normalized.year == y && normalized.month == m && normalized.day == d) {
+                normalized.coerceIn(MIN_DATE, MAX_DATE)
+            } else {
+                null
+            }
+        }
+
         @OptIn(ExperimentalTime::class)
         fun todayInVietnam(): IsoDate {
             val local = Clock.System.now().toLocalDateTime(VIETNAM_TIME_ZONE).date

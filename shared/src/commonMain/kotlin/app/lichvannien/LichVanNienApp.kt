@@ -3,6 +3,7 @@ package app.lichvannien
 import androidx.compose.runtime.Composable
 import app.lichvannien.core.theme.ThemeRepository
 import app.lichvannien.data.settings.SettingsRepository
+import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
 import app.lichvannien.ui.nav.LichVanNienNavHost
@@ -20,6 +21,7 @@ fun LichVanNienApp() {
         val dateJumpState: DateJumpState = koinInject()
         val todayViewModel: TodayViewModel = koinViewModel()
         val monthViewModel: MonthViewModel = koinViewModel()
+        val dayDetailViewModel: DayDetailViewModel = koinViewModel()
 
         StartGate(
             settingsRepository = settingsRepository,
@@ -28,6 +30,7 @@ fun LichVanNienApp() {
             LichVanNienNavHost(
                 todayViewModel = todayViewModel,
                 monthViewModel = monthViewModel,
+                dayDetailViewModel = dayDetailViewModel,
                 dateJumpState = dateJumpState,
             )
         }

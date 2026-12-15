@@ -32,7 +32,7 @@ Unified technical plan for **Lich Van Nien** (Kotlin Multiplatform + Compose Mul
 | 1 | [KMP Gradle Matrix & Starter Assets](./phase-01-kmp-gradle-and-starter-assets.md) | Completed |
 | 2 | [Screen 01 — Today Tear-Off Sheet](./phase-02-screen-today-tear-off.md) | Completed |
 | 3 | [Screen 02 — Month Dual Grid & Day Panel](./phase-03-screen-month-grid.md) | Completed |
-| 4 | [Screen 03 — Day Detail 16-Block Almanac](./phase-04-screen-day-detail.md) | Pending |
+| 4 | [Screen 03 — Day Detail 16-Block Almanac](./phase-04-screen-day-detail.md) | Completed |
 | 5 | [Screen 04 — Lunar-Solar Converter & Date Math](./phase-05-screen-converter.md) | Pending |
 | 6 | [Screen 05 — Settings Tab & 49-Theme Switcher](./phase-06-screen-settings-and-qa.md) | Pending |
 | 7 | [Screen 06 — Holidays & Countdowns](./phase-07-screen-holidays.md) | Pending |

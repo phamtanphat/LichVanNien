@@ -17,6 +17,28 @@ data class DayAlmanac(
     val star28: NhiThapBatTuEntry?,
 )
 
+data class FullHourSlot(
+    val slot: HourSlot,
+    val canChi: CanChiPair,
+    val lucNham: LucNhamPalace,
+)
+
+data class FullDayAlmanac(
+    val base: DayAlmanac,
+    val yearNapAm: NapAmEntry,
+    val monthNapAm: NapAmEntry,
+    val dayNapAm: NapAmEntry,
+    val hourTyNapAm: NapAmEntry,
+    val moonPhase: MoonPhaseInfo,
+    val dayLucNham: LucNhamPalace,
+    val allHours: List<FullHourSlot>,
+    val directionsAndClash: DirectionsAndClashInfo,
+    val suitableActivities: List<String>,
+    val tabooActivities: List<String>,
+    val goodStars: List<String>,
+    val badStars: List<String>,
+)
+
 /**
  * High-level daily almanac facade combining astronomical computation with bundled static content.
  */
@@ -53,7 +75,8 @@ class LunarAlmanac(
 
         val stars28 = staticContent.getNhiThapBatTu()
         val star28 = if (stars28.size == 28) {
-            val idx = ((jdn + 11) % 28 + 28) % 28
+            // Index 0 = Hư Nhật Thử (Sunday); satisfies index % 7 == (jdn + 1) % 7.
+            val idx = ((jdn + 15) % 28 + 28) % 28
             stars28[idx]
         } else {
             null
@@ -70,5 +93,66 @@ class LunarAlmanac(
             quote = quote,
             star28 = star28,
         )
+    }
+
+    suspend fun fullForDate(solar: IsoDate): FullDayAlmanac {
+        val base = forDate(solar)
+        val jdn = solar.jdn
+        val lunar = base.lunar
+        val pillars = base.fourPillars
+
+        val allHours = HoangDaoHours.allHoursForDay(pillars.day.chiIndex).map { slot ->
+            FullHourSlot(
+                slot = slot,
+                canChi = CanChi.hourCanChi(jdn, slot.chiIndex),
+                lucNham = LucNham.forHour(lunar.month, lunar.day, slot.chiIndex),
+            )
+        }
+
+        val advice = DirectionsAndClash.adviceForTruc(base.trucAndTaboo.trucName)
+        val monthIdx = (lunar.month - 1).coerceIn(0, 11)
+        val goodStars = collectStars(
+            monthlyData = staticContent.getGoodStarsByLunarMonth(),
+            monthIdx = monthIdx,
+            dayCan = pillars.day.canIndex,
+            dayChi = pillars.day.chiIndex,
+        )
+        val badStars = collectStars(
+            monthlyData = staticContent.getBadStarsByLunarMonth(),
+            monthIdx = monthIdx,
+            dayCan = pillars.day.canIndex,
+            dayChi = pillars.day.chiIndex,
+        )
+
+        return FullDayAlmanac(
+            base = base,
+            yearNapAm = NapAm.forCanChi(pillars.year),
+            monthNapAm = NapAm.forCanChi(pillars.month),
+            dayNapAm = NapAm.forCanChi(pillars.day),
+            hourTyNapAm = NapAm.forCanChi(pillars.hourTy),
+            moonPhase = MoonPhase.forLunarDate(lunar),
+            dayLucNham = LucNham.forDay(lunar.month, lunar.day),
+            allHours = allHours,
+            directionsAndClash = DirectionsAndClash.evaluate(pillars.day),
+            suitableActivities = advice.suitable,
+            tabooActivities = advice.taboo,
+            goodStars = goodStars,
+            badStars = badStars,
+        )
+    }
+
+    private fun collectStars(
+        monthlyData: List<app.lichvannien.data.staticdata.MonthlyStarsEntry>,
+        monthIdx: Int,
+        dayCan: Int,
+        dayChi: Int,
+    ): List<String> {
+        val entry = monthlyData.getOrNull(monthIdx) ?: return emptyList()
+        val fromCan = entry.can.getOrNull(dayCan).orEmpty()
+        val fromChi = entry.chi.getOrNull(dayChi).orEmpty()
+        return (fromCan + fromChi)
+            .map { it.trim() }
+            .filter { it.isNotEmpty() }
+            .distinct()
     }
 }
