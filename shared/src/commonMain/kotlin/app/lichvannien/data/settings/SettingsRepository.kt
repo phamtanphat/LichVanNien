@@ -2,6 +2,7 @@ package app.lichvannien.data.settings
 
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
@@ -17,6 +18,7 @@ class SettingsRepository(
             ?.let { raw -> DarkModePref.entries.firstOrNull { it.name == raw } }
             ?: DarkModePref.SYSTEM
         val locale = prefs[KEY_LOCALE] ?: AppSettings.DEFAULT_LOCALE
+        val navIdleDim = prefs[KEY_NAV_IDLE_DIM] ?: false
         val pinned = prefs[KEY_PINNED_HOLIDAYS]
             ?.mapNotNull { it.toIntOrNull() }
             ?.toSet()
@@ -25,6 +27,7 @@ class SettingsRepository(
             themeId = themeId,
             darkModePref = darkMode,
             locale = locale,
+            navIdleDim = navIdleDim,
             pinnedHolidayIds = pinned,
         )
     }
@@ -39,6 +42,10 @@ class SettingsRepository(
 
     suspend fun setLocale(locale: String) {
         dataStore.edit { it[KEY_LOCALE] = locale }
+    }
+
+    suspend fun setNavIdleDim(enabled: Boolean) {
+        dataStore.edit { it[KEY_NAV_IDLE_DIM] = enabled }
     }
 
     suspend fun toggleHolidayPin(holidayId: Int) {
@@ -56,6 +63,7 @@ class SettingsRepository(
         private val KEY_THEME_ID = stringPreferencesKey("theme_id")
         private val KEY_DARK_MODE = stringPreferencesKey("dark_mode_pref")
         private val KEY_LOCALE = stringPreferencesKey("locale")
+        private val KEY_NAV_IDLE_DIM = booleanPreferencesKey("nav_idle_dim")
         private val KEY_PINNED_HOLIDAYS = stringSetPreferencesKey("pinned_holiday_ids")
     }
 }

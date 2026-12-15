@@ -10,6 +10,7 @@ data class AppSettings(
     val themeId: String = DEFAULT_THEME_ID,
     val darkModePref: DarkModePref = DarkModePref.SYSTEM,
     val locale: String = DEFAULT_LOCALE,
+    val navIdleDim: Boolean = false,
     val pinnedHolidayIds: Set<Int> = emptySet(),
 ) {
     companion object {

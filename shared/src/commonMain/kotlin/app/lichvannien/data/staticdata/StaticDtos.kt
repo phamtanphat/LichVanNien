@@ -47,3 +47,13 @@ data class StarsDataset(
     val note: String? = null,
     val data: List<MonthlyStarsEntry> = emptyList(),
 )
+
+@Serializable
+data class LicenseEntry(
+    val id: String,
+    val version: String = "",
+    val name: String,
+    val license: String,
+    val licenseUrl: String? = null,
+    val platform: String = "",
+)
