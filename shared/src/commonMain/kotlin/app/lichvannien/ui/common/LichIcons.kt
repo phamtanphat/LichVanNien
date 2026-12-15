@@ -164,4 +164,29 @@ object LichIcons {
             }
         }
     }
+
+    val ArrowBack: ImageVector by lazy {
+        icon("ArrowBack") {
+            path(stroke = stroke, strokeLineWidth = 2f, strokeLineCap = StrokeCap.Round, strokeLineJoin = StrokeJoin.Round) {
+                moveTo(19f, 12f); lineTo(5f, 12f)
+                moveTo(11f, 6f); lineTo(5f, 12f); lineTo(11f, 18f)
+            }
+        }
+    }
+
+    val Bookmark: ImageVector by lazy {
+        icon("Bookmark") {
+            path(stroke = stroke, strokeLineWidth = 1.9f, strokeLineCap = StrokeCap.Round, strokeLineJoin = StrokeJoin.Round) {
+                moveTo(6f, 4f); lineTo(18f, 4f); lineTo(18f, 20f); lineTo(12f, 15.5f); lineTo(6f, 20f); close()
+            }
+        }
+    }
+
+    val BookmarkFilled: ImageVector by lazy {
+        icon("BookmarkFilled") {
+            path(fill = stroke, pathFillType = PathFillType.NonZero) {
+                moveTo(6f, 4f); lineTo(18f, 4f); lineTo(18f, 20f); lineTo(12f, 15.5f); lineTo(6f, 20f); close()
+            }
+        }
+    }
 }

@@ -10,7 +10,7 @@
 
 ## Overview
 - **Priority:** P1 (Third runnable screen — `DayDetailDestination`)
-- **Status:** Pending
+- **Status:** Completed (`detekt` 0 issues, `:shared:testAndroidHostTest` 63/63 pass including `FullAlmanacTest` & `DayDetailViewModelTest`, `:androidApp:assembleDebug` BUILD SUCCESSFUL)
 - **Complexity:** L
 - **Blocked By:** Phase 03
 - **Blocks:** Phase 05
@@ -25,9 +25,9 @@
 - **Design Spec:** Verify/refine `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\03-day-detail.md` (sticky `‹ DD/MM/YYYY ›` stepper bar, Dual Hero card, 4-Pillar Nạp Âm + Xung Hợp + Hỷ/Tài Thần, 6 vs 12 Hours + Lục Nhâm grid, Trực & Nhị Thập Bát Tú, Cát/Hung Tinh 2-col card, Holiday pin + local note summary).
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-03-day-detail.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) with live `‹ / ›` date stepping, 6 vs 12 hour toggle, expandable Nhị Thập Bát Tú commentary, expandable Cát/Hung Tinh lists, and 3 theme presets.
 - **Design Sign-Off Checklist:**
-  - [ ] Line height `>= 1.4x` on Vietnamese classical Almanac poetry (`nhi_thap_bat_tu.json`).
-  - [ ] Custom vector `MoonPhaseGlyph` replaces all Unicode moon emojis.
-  - [ ] Sticky stepper buttons & `"Xem tất cả"` toggles meet `>= 48dp` height.
+  - [x] Line height `>= 1.4x` on Vietnamese classical Almanac poetry (`nhi_thap_bat_tu.json`).
+  - [x] Custom vector `MoonPhaseGlyph` replaces all Unicode moon emojis.
+  - [x] Sticky stepper buttons & `"Xem tất cả"` toggles meet `>= 48dp` height.
 
 ## Requirements
 ### Functional
@@ -81,10 +81,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-03-day-detail.html`); refine `pages/03-day-detail.md` only if edge cases arise during coding
-- [ ] Implement `NapAm`, `MoonPhase`, `LucNham`, `DirectionsAndClash`, and full `LunarAlmanac`
-- [ ] Pass `FullAlmanacTest` (60 Nạp Âm pairs, 28 Mansion weekday invariant, 6 Lục Nhâm, stars dedup)
-- [ ] Implement `MoonPhaseGlyph`, `AlmanacCards`, `DayDetailViewModel`, `DayDetailScreen`
-- [ ] Wire `DayDetailDestination` live and pass `DayDetailViewModelTest` + `:androidApp:assembleDebug`
+- [x] Implement `NapAm`, `MoonPhase`, `LucNham`, `DirectionsAndClash`, and full `LunarAlmanac`
+- [x] Pass `FullAlmanacTest` (60 Nạp Âm pairs, 28 Mansion weekday invariant, 6 Lục Nhâm, stars dedup)
+- [x] Implement `MoonPhaseGlyph`, `AlmanacCards`, `DayDetailViewModel`, `DayDetailScreen`
+- [x] Wire `DayDetailDestination` live and pass `DayDetailViewModelTest` + `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `.\gradlew.bat :shared:testDebugUnitTest` passes `FullAlmanacTest` and `DayDetailViewModelTest` (stepping bounds `1900-01-01..2199-12-31`, toggles, holiday pin).

@@ -19,6 +19,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
+import app.lichvannien.core.lunar.IsoDate
+import app.lichvannien.ui.detail.DayDetailScreen
+import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.layout.LocalAutoLayout
 import app.lichvannien.ui.month.MonthScreen
 import app.lichvannien.ui.month.MonthViewModel
@@ -30,10 +33,24 @@ import app.lichvannien.ui.today.TodayViewModel
 fun LichVanNienNavHost(
     todayViewModel: TodayViewModel,
     monthViewModel: MonthViewModel,
+    dayDetailViewModel: DayDetailViewModel,
     dateJumpState: DateJumpState,
     modifier: Modifier = Modifier,
 ) {
     var selectedTab by rememberSaveable { mutableStateOf(TopDestination.Today) }
+    var dayDetailIso by rememberSaveable { mutableStateOf<String?>(null) }
+
+    val activeDetailIso = dayDetailIso
+    if (activeDetailIso != null) {
+        val targetDate = IsoDate.parseIsoOrNull(activeDetailIso) ?: IsoDate.todayInVietnam()
+        DayDetailScreen(
+            initialDate = targetDate,
+            viewModel = dayDetailViewModel,
+            onBack = { dayDetailIso = null },
+            modifier = modifier,
+        )
+        return
+    }
 
     AdaptiveNavChrome(
         selectedTab = selectedTab,
@@ -44,14 +61,16 @@ fun LichVanNienNavHost(
             TopDestination.Today -> TodayScreen(
                 viewModel = todayViewModel,
                 dateJumpState = dateJumpState,
+                onOpenDayDetail = { targetDate ->
+                    dayDetailIso = targetDate.formatIso()
+                },
             )
 
             TopDestination.Month -> MonthScreen(
                 viewModel = monthViewModel,
                 dateJumpState = dateJumpState,
-                onJumpToTodayTab = { targetDate ->
-                    dateJumpState.requestJump(targetDate)
-                    selectedTab = TopDestination.Today
+                onOpenDayDetail = { targetDate ->
+                    dayDetailIso = targetDate.formatIso()
                 },
             )
 

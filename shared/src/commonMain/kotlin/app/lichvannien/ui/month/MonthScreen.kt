@@ -56,7 +56,7 @@ import kotlinx.coroutines.launch
 fun MonthScreen(
     viewModel: MonthViewModel,
     dateJumpState: DateJumpState,
-    onJumpToTodayTab: (IsoDate) -> Unit,
+    onOpenDayDetail: (IsoDate) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -144,7 +144,7 @@ fun MonthScreen(
         val panelBlock: @Composable (Modifier) -> Unit = { mod ->
             DayEventsPanel(
                 panel = uiState.selectedDayPanel,
-                onOpenDayDetail = { onJumpToTodayTab(uiState.selectedDate) },
+                onOpenDayDetail = { onOpenDayDetail(uiState.selectedDate) },
                 onAddEvent = {
                     viewModel.showNotice("Tạo & quản lý sự kiện cá nhân sẽ mở ở Phase 13.")
                 },
