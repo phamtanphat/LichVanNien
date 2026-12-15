@@ -21,6 +21,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
 import app.lichvannien.ui.common.LichIcons
 import app.lichvannien.ui.layout.LocalAutoLayout
 import app.lichvannien.ui.theme.LocalLichTheme
@@ -44,6 +46,7 @@ fun TodayToolsSheet(
     onSelectTheme: (String) -> Unit,
     onJumpToday: () -> Unit,
     onOpenConverter: () -> Unit = {},
+    onOpenHolidays: () -> Unit = {},
     onDismiss: () -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
@@ -119,67 +122,74 @@ fun TodayToolsSheet(
                 }
             }
 
-            Surface(
-                shape = RoundedCornerShape(layout.cardCornerRadius),
-                color = colors.paperShade.copy(alpha = 0.7f),
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .defaultMinSize(minHeight = layout.minTouchTarget)
-                    .clickable {
-                        onDismiss()
-                        onOpenConverter()
-                    },
-            ) {
-                Row(
-                    modifier = Modifier.padding(horizontal = layout.spaceLg, vertical = layout.spaceMd),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(layout.dp(10f)),
-                ) {
-                    Icon(
-                        imageVector = LichIcons.SwapHoriz,
-                        contentDescription = null,
-                        tint = colors.vermilion,
-                        modifier = Modifier.size(layout.dp(18f)),
-                    )
-                    Text(
-                        text = "Đổi ngày Dương – Âm & Tính ngày",
-                        style = MaterialTheme.typography.titleSmall,
-                        color = colors.ink,
-                    )
-                }
-            }
+            ToolsSheetActionRow(
+                icon = LichIcons.SwapHoriz,
+                iconTint = colors.vermilion,
+                label = "Đổi ngày Dương – Âm & Tính ngày",
+                onClick = {
+                    onDismiss()
+                    onOpenConverter()
+                },
+            )
 
-            Surface(
-                shape = RoundedCornerShape(layout.cardCornerRadius),
-                color = colors.paperShade.copy(alpha = 0.7f),
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .defaultMinSize(minHeight = layout.minTouchTarget)
-                    .clickable {
-                        onJumpToday()
-                        onDismiss()
-                    },
-            ) {
-                Row(
-                    modifier = Modifier.padding(horizontal = layout.spaceLg, vertical = layout.spaceMd),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(layout.dp(10f)),
-                ) {
-                    Icon(
-                        imageVector = LichIcons.CalendarToday,
-                        contentDescription = null,
-                        tint = colors.ink,
-                        modifier = Modifier.size(layout.dp(18f)),
-                    )
-                    Text(
-                        text = "Về ngày Hôm nay",
-                        style = MaterialTheme.typography.titleSmall,
-                        color = colors.ink,
-                    )
-                }
-            }
+            ToolsSheetActionRow(
+                icon = LichIcons.Bookmark,
+                iconTint = colors.vermilion,
+                label = "Ngày lễ & Đếm ngược",
+                onClick = {
+                    onDismiss()
+                    onOpenHolidays()
+                },
+            )
+
+            ToolsSheetActionRow(
+                icon = LichIcons.CalendarToday,
+                iconTint = colors.ink,
+                label = "Về ngày Hôm nay",
+                onClick = {
+                    onJumpToday()
+                    onDismiss()
+                },
+            )
 
             Spacer(Modifier.height(layout.spaceLg))
+        }
+    }
+}
+
+@Composable
+private fun ToolsSheetActionRow(
+    icon: ImageVector,
+    iconTint: Color,
+    label: String,
+    onClick: () -> Unit,
+) {
+    val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
+    Surface(
+        shape = RoundedCornerShape(layout.cardCornerRadius),
+        color = colors.paperShade.copy(alpha = 0.7f),
+        modifier = Modifier
+            .fillMaxWidth()
+            .defaultMinSize(minHeight = layout.minTouchTarget)
+            .clickable(onClick = onClick),
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = layout.spaceLg, vertical = layout.spaceMd),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(layout.dp(10f)),
+        ) {
+            Icon(
+                imageVector = icon,
+                contentDescription = null,
+                tint = iconTint,
+                modifier = Modifier.size(layout.dp(18f)),
+            )
+            Text(
+                text = label,
+                style = MaterialTheme.typography.titleSmall,
+                color = colors.ink,
+            )
         }
     }
 }

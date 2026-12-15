@@ -12,6 +12,7 @@ import app.lichvannien.data.staticdata.ResourceByteReader
 import app.lichvannien.data.staticdata.StaticContentRepository
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
+import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
 import app.lichvannien.ui.settings.SettingsViewModel
@@ -54,6 +55,12 @@ val appModule: Module = module {
             settingsRepository = get(),
             themeRepository = get(),
             staticContent = get(),
+        )
+    }
+    viewModel {
+        HolidaysViewModel(
+            staticContent = get(),
+            settingsRepository = get(),
         )
     }
 }
