@@ -20,6 +20,9 @@ concurrency:
   group: release-build-${{ github.ref }}
   cancel-in-progress: false
 
+permissions:
+  contents: write
+
 jobs:
   build-android:
     name: Android APK
@@ -169,3 +172,103 @@ jobs:
             ${{ runner.temp }}/out/LichVanNien-ios-unsigned.ipa
             ${{ runner.temp }}/out/LichVanNien-ios-app.zip
           retention-days: 14
+
+  publish-release:
+    name: GitHub Release & QR
+    needs: [build-android, build-ios]
+    if: ${{ always() && needs.build-android.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Download Android APK artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: LichVanNien-android-apk
+          path: dist/android
+
+      - name: Download iOS IPA & APP artifacts
+        if: ${{ needs.build-ios.result == 'success' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: LichVanNien-ios-ipa-and-app
+          path: dist/ios
+
+      - name: Publish rolling GitHub Release & QR codes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IOS_RESULT: ${{ needs.build-ios.result }}
+          COMMIT_SHA: ${{ github.sha }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+        run: |
+          set -euo pipefail
+          TAG="latest-build"
+          ASSETS_DIR="$RUNNER_TEMP/release-assets"
+          mkdir -p "$ASSETS_DIR"
+
+          cp dist/android/androidApp-debug.apk "$ASSETS_DIR/LichVanNien-android-debug.apk"
+          FILES=("$ASSETS_DIR/LichVanNien-android-debug.apk")
+
+          HAS_IOS=false
+          if [ "$IOS_RESULT" = "success" ] && [ -f dist/ios/LichVanNien-ios-unsigned.ipa ]; then
+            cp dist/ios/LichVanNien-ios-unsigned.ipa "$ASSETS_DIR/LichVanNien-ios-unsigned.ipa"
+            FILES+=("$ASSETS_DIR/LichVanNien-ios-unsigned.ipa")
+            if [ -f dist/ios/LichVanNien-ios-app.zip ]; then
+              cp dist/ios/LichVanNien-ios-app.zip "$ASSETS_DIR/LichVanNien-ios-app.zip"
+              FILES+=("$ASSETS_DIR/LichVanNien-ios-app.zip")
+            fi
+            HAS_IOS=true
+          fi
+
+          BASE_URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}"
+          RELEASE_URL="https://github.com/${GITHUB_REPOSITORY}/releases/tag/${TAG}"
+          APK_URL="${BASE_URL}/LichVanNien-android-debug.apk"
+          IPA_URL="${BASE_URL}/LichVanNien-ios-unsigned.ipa"
+
+          urlencode() {
+            python3 -c "import urllib.parse, sys; print(urllib.parse.quote(sys.argv[1], safe=''))" "$1"
+          }
+
+          APK_QR="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=$(urlencode "$APK_URL")"
+          IPA_QR="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=$(urlencode "$IPA_URL")"
+          SHORT_SHA="${COMMIT_SHA:0:7}"
+
+          NOTES_FILE="$RUNNER_TEMP/release-notes.md"
+          {
+            echo "## Lich Van Nien — Latest Build (\`${SHORT_SHA}\`)"
+            if [ -n "${COMMIT_MSG:-}" ]; then
+              echo ""
+              echo "> ${COMMIT_MSG%%$'\n'*}"
+            fi
+            echo ""
+            echo "### Android APK"
+            echo "- Direct download: [LichVanNien-android-debug.apk](${APK_URL})"
+            echo ""
+            echo "![Android APK QR](${APK_QR})"
+            if [ "$HAS_IOS" = "true" ]; then
+              echo ""
+              echo "### iOS / iPadOS (Unsigned IPA)"
+              echo "- Direct download: [LichVanNien-ios-unsigned.ipa](${IPA_URL}) (install via Sideloadly / AltStore / SideStore / TrollStore)"
+              echo ""
+              echo "![iOS IPA QR](${IPA_QR})"
+            fi
+            echo ""
+            echo "_Release page: ${RELEASE_URL}_"
+          } > "$NOTES_FILE"
+
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${FILES[@]}" --clobber --repo "$GITHUB_REPOSITORY"
+            gh release edit "$TAG" \
+              --title "Latest Build (${SHORT_SHA})" \
+              --notes-file "$NOTES_FILE" \
+              --prerelease \
+              --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$TAG" "${FILES[@]}" \
+              --title "Latest Build (${SHORT_SHA})" \
+              --notes-file "$NOTES_FILE" \
+              --target "$COMMIT_SHA" \
+              --prerelease \
+              --repo "$GITHUB_REPOSITORY"
+          fi
+
+          cat "$NOTES_FILE" >> "$GITHUB_STEP_SUMMARY"
