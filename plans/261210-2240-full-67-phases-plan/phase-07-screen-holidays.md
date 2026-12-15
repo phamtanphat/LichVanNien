@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P1
-- **Status:** Pending
+- **Status:** Completed (`detekt` 0 issues, `:shared:testAndroidHostTest` 78/78 pass including `YearHolidaysTest`, `HolidaysViewModelTest`, `DesignSystemAuditTest`, `:androidApp:assembleDebug` BUILD SUCCESSFUL)
 - **Complexity:** S
 - **Blocked By:** Phase 06
 - **Blocks:** Phase 11
@@ -27,9 +27,9 @@
 - **Design Spec:** Author `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\06-holidays.md`.
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-06-holidays.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) featuring: Year switcher (`‹ 2026 ›`), filter chips (`Tất cả`, `Lễ Âm lịch`, `Lễ Dương lịch`, `Đã ghim`), live `Còn N ngày` / `Hôm nay` vermilion countdown pills, pin toggle, and tap-through preview card.
 - **Design Sign-Off Checklist:**
-  - [ ] Countdown numerals use `tabular-nums` (`tnum`) and meet `>= 4.5:1` contrast.
-  - [ ] Pin star/bookmark vector button meets `48×48dp` hit target with zero emoji icons.
-  - [ ] Handles *Giao Thừa* (`29/12 Âm` vs `30/12 Âm`) label clearly on short twelfth lunar months.
+  - [x] Countdown numerals use `tabular-nums` (`tnum`) and meet `>= 4.5:1` contrast.
+  - [x] Pin star/bookmark vector button meets `48×48dp` hit target with zero emoji icons.
+  - [x] Handles *Giao Thừa* (`29/12 Âm` vs `30/12 Âm`) label clearly on short twelfth lunar months.
 
 ## Requirements
 ### Functional
@@ -73,10 +73,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-06-holidays.html`); refine `pages/06-holidays.md` only if edge cases arise during coding
-- [ ] Implement `YearHolidays` solver and pass `YearHolidaysTest` (74 holidays + Giao Thừa edge case)
-- [ ] Implement `HolidaysViewModel` and `HolidaysScreen` with pin persistence
-- [ ] Wire `HolidaysDestination` into `LichVanNienNavHost` and `TodayToolsSheet`
-- [ ] Pass `HolidaysViewModelTest` and `:androidApp:assembleDebug`
+- [x] Implement `YearHolidays` solver and pass `YearHolidaysTest` (74 holidays + Giao Thừa edge case)
+- [x] Implement `HolidaysViewModel` and `HolidaysScreen` with pin persistence
+- [x] Wire `HolidaysDestination` into `LichVanNienNavHost` and `TodayToolsSheet`
+- [x] Pass `HolidaysViewModelTest` and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `YearHolidaysTest` and `HolidaysViewModelTest`.

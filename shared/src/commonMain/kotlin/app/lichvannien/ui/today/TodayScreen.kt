@@ -48,6 +48,7 @@ fun TodayScreen(
     dateJumpState: DateJumpState,
     onOpenDayDetail: (IsoDate) -> Unit = {},
     onOpenConverter: (IsoDate) -> Unit = {},
+    onOpenHolidays: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -198,6 +199,7 @@ fun TodayScreen(
             viewModel.jumpToToday()
         },
         onOpenConverter = { onOpenConverter(uiState.selectedDate) },
+        onOpenHolidays = onOpenHolidays,
     )
 }
 
@@ -207,6 +209,7 @@ private fun TodayDialogs(
     viewModel: TodayViewModel,
     onJumpToday: () -> Unit,
     onOpenConverter: () -> Unit,
+    onOpenHolidays: () -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
     if (uiState.isToolsSheetOpen) {
@@ -215,6 +218,7 @@ private fun TodayDialogs(
             onSelectTheme = viewModel::selectThemePreset,
             onJumpToday = onJumpToday,
             onOpenConverter = onOpenConverter,
+            onOpenHolidays = onOpenHolidays,
             onDismiss = viewModel::dismissToolsSheet,
         )
     }

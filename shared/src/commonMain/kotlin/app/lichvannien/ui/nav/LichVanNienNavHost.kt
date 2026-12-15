@@ -24,6 +24,8 @@ import app.lichvannien.ui.convert.ConvertScreen
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailScreen
 import app.lichvannien.ui.detail.DayDetailViewModel
+import app.lichvannien.ui.holidays.HolidaysScreen
+import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.layout.LocalAutoLayout
 import app.lichvannien.ui.month.MonthScreen
 import app.lichvannien.ui.month.MonthViewModel
@@ -40,6 +42,7 @@ fun LichVanNienNavHost(
     dayDetailViewModel: DayDetailViewModel,
     convertViewModel: ConvertViewModel,
     settingsViewModel: SettingsViewModel,
+    holidaysViewModel: HolidaysViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     modifier: Modifier = Modifier,
@@ -48,6 +51,19 @@ fun LichVanNienNavHost(
     var dayDetailIso by rememberSaveable { mutableStateOf<String?>(null) }
     var convertInitialIso by rememberSaveable {
         mutableStateOf(if (initialLaunchConvert) IsoDate.todayInVietnam().formatIso() else null)
+    }
+    var isHolidaysOpen by rememberSaveable { mutableStateOf(false) }
+
+    val activeDetailIso = dayDetailIso
+    if (activeDetailIso != null) {
+        val targetDate = IsoDate.parseIsoOrNull(activeDetailIso) ?: IsoDate.todayInVietnam()
+        DayDetailScreen(
+            initialDate = targetDate,
+            viewModel = dayDetailViewModel,
+            onBack = { dayDetailIso = null },
+            modifier = modifier,
+        )
+        return
     }
 
     val activeConvertIso = convertInitialIso
@@ -71,13 +87,13 @@ fun LichVanNienNavHost(
         return
     }
 
-    val activeDetailIso = dayDetailIso
-    if (activeDetailIso != null) {
-        val targetDate = IsoDate.parseIsoOrNull(activeDetailIso) ?: IsoDate.todayInVietnam()
-        DayDetailScreen(
-            initialDate = targetDate,
-            viewModel = dayDetailViewModel,
-            onBack = { dayDetailIso = null },
+    if (isHolidaysOpen) {
+        HolidaysScreen(
+            viewModel = holidaysViewModel,
+            onBack = { isHolidaysOpen = false },
+            onOpenDayDetail = { target ->
+                dayDetailIso = target.formatIso()
+            },
             modifier = modifier,
         )
         return
@@ -98,6 +114,7 @@ fun LichVanNienNavHost(
                 onOpenConverter = { targetDate ->
                     convertInitialIso = targetDate.formatIso()
                 },
+                onOpenHolidays = { isHolidaysOpen = true },
             )
 
             TopDestination.Month -> MonthScreen(
