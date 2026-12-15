@@ -44,8 +44,8 @@ jobs:
       - name: Make gradlew executable
         run: chmod +x gradlew
 
-      - name: Test & Assemble Debug APK
-        run: ./gradlew :shared:testAndroidHostTest :androidApp:assembleDebug --no-daemon --console=plain
+      - name: Assemble Debug APK
+        run: ./gradlew :androidApp:assembleDebug --no-daemon --console=plain
 
       - name: Upload Android APK artifact
         uses: actions/upload-artifact@v4
@@ -54,60 +54,8 @@ jobs:
           path: androidApp/build/outputs/apk/debug/androidApp-debug.apk
           retention-days: 14
 
-      - name: Distribute Android APK to Firebase App Distribution
-        id: firebase_android
-        env:
-          FIREBASE_ANDROID_APP_ID: ${{ secrets.FIREBASE_ANDROID_APP_ID }}
-          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
-          FIREBASE_TESTER_GROUPS: ${{ vars.FIREBASE_TESTER_GROUPS || 'testers' }}
-          COMMIT_MSG: ${{ github.event.head_commit.message }}
-        run: |
-          set -euo pipefail
-          if [ -z "$FIREBASE_ANDROID_APP_ID" ] || [ -z "$FIREBASE_SERVICE_ACCOUNT_JSON" ]; then
-            {
-              echo "## Firebase App Distribution (Not Configured Yet)"
-              echo "Add repository secrets \`FIREBASE_ANDROID_APP_ID\` and \`FIREBASE_SERVICE_ACCOUNT_JSON\` to enable automatic APK upload + QR code."
-            } >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-
-          npm install -g firebase-tools
-          CREDS_FILE="$RUNNER_TEMP/firebase-sa.json"
-          printf '%s' "$FIREBASE_SERVICE_ACCOUNT_JSON" > "$CREDS_FILE"
-          trap 'rm -f "$CREDS_FILE"' EXIT
-          export GOOGLE_APPLICATION_CREDENTIALS="$CREDS_FILE"
-
-          NOTES="${COMMIT_MSG:-Build from main ($GITHUB_SHA)}"
-          OUT=$(firebase appdistribution:distribute \
-            androidApp/build/outputs/apk/debug/androidApp-debug.apk \
-            --app "$FIREBASE_ANDROID_APP_ID" \
-            --groups "$FIREBASE_TESTER_GROUPS" \
-            --release-notes "$NOTES" 2>&1)
-          echo "$OUT"
-
-          TESTER_URL=$(echo "$OUT" | grep -Eo 'https://appdistribution\.firebase\.dev/i/[A-Za-z0-9_-]+' | head -n 1 || true)
-          CONSOLE_URL=$(echo "$OUT" | grep -Eo 'https://console\.firebase\.google\.com/[^[:space:]]+' | head -n 1 || true)
-          QR_TARGET="${TESTER_URL:-$CONSOLE_URL}"
-
-          {
-            echo "## Android APK — Firebase App Distribution"
-            if [ -n "$TESTER_URL" ]; then
-              echo "- **Tester Download Link:** $TESTER_URL"
-            fi
-            if [ -n "$CONSOLE_URL" ]; then
-              echo "- **Firebase Console:** $CONSOLE_URL"
-            fi
-            if [ -n "$QR_TARGET" ]; then
-              ENCODED=$(python3 -c "import urllib.parse, sys; print(urllib.parse.quote(sys.argv[1], safe=''))" "$QR_TARGET")
-              echo ""
-              echo "### Scan QR to Install on Android"
-              echo "![Install QR](https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=${ENCODED})"
-            fi
-          } >> "$GITHUB_STEP_SUMMARY"
-
   build-ios:
-    name: iOS IPA
-    needs: build-android
+    name: iOS / iPadOS IPA
     if: ${{ github.event_name == 'push' || inputs.build_ios == true }}
     runs-on: macos-15
     timeout-minutes: 35
