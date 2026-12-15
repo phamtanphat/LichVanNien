@@ -13,6 +13,7 @@ import app.lichvannien.data.staticdata.StaticContentRepository
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
+import app.lichvannien.ui.hours.HoursViewModel
 import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
 import app.lichvannien.ui.settings.SettingsViewModel
@@ -63,6 +64,7 @@ val appModule: Module = module {
             settingsRepository = get(),
         )
     }
+    viewModel { HoursViewModel() }
 }
 
 fun initKoin(appDeclaration: KoinAppDeclaration = {}) {

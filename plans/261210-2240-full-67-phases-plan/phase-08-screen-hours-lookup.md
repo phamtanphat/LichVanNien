@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed (`detekt` 0 issues, `:shared:testAndroidHostTest` 81/81 pass including `NextGoodHourTest`, `HoursViewModelTest`, `DesignSystemAuditTest`, `:androidApp:assembleDebug` BUILD SUCCESSFUL)
 - **Complexity:** S
 - **Blocked By:** Phase 06
 - **Blocks:** Phase 11
@@ -26,8 +26,8 @@
 - **Design Spec:** Author `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\07-hours-lookup.md`.
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-07-hours-lookup.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) featuring: Date stepper (`‹ DD/MM/YYYY ›`), filter toggle (`Tất cả 12 giờ` vs `Chỉ 6 Giờ Hoàng Đạo`), active current-hour highlight banner (`Giờ hiện tại` + `Giờ tốt kế tiếp`), Lục Nhâm badge per slot, and `23:00` *Giờ Tý* explainer card.
 - **Design Sign-Off Checklist:**
-  - [ ] Time ranges (`23:00–01:00`) use `tabular-nums` and never wrap awkwardly on `360dp` width.
-  - [ ] Hoàng Đạo vs Hắc Đạo uses text badge + icon shape, never color alone.
+  - [x] Time ranges (`23:00–01:00`) use `tabular-nums` and never wrap awkwardly on `360dp` width.
+  - [x] Hoàng Đạo vs Hắc Đạo uses text badge + icon shape, never color alone.
 
 ## Requirements
 ### Functional
@@ -70,9 +70,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-07-hours-lookup.html`); refine `pages/07-hours-lookup.md` only if edge cases arise during coding
-- [ ] Implement `NextGoodHour` and `GioChap` with cross-midnight UTC+7 unit tests
-- [ ] Implement `HoursViewModel` and `HoursScreen`
-- [ ] Wire `HoursDestination` and pass `:shared:testDebugUnitTest` + `:androidApp:assembleDebug`
+- [x] Implement `NextGoodHour` and `GioChap` with cross-midnight UTC+7 unit tests
+- [x] Implement `HoursViewModel` and `HoursScreen`
+- [x] Wire `HoursDestination` and pass `:shared:testDebugUnitTest` + `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `NextGoodHourTest` (including `22:30` and `23:15` boundary cases) and `HoursViewModelTest`.

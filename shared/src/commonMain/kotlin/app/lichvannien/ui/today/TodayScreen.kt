@@ -49,6 +49,7 @@ fun TodayScreen(
     onOpenDayDetail: (IsoDate) -> Unit = {},
     onOpenConverter: (IsoDate) -> Unit = {},
     onOpenHolidays: () -> Unit = {},
+    onOpenHours: (IsoDate) -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -99,8 +100,10 @@ fun TodayScreen(
                 loadAlmanac = viewModel::loadAlmanac,
                 onBlockClick = { block ->
                     when (block.type) {
-                        "day-number", "lunar-date", "lunar-day-number", "can-chi", "solar-term", "good-hours" ->
+                        "day-number", "lunar-date", "lunar-day-number", "can-chi", "solar-term" ->
                             onOpenDayDetail(date)
+                        "good-hours" ->
+                            onOpenHours(date)
                         "month-year" ->
                             onOpenConverter(date)
                         else -> Unit
@@ -200,6 +203,7 @@ fun TodayScreen(
         },
         onOpenConverter = { onOpenConverter(uiState.selectedDate) },
         onOpenHolidays = onOpenHolidays,
+        onOpenHours = { onOpenHours(uiState.selectedDate) },
     )
 }
 
@@ -210,6 +214,7 @@ private fun TodayDialogs(
     onJumpToday: () -> Unit,
     onOpenConverter: () -> Unit,
     onOpenHolidays: () -> Unit,
+    onOpenHours: () -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
     if (uiState.isToolsSheetOpen) {
@@ -219,6 +224,7 @@ private fun TodayDialogs(
             onJumpToday = onJumpToday,
             onOpenConverter = onOpenConverter,
             onOpenHolidays = onOpenHolidays,
+            onOpenHours = onOpenHours,
             onDismiss = viewModel::dismissToolsSheet,
         )
     }
