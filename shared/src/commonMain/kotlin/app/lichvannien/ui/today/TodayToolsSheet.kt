@@ -43,6 +43,7 @@ fun TodayToolsSheet(
     activeThemeId: String,
     onSelectTheme: (String) -> Unit,
     onJumpToday: () -> Unit,
+    onOpenConverter: () -> Unit = {},
     onDismiss: () -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
@@ -115,6 +116,36 @@ fun TodayToolsSheet(
                             )
                         }
                     }
+                }
+            }
+
+            Surface(
+                shape = RoundedCornerShape(layout.cardCornerRadius),
+                color = colors.paperShade.copy(alpha = 0.7f),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .defaultMinSize(minHeight = layout.minTouchTarget)
+                    .clickable {
+                        onDismiss()
+                        onOpenConverter()
+                    },
+            ) {
+                Row(
+                    modifier = Modifier.padding(horizontal = layout.spaceLg, vertical = layout.spaceMd),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(layout.dp(10f)),
+                ) {
+                    Icon(
+                        imageVector = LichIcons.SwapHoriz,
+                        contentDescription = null,
+                        tint = colors.vermilion,
+                        modifier = Modifier.size(layout.dp(18f)),
+                    )
+                    Text(
+                        text = "Đổi ngày Dương – Âm & Tính ngày",
+                        style = MaterialTheme.typography.titleSmall,
+                        color = colors.ink,
+                    )
                 }
             }
 

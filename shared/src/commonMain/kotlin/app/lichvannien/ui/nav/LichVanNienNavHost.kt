@@ -20,6 +20,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import app.lichvannien.core.lunar.IsoDate
+import app.lichvannien.ui.convert.ConvertScreen
+import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailScreen
 import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.layout.LocalAutoLayout
@@ -34,11 +36,37 @@ fun LichVanNienNavHost(
     todayViewModel: TodayViewModel,
     monthViewModel: MonthViewModel,
     dayDetailViewModel: DayDetailViewModel,
+    convertViewModel: ConvertViewModel,
     dateJumpState: DateJumpState,
+    initialLaunchConvert: Boolean = false,
     modifier: Modifier = Modifier,
 ) {
     var selectedTab by rememberSaveable { mutableStateOf(TopDestination.Today) }
     var dayDetailIso by rememberSaveable { mutableStateOf<String?>(null) }
+    var convertInitialIso by rememberSaveable {
+        mutableStateOf(if (initialLaunchConvert) IsoDate.todayInVietnam().formatIso() else null)
+    }
+
+    val activeConvertIso = convertInitialIso
+    if (activeConvertIso != null) {
+        val targetDate = IsoDate.parseIsoOrNull(activeConvertIso) ?: IsoDate.todayInVietnam()
+        ConvertScreen(
+            initialDate = targetDate,
+            viewModel = convertViewModel,
+            onBack = { convertInitialIso = null },
+            onOpenDayDetail = { target ->
+                convertInitialIso = null
+                dayDetailIso = target.formatIso()
+            },
+            onOpenInMonth = { target ->
+                convertInitialIso = null
+                dateJumpState.requestJump(target)
+                selectedTab = TopDestination.Month
+            },
+            modifier = modifier,
+        )
+        return
+    }
 
     val activeDetailIso = dayDetailIso
     if (activeDetailIso != null) {
@@ -64,6 +92,9 @@ fun LichVanNienNavHost(
                 onOpenDayDetail = { targetDate ->
                     dayDetailIso = targetDate.formatIso()
                 },
+                onOpenConverter = { targetDate ->
+                    convertInitialIso = targetDate.formatIso()
+                },
             )
 
             TopDestination.Month -> MonthScreen(
@@ -71,6 +102,9 @@ fun LichVanNienNavHost(
                 dateJumpState = dateJumpState,
                 onOpenDayDetail = { targetDate ->
                     dayDetailIso = targetDate.formatIso()
+                },
+                onOpenConverter = { targetDate ->
+                    convertInitialIso = targetDate.formatIso()
                 },
             )
 

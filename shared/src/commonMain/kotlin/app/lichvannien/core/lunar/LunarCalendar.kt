@@ -153,4 +153,94 @@ object LunarCalendar {
         }
         return null
     }
+
+    /**
+     * Returns the leap month number (1..12) of [lunarYear], or null if [lunarYear] has no leap month.
+     */
+    fun leapMonthOfYear(
+        lunarYear: Int,
+        timeZone: Double = LunarMath.VIETNAM_TZ_HOURS,
+    ): Int? {
+        val prevA11 = LunarMath.getLunarMonth11(lunarYear - 1, timeZone)
+        val currA11 = LunarMath.getLunarMonth11(lunarYear, timeZone)
+        if (currA11 - prevA11 > 365) {
+            val leapOff = LunarMath.getLeapMonthOffset(prevA11, timeZone)
+            val month = ((leapOff - 2) % 12 + 12) % 12
+            val normalized = if (month == 0) 12 else month
+            if (normalized in 1..10) return normalized
+        }
+        val nextA11 = LunarMath.getLunarMonth11(lunarYear + 1, timeZone)
+        if (nextA11 - currA11 > 365) {
+            val leapOff = LunarMath.getLeapMonthOffset(currA11, timeZone)
+            val month = ((leapOff - 2) % 12 + 12) % 12
+            val normalized = if (month == 0) 12 else month
+            if (normalized in 11..12) return normalized
+        }
+        return null
+    }
+
+    /**
+     * Strict Solar -> Lunar conversion returning detailed validation errors instead of rolling over.
+     */
+    fun convertSolarStrict(
+        day: Int,
+        month: Int,
+        year: Int,
+        timeZone: Double = LunarMath.VIETNAM_TZ_HOURS,
+    ): ConvertResult {
+        if (year !in IsoDate.MIN_YEAR..IsoDate.MAX_YEAR) return ConvertResult.OutOfRange()
+        if (month !in 1..12 || day < 1) return ConvertResult.Invalid
+        val maxDay = daysInSolarMonth(year, month)
+        if (day > maxDay) return ConvertResult.DayTooLarge(actualDays = maxDay)
+        val solar = IsoDate(year, month, day)
+        val lunar = solarToLunar(solar, timeZone)
+        return ConvertResult.Ok(
+            solar = solar,
+            lunar = lunar,
+            jdn = solar.jdn,
+            monthLength = maxDay,
+        )
+    }
+
+    /**
+     * Strict Lunar -> Solar conversion returning detailed validation errors instead of rolling over.
+     */
+    fun convertLunarStrict(
+        day: Int,
+        month: Int,
+        year: Int,
+        isLeap: Boolean = false,
+        timeZone: Double = LunarMath.VIETNAM_TZ_HOURS,
+    ): ConvertResult {
+        if (year !in IsoDate.MIN_YEAR..IsoDate.MAX_YEAR) return ConvertResult.OutOfRange()
+        if (month !in 1..12 || day < 1) return ConvertResult.Invalid
+        val yearLeap = leapMonthOfYear(year, timeZone)
+        if (isLeap && yearLeap != month) {
+            return ConvertResult.NoSuchLeapMonth(yearLeapMonthNum = yearLeap)
+        }
+        val firstDaySolar = lunarToSolarStrict(1, month, year, isLeap, timeZone)
+            ?: return ConvertResult.Invalid
+        val actualDays = solarToLunar(firstDaySolar, timeZone).monthLength
+        val targetJdn = firstDaySolar.jdn + (day - 1)
+        return when {
+            day > actualDays -> ConvertResult.DayTooLarge(actualDays = actualDays)
+            targetJdn !in IsoDate.MIN_JDN..IsoDate.MAX_JDN -> ConvertResult.OutOfRange()
+            else -> {
+                val solar = IsoDate.fromJdn(targetJdn)
+                ConvertResult.Ok(
+                    solar = solar,
+                    lunar = solarToLunar(solar, timeZone),
+                    jdn = solar.jdn,
+                    monthLength = actualDays,
+                )
+            }
+        }
+    }
+
+    fun daysInSolarMonth(year: Int, month: Int): Int = when (month) {
+        1, 3, 5, 7, 8, 10, 12 -> 31
+        4, 6, 9, 11 -> 30
+        2 -> if ((year % 4 == 0 && year % 100 != 0) || year % 400 == 0) 29 else 28
+        else -> 0
+    }
 }

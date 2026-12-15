@@ -10,6 +10,11 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
-        setContent { LichVanNienApp() }
+        val launchConvert = intent?.action == ACTION_CONVERT
+        setContent { LichVanNienApp(initialLaunchConvert = launchConvert) }
+    }
+
+    companion object {
+        const val ACTION_CONVERT = "app.lichvannien.action.CONVERT"
     }
 }
