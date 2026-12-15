@@ -26,6 +26,8 @@ import app.lichvannien.ui.detail.DayDetailScreen
 import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.holidays.HolidaysScreen
 import app.lichvannien.ui.holidays.HolidaysViewModel
+import app.lichvannien.ui.hours.HoursScreen
+import app.lichvannien.ui.hours.HoursViewModel
 import app.lichvannien.ui.layout.LocalAutoLayout
 import app.lichvannien.ui.month.MonthScreen
 import app.lichvannien.ui.month.MonthViewModel
@@ -43,6 +45,7 @@ fun LichVanNienNavHost(
     convertViewModel: ConvertViewModel,
     settingsViewModel: SettingsViewModel,
     holidaysViewModel: HolidaysViewModel,
+    hoursViewModel: HoursViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     modifier: Modifier = Modifier,
@@ -53,6 +56,7 @@ fun LichVanNienNavHost(
         mutableStateOf(if (initialLaunchConvert) IsoDate.todayInVietnam().formatIso() else null)
     }
     var isHolidaysOpen by rememberSaveable { mutableStateOf(false) }
+    var hoursInitialIso by rememberSaveable { mutableStateOf<String?>(null) }
 
     val activeDetailIso = dayDetailIso
     if (activeDetailIso != null) {
@@ -87,6 +91,21 @@ fun LichVanNienNavHost(
         return
     }
 
+    val activeHoursIso = hoursInitialIso
+    if (activeHoursIso != null) {
+        val targetDate = IsoDate.parseIsoOrNull(activeHoursIso) ?: IsoDate.todayInVietnam()
+        HoursScreen(
+            initialDate = targetDate,
+            viewModel = hoursViewModel,
+            onBack = { hoursInitialIso = null },
+            onOpenDayDetail = { target ->
+                dayDetailIso = target.formatIso()
+            },
+            modifier = modifier,
+        )
+        return
+    }
+
     if (isHolidaysOpen) {
         HolidaysScreen(
             viewModel = holidaysViewModel,
@@ -115,6 +134,9 @@ fun LichVanNienNavHost(
                     convertInitialIso = targetDate.formatIso()
                 },
                 onOpenHolidays = { isHolidaysOpen = true },
+                onOpenHours = { targetDate ->
+                    hoursInitialIso = targetDate.formatIso()
+                },
             )
 
             TopDestination.Month -> MonthScreen(

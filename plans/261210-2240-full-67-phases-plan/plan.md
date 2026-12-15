@@ -36,7 +36,7 @@ Unified technical plan for **Lich Van Nien** (Kotlin Multiplatform + Compose Mul
 | 5 | [Screen 04 — Lunar-Solar Converter & Date Math](./phase-05-screen-converter.md) | Completed |
 | 6 | [Screen 05 — Settings Tab & 49-Theme Switcher](./phase-06-screen-settings-and-qa.md) | Completed |
 | 7 | [Screen 06 — Holidays & Countdowns](./phase-07-screen-holidays.md) | Completed |
-| 8 | [Screen 07 — Auspicious Hours Lookup](./phase-08-screen-hours-lookup.md) | Pending |
+| 8 | [Screen 07 — Auspicious Hours Lookup](./phase-08-screen-hours-lookup.md) | Completed |
 | 9 | [Screen 08 — Dual-Calendar Week View](./phase-09-screen-week.md) | Pending |
 | 10 | [Screen 09 — 12-Month Year Overview](./phase-10-screen-year.md) | Pending |
 | 11 | [Screen 10 — Tools Hub & Frequent Tools](./phase-11-screen-tools-hub.md) | Pending |
