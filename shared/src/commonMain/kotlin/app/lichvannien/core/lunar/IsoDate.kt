@@ -1,8 +1,10 @@
 package app.lichvannien.core.lunar
 
-import kotlinx.datetime.Clock
 import kotlinx.datetime.TimeZone
+import kotlinx.datetime.number
 import kotlinx.datetime.toLocalDateTime
+import kotlin.time.Clock
+import kotlin.time.ExperimentalTime
 
 /**
  * Immutable Gregorian calendar date supporting the full 1900..2199 perpetual calendar window (109,573 days).
@@ -74,9 +76,10 @@ data class IsoDate(
         fun fromPagerIndex(index: Int): IsoDate =
             LunarMath.jdToDate(MIN_JDN + index.coerceIn(0, TOTAL_DAYS - 1))
 
-        fun todayInVietnam(clock: Clock = Clock.System): IsoDate {
-            val local = clock.now().toLocalDateTime(VIETNAM_TIME_ZONE).date
-            return IsoDate(local.year, local.monthNumber, local.dayOfMonth)
+        @OptIn(ExperimentalTime::class)
+        fun todayInVietnam(): IsoDate {
+            val local = Clock.System.now().toLocalDateTime(VIETNAM_TIME_ZONE).date
+            return IsoDate(local.year, local.month.number, local.day)
         }
     }
 }

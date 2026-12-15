@@ -3,11 +3,13 @@ package app.lichvannien.data.db
 import app.lichvannien.core.lunar.IsoDate
 import app.lichvannien.core.lunar.LunarDate
 import app.lichvannien.db.LichVanNienDb
-import kotlinx.datetime.Instant
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.atStartOfDayIn
+import kotlinx.datetime.number
 import kotlinx.datetime.toLocalDateTime
+import kotlin.time.ExperimentalTime
+import kotlin.time.Instant
 
 enum class UserItemKind {
     EVENT,
@@ -169,16 +171,18 @@ class DayUserItemsRepository(
     companion object {
         private val VN_TZ: TimeZone = TimeZone.of("Asia/Ho_Chi_Minh")
 
+        @OptIn(ExperimentalTime::class)
         fun startOfDayUtcMillis(date: IsoDate): Long =
             LocalDate(date.year, date.month, date.day)
                 .atStartOfDayIn(VN_TZ)
                 .toEpochMilliseconds()
 
+        @OptIn(ExperimentalTime::class)
         private fun utcMillisToIsoDate(epochMillis: Long): String {
             val ldt = Instant.fromEpochMilliseconds(epochMillis).toLocalDateTime(VN_TZ)
             val y = ldt.year.toString().padStart(4, '0')
-            val m = ldt.monthNumber.toString().padStart(2, '0')
-            val d = ldt.dayOfMonth.toString().padStart(2, '0')
+            val m = ldt.month.number.toString().padStart(2, '0')
+            val d = ldt.day.toString().padStart(2, '0')
             return "$y-$m-$d"
         }
     }
