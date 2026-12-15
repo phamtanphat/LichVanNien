@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="convert"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_convert_short"
+        android:shortcutLongLabel="@string/shortcut_convert_long">
+        <intent
+            android:action="app.lichvannien.action.CONVERT"
+            android:targetPackage="app.lichvannien"
+            android:targetClass="app.lichvannien.android.MainActivity" />
+    </shortcut>
+</shortcuts>

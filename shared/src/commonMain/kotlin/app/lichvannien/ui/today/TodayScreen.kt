@@ -47,6 +47,7 @@ fun TodayScreen(
     viewModel: TodayViewModel,
     dateJumpState: DateJumpState,
     onOpenDayDetail: (IsoDate) -> Unit = {},
+    onOpenConverter: (IsoDate) -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -100,7 +101,7 @@ fun TodayScreen(
                         "day-number", "lunar-date", "lunar-day-number", "can-chi", "solar-term", "good-hours" ->
                             onOpenDayDetail(date)
                         "month-year" ->
-                            viewModel.showNotice("Chọn ngày nhanh sẽ mở ở Phase 05.")
+                            onOpenConverter(date)
                         else -> Unit
                     }
                 },
@@ -196,6 +197,7 @@ fun TodayScreen(
             scope.launch { pagerState.animateScrollToPage(todayPage) }
             viewModel.jumpToToday()
         },
+        onOpenConverter = { onOpenConverter(uiState.selectedDate) },
     )
 }
 
@@ -204,6 +206,7 @@ private fun TodayDialogs(
     uiState: TodayUiState,
     viewModel: TodayViewModel,
     onJumpToday: () -> Unit,
+    onOpenConverter: () -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
     if (uiState.isToolsSheetOpen) {
@@ -211,6 +214,7 @@ private fun TodayDialogs(
             activeThemeId = uiState.activeThemeId,
             onSelectTheme = viewModel::selectThemePreset,
             onJumpToday = onJumpToday,
+            onOpenConverter = onOpenConverter,
             onDismiss = viewModel::dismissToolsSheet,
         )
     }

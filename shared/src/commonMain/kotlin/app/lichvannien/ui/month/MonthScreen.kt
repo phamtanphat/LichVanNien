@@ -57,6 +57,7 @@ fun MonthScreen(
     viewModel: MonthViewModel,
     dateJumpState: DateJumpState,
     onOpenDayDetail: (IsoDate) -> Unit,
+    onOpenConverter: (IsoDate) -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -116,9 +117,7 @@ fun MonthScreen(
                 scope.launch { pagerState.animateScrollToPage(next) }
             },
             onJumpToday = viewModel::jumpToToday,
-            onOpenConverter = {
-                viewModel.showNotice("Công cụ Đổi ngày Dương – Âm sẽ mở ở Phase 05.")
-            },
+            onOpenConverter = { onOpenConverter(uiState.selectedDate) },
         )
 
         val pagerBlock: @Composable (Modifier) -> Unit = { mod ->

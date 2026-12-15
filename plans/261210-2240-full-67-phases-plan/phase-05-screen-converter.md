@@ -10,7 +10,7 @@
 
 ## Overview
 - **Priority:** P1 (Fourth runnable screen — `ConvertDestination`)
-- **Status:** Pending
+- **Status:** Completed (`detekt` 0 issues, `:shared:testAndroidHostTest` 72/72 pass including `ConvertResultValidationTest`, `DateDistanceAndSexagenaryTest`, `ConvertViewModelTest`, `:androidApp:assembleDebug` BUILD SUCCESSFUL)
 - **Complexity:** M
 - **Blocked By:** Phase 04
 - **Blocks:** Phase 06
@@ -25,8 +25,8 @@
 - **Design Spec:** Verify/refine `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\04-convert.md` (3-mode pill switcher, `⇅` swap header, 3-column `Ngày · Tháng · Năm` steppers, conditional `Tháng nhuận` switch + live hint, inline `seal` validation banner with 1-tap fix, live result card with 2 CTAs).
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-04-convert.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) testing all 3 modes (`Âm ↔ Dương`, `Khoảng cách` with `+49/+100`, `Đồng Can Chi`), leap-month hints (`2025` vs `2026`), and error presets (`DayTooLarge`, `NoSuchLeapMonth`, `OutOfRange`).
 - **Design Sign-Off Checklist:**
-  - [ ] All steppers, swap button, segmented tabs, and 1-tap fix buttons meet `>= 48×48dp`.
-  - [ ] Validation errors appear inline right below inputs with accessible `role="alert"` / live region semantics.
+  - [x] All steppers, swap button, segmented tabs, and 1-tap fix buttons meet `>= 48×48dp`.
+  - [x] Validation errors appear inline right below inputs with accessible `role="alert"` / live region semantics.
 
 ## Requirements
 ### Functional
@@ -79,10 +79,10 @@ flowchart TD
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-04-convert.html`); refine `pages/04-convert.md` only if edge cases arise during coding
-- [ ] Implement `ConvertResult`, `DateDistance`, `SexagenaryYears` and pass domain validation tests
-- [ ] Implement `ConvertViewModel` and 3 converter UI panes (`ConvertScreen`)
-- [ ] Wire `ConvertDestination`, `DateJumpState` jump-to-Month, and Android `CONVERT` shortcut
-- [ ] Pass `ConvertViewModelTest`, `:shared:testDebugUnitTest`, and `:androidApp:assembleDebug`
+- [x] Implement `ConvertResult`, `DateDistance`, `SexagenaryYears` and pass domain validation tests
+- [x] Implement `ConvertViewModel` and 3 converter UI panes (`ConvertScreen`)
+- [x] Wire `ConvertDestination`, `DateJumpState` jump-to-Month, and Android `CONVERT` shortcut
+- [x] Pass `ConvertViewModelTest`, `:shared:testDebugUnitTest`, and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `.\gradlew.bat :shared:testDebugUnitTest` passes `ConvertResultValidationTest`, `DateDistanceAndSexagenaryTest`, and `ConvertViewModelTest`.
