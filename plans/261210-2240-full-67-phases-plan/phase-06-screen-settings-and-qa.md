@@ -11,7 +11,7 @@
 
 ## Overview
 - **Priority:** P1 (Fifth runnable screen — `TopDestination.Settings` + Core Calendar 5-Phase QA Gate)
-- **Status:** Pending
+- **Status:** Completed (`detekt` 0 issues, `:shared:testAndroidHostTest` 76/76 pass including `SettingsViewModelTest`, `P0NavigationAndJourneyTest`, `DesignSystemAuditTest`, `:androidApp:assembleDebug` BUILD SUCCESSFUL)
 - **Complexity:** M
 - **Blocked By:** Phase 05
 - **Blocks:** Phase 07, Phase 08, Phase 09, Phase 10, Phase 12, Phase 33, Phase 55, Phase 67
@@ -25,8 +25,8 @@
 - **Design Spec:** Author `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\05-settings.md` (signature preset cards `Giấy Dó` / `Lịch Bloc` / `Mực Đêm` with 4-swatch preview, searchable 49-preset gallery, `DarkModePref` 3-segment selector, `Tiếng Việt / English` toggle, `navIdleDim` switch, OSS Licenses sheet from `licenses.json`).
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-05-settings.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) demonstrating live preset card selection, theme gallery filter, dark-mode toggle, and OSS license preview modal.
 - **Design Sign-Off Checklist:**
-  - [ ] Every preset card shows theme name, description, and color swatches without hardcoded non-token labels.
-  - [ ] All switches, segmented buttons, and preset rows meet `>= 48dp` height.
+  - [x] Every preset card shows theme name, description, and color swatches without hardcoded non-token labels.
+  - [x] All switches, segmented buttons, and preset rows meet `>= 48dp` height.
 
 ## Requirements
 ### Functional
@@ -77,10 +77,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-05-settings.html`); refine `pages/05-settings.md` only if edge cases arise during coding
-- [ ] Implement `SettingsViewModel`, `SettingsScreen`, and `LicensesSheet`
-- [ ] Wire `TopDestination.Settings` live in `LichVanNienNavHost` and `AppModule`
-- [ ] Pass `SettingsViewModelTest`, `P0NavigationAndJourneyTest`, `DesignSystemAuditTest`
-- [ ] Pass full `.\gradlew.bat :shared:testDebugUnitTest :androidApp:assembleDebug`
+- [x] Implement `SettingsViewModel`, `SettingsScreen`, and `LicensesSheet`
+- [x] Wire `TopDestination.Settings` live in `LichVanNienNavHost` and `AppModule`
+- [x] Pass `SettingsViewModelTest`, `P0NavigationAndJourneyTest`, `DesignSystemAuditTest`
+- [x] Pass full `.\gradlew.bat :shared:testDebugUnitTest :androidApp:assembleDebug`
 
 ## Success Criteria
 - `.\gradlew.bat :shared:testDebugUnitTest` passes 100% of Phase 01–06 test suites with zero failures.

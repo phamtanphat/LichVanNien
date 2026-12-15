@@ -14,6 +14,7 @@ import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
+import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
 import org.koin.core.context.startKoin
 import org.koin.core.module.Module
@@ -48,6 +49,13 @@ val appModule: Module = module {
         )
     }
     viewModel { ConvertViewModel() }
+    viewModel {
+        SettingsViewModel(
+            settingsRepository = get(),
+            themeRepository = get(),
+            staticContent = get(),
+        )
+    }
 }
 
 fun initKoin(appDeclaration: KoinAppDeclaration = {}) {

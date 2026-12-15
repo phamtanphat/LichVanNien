@@ -27,6 +27,8 @@ import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.layout.LocalAutoLayout
 import app.lichvannien.ui.month.MonthScreen
 import app.lichvannien.ui.month.MonthViewModel
+import app.lichvannien.ui.settings.SettingsScreen
+import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.theme.LocalLichTheme
 import app.lichvannien.ui.today.TodayScreen
 import app.lichvannien.ui.today.TodayViewModel
@@ -37,6 +39,7 @@ fun LichVanNienNavHost(
     monthViewModel: MonthViewModel,
     dayDetailViewModel: DayDetailViewModel,
     convertViewModel: ConvertViewModel,
+    settingsViewModel: SettingsViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     modifier: Modifier = Modifier,
@@ -113,10 +116,8 @@ fun LichVanNienNavHost(
                 subtitle = "Quản lý sự kiện Dương/Âm lịch và nhắc nhở sẽ ra mắt ở Phase 12.",
             )
 
-            TopDestination.Settings -> UpcomingPhaseStub(
-                title = "Cài đặt & Giao diện",
-                subtitle = "Kho 49 chủ đề và tuỳ chỉnh chi tiết sẽ ra mắt ở Phase 54. " +
-                    "Bạn có thể đổi nhanh Giấy Dó / Lịch Bloc / Mực Đêm ngay trong nút ☰ ở màn Hôm nay.",
+            TopDestination.Settings -> SettingsScreen(
+                viewModel = settingsViewModel,
             )
         }
     }

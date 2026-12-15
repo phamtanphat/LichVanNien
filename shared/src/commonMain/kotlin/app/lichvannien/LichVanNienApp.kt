@@ -9,6 +9,7 @@ import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
 import app.lichvannien.ui.nav.LichVanNienNavHost
 import app.lichvannien.ui.nav.StartGate
+import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
 import org.koin.compose.KoinContext
 import org.koin.compose.koinInject
@@ -26,6 +27,7 @@ fun LichVanNienApp(
         val monthViewModel: MonthViewModel = koinViewModel()
         val dayDetailViewModel: DayDetailViewModel = koinViewModel()
         val convertViewModel: ConvertViewModel = koinViewModel()
+        val settingsViewModel: SettingsViewModel = koinViewModel()
 
         StartGate(
             settingsRepository = settingsRepository,
@@ -36,6 +38,7 @@ fun LichVanNienApp(
                 monthViewModel = monthViewModel,
                 dayDetailViewModel = dayDetailViewModel,
                 convertViewModel = convertViewModel,
+                settingsViewModel = settingsViewModel,
                 dateJumpState = dateJumpState,
                 initialLaunchConvert = initialLaunchConvert,
             )

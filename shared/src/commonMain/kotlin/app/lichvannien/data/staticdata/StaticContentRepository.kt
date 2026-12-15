@@ -19,6 +19,7 @@ class StaticContentRepository(
     private var stars28Cache: List<NhiThapBatTuEntry>? = null
     private var goodStarsCache: List<MonthlyStarsEntry>? = null
     private var badStarsCache: List<MonthlyStarsEntry>? = null
+    private var licensesCache: List<LicenseEntry>? = null
 
     suspend fun getHolidays(): List<HolidayEntry> = mutex.withLock {
         holidaysCache ?: decode<List<HolidayEntry>>("holidays.json").also { holidaysCache = it }
@@ -40,6 +41,10 @@ class StaticContentRepository(
 
     suspend fun getBadStarsByLunarMonth(): List<MonthlyStarsEntry> = mutex.withLock {
         badStarsCache ?: decode<StarsDataset>("sao_xau.json").data.also { badStarsCache = it }
+    }
+
+    suspend fun getLicenses(): List<LicenseEntry> = mutex.withLock {
+        licensesCache ?: decode<List<LicenseEntry>>("licenses.json").also { licensesCache = it }
     }
 
     private suspend inline fun <reified T> decode(path: String): T {
