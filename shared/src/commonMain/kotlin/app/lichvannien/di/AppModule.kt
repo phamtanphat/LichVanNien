@@ -18,6 +18,7 @@ import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
+import app.lichvannien.ui.tools.ToolsViewModel
 import app.lichvannien.ui.week.WeekViewModel
 import app.lichvannien.ui.year.YearViewModel
 import org.koin.core.context.startKoin
@@ -74,6 +75,7 @@ val appModule: Module = module {
         )
     }
     viewModel { YearViewModel() }
+    viewModel { ToolsViewModel(settingsRepository = get()) }
 }
 
 fun initKoin(appDeclaration: KoinAppDeclaration = {}) {
