@@ -51,6 +51,7 @@ fun TodayScreen(
     onOpenHolidays: () -> Unit = {},
     onOpenHours: (IsoDate) -> Unit = {},
     onOpenWeek: (IsoDate) -> Unit = {},
+    onOpenYear: (Int) -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -206,6 +207,7 @@ fun TodayScreen(
         onOpenHolidays = onOpenHolidays,
         onOpenHours = { onOpenHours(uiState.selectedDate) },
         onOpenWeek = { onOpenWeek(uiState.selectedDate) },
+        onOpenYear = { onOpenYear(uiState.selectedDate.year) },
     )
 }
 
@@ -218,6 +220,7 @@ private fun TodayDialogs(
     onOpenHolidays: () -> Unit,
     onOpenHours: () -> Unit,
     onOpenWeek: () -> Unit,
+    onOpenYear: () -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
     if (uiState.isToolsSheetOpen) {
@@ -229,6 +232,7 @@ private fun TodayDialogs(
             onOpenHolidays = onOpenHolidays,
             onOpenHours = onOpenHours,
             onOpenWeek = onOpenWeek,
+            onOpenYear = onOpenYear,
             onDismiss = viewModel::dismissToolsSheet,
         )
     }

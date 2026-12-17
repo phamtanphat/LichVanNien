@@ -58,6 +58,7 @@ fun MonthScreen(
     dateJumpState: DateJumpState,
     onOpenDayDetail: (IsoDate) -> Unit,
     onOpenConverter: (IsoDate) -> Unit = {},
+    onOpenYearOverview: (Int) -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -118,6 +119,7 @@ fun MonthScreen(
             },
             onJumpToday = viewModel::jumpToToday,
             onOpenConverter = { onOpenConverter(uiState.selectedDate) },
+            onOpenYearOverview = { onOpenYearOverview(uiState.visibleYearMonth.year) },
         )
 
         val pagerBlock: @Composable (Modifier) -> Unit = { mod ->
@@ -211,6 +213,7 @@ private fun MonthTopHeaderBar(
     onNextMonth: () -> Unit,
     onJumpToday: () -> Unit,
     onOpenConverter: () -> Unit,
+    onOpenYearOverview: () -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
     val layout = LocalAutoLayout.current
@@ -230,8 +233,13 @@ private fun MonthTopHeaderBar(
         )
 
         Column(
-            modifier = Modifier.weight(1f),
+            modifier = Modifier
+                .weight(1f)
+                .defaultMinSize(minHeight = layout.minTouchTarget)
+                .clip(RoundedCornerShape(layout.cardCornerRadius))
+                .clickable(role = Role.Button, onClick = onOpenYearOverview),
             horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.Center,
         ) {
             Text(
                 text = "Tháng ${yearMonth.month}, ${yearMonth.year}",

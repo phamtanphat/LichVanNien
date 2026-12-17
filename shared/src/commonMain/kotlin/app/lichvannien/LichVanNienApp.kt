@@ -14,6 +14,7 @@ import app.lichvannien.ui.nav.StartGate
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
 import app.lichvannien.ui.week.WeekViewModel
+import app.lichvannien.ui.year.YearViewModel
 import org.koin.compose.KoinContext
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
@@ -34,6 +35,7 @@ fun LichVanNienApp(
         val holidaysViewModel: HolidaysViewModel = koinViewModel()
         val hoursViewModel: HoursViewModel = koinViewModel()
         val weekViewModel: WeekViewModel = koinViewModel()
+        val yearViewModel: YearViewModel = koinViewModel()
 
         StartGate(
             settingsRepository = settingsRepository,
@@ -48,6 +50,7 @@ fun LichVanNienApp(
                 holidaysViewModel = holidaysViewModel,
                 hoursViewModel = hoursViewModel,
                 weekViewModel = weekViewModel,
+                yearViewModel = yearViewModel,
                 dateJumpState = dateJumpState,
                 initialLaunchConvert = initialLaunchConvert,
             )
