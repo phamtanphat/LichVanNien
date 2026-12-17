@@ -49,6 +49,7 @@ fun TodayToolsSheet(
     onOpenHolidays: () -> Unit = {},
     onOpenHours: () -> Unit = {},
     onOpenWeek: () -> Unit = {},
+    onOpenYear: () -> Unit = {},
     onDismiss: () -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
@@ -161,6 +162,16 @@ fun TodayToolsSheet(
                 onClick = {
                     onDismiss()
                     onOpenWeek()
+                },
+            )
+
+            ToolsSheetActionRow(
+                icon = LichIcons.CalendarMonth,
+                iconTint = colors.gold,
+                label = "Tổng quan 12 Tháng (Lịch Năm)",
+                onClick = {
+                    onDismiss()
+                    onOpenYear()
                 },
             )
 

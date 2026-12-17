@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** M
 - **Blocked By:** Phase 06
 - **Blocks:** Phase 11
@@ -26,8 +26,8 @@
 - **Design Spec:** Author `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\09-year.md`.
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-09-year.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) featuring: Year stepper (`‹ 2026 — Bính Ngọ ›`), Tết & Leap-Month summary ribbon, `2×6` mini-month cards (`3×4` on tablet preview toggle), vermilion Tết/major holiday dots, and tap-month -> `MonthScreen` action.
 - **Design Sign-Off Checklist:**
-  - [ ] Mini-month day numerals respect `10.sp` floor (`tabular-nums`); no sub-10sp micro-labels inside mini-cells.
-  - [ ] Each mini-month card is a single accessible button (`>= 48dp`) jumping to `MonthScreen` via `DateJumpState`.
+  - [x] Mini-month day numerals respect `10.sp` floor (`tabular-nums`); no sub-10sp micro-labels inside mini-cells.
+  - [x] Each mini-month card is a single accessible button (`>= 48dp`) jumping to `MonthScreen` via `DateJumpState`.
 
 ## Requirements
 ### Functional
@@ -69,10 +69,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-09-year.html`); refine `pages/09-year.md` only if edge cases arise during coding
-- [ ] Implement `LunarNewYearDays` and `BuildYearGrid` (`< 8ms` per year)
-- [ ] Implement `YearViewModel` and adaptive `YearScreen`
-- [ ] Wire `YearDestination` from `MonthScreen` header year tap and `TodayToolsSheet`
-- [ ] Pass `BuildYearGridTest`, `YearViewModelTest`, and `:androidApp:assembleDebug`
+- [x] Implement `LunarNewYearDays` and `BuildYearGrid` (`< 8ms` per year)
+- [x] Implement `YearViewModel` and adaptive `YearScreen`
+- [x] Wire `YearDestination` from `MonthScreen` header year tap and `TodayToolsSheet`
+- [x] Pass `BuildYearGridTest`, `YearViewModelTest`, and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `BuildYearGridTest` (verifies Tết `2025-01-29`, `2026-02-17`, leap months) and `YearViewModelTest`.

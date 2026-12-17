@@ -38,6 +38,8 @@ import app.lichvannien.ui.today.TodayScreen
 import app.lichvannien.ui.today.TodayViewModel
 import app.lichvannien.ui.week.WeekScreen
 import app.lichvannien.ui.week.WeekViewModel
+import app.lichvannien.ui.year.YearScreen
+import app.lichvannien.ui.year.YearViewModel
 
 @Composable
 fun LichVanNienNavHost(
@@ -49,6 +51,7 @@ fun LichVanNienNavHost(
     holidaysViewModel: HolidaysViewModel,
     hoursViewModel: HoursViewModel,
     weekViewModel: WeekViewModel,
+    yearViewModel: YearViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     modifier: Modifier = Modifier,
@@ -61,6 +64,23 @@ fun LichVanNienNavHost(
     var isHolidaysOpen by rememberSaveable { mutableStateOf(false) }
     var hoursInitialIso by rememberSaveable { mutableStateOf<String?>(null) }
     var weekInitialIso by rememberSaveable { mutableStateOf<String?>(null) }
+    var yearOverviewYear by rememberSaveable { mutableStateOf<Int?>(null) }
+
+    val activeYear = yearOverviewYear
+    if (activeYear != null) {
+        YearScreen(
+            initialYear = activeYear,
+            viewModel = yearViewModel,
+            onBack = { yearOverviewYear = null },
+            onOpenInMonth = { target ->
+                yearOverviewYear = null
+                dateJumpState.requestJump(target)
+                selectedTab = TopDestination.Month
+            },
+            modifier = modifier,
+        )
+        return
+    }
 
     val activeDetailIso = dayDetailIso
     if (activeDetailIso != null) {
@@ -164,6 +184,9 @@ fun LichVanNienNavHost(
                 onOpenWeek = { targetDate ->
                     weekInitialIso = targetDate.formatIso()
                 },
+                onOpenYear = { year ->
+                    yearOverviewYear = year
+                },
             )
 
             TopDestination.Month -> MonthScreen(
@@ -174,6 +197,9 @@ fun LichVanNienNavHost(
                 },
                 onOpenConverter = { targetDate ->
                     convertInitialIso = targetDate.formatIso()
+                },
+                onOpenYearOverview = { year ->
+                    yearOverviewYear = year
                 },
             )
 
