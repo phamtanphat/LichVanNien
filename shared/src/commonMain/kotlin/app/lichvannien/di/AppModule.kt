@@ -18,6 +18,7 @@ import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
+import app.lichvannien.ui.week.WeekViewModel
 import org.koin.core.context.startKoin
 import org.koin.core.module.Module
 import org.koin.core.module.dsl.viewModel
@@ -65,6 +66,12 @@ val appModule: Module = module {
         )
     }
     viewModel { HoursViewModel() }
+    viewModel {
+        WeekViewModel(
+            staticContent = get(),
+            userItemsSource = get(),
+        )
+    }
 }
 
 fun initKoin(appDeclaration: KoinAppDeclaration = {}) {

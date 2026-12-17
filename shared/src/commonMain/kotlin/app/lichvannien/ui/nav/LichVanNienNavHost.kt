@@ -36,6 +36,8 @@ import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.theme.LocalLichTheme
 import app.lichvannien.ui.today.TodayScreen
 import app.lichvannien.ui.today.TodayViewModel
+import app.lichvannien.ui.week.WeekScreen
+import app.lichvannien.ui.week.WeekViewModel
 
 @Composable
 fun LichVanNienNavHost(
@@ -46,6 +48,7 @@ fun LichVanNienNavHost(
     settingsViewModel: SettingsViewModel,
     holidaysViewModel: HolidaysViewModel,
     hoursViewModel: HoursViewModel,
+    weekViewModel: WeekViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     modifier: Modifier = Modifier,
@@ -57,6 +60,7 @@ fun LichVanNienNavHost(
     }
     var isHolidaysOpen by rememberSaveable { mutableStateOf(false) }
     var hoursInitialIso by rememberSaveable { mutableStateOf<String?>(null) }
+    var weekInitialIso by rememberSaveable { mutableStateOf<String?>(null) }
 
     val activeDetailIso = dayDetailIso
     if (activeDetailIso != null) {
@@ -83,6 +87,26 @@ fun LichVanNienNavHost(
             },
             onOpenInMonth = { target ->
                 convertInitialIso = null
+                dateJumpState.requestJump(target)
+                selectedTab = TopDestination.Month
+            },
+            modifier = modifier,
+        )
+        return
+    }
+
+    val activeWeekIso = weekInitialIso
+    if (activeWeekIso != null) {
+        val targetDate = IsoDate.parseIsoOrNull(activeWeekIso) ?: IsoDate.todayInVietnam()
+        WeekScreen(
+            initialDate = targetDate,
+            viewModel = weekViewModel,
+            onBack = { weekInitialIso = null },
+            onOpenDayDetail = { target ->
+                dayDetailIso = target.formatIso()
+            },
+            onOpenInMonth = { target ->
+                weekInitialIso = null
                 dateJumpState.requestJump(target)
                 selectedTab = TopDestination.Month
             },
@@ -136,6 +160,9 @@ fun LichVanNienNavHost(
                 onOpenHolidays = { isHolidaysOpen = true },
                 onOpenHours = { targetDate ->
                     hoursInitialIso = targetDate.formatIso()
+                },
+                onOpenWeek = { targetDate ->
+                    weekInitialIso = targetDate.formatIso()
                 },
             )
 
