@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed (`detekt` 0 issues, `:shared:testAndroidHostTest` 83/83 pass including `BuildWeekModelTest` & `WeekViewModelTest`, `:androidApp:assembleDebug` BUILD SUCCESSFUL)
 - **Complexity:** M
 - **Blocked By:** Phase 06
 - **Blocks:** Phase 11
@@ -26,8 +26,8 @@
 - **Design Spec:** Author `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\08-week.md`.
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-08-week.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) featuring: Horizontal week header (`Tuần 50 · 07/12 – 13/12/2026`), 7-day selector strip + vertical 7-day agenda cards, `Hôm nay` jump pill, and tap-to-open `DayDetail`.
 - **Design Sign-Off Checklist:**
-  - [ ] All 7 day pills fit cleanly on `360dp` width (`>= 44dp` width × `>= 52dp` height) with `10.sp` floor lunar subscript.
-  - [ ] Today vs Selected day states match `MonthScreen` visual tokens.
+  - [x] All 7 day pills fit cleanly on `360dp` width (`>= 44dp` width × `>= 52dp` height) with `10.sp` floor lunar subscript.
+  - [x] Today vs Selected day states match `MonthScreen` visual tokens.
 
 ## Requirements
 ### Functional
@@ -69,9 +69,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-08-week.html`); refine `pages/08-week.md` only if edge cases arise during coding
-- [ ] Implement `BuildWeekModel` and pass `BuildWeekModelTest`
-- [ ] Implement `WeekViewModel`, `WeekPane`, and `WeekScreen`
-- [ ] Wire `WeekDestination` and pass `WeekViewModelTest` + `:androidApp:assembleDebug`
+- [x] Implement `BuildWeekModel` and pass `BuildWeekModelTest`
+- [x] Implement `WeekViewModel`, `WeekPane`, and `WeekScreen`
+- [x] Wire `WeekDestination` and pass `WeekViewModelTest` + `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `BuildWeekModelTest` and `WeekViewModelTest`.
