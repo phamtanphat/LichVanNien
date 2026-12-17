@@ -45,6 +45,7 @@ fun TodayToolsSheet(
     activeThemeId: String,
     onSelectTheme: (String) -> Unit,
     onJumpToday: () -> Unit,
+    onOpenToolsHub: () -> Unit = {},
     onOpenConverter: () -> Unit = {},
     onOpenHolidays: () -> Unit = {},
     onOpenHours: () -> Unit = {},
@@ -124,6 +125,16 @@ fun TodayToolsSheet(
                     }
                 }
             }
+
+            ToolsSheetActionRow(
+                icon = LichIcons.Grid,
+                iconTint = colors.vermilion,
+                label = "Xem tất cả tiện ích",
+                onClick = {
+                    onDismiss()
+                    onOpenToolsHub()
+                },
+            )
 
             ToolsSheetActionRow(
                 icon = LichIcons.SwapHoriz,

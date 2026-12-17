@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P1
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** S
 - **Blocked By:** Phase 07, Phase 08, Phase 09, Phase 10
 - **Blocks:** Phase 16, Phase 18, Phase 26, Phase 27, Phase 28, Phase 29, Phase 34, Phase 37, Phase 38, Phase 39, Phase 41, Phase 43, Phase 45, Phase 46, Phase 51, Phase 52, Phase 53
@@ -26,8 +26,8 @@
 - **Design Spec:** Author `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\10-tools-hub.md`.
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-10-tools-hub.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) featuring: Top `Hay dùng / Đã ghim` horizontal quick-access grid, search filter input, categorized tool cards (`Lịch & Tra cứu`, `Văn hóa & Văn khấn`, `Phong thủy & Xem tuổi`, `Tử vi & Huyền học`, `Gia phả & Thiệp`), pin-to-top toggle, and active vs `Sắp ra mắt` badge preview.
 - **Design Sign-Off Checklist:**
-  - [ ] Every tool icon uses custom `1.75dp` stroke `ImageVector` from `LichIcons` — zero emojis.
-  - [ ] Tool cards meet `>= 56dp` touch height with clear active vs upcoming state contrast.
+  - [x] Every tool icon uses custom `1.75dp` stroke `ImageVector` from `LichIcons` — zero emojis.
+  - [x] Tool cards meet `>= 56dp` touch height with clear active vs upcoming state contrast.
 
 ## Requirements
 ### Functional
@@ -70,10 +70,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-10-tools-hub.html`); refine `pages/10-tools-hub.md` only if edge cases arise during coding
-- [ ] Implement `ToolRegistry` and `FrequentTools` ranking + diacritic search
-- [ ] Implement `ToolsViewModel` and `ToolsScreen`
-- [ ] Pass `FrequentToolsTest`, `ToolsViewModelTest`, and `:androidApp:assembleDebug`
-- [ ] Complete 5-Phase Scope Review Gate (Phases 07–11) & lock Decision D2 before Phase 13
+- [x] Implement `ToolRegistry` and `FrequentTools` ranking + diacritic search
+- [x] Implement `ToolsViewModel` and `ToolsScreen`
+- [x] Pass `FrequentToolsTest`, `ToolsViewModelTest`, and `:androidApp:assembleDebug`
+- [x] Complete 5-Phase Scope Review Gate (Phases 07–11) & lock Decision D2 before Phase 13
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `FrequentToolsTest` and `ToolsViewModelTest`.

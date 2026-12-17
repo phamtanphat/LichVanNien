@@ -17,3 +17,18 @@ data class DayDetailDestination(val jdn: Int)
 
 @Serializable
 data object ConvertDestination
+
+@Serializable
+data object HolidaysDestination
+
+@Serializable
+data class HoursDestination(val initialIso: String? = null)
+
+@Serializable
+data class WeekDestination(val initialIso: String? = null)
+
+@Serializable
+data class YearDestination(val initialYear: Int? = null)
+
+@Serializable
+data object ToolsDestination

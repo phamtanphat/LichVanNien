@@ -36,6 +36,8 @@ import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.theme.LocalLichTheme
 import app.lichvannien.ui.today.TodayScreen
 import app.lichvannien.ui.today.TodayViewModel
+import app.lichvannien.ui.tools.ToolsScreen
+import app.lichvannien.ui.tools.ToolsViewModel
 import app.lichvannien.ui.week.WeekScreen
 import app.lichvannien.ui.week.WeekViewModel
 import app.lichvannien.ui.year.YearScreen
@@ -52,6 +54,7 @@ fun LichVanNienNavHost(
     hoursViewModel: HoursViewModel,
     weekViewModel: WeekViewModel,
     yearViewModel: YearViewModel,
+    toolsViewModel: ToolsViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     modifier: Modifier = Modifier,
@@ -65,40 +68,34 @@ fun LichVanNienNavHost(
     var hoursInitialIso by rememberSaveable { mutableStateOf<String?>(null) }
     var weekInitialIso by rememberSaveable { mutableStateOf<String?>(null) }
     var yearOverviewYear by rememberSaveable { mutableStateOf<Int?>(null) }
+    var isToolsOpen by rememberSaveable { mutableStateOf(false) }
 
-    val activeYear = yearOverviewYear
-    if (activeYear != null) {
-        YearScreen(
-            initialYear = activeYear,
+    val jumpToMonth: (IsoDate) -> Unit = { target ->
+        dateJumpState.requestJump(target)
+        selectedTab = TopDestination.Month
+    }
+
+    when {
+        yearOverviewYear != null -> YearScreen(
+            initialYear = yearOverviewYear ?: IsoDate.todayInVietnam().year,
             viewModel = yearViewModel,
             onBack = { yearOverviewYear = null },
             onOpenInMonth = { target ->
                 yearOverviewYear = null
-                dateJumpState.requestJump(target)
-                selectedTab = TopDestination.Month
+                jumpToMonth(target)
             },
             modifier = modifier,
         )
-        return
-    }
 
-    val activeDetailIso = dayDetailIso
-    if (activeDetailIso != null) {
-        val targetDate = IsoDate.parseIsoOrNull(activeDetailIso) ?: IsoDate.todayInVietnam()
-        DayDetailScreen(
-            initialDate = targetDate,
+        dayDetailIso != null -> DayDetailScreen(
+            initialDate = IsoDate.parseIsoOrNull(dayDetailIso.orEmpty()) ?: IsoDate.todayInVietnam(),
             viewModel = dayDetailViewModel,
             onBack = { dayDetailIso = null },
             modifier = modifier,
         )
-        return
-    }
 
-    val activeConvertIso = convertInitialIso
-    if (activeConvertIso != null) {
-        val targetDate = IsoDate.parseIsoOrNull(activeConvertIso) ?: IsoDate.todayInVietnam()
-        ConvertScreen(
-            initialDate = targetDate,
+        convertInitialIso != null -> ConvertScreen(
+            initialDate = IsoDate.parseIsoOrNull(convertInitialIso.orEmpty()) ?: IsoDate.todayInVietnam(),
             viewModel = convertViewModel,
             onBack = { convertInitialIso = null },
             onOpenDayDetail = { target ->
@@ -107,110 +104,87 @@ fun LichVanNienNavHost(
             },
             onOpenInMonth = { target ->
                 convertInitialIso = null
-                dateJumpState.requestJump(target)
-                selectedTab = TopDestination.Month
+                jumpToMonth(target)
             },
             modifier = modifier,
         )
-        return
-    }
 
-    val activeWeekIso = weekInitialIso
-    if (activeWeekIso != null) {
-        val targetDate = IsoDate.parseIsoOrNull(activeWeekIso) ?: IsoDate.todayInVietnam()
-        WeekScreen(
-            initialDate = targetDate,
+        weekInitialIso != null -> WeekScreen(
+            initialDate = IsoDate.parseIsoOrNull(weekInitialIso.orEmpty()) ?: IsoDate.todayInVietnam(),
             viewModel = weekViewModel,
             onBack = { weekInitialIso = null },
-            onOpenDayDetail = { target ->
-                dayDetailIso = target.formatIso()
-            },
+            onOpenDayDetail = { target -> dayDetailIso = target.formatIso() },
             onOpenInMonth = { target ->
                 weekInitialIso = null
-                dateJumpState.requestJump(target)
-                selectedTab = TopDestination.Month
+                jumpToMonth(target)
             },
             modifier = modifier,
         )
-        return
-    }
 
-    val activeHoursIso = hoursInitialIso
-    if (activeHoursIso != null) {
-        val targetDate = IsoDate.parseIsoOrNull(activeHoursIso) ?: IsoDate.todayInVietnam()
-        HoursScreen(
-            initialDate = targetDate,
+        hoursInitialIso != null -> HoursScreen(
+            initialDate = IsoDate.parseIsoOrNull(hoursInitialIso.orEmpty()) ?: IsoDate.todayInVietnam(),
             viewModel = hoursViewModel,
             onBack = { hoursInitialIso = null },
-            onOpenDayDetail = { target ->
-                dayDetailIso = target.formatIso()
-            },
+            onOpenDayDetail = { target -> dayDetailIso = target.formatIso() },
             modifier = modifier,
         )
-        return
-    }
 
-    if (isHolidaysOpen) {
-        HolidaysScreen(
+        isHolidaysOpen -> HolidaysScreen(
             viewModel = holidaysViewModel,
             onBack = { isHolidaysOpen = false },
-            onOpenDayDetail = { target ->
-                dayDetailIso = target.formatIso()
-            },
+            onOpenDayDetail = { target -> dayDetailIso = target.formatIso() },
             modifier = modifier,
         )
-        return
-    }
 
-    AdaptiveNavChrome(
-        selectedTab = selectedTab,
-        onSelectTab = { selectedTab = it },
-        modifier = modifier,
-    ) {
-        when (selectedTab) {
-            TopDestination.Today -> TodayScreen(
-                viewModel = todayViewModel,
-                dateJumpState = dateJumpState,
-                onOpenDayDetail = { targetDate ->
-                    dayDetailIso = targetDate.formatIso()
-                },
-                onOpenConverter = { targetDate ->
-                    convertInitialIso = targetDate.formatIso()
-                },
+        isToolsOpen -> {
+            val today = IsoDate.todayInVietnam()
+            ToolsScreen(
+                viewModel = toolsViewModel,
+                onBack = { isToolsOpen = false },
+                onOpenConverter = { convertInitialIso = today.formatIso() },
                 onOpenHolidays = { isHolidaysOpen = true },
-                onOpenHours = { targetDate ->
-                    hoursInitialIso = targetDate.formatIso()
-                },
-                onOpenWeek = { targetDate ->
-                    weekInitialIso = targetDate.formatIso()
-                },
-                onOpenYear = { year ->
-                    yearOverviewYear = year
-                },
+                onOpenHours = { hoursInitialIso = today.formatIso() },
+                onOpenWeek = { weekInitialIso = today.formatIso() },
+                onOpenYear = { yearOverviewYear = today.year },
+                modifier = modifier,
             )
+        }
 
-            TopDestination.Month -> MonthScreen(
-                viewModel = monthViewModel,
-                dateJumpState = dateJumpState,
-                onOpenDayDetail = { targetDate ->
-                    dayDetailIso = targetDate.formatIso()
-                },
-                onOpenConverter = { targetDate ->
-                    convertInitialIso = targetDate.formatIso()
-                },
-                onOpenYearOverview = { year ->
-                    yearOverviewYear = year
-                },
-            )
+        else -> AdaptiveNavChrome(
+            selectedTab = selectedTab,
+            onSelectTab = { selectedTab = it },
+            modifier = modifier,
+        ) {
+            when (selectedTab) {
+                TopDestination.Today -> TodayScreen(
+                    viewModel = todayViewModel,
+                    dateJumpState = dateJumpState,
+                    onOpenDayDetail = { dayDetailIso = it.formatIso() },
+                    onOpenConverter = { convertInitialIso = it.formatIso() },
+                    onOpenHolidays = { isHolidaysOpen = true },
+                    onOpenHours = { hoursInitialIso = it.formatIso() },
+                    onOpenWeek = { weekInitialIso = it.formatIso() },
+                    onOpenYear = { yearOverviewYear = it },
+                    onOpenToolsHub = { isToolsOpen = true },
+                )
 
-            TopDestination.Events -> UpcomingPhaseStub(
-                title = "Sự kiện & Kỷ niệm",
-                subtitle = "Quản lý sự kiện Dương/Âm lịch và nhắc nhở sẽ ra mắt ở Phase 12.",
-            )
+                TopDestination.Month -> MonthScreen(
+                    viewModel = monthViewModel,
+                    dateJumpState = dateJumpState,
+                    onOpenDayDetail = { dayDetailIso = it.formatIso() },
+                    onOpenConverter = { convertInitialIso = it.formatIso() },
+                    onOpenYearOverview = { yearOverviewYear = it },
+                )
 
-            TopDestination.Settings -> SettingsScreen(
-                viewModel = settingsViewModel,
-            )
+                TopDestination.Events -> UpcomingPhaseStub(
+                    title = "Sự kiện & Kỷ niệm",
+                    subtitle = "Quản lý sự kiện Dương/Âm lịch và nhắc nhở sẽ ra mắt ở Phase 12.",
+                )
+
+                TopDestination.Settings -> SettingsScreen(
+                    viewModel = settingsViewModel,
+                )
+            }
         }
     }
 }
