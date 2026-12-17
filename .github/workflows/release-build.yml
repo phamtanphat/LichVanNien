@@ -1,6 +1,14 @@
 name: Release
 
 on:
+  pull_request:
+    branches: [main, master]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
+      - "plans/**"
+      - "design-system/**"
+      - ".gitignore"
   push:
     branches: [main, master]
     paths-ignore:
@@ -17,8 +25,8 @@ on:
         default: true
 
 concurrency:
-  group: release-build-${{ github.ref }}
-  cancel-in-progress: false
+  group: release-build-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: write
@@ -56,7 +64,7 @@ jobs:
 
   build-ios:
     name: iOS / iPadOS IPA
-    if: ${{ github.event_name == 'push' || inputs.build_ios == true }}
+    if: ${{ github.event_name == 'push' || github.event_name == 'pull_request' || inputs.build_ios == true }}
     runs-on: macos-15
     timeout-minutes: 35
     steps:
@@ -124,7 +132,7 @@ jobs:
   publish-release:
     name: GitHub Release & QR
     needs: [build-android, build-ios]
-    if: ${{ always() && needs.build-android.result == 'success' }}
+    if: ${{ github.event_name != 'pull_request' && always() && needs.build-android.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
