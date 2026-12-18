@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** S
 - **Blocked By:** Phase 13
 - **Blocks:** None
@@ -65,9 +65,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-14-past-events.html`); refine `pages/14-past-events.md` only if edge cases arise during coding
-- [ ] Implement `PastEventsList` and pass `PastEventsListTest`
-- [ ] Implement `PastEventsViewModel` and `PastEventsScreen`
-- [ ] Wire `PastEventsDestination` and pass `PastEventsViewModelTest` + `:androidApp:assembleDebug`
+- [x] Implement `PastEventsList` and pass `PastEventsListTest`
+- [x] Implement `PastEventsViewModel` and `PastEventsScreen`
+- [x] Wire `PastEventsDestination` and pass `PastEventsViewModelTest` + `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `PastEventsListTest` and `PastEventsViewModelTest`.

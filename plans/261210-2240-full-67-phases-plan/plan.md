@@ -43,7 +43,7 @@ Unified technical plan for **Lich Van Nien** (Kotlin Multiplatform + Compose Mul
 | 12 | [Screen 11 — Events, Plans & Countdowns Tab](./phase-12-screen-events-tab.md) | Completed |
 | 13 | [Screen 12 — Event Create/Edit & Lunar Recurrence](./phase-13-screen-event-edit.md) | Completed |
 | 14 | [Screen 13 — Event Detail, Checklist & Share](./phase-14-screen-event-view.md) | Completed |
-| 15 | [Screen 14 — Past Events History](./phase-15-screen-past-events.md) | Pending |
+| 15 | [Screen 14 — Past Events History](./phase-15-screen-past-events.md) | Completed |
 | 16 | [Screen 15 — Alarm Clock List](./phase-16-screen-alarm-clock.md) | Pending |
 | 17 | [Screen 16 — Alarm Create & Edit](./phase-17-screen-alarm-edit.md) | Pending |
 | 18 | [Screen 17 — Daily Notes Notebook](./phase-18-screen-notes.md) | Pending |

@@ -1,9 +1,10 @@
 package app.lichvannien.ui.nav
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Stable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import app.lichvannien.core.lunar.IsoDate
@@ -18,6 +19,8 @@ import app.lichvannien.ui.events.EventViewScreen
 import app.lichvannien.ui.events.EventViewViewModel
 import app.lichvannien.ui.events.EventsScreen
 import app.lichvannien.ui.events.EventsViewModel
+import app.lichvannien.ui.events.PastEventsScreen
+import app.lichvannien.ui.events.PastEventsViewModel
 import app.lichvannien.ui.holidays.HolidaysScreen
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursScreen
@@ -35,6 +38,52 @@ import app.lichvannien.ui.week.WeekViewModel
 import app.lichvannien.ui.year.YearScreen
 import app.lichvannien.ui.year.YearViewModel
 
+@Stable
+private class NavOverlayState(
+    initialLaunchConvert: Boolean,
+    initialLaunchNewEvent: Boolean,
+) {
+    var selectedTab by mutableStateOf(TopDestination.Today)
+    var dayDetailIso by mutableStateOf<String?>(null)
+    var convertInitialIso by mutableStateOf(
+        if (initialLaunchConvert) IsoDate.todayInVietnam().formatIso() else null,
+    )
+    var isHolidaysOpen by mutableStateOf(false)
+    var hoursInitialIso by mutableStateOf<String?>(null)
+    var weekInitialIso by mutableStateOf<String?>(null)
+    var yearOverviewYear by mutableStateOf<Int?>(null)
+    var isToolsOpen by mutableStateOf(false)
+    var isEventEditOpen by mutableStateOf(initialLaunchNewEvent)
+    var editingEventId by mutableStateOf<String?>(null)
+    var editingOccurrenceIso by mutableStateOf<String?>(null)
+    var viewingEventId by mutableStateOf<String?>(null)
+    var viewingOccurrenceIso by mutableStateOf<String?>(null)
+    var isPastEventsOpen by mutableStateOf(false)
+
+    val hasEventsOverlay: Boolean
+        get() = isEventEditOpen || viewingEventId != null || isPastEventsOpen
+
+    val hasCalendarOverlay: Boolean
+        get() = yearOverviewYear != null ||
+            dayDetailIso != null ||
+            convertInitialIso != null ||
+            weekInitialIso != null ||
+            hoursInitialIso != null ||
+            isHolidaysOpen ||
+            isToolsOpen
+
+    fun closeEventEdit() {
+        isEventEditOpen = false
+        editingEventId = null
+        editingOccurrenceIso = null
+    }
+
+    fun closeEventView() {
+        viewingEventId = null
+        viewingOccurrenceIso = null
+    }
+}
+
 @Composable
 fun LichVanNienNavHost(
     todayViewModel: TodayViewModel,
@@ -50,173 +99,106 @@ fun LichVanNienNavHost(
     eventsViewModel: EventsViewModel,
     eventEditViewModel: EventEditViewModel,
     eventViewViewModel: EventViewViewModel,
+    pastEventsViewModel: PastEventsViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
     modifier: Modifier = Modifier,
 ) {
-    var selectedTab by rememberSaveable { mutableStateOf(TopDestination.Today) }
-    var dayDetailIso by rememberSaveable { mutableStateOf<String?>(null) }
-    var convertInitialIso by rememberSaveable {
-        mutableStateOf(if (initialLaunchConvert) IsoDate.todayInVietnam().formatIso() else null)
+    val nav = remember(initialLaunchConvert, initialLaunchNewEvent) {
+        NavOverlayState(initialLaunchConvert, initialLaunchNewEvent)
     }
-    var isHolidaysOpen by rememberSaveable { mutableStateOf(false) }
-    var hoursInitialIso by rememberSaveable { mutableStateOf<String?>(null) }
-    var weekInitialIso by rememberSaveable { mutableStateOf<String?>(null) }
-    var yearOverviewYear by rememberSaveable { mutableStateOf<Int?>(null) }
-    var isToolsOpen by rememberSaveable { mutableStateOf(false) }
-    var isEventEditOpen by rememberSaveable { mutableStateOf(initialLaunchNewEvent) }
-    var editingEventId by rememberSaveable { mutableStateOf<String?>(null) }
-    var editingOccurrenceIso by rememberSaveable { mutableStateOf<String?>(null) }
-    var viewingEventId by rememberSaveable { mutableStateOf<String?>(null) }
-    var viewingOccurrenceIso by rememberSaveable { mutableStateOf<String?>(null) }
 
     val jumpToMonth: (IsoDate) -> Unit = { target ->
         dateJumpState.requestJump(target)
-        selectedTab = TopDestination.Month
+        nav.selectedTab = TopDestination.Month
     }
 
     when {
-        isEventEditOpen -> EventEditScreen(
-            eventId = editingEventId,
-            occurrenceIso = editingOccurrenceIso,
-            viewModel = eventEditViewModel,
-            onBack = {
-                isEventEditOpen = false
-                editingEventId = null
-                editingOccurrenceIso = null
-            },
-            onSaved = {
-                isEventEditOpen = false
-                editingEventId = null
-                editingOccurrenceIso = null
-                eventsViewModel.refreshAll()
-                selectedTab = TopDestination.Events
-            },
+        nav.hasEventsOverlay -> EventsOverlayHost(
+            nav = nav,
+            eventsViewModel = eventsViewModel,
+            eventEditViewModel = eventEditViewModel,
+            eventViewViewModel = eventViewViewModel,
+            pastEventsViewModel = pastEventsViewModel,
             modifier = modifier,
         )
 
-        viewingEventId != null -> EventViewScreen(
-            eventId = viewingEventId.orEmpty(),
-            occurrenceIso = viewingOccurrenceIso,
-            viewModel = eventViewViewModel,
-            onBack = {
-                viewingEventId = null
-                viewingOccurrenceIso = null
-                eventsViewModel.refreshAll()
-            },
-            onEdit = { id, occIso ->
-                viewingEventId = null
-                viewingOccurrenceIso = null
-                editingEventId = id
-                editingOccurrenceIso = occIso
-                isEventEditOpen = true
-            },
-            onDeleted = {
-                viewingEventId = null
-                viewingOccurrenceIso = null
-                eventsViewModel.refreshAll()
-            },
+        nav.hasCalendarOverlay -> CalendarOverlayHost(
+            nav = nav,
+            dayDetailViewModel = dayDetailViewModel,
+            convertViewModel = convertViewModel,
+            holidaysViewModel = holidaysViewModel,
+            hoursViewModel = hoursViewModel,
+            weekViewModel = weekViewModel,
+            yearViewModel = yearViewModel,
+            toolsViewModel = toolsViewModel,
+            jumpToMonth = jumpToMonth,
             modifier = modifier,
         )
-
-        yearOverviewYear != null -> YearScreen(
-            initialYear = yearOverviewYear ?: IsoDate.todayInVietnam().year,
-            viewModel = yearViewModel,
-            onBack = { yearOverviewYear = null },
-            onOpenInMonth = { target ->
-                yearOverviewYear = null
-                jumpToMonth(target)
-            },
-            modifier = modifier,
-        )
-
-        dayDetailIso != null -> DayDetailScreen(
-            initialDate = IsoDate.parseIsoOrNull(dayDetailIso.orEmpty()) ?: IsoDate.todayInVietnam(),
-            viewModel = dayDetailViewModel,
-            onBack = { dayDetailIso = null },
-            modifier = modifier,
-        )
-
-        convertInitialIso != null -> ConvertScreen(
-            initialDate = IsoDate.parseIsoOrNull(convertInitialIso.orEmpty()) ?: IsoDate.todayInVietnam(),
-            viewModel = convertViewModel,
-            onBack = { convertInitialIso = null },
-            onOpenDayDetail = { target ->
-                convertInitialIso = null
-                dayDetailIso = target.formatIso()
-            },
-            onOpenInMonth = { target ->
-                convertInitialIso = null
-                jumpToMonth(target)
-            },
-            modifier = modifier,
-        )
-
-        weekInitialIso != null -> WeekScreen(
-            initialDate = IsoDate.parseIsoOrNull(weekInitialIso.orEmpty()) ?: IsoDate.todayInVietnam(),
-            viewModel = weekViewModel,
-            onBack = { weekInitialIso = null },
-            onOpenDayDetail = { target -> dayDetailIso = target.formatIso() },
-            onOpenInMonth = { target ->
-                weekInitialIso = null
-                jumpToMonth(target)
-            },
-            modifier = modifier,
-        )
-
-        hoursInitialIso != null -> HoursScreen(
-            initialDate = IsoDate.parseIsoOrNull(hoursInitialIso.orEmpty()) ?: IsoDate.todayInVietnam(),
-            viewModel = hoursViewModel,
-            onBack = { hoursInitialIso = null },
-            onOpenDayDetail = { target -> dayDetailIso = target.formatIso() },
-            modifier = modifier,
-        )
-
-        isHolidaysOpen -> HolidaysScreen(
-            viewModel = holidaysViewModel,
-            onBack = { isHolidaysOpen = false },
-            onOpenDayDetail = { target -> dayDetailIso = target.formatIso() },
-            modifier = modifier,
-        )
-
-        isToolsOpen -> {
-            val today = IsoDate.todayInVietnam()
-            ToolsScreen(
-                viewModel = toolsViewModel,
-                onBack = { isToolsOpen = false },
-                onOpenConverter = { convertInitialIso = today.formatIso() },
-                onOpenHolidays = { isHolidaysOpen = true },
-                onOpenHours = { hoursInitialIso = today.formatIso() },
-                onOpenWeek = { weekInitialIso = today.formatIso() },
-                onOpenYear = { yearOverviewYear = today.year },
-                modifier = modifier,
-            )
-        }
 
         else -> TopTabsChrome(
-            selectedTab = selectedTab,
-            onSelectTab = { selectedTab = it },
+            nav = nav,
             todayViewModel = todayViewModel,
             monthViewModel = monthViewModel,
             eventsViewModel = eventsViewModel,
             settingsViewModel = settingsViewModel,
             dateJumpState = dateJumpState,
-            onOpenDayDetail = { dayDetailIso = it.formatIso() },
-            onOpenConverter = { convertInitialIso = it.formatIso() },
-            onOpenHolidays = { isHolidaysOpen = true },
-            onOpenHours = { hoursInitialIso = it.formatIso() },
-            onOpenWeek = { weekInitialIso = it.formatIso() },
-            onOpenYear = { yearOverviewYear = it },
-            onOpenToolsHub = { isToolsOpen = true },
-            onOpenCreateEvent = {
-                editingEventId = null
-                editingOccurrenceIso = IsoDate.todayInVietnam().formatIso()
-                isEventEditOpen = true
+            modifier = modifier,
+        )
+    }
+}
+
+@Composable
+private fun EventsOverlayHost(
+    nav: NavOverlayState,
+    eventsViewModel: EventsViewModel,
+    eventEditViewModel: EventEditViewModel,
+    eventViewViewModel: EventViewViewModel,
+    pastEventsViewModel: PastEventsViewModel,
+    modifier: Modifier,
+) {
+    when {
+        nav.isEventEditOpen -> EventEditScreen(
+            eventId = nav.editingEventId,
+            occurrenceIso = nav.editingOccurrenceIso,
+            viewModel = eventEditViewModel,
+            onBack = nav::closeEventEdit,
+            onSaved = {
+                nav.closeEventEdit()
+                eventsViewModel.refreshAll()
+                nav.selectedTab = TopDestination.Events
             },
-            onOpenEvent = { item ->
-                viewingEventId = item.id
-                viewingOccurrenceIso = item.occurrenceDate.formatIso()
+            modifier = modifier,
+        )
+
+        nav.viewingEventId != null -> EventViewScreen(
+            eventId = nav.viewingEventId.orEmpty(),
+            occurrenceIso = nav.viewingOccurrenceIso,
+            viewModel = eventViewViewModel,
+            onBack = {
+                nav.closeEventView()
+                eventsViewModel.refreshAll()
+            },
+            onEdit = { id, occIso ->
+                nav.closeEventView()
+                nav.editingEventId = id
+                nav.editingOccurrenceIso = occIso
+                nav.isEventEditOpen = true
+            },
+            onDeleted = {
+                nav.closeEventView()
+                eventsViewModel.refreshAll()
+            },
+            modifier = modifier,
+        )
+
+        nav.isPastEventsOpen -> PastEventsScreen(
+            viewModel = pastEventsViewModel,
+            onBack = { nav.isPastEventsOpen = false },
+            onOpenEvent = { id, occIso ->
+                nav.viewingEventId = id
+                nav.viewingOccurrenceIso = occIso
             },
             modifier = modifier,
         )
@@ -224,55 +206,143 @@ fun LichVanNienNavHost(
 }
 
 @Composable
+private fun CalendarOverlayHost(
+    nav: NavOverlayState,
+    dayDetailViewModel: DayDetailViewModel,
+    convertViewModel: ConvertViewModel,
+    holidaysViewModel: HolidaysViewModel,
+    hoursViewModel: HoursViewModel,
+    weekViewModel: WeekViewModel,
+    yearViewModel: YearViewModel,
+    toolsViewModel: ToolsViewModel,
+    jumpToMonth: (IsoDate) -> Unit,
+    modifier: Modifier,
+) {
+    when {
+        nav.yearOverviewYear != null -> YearScreen(
+            initialYear = nav.yearOverviewYear ?: IsoDate.todayInVietnam().year,
+            viewModel = yearViewModel,
+            onBack = { nav.yearOverviewYear = null },
+            onOpenInMonth = { target ->
+                nav.yearOverviewYear = null
+                jumpToMonth(target)
+            },
+            modifier = modifier,
+        )
+
+        nav.dayDetailIso != null -> DayDetailScreen(
+            initialDate = IsoDate.parseIsoOrNull(nav.dayDetailIso.orEmpty()) ?: IsoDate.todayInVietnam(),
+            viewModel = dayDetailViewModel,
+            onBack = { nav.dayDetailIso = null },
+            modifier = modifier,
+        )
+
+        nav.convertInitialIso != null -> ConvertScreen(
+            initialDate = IsoDate.parseIsoOrNull(nav.convertInitialIso.orEmpty()) ?: IsoDate.todayInVietnam(),
+            viewModel = convertViewModel,
+            onBack = { nav.convertInitialIso = null },
+            onOpenDayDetail = { target ->
+                nav.convertInitialIso = null
+                nav.dayDetailIso = target.formatIso()
+            },
+            onOpenInMonth = { target ->
+                nav.convertInitialIso = null
+                jumpToMonth(target)
+            },
+            modifier = modifier,
+        )
+
+        nav.weekInitialIso != null -> WeekScreen(
+            initialDate = IsoDate.parseIsoOrNull(nav.weekInitialIso.orEmpty()) ?: IsoDate.todayInVietnam(),
+            viewModel = weekViewModel,
+            onBack = { nav.weekInitialIso = null },
+            onOpenDayDetail = { target -> nav.dayDetailIso = target.formatIso() },
+            onOpenInMonth = { target ->
+                nav.weekInitialIso = null
+                jumpToMonth(target)
+            },
+            modifier = modifier,
+        )
+
+        nav.hoursInitialIso != null -> HoursScreen(
+            initialDate = IsoDate.parseIsoOrNull(nav.hoursInitialIso.orEmpty()) ?: IsoDate.todayInVietnam(),
+            viewModel = hoursViewModel,
+            onBack = { nav.hoursInitialIso = null },
+            onOpenDayDetail = { target -> nav.dayDetailIso = target.formatIso() },
+            modifier = modifier,
+        )
+
+        nav.isHolidaysOpen -> HolidaysScreen(
+            viewModel = holidaysViewModel,
+            onBack = { nav.isHolidaysOpen = false },
+            onOpenDayDetail = { target -> nav.dayDetailIso = target.formatIso() },
+            modifier = modifier,
+        )
+
+        nav.isToolsOpen -> {
+            val today = IsoDate.todayInVietnam()
+            ToolsScreen(
+                viewModel = toolsViewModel,
+                onBack = { nav.isToolsOpen = false },
+                onOpenConverter = { nav.convertInitialIso = today.formatIso() },
+                onOpenHolidays = { nav.isHolidaysOpen = true },
+                onOpenHours = { nav.hoursInitialIso = today.formatIso() },
+                onOpenWeek = { nav.weekInitialIso = today.formatIso() },
+                onOpenYear = { nav.yearOverviewYear = today.year },
+                modifier = modifier,
+            )
+        }
+    }
+}
+
+@Composable
 private fun TopTabsChrome(
-    selectedTab: TopDestination,
-    onSelectTab: (TopDestination) -> Unit,
+    nav: NavOverlayState,
     todayViewModel: TodayViewModel,
     monthViewModel: MonthViewModel,
     eventsViewModel: EventsViewModel,
     settingsViewModel: SettingsViewModel,
     dateJumpState: DateJumpState,
-    onOpenDayDetail: (IsoDate) -> Unit,
-    onOpenConverter: (IsoDate) -> Unit,
-    onOpenHolidays: () -> Unit,
-    onOpenHours: (IsoDate) -> Unit,
-    onOpenWeek: (IsoDate) -> Unit,
-    onOpenYear: (Int) -> Unit,
-    onOpenToolsHub: () -> Unit,
-    onOpenCreateEvent: () -> Unit,
-    onOpenEvent: (UpcomingEventItem) -> Unit,
-    modifier: Modifier = Modifier,
+    modifier: Modifier,
 ) {
     AdaptiveNavChrome(
-        selectedTab = selectedTab,
-        onSelectTab = onSelectTab,
+        selectedTab = nav.selectedTab,
+        onSelectTab = { nav.selectedTab = it },
         modifier = modifier,
     ) {
-        when (selectedTab) {
+        when (nav.selectedTab) {
             TopDestination.Today -> TodayScreen(
                 viewModel = todayViewModel,
                 dateJumpState = dateJumpState,
-                onOpenDayDetail = onOpenDayDetail,
-                onOpenConverter = onOpenConverter,
-                onOpenHolidays = onOpenHolidays,
-                onOpenHours = onOpenHours,
-                onOpenWeek = onOpenWeek,
-                onOpenYear = onOpenYear,
-                onOpenToolsHub = onOpenToolsHub,
+                onOpenDayDetail = { nav.dayDetailIso = it.formatIso() },
+                onOpenConverter = { nav.convertInitialIso = it.formatIso() },
+                onOpenHolidays = { nav.isHolidaysOpen = true },
+                onOpenHours = { nav.hoursInitialIso = it.formatIso() },
+                onOpenWeek = { nav.weekInitialIso = it.formatIso() },
+                onOpenYear = { nav.yearOverviewYear = it },
+                onOpenToolsHub = { nav.isToolsOpen = true },
             )
 
             TopDestination.Month -> MonthScreen(
                 viewModel = monthViewModel,
                 dateJumpState = dateJumpState,
-                onOpenDayDetail = onOpenDayDetail,
-                onOpenConverter = onOpenConverter,
-                onOpenYearOverview = onOpenYear,
+                onOpenDayDetail = { nav.dayDetailIso = it.formatIso() },
+                onOpenConverter = { nav.convertInitialIso = it.formatIso() },
+                onOpenYearOverview = { nav.yearOverviewYear = it },
             )
 
             TopDestination.Events -> EventsScreen(
                 viewModel = eventsViewModel,
-                onOpenCreateEvent = onOpenCreateEvent,
-                onOpenEvent = onOpenEvent,
+                onOpenCreateEvent = {
+                    nav.editingEventId = null
+                    nav.editingOccurrenceIso = IsoDate.todayInVietnam().formatIso()
+                    nav.isEventEditOpen = true
+                },
+                onOpenEvent = { item: UpcomingEventItem ->
+                    nav.viewingEventId = item.id
+                    nav.viewingOccurrenceIso = item.occurrenceDate.formatIso()
+                },
+                onOpenPastEvents = { nav.isPastEventsOpen = true },
             )
 
             TopDestination.Settings -> SettingsScreen(

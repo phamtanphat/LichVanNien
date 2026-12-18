@@ -33,6 +33,7 @@ import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.events.EventEditViewModel
 import app.lichvannien.ui.events.EventViewViewModel
 import app.lichvannien.ui.events.EventsViewModel
+import app.lichvannien.ui.events.PastEventsViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
 import app.lichvannien.ui.month.MonthViewModel
@@ -137,6 +138,12 @@ val appModule: Module = module {
             categoryRepository = get(),
             recurringEditService = get(),
             shareSheet = get(),
+        )
+    }
+    viewModel {
+        PastEventsViewModel(
+            eventRepository = get(),
+            categoryRepository = get(),
         )
     }
 }
