@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** M
 - **Blocked By:** Phase 20
 - **Blocks:** Phase 54
@@ -70,10 +70,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-20-memory-edit.html`); refine `pages/20-memory-edit.md` only if edge cases arise during coding
-- [ ] Implement `QuickNoteSuggester` and `VoiceDictation` (`androidMain` / `iosMain`)
-- [ ] Implement `MemoryEditViewModel` and `MemoryEditScreen`
-- [ ] Pass `QuickNoteSuggesterTest`, `MemoryEditViewModelTest`, and `:androidApp:assembleDebug`
-- [ ] Complete 5-Phase Scope Review Gate (Phases 17–21)
+- [x] Implement `QuickNoteSuggester` and `VoiceDictation` (`androidMain` / `iosMain`)
+- [x] Implement `MemoryEditViewModel` and `MemoryEditScreen`
+- [x] Pass `QuickNoteSuggesterTest`, `MemoryEditViewModelTest`, and `:androidApp:assembleDebug`
+- [x] Complete 5-Phase Scope Review Gate (Phases 17–21)
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `QuickNoteSuggesterTest` and `MemoryEditViewModelTest`.

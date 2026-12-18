@@ -13,6 +13,7 @@ import app.lichvannien.ui.events.EventsViewModel
 import app.lichvannien.ui.events.PastEventsViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
+import app.lichvannien.ui.memory.MemoryEditViewModel
 import app.lichvannien.ui.memory.MemoryListViewModel
 import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
@@ -57,6 +58,7 @@ fun LichVanNienApp(
         val notesViewModel: NotesViewModel = koinViewModel()
         val noteEditViewModel: NoteEditViewModel = koinViewModel()
         val memoryListViewModel: MemoryListViewModel = koinViewModel()
+        val memoryEditViewModel: MemoryEditViewModel = koinViewModel()
 
         StartGate(
             settingsRepository = settingsRepository,
@@ -82,6 +84,7 @@ fun LichVanNienApp(
                 notesViewModel = notesViewModel,
                 noteEditViewModel = noteEditViewModel,
                 memoryListViewModel = memoryListViewModel,
+                memoryEditViewModel = memoryEditViewModel,
                 dateJumpState = dateJumpState,
                 initialLaunchConvert = initialLaunchConvert,
                 initialLaunchNewEvent = initialLaunchNewEvent,

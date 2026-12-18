@@ -29,6 +29,8 @@ import app.lichvannien.ui.holidays.HolidaysScreen
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursScreen
 import app.lichvannien.ui.hours.HoursViewModel
+import app.lichvannien.ui.memory.MemoryEditScreen
+import app.lichvannien.ui.memory.MemoryEditViewModel
 import app.lichvannien.ui.memory.MemoryListScreen
 import app.lichvannien.ui.memory.MemoryListViewModel
 import app.lichvannien.ui.month.MonthScreen
@@ -75,6 +77,8 @@ private class NavOverlayState(
     var isNotesOpen by mutableStateOf(false)
     var editingNoteIso by mutableStateOf<String?>(null)
     var isMemoryListOpen by mutableStateOf(false)
+    var isMemoryEditOpen by mutableStateOf(false)
+    var editingMemoryId by mutableStateOf<String?>(null)
 
     val hasEventsOverlay: Boolean
         get() = isEventEditOpen ||
@@ -84,6 +88,7 @@ private class NavOverlayState(
             isAlarmClockOpen ||
             editingNoteIso != null ||
             isNotesOpen ||
+            isMemoryEditOpen ||
             isMemoryListOpen
 
     val hasCalendarOverlay: Boolean
@@ -128,6 +133,7 @@ fun LichVanNienNavHost(
     notesViewModel: NotesViewModel,
     noteEditViewModel: NoteEditViewModel,
     memoryListViewModel: MemoryListViewModel,
+    memoryEditViewModel: MemoryEditViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -154,6 +160,7 @@ fun LichVanNienNavHost(
             notesViewModel = notesViewModel,
             noteEditViewModel = noteEditViewModel,
             memoryListViewModel = memoryListViewModel,
+            memoryEditViewModel = memoryEditViewModel,
             modifier = modifier,
         )
 
@@ -194,6 +201,7 @@ private fun EventsOverlayHost(
     notesViewModel: NotesViewModel,
     noteEditViewModel: NoteEditViewModel,
     memoryListViewModel: MemoryListViewModel,
+    memoryEditViewModel: MemoryEditViewModel,
     modifier: Modifier,
 ) {
     when {
@@ -282,9 +290,28 @@ private fun EventsOverlayHost(
             modifier = modifier,
         )
 
+        nav.isMemoryEditOpen -> MemoryEditScreen(
+            memoryId = nav.editingMemoryId,
+            viewModel = memoryEditViewModel,
+            onBack = {
+                nav.isMemoryEditOpen = false
+                nav.editingMemoryId = null
+            },
+            onCompleted = {
+                nav.isMemoryEditOpen = false
+                nav.editingMemoryId = null
+                memoryListViewModel.refresh()
+            },
+            modifier = modifier,
+        )
+
         nav.isMemoryListOpen -> MemoryListScreen(
             viewModel = memoryListViewModel,
             onBack = { nav.isMemoryListOpen = false },
+            onOpenMemoryEdit = { id ->
+                nav.editingMemoryId = id
+                nav.isMemoryEditOpen = true
+            },
             modifier = modifier,
         )
     }
