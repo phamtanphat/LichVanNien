@@ -33,6 +33,7 @@ import app.lichvannien.domain.reminder.createPlatformNotificationScheduler
 import app.lichvannien.platform.PlatformShareSheet
 import app.lichvannien.platform.createPlatformShareSheet
 import app.lichvannien.ui.alarm.AlarmClockViewModel
+import app.lichvannien.ui.alarm.AlarmEditViewModel
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.events.EventEditViewModel
@@ -155,6 +156,12 @@ val appModule: Module = module {
     }
     viewModel {
         AlarmClockViewModel(
+            alarmRepository = get(),
+            alarmScheduler = get(),
+        )
+    }
+    viewModel {
+        AlarmEditViewModel(
             alarmRepository = get(),
             alarmScheduler = get(),
         )
