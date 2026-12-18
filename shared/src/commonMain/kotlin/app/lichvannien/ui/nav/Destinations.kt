@@ -47,3 +47,6 @@ data class EventViewDestination(
 
 @Serializable
 data object PastEventsDestination
+
+@Serializable
+data object AlarmClockDestination

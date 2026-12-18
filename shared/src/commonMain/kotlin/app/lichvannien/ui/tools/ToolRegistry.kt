@@ -15,6 +15,7 @@ enum class ToolAction {
     OPEN_HOURS,
     OPEN_WEEK,
     OPEN_YEAR,
+    OPEN_ALARM_CLOCK,
     UPCOMING,
 }
 
@@ -104,7 +105,7 @@ object ToolRegistry {
             subtitleVi = "Nhắc chuông theo thứ hoặc Mùng 1 & Rằm Âm lịch",
             category = ToolCategory.EVENTS_NOTES,
             iconKey = ToolIconKey.CLOCK,
-            action = ToolAction.UPCOMING,
+            action = ToolAction.OPEN_ALARM_CLOCK,
             keywords = "bao thuc chuong mung 1 ram am lich",
         ),
         ToolEntry(

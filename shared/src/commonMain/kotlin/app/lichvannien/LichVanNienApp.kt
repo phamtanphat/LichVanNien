@@ -3,6 +3,7 @@ package app.lichvannien
 import androidx.compose.runtime.Composable
 import app.lichvannien.core.theme.ThemeRepository
 import app.lichvannien.data.settings.SettingsRepository
+import app.lichvannien.ui.alarm.AlarmClockViewModel
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.events.EventEditViewModel
@@ -47,6 +48,7 @@ fun LichVanNienApp(
         val eventEditViewModel: EventEditViewModel = koinViewModel()
         val eventViewViewModel: EventViewViewModel = koinViewModel()
         val pastEventsViewModel: PastEventsViewModel = koinViewModel()
+        val alarmClockViewModel: AlarmClockViewModel = koinViewModel()
 
         StartGate(
             settingsRepository = settingsRepository,
@@ -67,6 +69,7 @@ fun LichVanNienApp(
                 eventEditViewModel = eventEditViewModel,
                 eventViewViewModel = eventViewViewModel,
                 pastEventsViewModel = pastEventsViewModel,
+                alarmClockViewModel = alarmClockViewModel,
                 dateJumpState = dateJumpState,
                 initialLaunchConvert = initialLaunchConvert,
                 initialLaunchNewEvent = initialLaunchNewEvent,
