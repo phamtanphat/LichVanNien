@@ -146,6 +146,48 @@ WHERE deleted = 0
   AND is_lunar = 1
 ORDER BY lunar_month ASC, lunar_day ASC;
 
+allActiveEvents:
+SELECT *
+FROM event
+WHERE deleted = 0
+ORDER BY start_utc ASC;
+
+eventById:
+SELECT *
+FROM event
+WHERE id = :id
+  AND deleted = 0
+LIMIT 1;
+
+softDeleteEvent:
+UPDATE event
+SET deleted = 1,
+    updated_at = :updatedAt
+WHERE id = :id;
+
+allActiveCategories:
+SELECT *
+FROM event_category
+WHERE deleted = 0
+ORDER BY sort_order ASC, name ASC;
+
+insertCategory:
+INSERT OR REPLACE INTO event_category(
+    id, name, color_argb, sort_order, is_builtin, updated_at, deleted
+) VALUES (?, ?, ?, ?, ?, ?, ?);
+
+allCountdownEventIds:
+SELECT event_id
+FROM event_countdown;
+
+insertCountdown:
+INSERT OR REPLACE INTO event_countdown(event_id)
+VALUES (?);
+
+deleteCountdown:
+DELETE FROM event_countdown
+WHERE event_id = :eventId;
+
 insertEvent:
 INSERT OR REPLACE INTO event(
     id, title, location, notes, is_all_day, start_utc, end_utc,

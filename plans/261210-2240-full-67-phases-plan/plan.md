@@ -40,7 +40,7 @@ Unified technical plan for **Lich Van Nien** (Kotlin Multiplatform + Compose Mul
 | 9 | [Screen 08 — Dual-Calendar Week View](./phase-09-screen-week.md) | Completed |
 | 10 | [Screen 09 — 12-Month Year Overview](./phase-10-screen-year.md) | Completed |
 | 11 | [Screen 10 — Tools Hub & Frequent Tools](./phase-11-screen-tools-hub.md) | Completed |
-| 12 | [Screen 11 — Events, Plans & Countdowns Tab](./phase-12-screen-events-tab.md) | Pending |
+| 12 | [Screen 11 — Events, Plans & Countdowns Tab](./phase-12-screen-events-tab.md) | Completed |
 | 13 | [Screen 12 — Event Create/Edit & Lunar Recurrence](./phase-13-screen-event-edit.md) | Pending |
 | 14 | [Screen 13 — Event Detail, Checklist & Share](./phase-14-screen-event-view.md) | Pending |
 | 15 | [Screen 14 — Past Events History](./phase-15-screen-past-events.md) | Pending |

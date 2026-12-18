@@ -71,6 +71,31 @@ WHERE deleted = 0
   )
 ORDER BY due_utc ASC;
 
+allActiveTodos:
+SELECT *
+FROM todo
+WHERE deleted = 0
+ORDER BY due_utc ASC, updated_at DESC;
+
+todoById:
+SELECT *
+FROM todo
+WHERE id = :id
+  AND deleted = 0
+LIMIT 1;
+
+updateTodoDoneFor:
+UPDATE todo
+SET done_for = :doneFor,
+    updated_at = :updatedAt
+WHERE id = :id;
+
+softDeleteTodo:
+UPDATE todo
+SET deleted = 1,
+    updated_at = :updatedAt
+WHERE id = :id;
+
 insertDayNote:
 INSERT OR REPLACE INTO day_note(id, date_key, content, updated_at, deleted, format)
 VALUES (?, ?, ?, ?, ?, ?);

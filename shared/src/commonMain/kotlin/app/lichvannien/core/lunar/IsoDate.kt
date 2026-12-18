@@ -38,6 +38,9 @@ data class IsoDate(
     fun formatIso(): String =
         "${year.toString().padStart(4, '0')}-${month.toString().padStart(2, '0')}-${day.toString().padStart(2, '0')}"
 
+    fun formatDisplayVi(): String =
+        "${weekdayVi()}, ${day.toString().padStart(2, '0')}/${month.toString().padStart(2, '0')}/$year"
+
     fun weekdayVi(): String = when (dayOfWeek) {
         1 -> "Thứ Hai"
         2 -> "Thứ Ba"
@@ -72,6 +75,13 @@ data class IsoDate(
         val VIETNAM_TIME_ZONE: TimeZone = TimeZone.of("Asia/Ho_Chi_Minh")
 
         fun fromJdn(jdn: Int): IsoDate = LunarMath.jdToDate(jdn)
+
+        fun daysInMonth(year: Int, month: Int): Int = when (month) {
+            1, 3, 5, 7, 8, 10, 12 -> 31
+            4, 6, 9, 11 -> 30
+            2 -> if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)) 29 else 28
+            else -> 30
+        }
 
         fun fromPagerIndex(index: Int): IsoDate =
             LunarMath.jdToDate(MIN_JDN + index.coerceIn(0, TOTAL_DAYS - 1))
