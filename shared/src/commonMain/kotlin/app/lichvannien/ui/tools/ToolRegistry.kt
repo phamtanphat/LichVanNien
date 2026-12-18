@@ -16,6 +16,7 @@ enum class ToolAction {
     OPEN_WEEK,
     OPEN_YEAR,
     OPEN_ALARM_CLOCK,
+    OPEN_NOTES,
     UPCOMING,
 }
 
@@ -115,7 +116,7 @@ object ToolRegistry {
             subtitleVi = "Ghi chép theo ngày và nhật ký ký ức riêng tư",
             category = ToolCategory.EVENTS_NOTES,
             iconKey = ToolIconKey.EVENTS,
-            action = ToolAction.UPCOMING,
+            action = ToolAction.OPEN_NOTES,
             keywords = "so ghi chu ky uc nhat ky viet",
         ),
         ToolEntry(

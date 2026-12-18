@@ -53,3 +53,6 @@ data object AlarmClockDestination
 
 @Serializable
 data class AlarmEditDestination(val alarmId: String? = null)
+
+@Serializable
+data object NotesDestination

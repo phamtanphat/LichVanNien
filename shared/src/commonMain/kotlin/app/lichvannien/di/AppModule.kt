@@ -17,6 +17,8 @@ import app.lichvannien.data.events.PlanTemplateDataSource
 import app.lichvannien.data.events.PlanTemplateRepository
 import app.lichvannien.data.events.TodoDataSource
 import app.lichvannien.data.events.TodoRepository
+import app.lichvannien.data.notes.DayNoteDataSource
+import app.lichvannien.data.notes.DayNoteRepository
 import app.lichvannien.data.settings.SettingsRepository
 import app.lichvannien.data.settings.createSettingsDataStore
 import app.lichvannien.data.staticdata.ComposeResourceByteReader
@@ -44,6 +46,7 @@ import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
 import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
+import app.lichvannien.ui.notes.NotesViewModel
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
 import app.lichvannien.ui.tools.ToolsViewModel
@@ -65,6 +68,7 @@ val appModule: Module = module {
     single<DayUserItemsSource> { DayUserItemsRepository(get()) }
     single<EventDataSource> { EventRepository(get()) }
     single<TodoDataSource> { TodoRepository(get()) }
+    single<DayNoteDataSource> { DayNoteRepository(get()) }
     single<EventCategoryDataSource> { EventCategoryRepository(get()) }
     single<ChecklistDataSource> { ChecklistRepository(get()) }
     single<PlanTemplateDataSource> { PlanTemplateRepository(get()) }
@@ -166,6 +170,7 @@ val appModule: Module = module {
             alarmScheduler = get(),
         )
     }
+    viewModel { NotesViewModel(noteRepository = get()) }
 }
 
 fun initKoin(appDeclaration: KoinAppDeclaration = {}) {

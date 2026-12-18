@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P1
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** S
 - **Blocked By:** Phase 11
 - **Blocks:** Phase 19, Phase 20
@@ -69,9 +69,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-17-notes.html`); refine `pages/17-notes.md` only if edge cases arise during coding
-- [ ] Implement `DayNoteRepository` and pass `DayNoteRepositoryTest`
-- [ ] Implement `NotesViewModel` and `NotesScreen`
-- [ ] Wire `NotesDestination` and pass `NotesViewModelTest` + `:androidApp:assembleDebug`
+- [x] Implement `DayNoteRepository` and pass `DayNoteRepositoryTest`
+- [x] Implement `NotesViewModel` and `NotesScreen`
+- [x] Wire `NotesDestination` and pass `NotesViewModelTest` + `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `DayNoteRepositoryTest` and `NotesViewModelTest`.

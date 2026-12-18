@@ -31,6 +31,8 @@ import app.lichvannien.ui.hours.HoursScreen
 import app.lichvannien.ui.hours.HoursViewModel
 import app.lichvannien.ui.month.MonthScreen
 import app.lichvannien.ui.month.MonthViewModel
+import app.lichvannien.ui.notes.NotesScreen
+import app.lichvannien.ui.notes.NotesViewModel
 import app.lichvannien.ui.settings.SettingsScreen
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayScreen
@@ -66,13 +68,15 @@ private class NavOverlayState(
     var isAlarmClockOpen by mutableStateOf(false)
     var isAlarmEditOpen by mutableStateOf(false)
     var editingAlarmId by mutableStateOf<String?>(null)
+    var isNotesOpen by mutableStateOf(false)
 
     val hasEventsOverlay: Boolean
         get() = isEventEditOpen ||
             viewingEventId != null ||
             isPastEventsOpen ||
             isAlarmEditOpen ||
-            isAlarmClockOpen
+            isAlarmClockOpen ||
+            isNotesOpen
 
     val hasCalendarOverlay: Boolean
         get() = yearOverviewYear != null ||
@@ -113,6 +117,7 @@ fun LichVanNienNavHost(
     pastEventsViewModel: PastEventsViewModel,
     alarmClockViewModel: AlarmClockViewModel,
     alarmEditViewModel: AlarmEditViewModel,
+    notesViewModel: NotesViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -136,6 +141,7 @@ fun LichVanNienNavHost(
             pastEventsViewModel = pastEventsViewModel,
             alarmClockViewModel = alarmClockViewModel,
             alarmEditViewModel = alarmEditViewModel,
+            notesViewModel = notesViewModel,
             modifier = modifier,
         )
 
@@ -173,6 +179,7 @@ private fun EventsOverlayHost(
     pastEventsViewModel: PastEventsViewModel,
     alarmClockViewModel: AlarmClockViewModel,
     alarmEditViewModel: AlarmEditViewModel,
+    notesViewModel: NotesViewModel,
     modifier: Modifier,
 ) {
     when {
@@ -241,6 +248,12 @@ private fun EventsOverlayHost(
                 nav.editingAlarmId = id
                 nav.isAlarmEditOpen = true
             },
+            modifier = modifier,
+        )
+
+        nav.isNotesOpen -> NotesScreen(
+            viewModel = notesViewModel,
+            onBack = { nav.isNotesOpen = false },
             modifier = modifier,
         )
     }
@@ -331,6 +344,7 @@ private fun CalendarOverlayHost(
                 onOpenWeek = { nav.weekInitialIso = today.formatIso() },
                 onOpenYear = { nav.yearOverviewYear = today.year },
                 onOpenAlarmClock = { nav.isAlarmClockOpen = true },
+                onOpenNotes = { nav.isNotesOpen = true },
                 modifier = modifier,
             )
         }
