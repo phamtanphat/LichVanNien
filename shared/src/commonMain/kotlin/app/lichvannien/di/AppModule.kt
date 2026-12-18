@@ -5,13 +5,22 @@ import app.lichvannien.core.theme.ThemeRepository
 import app.lichvannien.data.db.DayUserItemsRepository
 import app.lichvannien.data.db.DayUserItemsSource
 import app.lichvannien.data.db.createLichVanNienDb
+import app.lichvannien.data.events.EventCategoryDataSource
+import app.lichvannien.data.events.EventCategoryRepository
+import app.lichvannien.data.events.EventDataSource
+import app.lichvannien.data.events.EventRepository
+import app.lichvannien.data.events.TodoDataSource
+import app.lichvannien.data.events.TodoRepository
 import app.lichvannien.data.settings.SettingsRepository
 import app.lichvannien.data.settings.createSettingsDataStore
 import app.lichvannien.data.staticdata.ComposeResourceByteReader
 import app.lichvannien.data.staticdata.ResourceByteReader
 import app.lichvannien.data.staticdata.StaticContentRepository
+import app.lichvannien.domain.reminder.NotificationSchedulerContract
+import app.lichvannien.domain.reminder.createPlatformNotificationScheduler
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
+import app.lichvannien.ui.events.EventsViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
 import app.lichvannien.ui.month.MonthViewModel
@@ -35,6 +44,10 @@ val appModule: Module = module {
     single { SettingsRepository(get()) }
     single { createLichVanNienDb() }
     single<DayUserItemsSource> { DayUserItemsRepository(get()) }
+    single<EventDataSource> { EventRepository(get()) }
+    single<TodoDataSource> { TodoRepository(get()) }
+    single<EventCategoryDataSource> { EventCategoryRepository(get()) }
+    single<NotificationSchedulerContract> { createPlatformNotificationScheduler() }
     single { LunarAlmanac(get()) }
     single { ThemeRepository(get()) }
     single { DateJumpState() }
@@ -76,6 +89,14 @@ val appModule: Module = module {
     }
     viewModel { YearViewModel() }
     viewModel { ToolsViewModel(settingsRepository = get()) }
+    viewModel {
+        EventsViewModel(
+            eventRepository = get(),
+            todoRepository = get(),
+            categoryRepository = get(),
+            notificationScheduler = get(),
+        )
+    }
 }
 
 fun initKoin(appDeclaration: KoinAppDeclaration = {}) {

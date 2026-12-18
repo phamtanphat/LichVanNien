@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P1
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** M
 - **Blocked By:** Phase 06
 - **Blocks:** Phase 13, Phase 16
@@ -26,8 +26,8 @@
 - **Design Spec:** Author `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\11-events-tab.md`.
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-11-events-tab.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) featuring: 3-segment header (`Sắp tới`, `Kế hoạch / Việc cần làm`, `Đếm ngược`), featured countdown cards, upcoming Solar & Lunar event timeline (`Giỗ`, `Rằm`, `Sinh nhật`), inline Todo checkbox list + quick-add bar, and `+` FAB.
 - **Design Sign-Off Checklist:**
-  - [ ] Lunar recurring events clearly display both resolved Gregorian date and `Âm lịch` pill.
-  - [ ] Todo checkboxes and `+` FAB meet `>= 48×48dp` hit target.
+  - [x] Lunar recurring events clearly display both resolved Gregorian date and `Âm lịch` pill.
+  - [x] Todo checkboxes and `+` FAB meet `>= 48×48dp` hit target.
 
 ## Requirements
 ### Functional
@@ -75,10 +75,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-11-events-tab.html`); refine `pages/11-events-tab.md` only if edge cases arise during coding
-- [ ] Implement `EventRepository`, `EventCategoryRepository`, and `TodoRepository`
-- [ ] Implement `ReminderPlanner` (64-cap) and `NotificationScheduler` (`androidMain` / `iosMain`)
-- [ ] Implement `EventsViewModel` and `EventsScreen` on `TopDestination.Events`
-- [ ] Pass `ReminderPlannerTest`, `TodoAndEventRepoTest`, `EventsViewModelTest`, and `:androidApp:assembleDebug`
+- [x] Implement `EventRepository`, `EventCategoryRepository`, and `TodoRepository`
+- [x] Implement `ReminderPlanner` (64-cap) and `NotificationScheduler` (`androidMain` / `iosMain`)
+- [x] Implement `EventsViewModel` and `EventsScreen` on `TopDestination.Events`
+- [x] Pass `ReminderPlannerTest`, `TodoAndEventRepoTest`, `EventsViewModelTest`, and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `ReminderPlannerTest` (asserting `<= 64` scheduled items ordered by next trigger UTC), `TodoAndEventRepoTest`, and `EventsViewModelTest`.

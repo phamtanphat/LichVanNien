@@ -1,39 +1,26 @@
 package app.lichvannien.ui.nav
 
-import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.widthIn
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.style.TextAlign
 import app.lichvannien.core.lunar.IsoDate
 import app.lichvannien.ui.convert.ConvertScreen
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailScreen
 import app.lichvannien.ui.detail.DayDetailViewModel
+import app.lichvannien.ui.events.EventsScreen
+import app.lichvannien.ui.events.EventsViewModel
 import app.lichvannien.ui.holidays.HolidaysScreen
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursScreen
 import app.lichvannien.ui.hours.HoursViewModel
-import app.lichvannien.ui.layout.LocalAutoLayout
 import app.lichvannien.ui.month.MonthScreen
 import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.settings.SettingsScreen
 import app.lichvannien.ui.settings.SettingsViewModel
-import app.lichvannien.ui.theme.LocalLichTheme
 import app.lichvannien.ui.today.TodayScreen
 import app.lichvannien.ui.today.TodayViewModel
 import app.lichvannien.ui.tools.ToolsScreen
@@ -55,6 +42,7 @@ fun LichVanNienNavHost(
     weekViewModel: WeekViewModel,
     yearViewModel: YearViewModel,
     toolsViewModel: ToolsViewModel,
+    eventsViewModel: EventsViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     modifier: Modifier = Modifier,
@@ -176,53 +164,12 @@ fun LichVanNienNavHost(
                     onOpenYearOverview = { yearOverviewYear = it },
                 )
 
-                TopDestination.Events -> UpcomingPhaseStub(
-                    title = "Sự kiện & Kỷ niệm",
-                    subtitle = "Quản lý sự kiện Dương/Âm lịch và nhắc nhở sẽ ra mắt ở Phase 12.",
+                TopDestination.Events -> EventsScreen(
+                    viewModel = eventsViewModel,
                 )
 
                 TopDestination.Settings -> SettingsScreen(
                     viewModel = settingsViewModel,
-                )
-            }
-        }
-    }
-}
-
-@Composable
-private fun UpcomingPhaseStub(
-    title: String,
-    subtitle: String,
-) {
-    val colors = LocalLichTheme.current.colors
-    val layout = LocalAutoLayout.current
-    Box(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(layout.spaceXl),
-        contentAlignment = Alignment.Center,
-    ) {
-        Surface(
-            shape = RoundedCornerShape(layout.surfaceCornerRadius),
-            color = colors.surface,
-            border = BorderStroke(layout.borderStrokeWidth, colors.divider),
-            modifier = Modifier.widthIn(max = layout.contentMaxWidth),
-        ) {
-            Column(
-                modifier = Modifier.padding(layout.spaceXl),
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(layout.dp(10f)),
-            ) {
-                Text(
-                    text = title,
-                    style = MaterialTheme.typography.headlineSmall,
-                    color = colors.ink,
-                )
-                Text(
-                    text = subtitle,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = colors.inkFaint,
-                    textAlign = TextAlign.Center,
                 )
             }
         }

@@ -5,6 +5,7 @@ import app.lichvannien.core.theme.ThemeRepository
 import app.lichvannien.data.settings.SettingsRepository
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
+import app.lichvannien.ui.events.EventsViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
 import app.lichvannien.ui.month.MonthViewModel
@@ -38,6 +39,7 @@ fun LichVanNienApp(
         val weekViewModel: WeekViewModel = koinViewModel()
         val yearViewModel: YearViewModel = koinViewModel()
         val toolsViewModel: ToolsViewModel = koinViewModel()
+        val eventsViewModel: EventsViewModel = koinViewModel()
 
         StartGate(
             settingsRepository = settingsRepository,
@@ -54,6 +56,7 @@ fun LichVanNienApp(
                 weekViewModel = weekViewModel,
                 yearViewModel = yearViewModel,
                 toolsViewModel = toolsViewModel,
+                eventsViewModel = eventsViewModel,
                 dateJumpState = dateJumpState,
                 initialLaunchConvert = initialLaunchConvert,
             )

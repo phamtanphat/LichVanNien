@@ -238,4 +238,24 @@ object LichIcons {
             }
         }
     }
+
+    val Check: ImageVector by lazy {
+        icon("Check") {
+            path(stroke = stroke, strokeLineWidth = 2.1f, strokeLineCap = StrokeCap.Round, strokeLineJoin = StrokeJoin.Round) {
+                moveTo(5f, 12.5f); lineTo(10f, 17.5f); lineTo(19f, 7.5f)
+            }
+        }
+    }
+
+    val Bell: ImageVector by lazy {
+        icon("Bell") {
+            path(stroke = stroke, strokeLineWidth = 1.85f, strokeLineCap = StrokeCap.Round, strokeLineJoin = StrokeJoin.Round) {
+                moveTo(6f, 16.5f); lineTo(18f, 16.5f)
+                moveTo(7.5f, 16.5f); lineTo(7.5f, 10.5f)
+                arcTo(4.5f, 4.5f, 0f, false, true, 16.5f, 10.5f)
+                lineTo(16.5f, 16.5f)
+                moveTo(10f, 19.5f); lineTo(14f, 19.5f)
+            }
+        }
+    }
 }
