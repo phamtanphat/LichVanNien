@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** M
 - **Blocked By:** Phase 18
 - **Blocks:** Phase 21
@@ -69,11 +69,11 @@ flowchart LR
 4. **Verify:** Run `.\gradlew.bat :shared:testDebugUnitTest :androidApp:assembleDebug`.
 
 ## Todo List
-- [ ] Record locked Decision D6 in `openspec/specs/ghi-chu-memory-ai/spec.md`
+- [x] Record locked Decision D6 in `openspec/specs/ghi-chu-memory-ai/spec.md`
 - [x] Approved HTML mockup ready (`preview/screen-19-memory-list.html`); refine `pages/19-memory-list.md` only if edge cases arise during coding
-- [ ] Implement `MemoryRepository` (`memory:*` namespace) and `AiClient` (`OfflineHeuristicStoryAnalyzer`)
-- [ ] Implement `MemoryListViewModel` and `MemoryListScreen`
-- [ ] Pass `OfflineStoryAnalyzerTest`, `MemoryListViewModelTest`, and `:androidApp:assembleDebug`
+- [x] Implement `MemoryRepository` (`memory:*` namespace) and `AiClient` (`OfflineHeuristicStoryAnalyzer`)
+- [x] Implement `MemoryListViewModel` and `MemoryListScreen`
+- [x] Pass `OfflineStoryAnalyzerTest`, `MemoryListViewModelTest`, and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `OfflineStoryAnalyzerTest` and `MemoryListViewModelTest` (confirming daily notes and memories never mix).

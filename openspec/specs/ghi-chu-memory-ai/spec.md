@@ -86,3 +86,9 @@
 
 - **Phía Server Cloudflare Worker (`lunaya-ai-proxy.unfreezehq.workers.dev`)**: System prompt, tên model AI cụ thể, chính sách từ chối khi thiếu `X-Firebase-AppCheck`, và con số `X-Quota-Limit` mặc định nằm hoàn toàn trên Worker server, không tồn tại trong binary iOS.
 - **Chi tiết phụ trong `arm64`**: Công thức xếp hạng tần suất từ của `QuickNoteSuggester.suggest` và ngưỡng thời gian dọn cache của `MemoryAnalyses.prune()`.
+
+## Locked Decision D6 (Offline-First AI Policy)
+
+- **Zero Vendor Endpoint Calls:** This application MUST NEVER call `lunaya-ai-proxy.unfreezehq.workers.dev` or any third-party proprietary proxy.
+- **Offline-First Default:** `AiClient` defaults to `OfflineHeuristicStoryAnalyzer`, performing 100% local deterministic Vietnamese keyword, topic, and reflection extraction with zero network requests and zero error banners when offline.
+- **Optional Future Self-Hosted Endpoint:** Any remote HTTPS AI endpoint is disabled by default and requires explicit user opt-in consent (`AiPrefs.aiConsent == true`) and user-provided configuration.

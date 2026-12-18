@@ -17,6 +17,7 @@ enum class ToolAction {
     OPEN_YEAR,
     OPEN_ALARM_CLOCK,
     OPEN_NOTES,
+    OPEN_MEMORY,
     UPCOMING,
 }
 
@@ -111,13 +112,23 @@ object ToolRegistry {
         ),
         ToolEntry(
             id = "daily-notes",
-            titleVi = "Sổ Ghi chú & Ký ức",
+            titleVi = "Sổ Ghi chú theo ngày",
             shortLabelVi = "Ghi chú",
-            subtitleVi = "Ghi chép theo ngày và nhật ký ký ức riêng tư",
+            subtitleVi = "Ghi chép định dạng phong phú gắn theo từng ngày Dương – Âm",
             category = ToolCategory.EVENTS_NOTES,
             iconKey = ToolIconKey.EVENTS,
             action = ToolAction.OPEN_NOTES,
-            keywords = "so ghi chu ky uc nhat ky viet",
+            keywords = "so ghi chu nhat ky viet ngay",
+        ),
+        ToolEntry(
+            id = "memory",
+            titleVi = "Sổ Ký ức & Ghi nhanh",
+            shortLabelVi = "Ký ức",
+            subtitleVi = "Lưu cảm xúc, giấc mơ, điều biết ơn và phân tích ngoại tuyến",
+            category = ToolCategory.EVENTS_NOTES,
+            iconKey = ToolIconKey.SPARKLES,
+            action = ToolAction.OPEN_MEMORY,
+            keywords = "so ky uc ghi nhanh giac mo biet on y tuong",
         ),
         ToolEntry(
             id = "van-khan",
