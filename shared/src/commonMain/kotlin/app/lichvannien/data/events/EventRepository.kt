@@ -8,6 +8,7 @@ import app.lichvannien.db.Event
 import app.lichvannien.db.LichVanNienDb
 import app.lichvannien.domain.events.EventDraft
 import app.lichvannien.domain.events.EventOccurrences
+import app.lichvannien.domain.events.PastEventRecord
 import app.lichvannien.domain.events.RecurrenceSpec
 import app.lichvannien.domain.events.RepeatRule
 import kotlin.time.Clock
@@ -36,6 +37,7 @@ data class UpcomingEventItem(
 
 interface EventDataSource {
     suspend fun listUpcomingEvents(today: IsoDate, horizonDays: Int = DEFAULT_HORIZON_DAYS): List<UpcomingEventItem>
+    suspend fun listActiveEventRecords(): List<PastEventRecord> = emptyList()
     suspend fun getEventDraft(eventId: String): EventDraft?
     suspend fun toggleCountdownPin(eventId: String): Boolean
     suspend fun insertQuickEvent(
@@ -75,6 +77,27 @@ class EventRepository(
                     .thenBy { it.title },
             )
     }
+
+    override suspend fun listActiveEventRecords(): List<PastEventRecord> =
+        db.eventQueries.allActiveEvents().executeAsList().map { row ->
+            val anchorDate = row.all_day_date?.let(IsoDate::parseIsoOrNull) ?: utcMillisToIsoDate(row.start_utc)
+            PastEventRecord(
+                id = row.id,
+                title = row.title,
+                location = row.location,
+                notes = row.notes,
+                anchorDate = anchorDate,
+                isLunar = row.is_lunar != 0L,
+                lunarDay = row.lunar_day?.toInt(),
+                lunarMonth = row.lunar_month?.toInt(),
+                lunarLeap = (row.lunar_leap ?: 0L) == 1L,
+                repeatRule = RepeatRule.fromStored(row.repeat_rule),
+                repeatDaysMask = row.repeat_days?.toInt(),
+                repeatUntilDays = row.repeat_until_days?.toInt(),
+                excludedOccurrences = parseExcludedKeys(row.excluded_occurrences),
+                categoryId = row.category_id,
+            )
+        }
 
     override suspend fun getEventDraft(eventId: String): EventDraft? {
         val row = db.eventQueries.eventById(eventId).executeAsOneOrNull() ?: return null

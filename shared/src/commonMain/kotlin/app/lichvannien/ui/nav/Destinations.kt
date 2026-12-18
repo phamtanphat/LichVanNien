@@ -44,3 +44,6 @@ data class EventViewDestination(
     val eventId: String,
     val occurrenceIso: String? = null,
 )
+
+@Serializable
+data object PastEventsDestination
