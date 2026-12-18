@@ -17,6 +17,7 @@ import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
 import app.lichvannien.ui.nav.LichVanNienNavHost
 import app.lichvannien.ui.nav.StartGate
+import app.lichvannien.ui.notes.NoteEditViewModel
 import app.lichvannien.ui.notes.NotesViewModel
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
@@ -53,6 +54,7 @@ fun LichVanNienApp(
         val alarmClockViewModel: AlarmClockViewModel = koinViewModel()
         val alarmEditViewModel: AlarmEditViewModel = koinViewModel()
         val notesViewModel: NotesViewModel = koinViewModel()
+        val noteEditViewModel: NoteEditViewModel = koinViewModel()
 
         StartGate(
             settingsRepository = settingsRepository,
@@ -76,6 +78,7 @@ fun LichVanNienApp(
                 alarmClockViewModel = alarmClockViewModel,
                 alarmEditViewModel = alarmEditViewModel,
                 notesViewModel = notesViewModel,
+                noteEditViewModel = noteEditViewModel,
                 dateJumpState = dateJumpState,
                 initialLaunchConvert = initialLaunchConvert,
                 initialLaunchNewEvent = initialLaunchNewEvent,

@@ -31,6 +31,8 @@ import app.lichvannien.ui.hours.HoursScreen
 import app.lichvannien.ui.hours.HoursViewModel
 import app.lichvannien.ui.month.MonthScreen
 import app.lichvannien.ui.month.MonthViewModel
+import app.lichvannien.ui.notes.NoteEditScreen
+import app.lichvannien.ui.notes.NoteEditViewModel
 import app.lichvannien.ui.notes.NotesScreen
 import app.lichvannien.ui.notes.NotesViewModel
 import app.lichvannien.ui.settings.SettingsScreen
@@ -69,6 +71,7 @@ private class NavOverlayState(
     var isAlarmEditOpen by mutableStateOf(false)
     var editingAlarmId by mutableStateOf<String?>(null)
     var isNotesOpen by mutableStateOf(false)
+    var editingNoteIso by mutableStateOf<String?>(null)
 
     val hasEventsOverlay: Boolean
         get() = isEventEditOpen ||
@@ -76,6 +79,7 @@ private class NavOverlayState(
             isPastEventsOpen ||
             isAlarmEditOpen ||
             isAlarmClockOpen ||
+            editingNoteIso != null ||
             isNotesOpen
 
     val hasCalendarOverlay: Boolean
@@ -118,6 +122,7 @@ fun LichVanNienNavHost(
     alarmClockViewModel: AlarmClockViewModel,
     alarmEditViewModel: AlarmEditViewModel,
     notesViewModel: NotesViewModel,
+    noteEditViewModel: NoteEditViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -142,6 +147,7 @@ fun LichVanNienNavHost(
             alarmClockViewModel = alarmClockViewModel,
             alarmEditViewModel = alarmEditViewModel,
             notesViewModel = notesViewModel,
+            noteEditViewModel = noteEditViewModel,
             modifier = modifier,
         )
 
@@ -180,6 +186,7 @@ private fun EventsOverlayHost(
     alarmClockViewModel: AlarmClockViewModel,
     alarmEditViewModel: AlarmEditViewModel,
     notesViewModel: NotesViewModel,
+    noteEditViewModel: NoteEditViewModel,
     modifier: Modifier,
 ) {
     when {
@@ -251,9 +258,20 @@ private fun EventsOverlayHost(
             modifier = modifier,
         )
 
+        nav.editingNoteIso != null -> NoteEditScreen(
+            date = IsoDate.parseIsoOrNull(nav.editingNoteIso.orEmpty()) ?: IsoDate.todayInVietnam(),
+            viewModel = noteEditViewModel,
+            onBack = {
+                nav.editingNoteIso = null
+                notesViewModel.refresh()
+            },
+            modifier = modifier,
+        )
+
         nav.isNotesOpen -> NotesScreen(
             viewModel = notesViewModel,
             onBack = { nav.isNotesOpen = false },
+            onOpenNoteEdit = { targetDate -> nav.editingNoteIso = targetDate.formatIso() },
             modifier = modifier,
         )
     }
