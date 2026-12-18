@@ -51,6 +51,19 @@ WHERE deleted = 0
   AND date_key <= :toDate
 ORDER BY date_key ASC;
 
+allActiveDailyNotes:
+SELECT *
+FROM day_note
+WHERE deleted = 0
+  AND date_key GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]'
+ORDER BY date_key DESC, updated_at DESC;
+
+softDeleteDayNoteByDateKey:
+UPDATE day_note
+SET deleted = 1,
+    updated_at = :updatedAt
+WHERE date_key = :dateKey;
+
 todosForDate:
 SELECT *
 FROM todo
