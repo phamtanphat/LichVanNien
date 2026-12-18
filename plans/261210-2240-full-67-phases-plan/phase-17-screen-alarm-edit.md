@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** S
 - **Blocked By:** Phase 16
 - **Blocks:** None
@@ -62,9 +62,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-16-alarm-edit.html`); refine `pages/16-alarm-edit.md` only if edge cases arise during coding
-- [ ] Implement `AlarmEditViewModel` and `AlarmEditScreen`
-- [ ] Wire `AlarmEditDestination` from `AlarmClockScreen`
-- [ ] Pass `AlarmEditViewModelTest` and `:androidApp:assembleDebug`
+- [x] Implement `AlarmEditViewModel` and `AlarmEditScreen`
+- [x] Wire `AlarmEditDestination` from `AlarmClockScreen`
+- [x] Pass `AlarmEditViewModelTest` and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `AlarmEditViewModelTest`.

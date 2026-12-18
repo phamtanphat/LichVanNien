@@ -11,6 +11,8 @@ import app.lichvannien.core.lunar.IsoDate
 import app.lichvannien.data.events.UpcomingEventItem
 import app.lichvannien.ui.alarm.AlarmClockScreen
 import app.lichvannien.ui.alarm.AlarmClockViewModel
+import app.lichvannien.ui.alarm.AlarmEditScreen
+import app.lichvannien.ui.alarm.AlarmEditViewModel
 import app.lichvannien.ui.convert.ConvertScreen
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailScreen
@@ -62,9 +64,15 @@ private class NavOverlayState(
     var viewingOccurrenceIso by mutableStateOf<String?>(null)
     var isPastEventsOpen by mutableStateOf(false)
     var isAlarmClockOpen by mutableStateOf(false)
+    var isAlarmEditOpen by mutableStateOf(false)
+    var editingAlarmId by mutableStateOf<String?>(null)
 
     val hasEventsOverlay: Boolean
-        get() = isEventEditOpen || viewingEventId != null || isPastEventsOpen || isAlarmClockOpen
+        get() = isEventEditOpen ||
+            viewingEventId != null ||
+            isPastEventsOpen ||
+            isAlarmEditOpen ||
+            isAlarmClockOpen
 
     val hasCalendarOverlay: Boolean
         get() = yearOverviewYear != null ||
@@ -104,6 +112,7 @@ fun LichVanNienNavHost(
     eventViewViewModel: EventViewViewModel,
     pastEventsViewModel: PastEventsViewModel,
     alarmClockViewModel: AlarmClockViewModel,
+    alarmEditViewModel: AlarmEditViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -126,6 +135,7 @@ fun LichVanNienNavHost(
             eventViewViewModel = eventViewViewModel,
             pastEventsViewModel = pastEventsViewModel,
             alarmClockViewModel = alarmClockViewModel,
+            alarmEditViewModel = alarmEditViewModel,
             modifier = modifier,
         )
 
@@ -162,6 +172,7 @@ private fun EventsOverlayHost(
     eventViewViewModel: EventViewViewModel,
     pastEventsViewModel: PastEventsViewModel,
     alarmClockViewModel: AlarmClockViewModel,
+    alarmEditViewModel: AlarmEditViewModel,
     modifier: Modifier,
 ) {
     when {
@@ -209,9 +220,27 @@ private fun EventsOverlayHost(
             modifier = modifier,
         )
 
+        nav.isAlarmEditOpen -> AlarmEditScreen(
+            alarmId = nav.editingAlarmId,
+            viewModel = alarmEditViewModel,
+            onBack = {
+                nav.isAlarmEditOpen = false
+                nav.editingAlarmId = null
+            },
+            onCompleted = {
+                nav.isAlarmEditOpen = false
+                nav.editingAlarmId = null
+            },
+            modifier = modifier,
+        )
+
         nav.isAlarmClockOpen -> AlarmClockScreen(
             viewModel = alarmClockViewModel,
             onBack = { nav.isAlarmClockOpen = false },
+            onOpenAlarmEdit = { id ->
+                nav.editingAlarmId = id
+                nav.isAlarmEditOpen = true
+            },
             modifier = modifier,
         )
     }
