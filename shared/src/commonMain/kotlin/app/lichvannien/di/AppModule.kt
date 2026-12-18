@@ -2,6 +2,8 @@ package app.lichvannien.di
 
 import app.lichvannien.core.lunar.LunarAlmanac
 import app.lichvannien.core.theme.ThemeRepository
+import app.lichvannien.data.calendar.CalendarSourceDataSource
+import app.lichvannien.data.calendar.CalendarSourceRepository
 import app.lichvannien.data.db.DayUserItemsRepository
 import app.lichvannien.data.db.DayUserItemsSource
 import app.lichvannien.data.db.createLichVanNienDb
@@ -34,6 +36,7 @@ import app.lichvannien.domain.alarm.PlatformAlarmScheduler
 import app.lichvannien.domain.alarm.createPlatformAlarmScheduler
 import app.lichvannien.domain.events.RecurringEditContract
 import app.lichvannien.domain.events.RecurringEditService
+import app.lichvannien.domain.ics.CalendarImportService
 import app.lichvannien.domain.reminder.NotificationSchedulerContract
 import app.lichvannien.domain.reminder.createPlatformNotificationScheduler
 import app.lichvannien.domain.search.GlobalSearch
@@ -44,6 +47,7 @@ import app.lichvannien.ui.alarm.AlarmEditViewModel
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.events.EventEditViewModel
+import app.lichvannien.ui.events.EventImportViewModel
 import app.lichvannien.ui.events.EventViewViewModel
 import app.lichvannien.ui.events.EventsViewModel
 import app.lichvannien.ui.events.PastEventsViewModel
@@ -79,6 +83,8 @@ val appModule: Module = module {
     single<TodoDataSource> { TodoRepository(get()) }
     single<DayNoteDataSource> { DayNoteRepository(get()) }
     single<MemoryDataSource> { MemoryRepository(get()) }
+    single<CalendarSourceDataSource> { CalendarSourceRepository(get()) }
+    single { CalendarImportService(eventRepository = get(), calendarSourceRepository = get()) }
     single<AiClient> { OfflineHeuristicStoryAnalyzer() }
     single<EventCategoryDataSource> { EventCategoryRepository(get()) }
     single<ChecklistDataSource> { ChecklistRepository(get()) }
@@ -213,6 +219,11 @@ val appModule: Module = module {
     viewModel {
         SearchViewModel(
             globalSearch = get(),
+        )
+    }
+    viewModel {
+        EventImportViewModel(
+            importService = get(),
         )
     }
 }

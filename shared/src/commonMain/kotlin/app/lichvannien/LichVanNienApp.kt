@@ -8,6 +8,7 @@ import app.lichvannien.ui.alarm.AlarmEditViewModel
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.events.EventEditViewModel
+import app.lichvannien.ui.events.EventImportViewModel
 import app.lichvannien.ui.events.EventViewViewModel
 import app.lichvannien.ui.events.EventsViewModel
 import app.lichvannien.ui.events.PastEventsViewModel
@@ -61,6 +62,7 @@ fun LichVanNienApp(
         val memoryListViewModel: MemoryListViewModel = koinViewModel()
         val memoryEditViewModel: MemoryEditViewModel = koinViewModel()
         val searchViewModel: SearchViewModel = koinViewModel()
+        val eventImportViewModel: EventImportViewModel = koinViewModel()
 
         StartGate(
             settingsRepository = settingsRepository,
@@ -88,6 +90,7 @@ fun LichVanNienApp(
                 memoryListViewModel = memoryListViewModel,
                 memoryEditViewModel = memoryEditViewModel,
                 searchViewModel = searchViewModel,
+                eventImportViewModel = eventImportViewModel,
                 dateJumpState = dateJumpState,
                 initialLaunchConvert = initialLaunchConvert,
                 initialLaunchNewEvent = initialLaunchNewEvent,

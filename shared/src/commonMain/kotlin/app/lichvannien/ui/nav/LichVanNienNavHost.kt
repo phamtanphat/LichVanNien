@@ -19,6 +19,8 @@ import app.lichvannien.ui.detail.DayDetailScreen
 import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.events.EventEditScreen
 import app.lichvannien.ui.events.EventEditViewModel
+import app.lichvannien.ui.events.EventImportScreen
+import app.lichvannien.ui.events.EventImportViewModel
 import app.lichvannien.ui.events.EventViewScreen
 import app.lichvannien.ui.events.EventViewViewModel
 import app.lichvannien.ui.events.EventsScreen
@@ -83,11 +85,13 @@ private class NavOverlayState(
     var isMemoryEditOpen by mutableStateOf(false)
     var editingMemoryId by mutableStateOf<String?>(null)
     var isSearchOpen by mutableStateOf(false)
+    var isEventImportOpen by mutableStateOf(false)
 
     val hasEventsOverlay: Boolean
         get() = isEventEditOpen ||
             viewingEventId != null ||
             isPastEventsOpen ||
+            isEventImportOpen ||
             isAlarmEditOpen ||
             isAlarmClockOpen ||
             editingNoteIso != null ||
@@ -140,6 +144,7 @@ fun LichVanNienNavHost(
     memoryListViewModel: MemoryListViewModel,
     memoryEditViewModel: MemoryEditViewModel,
     searchViewModel: SearchViewModel,
+    eventImportViewModel: EventImportViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -167,6 +172,7 @@ fun LichVanNienNavHost(
             noteEditViewModel = noteEditViewModel,
             memoryListViewModel = memoryListViewModel,
             memoryEditViewModel = memoryEditViewModel,
+            eventImportViewModel = eventImportViewModel,
             modifier = modifier,
         )
 
@@ -209,6 +215,7 @@ private fun EventsOverlayHost(
     noteEditViewModel: NoteEditViewModel,
     memoryListViewModel: MemoryListViewModel,
     memoryEditViewModel: MemoryEditViewModel,
+    eventImportViewModel: EventImportViewModel,
     modifier: Modifier,
 ) {
     when {
@@ -252,6 +259,16 @@ private fun EventsOverlayHost(
             onOpenEvent = { id, occIso ->
                 nav.viewingEventId = id
                 nav.viewingOccurrenceIso = occIso
+            },
+            modifier = modifier,
+        )
+
+        nav.isEventImportOpen -> EventImportScreen(
+            viewModel = eventImportViewModel,
+            onBack = { nav.isEventImportOpen = false },
+            onImportCompleted = {
+                nav.isEventImportOpen = false
+                eventsViewModel.refreshAll()
             },
             modifier = modifier,
         )
@@ -376,6 +393,7 @@ private fun CalendarOverlayHost(
                     ToolAction.OPEN_ALARM_CLOCK -> nav.isAlarmClockOpen = true
                     ToolAction.OPEN_NOTES -> nav.isNotesOpen = true
                     ToolAction.OPEN_MEMORY -> nav.isMemoryListOpen = true
+                    ToolAction.OPEN_EVENT_IMPORT -> nav.isEventImportOpen = true
                     ToolAction.UPCOMING -> nav.isToolsOpen = true
                 }
             },
@@ -455,6 +473,7 @@ private fun CalendarOverlayHost(
                 onOpenAlarmClock = { nav.isAlarmClockOpen = true },
                 onOpenNotes = { nav.isNotesOpen = true },
                 onOpenMemory = { nav.isMemoryListOpen = true },
+                onOpenEventImport = { nav.isEventImportOpen = true },
                 modifier = modifier,
             )
         }
