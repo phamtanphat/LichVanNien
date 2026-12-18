@@ -48,6 +48,7 @@ fun EventsScreen(
     onOpenEvent: (UpcomingEventItem) -> Unit = { viewModel.onRequestUpcomingScreen("Chi tiết sự kiện") },
     onOpenPastEvents: () -> Unit = { viewModel.onRequestUpcomingScreen("Sự kiện đã qua") },
     onOpenAlarmClock: () -> Unit = { viewModel.onRequestUpcomingScreen("Báo thức Âm · Dương") },
+    onOpenSearch: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -67,6 +68,7 @@ fun EventsScreen(
                 .fillMaxSize(),
         ) {
             EventsHeaderBar(
+                onOpenSearch = onOpenSearch,
                 onOpenPastEvents = onOpenPastEvents,
                 onOpenCreateEvent = onOpenCreateEvent,
             )
@@ -275,6 +277,7 @@ private fun LazyListScope.countdownsSegmentItems(
 
 @Composable
 private fun EventsHeaderBar(
+    onOpenSearch: () -> Unit,
     onOpenPastEvents: () -> Unit,
     onOpenCreateEvent: () -> Unit,
 ) {
@@ -294,6 +297,25 @@ private fun EventsHeaderBar(
         )
 
         Row(horizontalArrangement = Arrangement.spacedBy(layout.spaceSm)) {
+            Surface(
+                shape = CircleShape,
+                color = colors.surface,
+                border = BorderStroke(layout.borderStrokeWidth, colors.divider),
+                modifier = Modifier
+                    .size(layout.minTouchTarget)
+                    .clip(CircleShape)
+                    .clickable(role = Role.Button, onClick = onOpenSearch),
+            ) {
+                Box(contentAlignment = Alignment.Center) {
+                    Icon(
+                        imageVector = LichIcons.Search,
+                        contentDescription = "Tìm kiếm sự kiện",
+                        tint = colors.ink,
+                        modifier = Modifier.size(layout.cornerActionIconSize),
+                    )
+                }
+            }
+
             Surface(
                 shape = CircleShape,
                 color = colors.surface,

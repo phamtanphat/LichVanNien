@@ -65,3 +65,6 @@ data object MemoryListDestination
 
 @Serializable
 data class MemoryEditDestination(val memoryId: String? = null)
+
+@Serializable
+data object SearchDestination

@@ -39,10 +39,13 @@ import app.lichvannien.ui.notes.NoteEditScreen
 import app.lichvannien.ui.notes.NoteEditViewModel
 import app.lichvannien.ui.notes.NotesScreen
 import app.lichvannien.ui.notes.NotesViewModel
+import app.lichvannien.ui.search.SearchScreen
+import app.lichvannien.ui.search.SearchViewModel
 import app.lichvannien.ui.settings.SettingsScreen
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayScreen
 import app.lichvannien.ui.today.TodayViewModel
+import app.lichvannien.ui.tools.ToolAction
 import app.lichvannien.ui.tools.ToolsScreen
 import app.lichvannien.ui.tools.ToolsViewModel
 import app.lichvannien.ui.week.WeekScreen
@@ -79,6 +82,7 @@ private class NavOverlayState(
     var isMemoryListOpen by mutableStateOf(false)
     var isMemoryEditOpen by mutableStateOf(false)
     var editingMemoryId by mutableStateOf<String?>(null)
+    var isSearchOpen by mutableStateOf(false)
 
     val hasEventsOverlay: Boolean
         get() = isEventEditOpen ||
@@ -92,7 +96,8 @@ private class NavOverlayState(
             isMemoryListOpen
 
     val hasCalendarOverlay: Boolean
-        get() = yearOverviewYear != null ||
+        get() = isSearchOpen ||
+            yearOverviewYear != null ||
             dayDetailIso != null ||
             convertInitialIso != null ||
             weekInitialIso != null ||
@@ -134,6 +139,7 @@ fun LichVanNienNavHost(
     noteEditViewModel: NoteEditViewModel,
     memoryListViewModel: MemoryListViewModel,
     memoryEditViewModel: MemoryEditViewModel,
+    searchViewModel: SearchViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -173,6 +179,7 @@ fun LichVanNienNavHost(
             weekViewModel = weekViewModel,
             yearViewModel = yearViewModel,
             toolsViewModel = toolsViewModel,
+            searchViewModel = searchViewModel,
             jumpToMonth = jumpToMonth,
             modifier = modifier,
         )
@@ -327,10 +334,54 @@ private fun CalendarOverlayHost(
     weekViewModel: WeekViewModel,
     yearViewModel: YearViewModel,
     toolsViewModel: ToolsViewModel,
+    searchViewModel: SearchViewModel,
     jumpToMonth: (IsoDate) -> Unit,
     modifier: Modifier,
 ) {
     when {
+        nav.isSearchOpen -> SearchScreen(
+            viewModel = searchViewModel,
+            onBack = { nav.isSearchOpen = false },
+            onOpenDayDetail = { target ->
+                nav.isSearchOpen = false
+                nav.dayDetailIso = target.formatIso()
+            },
+            onJumpToMonth = { target ->
+                nav.isSearchOpen = false
+                jumpToMonth(target)
+            },
+            onOpenEvent = { id, occIso ->
+                nav.isSearchOpen = false
+                nav.viewingEventId = id
+                nav.viewingOccurrenceIso = occIso
+            },
+            onOpenNoteEdit = { target ->
+                nav.isSearchOpen = false
+                nav.editingNoteIso = target.formatIso()
+            },
+            onOpenMemoryEdit = { id ->
+                nav.isSearchOpen = false
+                nav.editingMemoryId = id
+                nav.isMemoryEditOpen = true
+            },
+            onOpenTool = { tool ->
+                nav.isSearchOpen = false
+                val today = IsoDate.todayInVietnam()
+                when (tool.action) {
+                    ToolAction.OPEN_CONVERTER -> nav.convertInitialIso = today.formatIso()
+                    ToolAction.OPEN_HOLIDAYS -> nav.isHolidaysOpen = true
+                    ToolAction.OPEN_HOURS -> nav.hoursInitialIso = today.formatIso()
+                    ToolAction.OPEN_WEEK -> nav.weekInitialIso = today.formatIso()
+                    ToolAction.OPEN_YEAR -> nav.yearOverviewYear = today.year
+                    ToolAction.OPEN_ALARM_CLOCK -> nav.isAlarmClockOpen = true
+                    ToolAction.OPEN_NOTES -> nav.isNotesOpen = true
+                    ToolAction.OPEN_MEMORY -> nav.isMemoryListOpen = true
+                    ToolAction.UPCOMING -> nav.isToolsOpen = true
+                }
+            },
+            modifier = modifier,
+        )
+
         nav.yearOverviewYear != null -> YearScreen(
             initialYear = nav.yearOverviewYear ?: IsoDate.todayInVietnam().year,
             viewModel = yearViewModel,
@@ -436,6 +487,7 @@ private fun TopTabsChrome(
                 onOpenWeek = { nav.weekInitialIso = it.formatIso() },
                 onOpenYear = { nav.yearOverviewYear = it },
                 onOpenToolsHub = { nav.isToolsOpen = true },
+                onOpenSearch = { nav.isSearchOpen = true },
             )
 
             TopDestination.Month -> MonthScreen(
@@ -444,6 +496,7 @@ private fun TopTabsChrome(
                 onOpenDayDetail = { nav.dayDetailIso = it.formatIso() },
                 onOpenConverter = { nav.convertInitialIso = it.formatIso() },
                 onOpenYearOverview = { nav.yearOverviewYear = it },
+                onOpenSearch = { nav.isSearchOpen = true },
             )
 
             TopDestination.Events -> EventsScreen(
@@ -459,6 +512,7 @@ private fun TopTabsChrome(
                 },
                 onOpenPastEvents = { nav.isPastEventsOpen = true },
                 onOpenAlarmClock = { nav.isAlarmClockOpen = true },
+                onOpenSearch = { nav.isSearchOpen = true },
             )
 
             TopDestination.Settings -> SettingsScreen(

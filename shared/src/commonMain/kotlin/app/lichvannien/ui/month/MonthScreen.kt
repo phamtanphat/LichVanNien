@@ -59,6 +59,7 @@ fun MonthScreen(
     onOpenDayDetail: (IsoDate) -> Unit,
     onOpenConverter: (IsoDate) -> Unit = {},
     onOpenYearOverview: (Int) -> Unit = {},
+    onOpenSearch: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -120,6 +121,7 @@ fun MonthScreen(
             onJumpToday = viewModel::jumpToToday,
             onOpenConverter = { onOpenConverter(uiState.selectedDate) },
             onOpenYearOverview = { onOpenYearOverview(uiState.visibleYearMonth.year) },
+            onOpenSearch = onOpenSearch,
         )
 
         val pagerBlock: @Composable (Modifier) -> Unit = { mod ->
@@ -214,6 +216,7 @@ private fun MonthTopHeaderBar(
     onJumpToday: () -> Unit,
     onOpenConverter: () -> Unit,
     onOpenYearOverview: () -> Unit,
+    onOpenSearch: () -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
     val layout = LocalAutoLayout.current
@@ -290,6 +293,12 @@ private fun MonthTopHeaderBar(
                 }
             }
         }
+
+        HeaderIconButton(
+            icon = LichIcons.Search,
+            contentDescription = "Tìm kiếm toàn ứng dụng",
+            onClick = onOpenSearch,
+        )
 
         HeaderIconButton(
             icon = LichIcons.SwapHoriz,

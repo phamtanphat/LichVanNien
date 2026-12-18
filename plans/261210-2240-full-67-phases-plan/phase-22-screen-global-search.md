@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P1
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** M
 - **Blocked By:** Phase 13, Phase 19
 - **Blocks:** Phase 54
@@ -70,10 +70,10 @@ flowchart TD
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-21-global-search.html`); refine `pages/21-global-search.md` only if edge cases arise during coding
-- [ ] Implement `VietnameseTextNormalizer`, `DateQueryParser`, and `GlobalSearch`
-- [ ] Pass `DateQueryParserTest` (`15/8 am`, `ram thang 7`, `29/02/2024`) and `GlobalSearchTest`
-- [ ] Implement `SearchViewModel` and `SearchScreen`
-- [ ] Pass `SearchViewModelTest` and `:androidApp:assembleDebug`
+- [x] Implement `VietnameseTextNormalizer`, `DateQueryParser`, and `GlobalSearch`
+- [x] Pass `DateQueryParserTest` (`15/8 am`, `ram thang 7`, `29/02/2024`) and `GlobalSearchTest`
+- [x] Implement `SearchViewModel` and `SearchScreen`
+- [x] Pass `SearchViewModelTest` and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `DateQueryParserTest`, `GlobalSearchTest`, and `SearchViewModelTest`.
