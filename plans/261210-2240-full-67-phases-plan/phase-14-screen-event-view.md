@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P1
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** M
 - **Blocked By:** Phase 13
 - **Blocks:** Phase 27
@@ -71,9 +71,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-13-event-view.html`); refine `pages/13-event-view.md` only if edge cases arise during coding
-- [ ] Implement `EventShareCodec` and `PlatformShareSheet` (`androidMain` / `iosMain`)
-- [ ] Implement `EventViewViewModel` and `EventViewScreen` with `done_for` occurrence checklist state
-- [ ] Pass `EventShareCodecTest`, `EventViewViewModelTest`, and `:androidApp:assembleDebug`
+- [x] Implement `EventShareCodec` and `PlatformShareSheet` (`androidMain` / `iosMain`)
+- [x] Implement `EventViewViewModel` and `EventViewScreen` with `done_for` occurrence checklist state
+- [x] Pass `EventShareCodecTest`, `EventViewViewModelTest`, and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `EventShareCodecTest` (round-trip + oversized rejection) and `EventViewViewModelTest`.

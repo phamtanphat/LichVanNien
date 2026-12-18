@@ -26,9 +26,12 @@ import app.lichvannien.domain.events.RecurringEditContract
 import app.lichvannien.domain.events.RecurringEditService
 import app.lichvannien.domain.reminder.NotificationSchedulerContract
 import app.lichvannien.domain.reminder.createPlatformNotificationScheduler
+import app.lichvannien.platform.PlatformShareSheet
+import app.lichvannien.platform.createPlatformShareSheet
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.events.EventEditViewModel
+import app.lichvannien.ui.events.EventViewViewModel
 import app.lichvannien.ui.events.EventsViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
@@ -68,6 +71,7 @@ val appModule: Module = module {
         )
     }
     single<NotificationSchedulerContract> { createPlatformNotificationScheduler() }
+    single<PlatformShareSheet> { createPlatformShareSheet() }
     single { LunarAlmanac(get()) }
     single { ThemeRepository(get()) }
     single { DateJumpState() }
@@ -124,6 +128,15 @@ val appModule: Module = module {
             checklistRepository = get(),
             categoryRepository = get(),
             templateRepository = get(),
+        )
+    }
+    viewModel {
+        EventViewViewModel(
+            eventRepository = get(),
+            checklistRepository = get(),
+            categoryRepository = get(),
+            recurringEditService = get(),
+            shareSheet = get(),
         )
     }
 }
