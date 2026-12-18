@@ -36,6 +36,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextAlign
+import app.lichvannien.data.events.UpcomingEventItem
 import app.lichvannien.ui.common.LichIcons
 import app.lichvannien.ui.layout.LocalAutoLayout
 import app.lichvannien.ui.theme.LocalLichTheme
@@ -44,6 +45,7 @@ import app.lichvannien.ui.theme.LocalLichTheme
 fun EventsScreen(
     viewModel: EventsViewModel,
     onOpenCreateEvent: () -> Unit = { viewModel.onRequestUpcomingScreen("Tạo & Sửa sự kiện") },
+    onOpenEvent: (UpcomingEventItem) -> Unit = { viewModel.onRequestUpcomingScreen("Chi tiết sự kiện") },
     onOpenPastEvents: () -> Unit = { viewModel.onRequestUpcomingScreen("Sự kiện đã qua") },
     onOpenAlarmClock: () -> Unit = { viewModel.onRequestUpcomingScreen("Báo thức Âm · Dương") },
     modifier: Modifier = Modifier,
@@ -93,6 +95,7 @@ fun EventsScreen(
                         viewModel = viewModel,
                         inkFaintColor = colors.inkFaint,
                         onOpenCreateEvent = onOpenCreateEvent,
+                        onOpenEvent = onOpenEvent,
                         onOpenAlarmClock = onOpenAlarmClock,
                         onOpenPastEvents = onOpenPastEvents,
                     )
@@ -105,6 +108,7 @@ fun EventsScreen(
                     EventsTabSegment.COUNTDOWNS -> countdownsSegmentItems(
                         uiState = uiState,
                         viewModel = viewModel,
+                        onOpenEvent = onOpenEvent,
                     )
                 }
 
@@ -138,6 +142,7 @@ private fun LazyListScope.upcomingSegmentItems(
     viewModel: EventsViewModel,
     inkFaintColor: androidx.compose.ui.graphics.Color,
     onOpenCreateEvent: () -> Unit,
+    onOpenEvent: (UpcomingEventItem) -> Unit,
     onOpenAlarmClock: () -> Unit,
     onOpenPastEvents: () -> Unit,
 ) {
@@ -159,7 +164,7 @@ private fun LazyListScope.upcomingSegmentItems(
                 item = item,
                 category = item.categoryId?.let(uiState.categoriesById::get),
                 isHero = index == 0,
-                onOpenEvent = { viewModel.onRequestUpcomingScreen("Chi tiết sự kiện") },
+                onOpenEvent = { onOpenEvent(item) },
                 onTogglePin = viewModel::onToggleCountdown,
             )
         }
@@ -243,6 +248,7 @@ private fun LazyListScope.todosSegmentItems(
 private fun LazyListScope.countdownsSegmentItems(
     uiState: EventsUiState,
     viewModel: EventsViewModel,
+    onOpenEvent: (UpcomingEventItem) -> Unit,
 ) {
     if (uiState.countdownEvents.isEmpty()) {
         item(key = "empty_countdowns") {
@@ -260,7 +266,7 @@ private fun LazyListScope.countdownsSegmentItems(
                 item = item,
                 category = item.categoryId?.let(uiState.categoriesById::get),
                 isHero = index == 0,
-                onOpenEvent = { viewModel.onRequestUpcomingScreen("Chi tiết sự kiện") },
+                onOpenEvent = { onOpenEvent(item) },
                 onTogglePin = viewModel::onToggleCountdown,
             )
         }

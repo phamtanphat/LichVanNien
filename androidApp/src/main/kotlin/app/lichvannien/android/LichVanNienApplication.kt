@@ -5,6 +5,7 @@ import app.lichvannien.data.db.initDatabaseDriver
 import app.lichvannien.data.settings.initSettingsDataStore
 import app.lichvannien.di.initKoin
 import app.lichvannien.domain.reminder.initNotificationScheduler
+import app.lichvannien.platform.initPlatformShareSheet
 import org.koin.android.ext.koin.androidContext
 
 class LichVanNienApplication : Application() {
@@ -13,6 +14,7 @@ class LichVanNienApplication : Application() {
         initSettingsDataStore(this)
         initDatabaseDriver(this)
         initNotificationScheduler(this)
+        initPlatformShareSheet(this)
         initKoin {
             androidContext(this@LichVanNienApplication)
         }

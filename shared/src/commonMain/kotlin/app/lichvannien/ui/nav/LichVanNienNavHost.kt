@@ -7,12 +7,15 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import app.lichvannien.core.lunar.IsoDate
+import app.lichvannien.data.events.UpcomingEventItem
 import app.lichvannien.ui.convert.ConvertScreen
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailScreen
 import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.events.EventEditScreen
 import app.lichvannien.ui.events.EventEditViewModel
+import app.lichvannien.ui.events.EventViewScreen
+import app.lichvannien.ui.events.EventViewViewModel
 import app.lichvannien.ui.events.EventsScreen
 import app.lichvannien.ui.events.EventsViewModel
 import app.lichvannien.ui.holidays.HolidaysScreen
@@ -46,6 +49,7 @@ fun LichVanNienNavHost(
     toolsViewModel: ToolsViewModel,
     eventsViewModel: EventsViewModel,
     eventEditViewModel: EventEditViewModel,
+    eventViewViewModel: EventViewViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -64,6 +68,8 @@ fun LichVanNienNavHost(
     var isEventEditOpen by rememberSaveable { mutableStateOf(initialLaunchNewEvent) }
     var editingEventId by rememberSaveable { mutableStateOf<String?>(null) }
     var editingOccurrenceIso by rememberSaveable { mutableStateOf<String?>(null) }
+    var viewingEventId by rememberSaveable { mutableStateOf<String?>(null) }
+    var viewingOccurrenceIso by rememberSaveable { mutableStateOf<String?>(null) }
 
     val jumpToMonth: (IsoDate) -> Unit = { target ->
         dateJumpState.requestJump(target)
@@ -86,6 +92,30 @@ fun LichVanNienNavHost(
                 editingOccurrenceIso = null
                 eventsViewModel.refreshAll()
                 selectedTab = TopDestination.Events
+            },
+            modifier = modifier,
+        )
+
+        viewingEventId != null -> EventViewScreen(
+            eventId = viewingEventId.orEmpty(),
+            occurrenceIso = viewingOccurrenceIso,
+            viewModel = eventViewViewModel,
+            onBack = {
+                viewingEventId = null
+                viewingOccurrenceIso = null
+                eventsViewModel.refreshAll()
+            },
+            onEdit = { id, occIso ->
+                viewingEventId = null
+                viewingOccurrenceIso = null
+                editingEventId = id
+                editingOccurrenceIso = occIso
+                isEventEditOpen = true
+            },
+            onDeleted = {
+                viewingEventId = null
+                viewingOccurrenceIso = null
+                eventsViewModel.refreshAll()
             },
             modifier = modifier,
         )
@@ -164,45 +194,90 @@ fun LichVanNienNavHost(
             )
         }
 
-        else -> AdaptiveNavChrome(
+        else -> TopTabsChrome(
             selectedTab = selectedTab,
             onSelectTab = { selectedTab = it },
+            todayViewModel = todayViewModel,
+            monthViewModel = monthViewModel,
+            eventsViewModel = eventsViewModel,
+            settingsViewModel = settingsViewModel,
+            dateJumpState = dateJumpState,
+            onOpenDayDetail = { dayDetailIso = it.formatIso() },
+            onOpenConverter = { convertInitialIso = it.formatIso() },
+            onOpenHolidays = { isHolidaysOpen = true },
+            onOpenHours = { hoursInitialIso = it.formatIso() },
+            onOpenWeek = { weekInitialIso = it.formatIso() },
+            onOpenYear = { yearOverviewYear = it },
+            onOpenToolsHub = { isToolsOpen = true },
+            onOpenCreateEvent = {
+                editingEventId = null
+                editingOccurrenceIso = IsoDate.todayInVietnam().formatIso()
+                isEventEditOpen = true
+            },
+            onOpenEvent = { item ->
+                viewingEventId = item.id
+                viewingOccurrenceIso = item.occurrenceDate.formatIso()
+            },
             modifier = modifier,
-        ) {
-            when (selectedTab) {
-                TopDestination.Today -> TodayScreen(
-                    viewModel = todayViewModel,
-                    dateJumpState = dateJumpState,
-                    onOpenDayDetail = { dayDetailIso = it.formatIso() },
-                    onOpenConverter = { convertInitialIso = it.formatIso() },
-                    onOpenHolidays = { isHolidaysOpen = true },
-                    onOpenHours = { hoursInitialIso = it.formatIso() },
-                    onOpenWeek = { weekInitialIso = it.formatIso() },
-                    onOpenYear = { yearOverviewYear = it },
-                    onOpenToolsHub = { isToolsOpen = true },
-                )
+        )
+    }
+}
 
-                TopDestination.Month -> MonthScreen(
-                    viewModel = monthViewModel,
-                    dateJumpState = dateJumpState,
-                    onOpenDayDetail = { dayDetailIso = it.formatIso() },
-                    onOpenConverter = { convertInitialIso = it.formatIso() },
-                    onOpenYearOverview = { yearOverviewYear = it },
-                )
+@Composable
+private fun TopTabsChrome(
+    selectedTab: TopDestination,
+    onSelectTab: (TopDestination) -> Unit,
+    todayViewModel: TodayViewModel,
+    monthViewModel: MonthViewModel,
+    eventsViewModel: EventsViewModel,
+    settingsViewModel: SettingsViewModel,
+    dateJumpState: DateJumpState,
+    onOpenDayDetail: (IsoDate) -> Unit,
+    onOpenConverter: (IsoDate) -> Unit,
+    onOpenHolidays: () -> Unit,
+    onOpenHours: (IsoDate) -> Unit,
+    onOpenWeek: (IsoDate) -> Unit,
+    onOpenYear: (Int) -> Unit,
+    onOpenToolsHub: () -> Unit,
+    onOpenCreateEvent: () -> Unit,
+    onOpenEvent: (UpcomingEventItem) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    AdaptiveNavChrome(
+        selectedTab = selectedTab,
+        onSelectTab = onSelectTab,
+        modifier = modifier,
+    ) {
+        when (selectedTab) {
+            TopDestination.Today -> TodayScreen(
+                viewModel = todayViewModel,
+                dateJumpState = dateJumpState,
+                onOpenDayDetail = onOpenDayDetail,
+                onOpenConverter = onOpenConverter,
+                onOpenHolidays = onOpenHolidays,
+                onOpenHours = onOpenHours,
+                onOpenWeek = onOpenWeek,
+                onOpenYear = onOpenYear,
+                onOpenToolsHub = onOpenToolsHub,
+            )
 
-                TopDestination.Events -> EventsScreen(
-                    viewModel = eventsViewModel,
-                    onOpenCreateEvent = {
-                        editingEventId = null
-                        editingOccurrenceIso = IsoDate.todayInVietnam().formatIso()
-                        isEventEditOpen = true
-                    },
-                )
+            TopDestination.Month -> MonthScreen(
+                viewModel = monthViewModel,
+                dateJumpState = dateJumpState,
+                onOpenDayDetail = onOpenDayDetail,
+                onOpenConverter = onOpenConverter,
+                onOpenYearOverview = onOpenYear,
+            )
 
-                TopDestination.Settings -> SettingsScreen(
-                    viewModel = settingsViewModel,
-                )
-            }
+            TopDestination.Events -> EventsScreen(
+                viewModel = eventsViewModel,
+                onOpenCreateEvent = onOpenCreateEvent,
+                onOpenEvent = onOpenEvent,
+            )
+
+            TopDestination.Settings -> SettingsScreen(
+                viewModel = settingsViewModel,
+            )
         }
     }
 }
