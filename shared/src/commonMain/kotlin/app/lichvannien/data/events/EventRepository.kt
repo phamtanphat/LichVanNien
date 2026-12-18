@@ -6,6 +6,10 @@ import app.lichvannien.core.lunar.LunarDate
 import app.lichvannien.data.db.DayUserItemsRepository
 import app.lichvannien.db.Event
 import app.lichvannien.db.LichVanNienDb
+import app.lichvannien.domain.events.EventDraft
+import app.lichvannien.domain.events.EventOccurrences
+import app.lichvannien.domain.events.RecurrenceSpec
+import app.lichvannien.domain.events.RepeatRule
 import kotlin.time.Clock
 import kotlin.time.ExperimentalTime
 import kotlin.time.Instant
@@ -32,6 +36,7 @@ data class UpcomingEventItem(
 
 interface EventDataSource {
     suspend fun listUpcomingEvents(today: IsoDate, horizonDays: Int = DEFAULT_HORIZON_DAYS): List<UpcomingEventItem>
+    suspend fun getEventDraft(eventId: String): EventDraft?
     suspend fun toggleCountdownPin(eventId: String): Boolean
     suspend fun insertQuickEvent(
         id: String,
@@ -69,6 +74,29 @@ class EventRepository(
                     .thenBy { it.triggerStartUtcMillis }
                     .thenBy { it.title },
             )
+    }
+
+    override suspend fun getEventDraft(eventId: String): EventDraft? {
+        val row = db.eventQueries.eventById(eventId).executeAsOneOrNull() ?: return null
+        val pinned = db.eventQueries.allCountdownEventIds().executeAsList().toSet()
+        val anchorDate = row.all_day_date?.let(IsoDate::parseIsoOrNull) ?: utcMillisToIsoDate(row.start_utc)
+        return EventDraft(
+            id = row.id,
+            title = row.title,
+            location = row.location,
+            notes = row.notes,
+            date = anchorDate,
+            isAllDay = row.is_all_day != 0L,
+            isLunar = row.is_lunar != 0L,
+            lunarDay = row.lunar_day?.toInt(),
+            lunarMonth = row.lunar_month?.toInt(),
+            lunarLeap = (row.lunar_leap ?: 0L) == 1L,
+            repeatRule = RepeatRule.fromStored(row.repeat_rule),
+            repeatDaysMask = row.repeat_days?.toInt(),
+            reminderMinutesBefore = row.reminder_min?.toInt(),
+            categoryId = row.category_id,
+            pinCountdown = row.id in pinned,
+        )
     }
 
     override suspend fun toggleCountdownPin(eventId: String): Boolean {
@@ -134,14 +162,23 @@ class EventRepository(
         isPinned: Boolean,
     ): UpcomingEventItem? {
         val isLunar = row.is_lunar != 0L
-        val excluded = parseExcludedKeys(row.excluded_occurrences)
-        val resolvedDate = if (isLunar) {
-            resolveNextLunarOccurrence(row, today, excluded)
-        } else {
-            resolveNextSolarOccurrence(row, today, excluded)
-        } ?: return null
-
-        if (resolvedDate.jdn < today.jdn || resolvedDate.jdn > maxJdn) return null
+        val anchorDate = row.all_day_date?.let(IsoDate::parseIsoOrNull) ?: utcMillisToIsoDate(row.start_utc)
+        val spec = RecurrenceSpec(
+            anchorDate = anchorDate,
+            isLunar = isLunar,
+            lunarDay = row.lunar_day?.toInt(),
+            lunarMonth = row.lunar_month?.toInt(),
+            lunarLeap = (row.lunar_leap ?: 0L) == 1L,
+            repeatRule = RepeatRule.fromStored(row.repeat_rule),
+            repeatDaysMask = row.repeat_days?.toInt(),
+            repeatUntilDays = row.repeat_until_days?.toInt(),
+            excludedOccurrences = parseExcludedKeys(row.excluded_occurrences),
+        )
+        val resolvedDate = EventOccurrences.nextOccurrenceOnOrAfter(
+            spec = spec,
+            fromDate = today,
+            horizonDays = (maxJdn - today.jdn).coerceAtLeast(1),
+        ) ?: return null
 
         val lunar = LunarCalendar.solarToLunar(resolvedDate)
         val baseStartUtc = if (row.is_all_day != 0L) {
@@ -166,68 +203,6 @@ class EventRepository(
             isCountdownPinned = isPinned,
             triggerStartUtcMillis = baseStartUtc,
         )
-    }
-
-    private fun resolveNextLunarOccurrence(
-        row: Event,
-        today: IsoDate,
-        excluded: Set<String>,
-    ): IsoDate? {
-        val lDay = row.lunar_day?.toInt() ?: return null
-        val lMonth = row.lunar_month?.toInt() ?: return null
-        val lLeap = (row.lunar_leap ?: 0L) == 1L
-        val candidateYears = listOf(today.year - 1, today.year, today.year + 1)
-        return candidateYears
-            .mapNotNull { yr ->
-                LunarCalendar.lunarToSolar(
-                    lunarDay = lDay,
-                    lunarMonth = lMonth,
-                    lunarYear = yr,
-                    isLeap = lLeap,
-                ) ?: LunarCalendar.lunarToSolar(
-                    lunarDay = lDay,
-                    lunarMonth = lMonth,
-                    lunarYear = yr,
-                    isLeap = false,
-                )
-            }
-            .firstOrNull { it.jdn >= today.jdn && it.formatIso() !in excluded }
-    }
-
-    private fun resolveNextSolarOccurrence(
-        row: Event,
-        today: IsoDate,
-        excluded: Set<String>,
-    ): IsoDate? {
-        val anchor = row.all_day_date?.let(IsoDate::parseIsoOrNull)
-            ?: utcMillisToIsoDate(row.start_utc)
-        return when (row.repeat_rule) {
-            "YEARLY" -> listOf(today.year, today.year + 1)
-                .mapNotNull { yr -> safeSolarDate(yr, anchor.month, anchor.day) }
-                .firstOrNull { it.jdn >= today.jdn && it.formatIso() !in excluded }
-
-            "MONTHLY" -> (0..14)
-                .mapNotNull { offset ->
-                    val totalMonths = (today.year * 12 + (today.month - 1)) + offset
-                    safeSolarDate(totalMonths / 12, (totalMonths % 12) + 1, anchor.day)
-                }
-                .firstOrNull { it.jdn >= today.jdn && it.formatIso() !in excluded }
-
-            "DAILY" -> (0..30)
-                .map { today.plusDays(it) }
-                .firstOrNull { it.jdn >= anchor.jdn && it.formatIso() !in excluded }
-
-            else -> anchor.takeIf { it.jdn >= today.jdn && it.formatIso() !in excluded }
-        }
-    }
-
-    private fun safeSolarDate(year: Int, month: Int, day: Int): IsoDate? {
-        val clampedDay = day.coerceAtMost(IsoDate.daysInMonth(year, month))
-        return if (year in IsoDate.MIN_YEAR..IsoDate.MAX_YEAR) {
-            IsoDate(year, month, clampedDay)
-        } else {
-            null
-        }
     }
 
     private fun parseExcludedKeys(raw: String?): Set<String> =

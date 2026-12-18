@@ -5,6 +5,7 @@ import app.lichvannien.core.theme.ThemeRepository
 import app.lichvannien.data.settings.SettingsRepository
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
+import app.lichvannien.ui.events.EventEditViewModel
 import app.lichvannien.ui.events.EventsViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
@@ -24,6 +25,7 @@ import org.koin.compose.viewmodel.koinViewModel
 @Composable
 fun LichVanNienApp(
     initialLaunchConvert: Boolean = false,
+    initialLaunchNewEvent: Boolean = false,
 ) {
     KoinContext {
         val settingsRepository: SettingsRepository = koinInject()
@@ -40,6 +42,7 @@ fun LichVanNienApp(
         val yearViewModel: YearViewModel = koinViewModel()
         val toolsViewModel: ToolsViewModel = koinViewModel()
         val eventsViewModel: EventsViewModel = koinViewModel()
+        val eventEditViewModel: EventEditViewModel = koinViewModel()
 
         StartGate(
             settingsRepository = settingsRepository,
@@ -57,8 +60,10 @@ fun LichVanNienApp(
                 yearViewModel = yearViewModel,
                 toolsViewModel = toolsViewModel,
                 eventsViewModel = eventsViewModel,
+                eventEditViewModel = eventEditViewModel,
                 dateJumpState = dateJumpState,
                 initialLaunchConvert = initialLaunchConvert,
+                initialLaunchNewEvent = initialLaunchNewEvent,
             )
         }
     }

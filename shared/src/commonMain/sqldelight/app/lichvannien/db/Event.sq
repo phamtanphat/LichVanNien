@@ -188,6 +188,73 @@ deleteCountdown:
 DELETE FROM event_countdown
 WHERE event_id = :eventId;
 
+updateEventExcludedOccurrences:
+UPDATE event
+SET excluded_occurrences = :excludedOccurrences,
+    updated_at = :updatedAt
+WHERE id = :id;
+
+updateEventRepeatUntilDays:
+UPDATE event
+SET repeat_until_days = :repeatUntilDays,
+    updated_at = :updatedAt
+WHERE id = :id;
+
+eventMetaByEventId:
+SELECT *
+FROM event_meta
+WHERE event_id = :eventId
+  AND deleted = 0
+LIMIT 1;
+
+insertEventMeta:
+INSERT OR REPLACE INTO event_meta(
+    event_id, repeat_nth, reminders, anniversary, updated_at, deleted
+) VALUES (?, ?, ?, ?, ?, ?);
+
+checklistItemsForEvent:
+SELECT *
+FROM event_checklist_item
+WHERE event_id = :eventId
+  AND deleted = 0
+ORDER BY sort_order ASC, id ASC;
+
+checklistItemById:
+SELECT *
+FROM event_checklist_item
+WHERE id = :id
+  AND deleted = 0
+LIMIT 1;
+
+insertChecklistItem:
+INSERT OR REPLACE INTO event_checklist_item(
+    id, event_id, text, sort_order, done_for, updated_at, deleted
+) VALUES (?, ?, ?, ?, ?, ?, ?);
+
+updateChecklistItemDoneFor:
+UPDATE event_checklist_item
+SET done_for = :doneFor,
+    updated_at = :updatedAt
+WHERE id = :id;
+
+softDeleteChecklistForEvent:
+UPDATE event_checklist_item
+SET deleted = 1,
+    updated_at = :updatedAt
+WHERE event_id = :eventId;
+
+checklistMetaForItem:
+SELECT *
+FROM checklist_item_meta
+WHERE item_id = :itemId
+  AND deleted = 0
+LIMIT 1;
+
+insertChecklistItemMeta:
+INSERT OR REPLACE INTO checklist_item_meta(
+    item_id, offset_days, assignee, prayer_id, updated_at, deleted
+) VALUES (?, ?, ?, ?, ?, ?);
+
 insertEvent:
 INSERT OR REPLACE INTO event(
     id, title, location, notes, is_all_day, start_utc, end_utc,

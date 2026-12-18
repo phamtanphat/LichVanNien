@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P1
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** L
 - **Blocked By:** Phase 12
 - **Blocks:** Phase 14, Phase 15, Phase 22, Phase 23, Phase 34, Phase 41
@@ -72,12 +72,12 @@ flowchart TD
 4. **Verify:** Run `.\gradlew.bat :shared:testDebugUnitTest :androidApp:assembleDebug`.
 
 ## Todo List
-- [ ] Document locked Decision D2 in `openspec/specs/su-kien-ke-hoach/spec.md`
+- [x] Document locked Decision D2 in `openspec/specs/su-kien-ke-hoach/spec.md`
 - [x] Approved HTML mockup ready (`preview/screen-12-event-edit.html`); refine `pages/12-event-edit.md` only if edge cases arise during coding
-- [ ] Implement `EventOccurrences` (Solar + Lunar D2) and `RecurringEditService` (This/Following/All)
-- [ ] Implement `PlanTemplateRepository` (11 templates) and `ChecklistRepository`
-- [ ] Implement `EventEditViewModel`, `EventEditScreen`, and Android `NEW_EVENT` shortcut
-- [ ] Pass `EventOccurrencesD2Test`, `RecurringEditServiceTest`, `EventEditViewModelTest`, and `:androidApp:assembleDebug`
+- [x] Implement `EventOccurrences` (Solar + Lunar D2) and `RecurringEditService` (This/Following/All)
+- [x] Implement `PlanTemplateRepository` (11 templates) and `ChecklistRepository`
+- [x] Implement `EventEditViewModel`, `EventEditScreen`, and Android `NEW_EVENT` shortcut
+- [x] Pass `EventOccurrencesD2Test`, `RecurringEditServiceTest`, `EventEditViewModelTest`, and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `EventOccurrencesD2Test` (leap-year & 29-day lunar month recurrences), `RecurringEditServiceTest`, and `EventEditViewModelTest`.

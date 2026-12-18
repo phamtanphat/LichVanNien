@@ -10,4 +10,14 @@
             android:targetPackage="app.lichvannien"
             android:targetClass="app.lichvannien.android.MainActivity" />
     </shortcut>
+    <shortcut
+        android:shortcutId="new_event"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_new_event_short"
+        android:shortcutLongLabel="@string/shortcut_new_event_long">
+        <intent
+            android:action="app.lichvannien.action.NEW_EVENT"
+            android:targetPackage="app.lichvannien"
+            android:targetClass="app.lichvannien.android.MainActivity" />
+    </shortcut>
 </shortcuts>

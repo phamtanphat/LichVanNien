@@ -9,6 +9,7 @@ import app.lichvannien.data.events.EventDataSource
 import app.lichvannien.data.events.TodoDataSource
 import app.lichvannien.data.events.TodoItemModel
 import app.lichvannien.data.events.UpcomingEventItem
+import app.lichvannien.domain.events.EventDraft
 import app.lichvannien.domain.reminder.NotificationSchedulerContract
 import app.lichvannien.domain.reminder.PlannedReminder
 import kotlin.test.Test
@@ -29,6 +30,8 @@ private class FakeEventSource : EventDataSource {
 
     override suspend fun listUpcomingEvents(today: IsoDate, horizonDays: Int): List<UpcomingEventItem> =
         items.sortedBy { it.occurrenceDate.jdn }
+
+    override suspend fun getEventDraft(eventId: String): EventDraft? = null
 
     override suspend fun toggleCountdownPin(eventId: String): Boolean {
         val idx = items.indexOfFirst { it.id == eventId }

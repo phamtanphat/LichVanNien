@@ -32,3 +32,9 @@ data class YearDestination(val initialYear: Int? = null)
 
 @Serializable
 data object ToolsDestination
+
+@Serializable
+data class EventEditDestination(
+    val eventId: String? = null,
+    val occurrenceIso: String? = null,
+)

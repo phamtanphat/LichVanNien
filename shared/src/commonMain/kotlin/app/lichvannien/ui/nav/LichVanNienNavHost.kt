@@ -11,6 +11,8 @@ import app.lichvannien.ui.convert.ConvertScreen
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailScreen
 import app.lichvannien.ui.detail.DayDetailViewModel
+import app.lichvannien.ui.events.EventEditScreen
+import app.lichvannien.ui.events.EventEditViewModel
 import app.lichvannien.ui.events.EventsScreen
 import app.lichvannien.ui.events.EventsViewModel
 import app.lichvannien.ui.holidays.HolidaysScreen
@@ -43,8 +45,10 @@ fun LichVanNienNavHost(
     yearViewModel: YearViewModel,
     toolsViewModel: ToolsViewModel,
     eventsViewModel: EventsViewModel,
+    eventEditViewModel: EventEditViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
+    initialLaunchNewEvent: Boolean = false,
     modifier: Modifier = Modifier,
 ) {
     var selectedTab by rememberSaveable { mutableStateOf(TopDestination.Today) }
@@ -57,6 +61,9 @@ fun LichVanNienNavHost(
     var weekInitialIso by rememberSaveable { mutableStateOf<String?>(null) }
     var yearOverviewYear by rememberSaveable { mutableStateOf<Int?>(null) }
     var isToolsOpen by rememberSaveable { mutableStateOf(false) }
+    var isEventEditOpen by rememberSaveable { mutableStateOf(initialLaunchNewEvent) }
+    var editingEventId by rememberSaveable { mutableStateOf<String?>(null) }
+    var editingOccurrenceIso by rememberSaveable { mutableStateOf<String?>(null) }
 
     val jumpToMonth: (IsoDate) -> Unit = { target ->
         dateJumpState.requestJump(target)
@@ -64,6 +71,25 @@ fun LichVanNienNavHost(
     }
 
     when {
+        isEventEditOpen -> EventEditScreen(
+            eventId = editingEventId,
+            occurrenceIso = editingOccurrenceIso,
+            viewModel = eventEditViewModel,
+            onBack = {
+                isEventEditOpen = false
+                editingEventId = null
+                editingOccurrenceIso = null
+            },
+            onSaved = {
+                isEventEditOpen = false
+                editingEventId = null
+                editingOccurrenceIso = null
+                eventsViewModel.refreshAll()
+                selectedTab = TopDestination.Events
+            },
+            modifier = modifier,
+        )
+
         yearOverviewYear != null -> YearScreen(
             initialYear = yearOverviewYear ?: IsoDate.todayInVietnam().year,
             viewModel = yearViewModel,
@@ -166,6 +192,11 @@ fun LichVanNienNavHost(
 
                 TopDestination.Events -> EventsScreen(
                     viewModel = eventsViewModel,
+                    onOpenCreateEvent = {
+                        editingEventId = null
+                        editingOccurrenceIso = IsoDate.todayInVietnam().formatIso()
+                        isEventEditOpen = true
+                    },
                 )
 
                 TopDestination.Settings -> SettingsScreen(

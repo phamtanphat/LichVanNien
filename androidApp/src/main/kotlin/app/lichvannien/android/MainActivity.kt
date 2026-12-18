@@ -11,10 +11,17 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         val launchConvert = intent?.action == ACTION_CONVERT
-        setContent { LichVanNienApp(initialLaunchConvert = launchConvert) }
+        val launchNewEvent = intent?.action == ACTION_NEW_EVENT
+        setContent {
+            LichVanNienApp(
+                initialLaunchConvert = launchConvert,
+                initialLaunchNewEvent = launchNewEvent,
+            )
+        }
     }
 
     companion object {
         const val ACTION_CONVERT = "app.lichvannien.action.CONVERT"
+        const val ACTION_NEW_EVENT = "app.lichvannien.action.NEW_EVENT"
     }
 }
