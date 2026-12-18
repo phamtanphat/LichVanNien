@@ -75,5 +75,7 @@
 ## Open Questions
 
 - **Định dạng payload `EventShareCodec`** *(binary arm64 đã strip symbol)*: Cần dịch ngược để biết thuật toán nén/mã hóa (JSON + zlib/deflate + base64url) và danh sách trường bị `sanitize` trong link `https://lunaya.vanvolabs.com/e#...`.
-- **Xử lý tháng nhuận khi lặp `LUNAR_YEARLY`**: Xác minh trong `EventOccurrences.kt` cách tính khi sự kiện gốc rơi vào tháng nhuận (`lunar_leap = 1`) hoặc ngày 30 âm vào năm tháng thiếu (29 ngày).
-- **Trần 64 pending notifications của iOS**: Kiểm tra `NotificationBatch.kt` và `ReminderPlanner.kt` về số ngày hoặc số thông báo tối đa được lập lịch cuốn chiếu.
+- **Decision D2 (LOCKED — Phase 13) — Quy tắc lặp `LUNAR_YEARLY` cho ngày 30 và tháng nhuận**:
+  - Ngày `30` Âm lịch trong tháng thiếu (29 ngày) tự động rơi vào ngày `29` của tháng Âm đó (khớp truyền thống Giao thừa / ngày giỗ cuối tháng).
+  - Sự kiện `LUNAR_YEARLY` mặc định lặp vào tháng chính không nhuận (`lunar_leap = 0`). Khi bật `lunar_leap = 1` (*Bao gồm / ưu tiên tháng nhuận*), sự kiện rơi vào tháng nhuận tương ứng nếu năm đó có tháng nhuận đó, và lùi về tháng chính cùng số trong các năm không nhuận.
+- **Trần 64 pending notifications của iOS**: `ReminderPlanner` lập lịch cuốn chiếu tối đa `64` thông báo gần nhất theo `triggerEpochMillis` tăng dần (đã cài đặt ở Phase 12).

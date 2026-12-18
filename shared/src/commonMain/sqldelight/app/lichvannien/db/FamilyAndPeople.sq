@@ -78,3 +78,25 @@ CREATE TABLE IF NOT EXISTS item_people (
 );
 
 CREATE INDEX IF NOT EXISTS family_field_member_idx ON family_member_field(member_id) WHERE deleted = 0;
+
+allAcquaintances:
+SELECT *
+FROM acquaintance
+WHERE deleted = 0
+ORDER BY sort_order ASC, name ASC;
+
+insertAcquaintance:
+INSERT OR REPLACE INTO acquaintance(
+    id, name, birth_date, birth_time, gender, sort_order, updated_at, deleted
+) VALUES (?, ?, ?, ?, ?, ?, ?, ?);
+
+itemPeopleForOwner:
+SELECT *
+FROM item_people
+WHERE owner_key = :ownerKey
+  AND deleted = 0
+LIMIT 1;
+
+upsertItemPeople:
+INSERT OR REPLACE INTO item_people(owner_key, people, updated_at, deleted)
+VALUES (?, ?, ?, ?);

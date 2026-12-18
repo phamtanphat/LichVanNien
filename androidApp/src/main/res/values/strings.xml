@@ -2,4 +2,6 @@
 <resources>
     <string name="shortcut_convert_short">Đổi ngày</string>
     <string name="shortcut_convert_long">Đổi ngày Dương – Âm</string>
+    <string name="shortcut_new_event_short">Tạo sự kiện</string>
+    <string name="shortcut_new_event_long">Tạo sự kiện mới</string>
 </resources>

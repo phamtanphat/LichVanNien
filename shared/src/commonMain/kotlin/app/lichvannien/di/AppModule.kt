@@ -5,10 +5,16 @@ import app.lichvannien.core.theme.ThemeRepository
 import app.lichvannien.data.db.DayUserItemsRepository
 import app.lichvannien.data.db.DayUserItemsSource
 import app.lichvannien.data.db.createLichVanNienDb
+import app.lichvannien.data.events.AcquaintanceRepository
+import app.lichvannien.data.events.ChecklistDataSource
+import app.lichvannien.data.events.ChecklistRepository
 import app.lichvannien.data.events.EventCategoryDataSource
 import app.lichvannien.data.events.EventCategoryRepository
 import app.lichvannien.data.events.EventDataSource
 import app.lichvannien.data.events.EventRepository
+import app.lichvannien.data.events.ItemPeopleRepository
+import app.lichvannien.data.events.PlanTemplateDataSource
+import app.lichvannien.data.events.PlanTemplateRepository
 import app.lichvannien.data.events.TodoDataSource
 import app.lichvannien.data.events.TodoRepository
 import app.lichvannien.data.settings.SettingsRepository
@@ -16,10 +22,13 @@ import app.lichvannien.data.settings.createSettingsDataStore
 import app.lichvannien.data.staticdata.ComposeResourceByteReader
 import app.lichvannien.data.staticdata.ResourceByteReader
 import app.lichvannien.data.staticdata.StaticContentRepository
+import app.lichvannien.domain.events.RecurringEditContract
+import app.lichvannien.domain.events.RecurringEditService
 import app.lichvannien.domain.reminder.NotificationSchedulerContract
 import app.lichvannien.domain.reminder.createPlatformNotificationScheduler
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
+import app.lichvannien.ui.events.EventEditViewModel
 import app.lichvannien.ui.events.EventsViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
@@ -47,6 +56,17 @@ val appModule: Module = module {
     single<EventDataSource> { EventRepository(get()) }
     single<TodoDataSource> { TodoRepository(get()) }
     single<EventCategoryDataSource> { EventCategoryRepository(get()) }
+    single<ChecklistDataSource> { ChecklistRepository(get()) }
+    single<PlanTemplateDataSource> { PlanTemplateRepository(get()) }
+    single { AcquaintanceRepository(get()) }
+    single { ItemPeopleRepository(get()) }
+    single<RecurringEditContract> {
+        RecurringEditService(
+            db = get(),
+            checklistRepository = get(),
+            itemPeopleRepository = get(),
+        )
+    }
     single<NotificationSchedulerContract> { createPlatformNotificationScheduler() }
     single { LunarAlmanac(get()) }
     single { ThemeRepository(get()) }
@@ -95,6 +115,15 @@ val appModule: Module = module {
             todoRepository = get(),
             categoryRepository = get(),
             notificationScheduler = get(),
+        )
+    }
+    viewModel {
+        EventEditViewModel(
+            eventRepository = get(),
+            recurringEditService = get(),
+            checklistRepository = get(),
+            categoryRepository = get(),
+            templateRepository = get(),
         )
     }
 }
