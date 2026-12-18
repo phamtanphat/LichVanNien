@@ -22,12 +22,17 @@ import app.lichvannien.data.settings.createSettingsDataStore
 import app.lichvannien.data.staticdata.ComposeResourceByteReader
 import app.lichvannien.data.staticdata.ResourceByteReader
 import app.lichvannien.data.staticdata.StaticContentRepository
+import app.lichvannien.domain.alarm.AlarmDataSource
+import app.lichvannien.domain.alarm.AlarmRepository
+import app.lichvannien.domain.alarm.PlatformAlarmScheduler
+import app.lichvannien.domain.alarm.createPlatformAlarmScheduler
 import app.lichvannien.domain.events.RecurringEditContract
 import app.lichvannien.domain.events.RecurringEditService
 import app.lichvannien.domain.reminder.NotificationSchedulerContract
 import app.lichvannien.domain.reminder.createPlatformNotificationScheduler
 import app.lichvannien.platform.PlatformShareSheet
 import app.lichvannien.platform.createPlatformShareSheet
+import app.lichvannien.ui.alarm.AlarmClockViewModel
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.events.EventEditViewModel
@@ -73,6 +78,8 @@ val appModule: Module = module {
     }
     single<NotificationSchedulerContract> { createPlatformNotificationScheduler() }
     single<PlatformShareSheet> { createPlatformShareSheet() }
+    single<AlarmDataSource> { AlarmRepository(get()) }
+    single<PlatformAlarmScheduler> { createPlatformAlarmScheduler() }
     single { LunarAlmanac(get()) }
     single { ThemeRepository(get()) }
     single { DateJumpState() }
@@ -144,6 +151,12 @@ val appModule: Module = module {
         PastEventsViewModel(
             eventRepository = get(),
             categoryRepository = get(),
+        )
+    }
+    viewModel {
+        AlarmClockViewModel(
+            alarmRepository = get(),
+            alarmScheduler = get(),
         )
     }
 }

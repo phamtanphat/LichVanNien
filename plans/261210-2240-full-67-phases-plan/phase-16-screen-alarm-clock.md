@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** M
 - **Blocked By:** Phase 11, Phase 12
 - **Blocks:** Phase 17, Phase 62
@@ -72,10 +72,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-15-alarm-clock.html`); refine `pages/15-alarm-clock.md` only if edge cases arise during coding
-- [ ] Implement `AlarmRepository`, `NextAlarmCalculator`, and `PlatformAlarmScheduler`
-- [ ] Implement `AlarmClockViewModel` and `AlarmClockScreen`
-- [ ] Pass `NextAlarmCalculatorTest`, `AlarmClockViewModelTest`, and `:androidApp:assembleDebug`
-- [ ] Complete 5-Phase Scope Review Gate (Phases 12–16)
+- [x] Implement `AlarmRepository`, `NextAlarmCalculator`, and `PlatformAlarmScheduler`
+- [x] Implement `AlarmClockViewModel` and `AlarmClockScreen`
+- [x] Pass `NextAlarmCalculatorTest`, `AlarmClockViewModelTest`, and `:androidApp:assembleDebug`
+- [x] Complete 5-Phase Scope Review Gate (Phases 12–16)
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `NextAlarmCalculatorTest` (weekday + Lunar `Mùng 1/Rằm` next trigger) and `AlarmClockViewModelTest`.

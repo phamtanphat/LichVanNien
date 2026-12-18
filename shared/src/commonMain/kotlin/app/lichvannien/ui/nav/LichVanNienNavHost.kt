@@ -9,6 +9,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import app.lichvannien.core.lunar.IsoDate
 import app.lichvannien.data.events.UpcomingEventItem
+import app.lichvannien.ui.alarm.AlarmClockScreen
+import app.lichvannien.ui.alarm.AlarmClockViewModel
 import app.lichvannien.ui.convert.ConvertScreen
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailScreen
@@ -59,9 +61,10 @@ private class NavOverlayState(
     var viewingEventId by mutableStateOf<String?>(null)
     var viewingOccurrenceIso by mutableStateOf<String?>(null)
     var isPastEventsOpen by mutableStateOf(false)
+    var isAlarmClockOpen by mutableStateOf(false)
 
     val hasEventsOverlay: Boolean
-        get() = isEventEditOpen || viewingEventId != null || isPastEventsOpen
+        get() = isEventEditOpen || viewingEventId != null || isPastEventsOpen || isAlarmClockOpen
 
     val hasCalendarOverlay: Boolean
         get() = yearOverviewYear != null ||
@@ -100,6 +103,7 @@ fun LichVanNienNavHost(
     eventEditViewModel: EventEditViewModel,
     eventViewViewModel: EventViewViewModel,
     pastEventsViewModel: PastEventsViewModel,
+    alarmClockViewModel: AlarmClockViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -121,6 +125,7 @@ fun LichVanNienNavHost(
             eventEditViewModel = eventEditViewModel,
             eventViewViewModel = eventViewViewModel,
             pastEventsViewModel = pastEventsViewModel,
+            alarmClockViewModel = alarmClockViewModel,
             modifier = modifier,
         )
 
@@ -156,6 +161,7 @@ private fun EventsOverlayHost(
     eventEditViewModel: EventEditViewModel,
     eventViewViewModel: EventViewViewModel,
     pastEventsViewModel: PastEventsViewModel,
+    alarmClockViewModel: AlarmClockViewModel,
     modifier: Modifier,
 ) {
     when {
@@ -200,6 +206,12 @@ private fun EventsOverlayHost(
                 nav.viewingEventId = id
                 nav.viewingOccurrenceIso = occIso
             },
+            modifier = modifier,
+        )
+
+        nav.isAlarmClockOpen -> AlarmClockScreen(
+            viewModel = alarmClockViewModel,
+            onBack = { nav.isAlarmClockOpen = false },
             modifier = modifier,
         )
     }
@@ -289,6 +301,7 @@ private fun CalendarOverlayHost(
                 onOpenHours = { nav.hoursInitialIso = today.formatIso() },
                 onOpenWeek = { nav.weekInitialIso = today.formatIso() },
                 onOpenYear = { nav.yearOverviewYear = today.year },
+                onOpenAlarmClock = { nav.isAlarmClockOpen = true },
                 modifier = modifier,
             )
         }
@@ -343,6 +356,7 @@ private fun TopTabsChrome(
                     nav.viewingOccurrenceIso = item.occurrenceDate.formatIso()
                 },
                 onOpenPastEvents = { nav.isPastEventsOpen = true },
+                onOpenAlarmClock = { nav.isAlarmClockOpen = true },
             )
 
             TopDestination.Settings -> SettingsScreen(

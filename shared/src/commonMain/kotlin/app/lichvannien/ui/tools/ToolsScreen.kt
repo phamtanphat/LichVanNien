@@ -53,6 +53,7 @@ fun ToolsScreen(
     onOpenHours: () -> Unit,
     onOpenWeek: () -> Unit,
     onOpenYear: () -> Unit,
+    onOpenAlarmClock: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -67,6 +68,7 @@ fun ToolsScreen(
             ToolAction.OPEN_HOURS -> onOpenHours()
             ToolAction.OPEN_WEEK -> onOpenWeek()
             ToolAction.OPEN_YEAR -> onOpenYear()
+            ToolAction.OPEN_ALARM_CLOCK -> onOpenAlarmClock()
             ToolAction.UPCOMING -> Unit
         }
     }
