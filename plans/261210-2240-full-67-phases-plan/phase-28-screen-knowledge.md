@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P3
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** S
 - **Blocked By:** Phase 11
 - **Blocks:** None
@@ -25,7 +25,7 @@
 - **Design Spec:** Author `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\27-knowledge.md`.
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-27-knowledge.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) featuring: Topic filter (`Lịch pháp & Thiên văn`, `24 Tiết khí`, `Can Chi & Ngũ hành`, `Phong tục Việt`), article cards with reading-time badge (`3 phút đọc`), book-like article reader sheet/pane with `A- / A+` font-size control, and bookmark toggle.
 - **Design Sign-Off Checklist:**
-  - [ ] Long-form prose uses `16..20.sp` `Inter` with `1.65x` line-height and `<= 68ch` max column width on tablets.
+  - [x] Long-form prose uses `16..20.sp` `Inter` with `1.65x` line-height and `<= 68ch` max column width on tablets.
 
 ## Requirements
 ### Functional
@@ -66,9 +66,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-27-knowledge.html`); refine `pages/27-knowledge.md` only if edge cases arise during coding
-- [ ] Author original `files/knowledge_articles_authored.json` (20+ Vietnamese astronomy & culture articles)
-- [ ] Implement `KnowledgeRepository`, `KnowledgeViewModel`, and `KnowledgeScreen`
-- [ ] Pass `KnowledgeRepositoryTest`, `KnowledgeViewModelTest`, and `:androidApp:assembleDebug`
+- [x] Author original `files/knowledge_articles_authored.json` (20+ Vietnamese astronomy & culture articles)
+- [x] Implement `KnowledgeRepository`, `KnowledgeViewModel`, and `KnowledgeScreen`
+- [x] Pass `KnowledgeRepositoryTest`, `KnowledgeViewModelTest`, and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `KnowledgeRepositoryTest` and `KnowledgeViewModelTest`.

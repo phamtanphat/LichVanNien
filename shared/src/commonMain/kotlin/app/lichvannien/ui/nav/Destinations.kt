@@ -83,3 +83,6 @@ data object QuotesDestination
 
 @Serializable
 data object LoiChucDestination
+
+@Serializable
+data object KienThucDestination

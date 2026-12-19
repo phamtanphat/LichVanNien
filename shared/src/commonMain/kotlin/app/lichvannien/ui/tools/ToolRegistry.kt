@@ -23,6 +23,7 @@ enum class ToolAction {
     OPEN_IMPORTED_EVENTS,
     OPEN_QUOTES,
     OPEN_GREETINGS,
+    OPEN_KNOWLEDGE,
     UPCOMING,
 }
 
@@ -194,6 +195,16 @@ object ToolRegistry {
             iconKey = ToolIconKey.BOOK,
             action = ToolAction.OPEN_GREETINGS,
             keywords = "loi chuc tet mung tho khai truong tan gia cuoi hoi cau doi",
+        ),
+        ToolEntry(
+            id = "kien-thuc",
+            titleVi = "Kiến thức Lịch pháp & Phong tục",
+            shortLabelVi = "Kiến thức",
+            subtitleVi = "Giải thích 24 Tiết khí, điểm Sóc, Trung khí, Can Chi và phong tục Việt",
+            category = ToolCategory.CULTURE,
+            iconKey = ToolIconKey.BOOK,
+            action = ToolAction.OPEN_KNOWLEDGE,
+            keywords = "kien thuc lich phap thien van 24 tiet khi soc vong trung khi can chi phong tuc",
         ),
         ToolEntry(
             id = "auspicious-date",

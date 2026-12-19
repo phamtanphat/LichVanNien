@@ -56,7 +56,7 @@ Unified technical plan for **Lich Van Nien** (Kotlin Multiplatform + Compose Mul
 | 25 | [Screen 24 — Imported External Events](./phase-25-screen-imported-events.md) | Completed |
 | 26 | [Screen 25 — Quotes Library & Calligraphy Card](./phase-26-screen-quotes.md) | Completed |
 | 27 | [Screen 26 — Seasonal Greetings Library](./phase-27-screen-greetings.md) | Completed |
-| 28 | [Screen 27 — Calendar & Cultural Knowledge](./phase-28-screen-knowledge.md) | Pending |
+| 28 | [Screen 27 — Calendar & Cultural Knowledge](./phase-28-screen-knowledge.md) | Completed |
 | 29 | [Screen 28 — Traditional Prayers (Van Khan)](./phase-29-screen-van-khan.md) | Pending |
 | 30 | [Screen 29 — Custom Prayer Editor](./phase-30-screen-van-khan-edit.md) | Pending |
 | 31 | [Screen 30 — Ceremonial Oration (Van Te) & TTS](./phase-31-screen-van-te.md) | Pending |
