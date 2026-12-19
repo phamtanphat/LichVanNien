@@ -35,6 +35,8 @@ import app.lichvannien.ui.holidays.HolidaysScreen
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursScreen
 import app.lichvannien.ui.hours.HoursViewModel
+import app.lichvannien.ui.loichuc.GreetingsScreen
+import app.lichvannien.ui.loichuc.GreetingsViewModel
 import app.lichvannien.ui.memory.MemoryEditScreen
 import app.lichvannien.ui.memory.MemoryEditViewModel
 import app.lichvannien.ui.memory.MemoryListScreen
@@ -95,9 +97,10 @@ private class NavOverlayState(
     var isCalendarSourcesOpen by mutableStateOf(false)
     var isImportedEventsOpen by mutableStateOf(false)
     var isQuotesOpen by mutableStateOf(false)
+    var isGreetingsOpen by mutableStateOf(false)
 
     val hasCultureOverlay: Boolean
-        get() = isQuotesOpen
+        get() = isQuotesOpen || isGreetingsOpen
 
     val hasEventsOverlay: Boolean
         get() = isEventEditOpen ||
@@ -149,6 +152,7 @@ private class NavOverlayState(
             ToolAction.OPEN_CALENDAR_SOURCES -> isCalendarSourcesOpen = true
             ToolAction.OPEN_IMPORTED_EVENTS -> isImportedEventsOpen = true
             ToolAction.OPEN_QUOTES -> isQuotesOpen = true
+            ToolAction.OPEN_GREETINGS -> isGreetingsOpen = true
             ToolAction.UPCOMING -> isToolsOpen = true
         }
     }
@@ -181,6 +185,7 @@ fun LichVanNienNavHost(
     calendarSourcesViewModel: CalendarSourcesViewModel,
     importedEventsViewModel: ImportedEventsViewModel,
     quotesViewModel: QuotesViewModel,
+    greetingsViewModel: GreetingsViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -199,6 +204,7 @@ fun LichVanNienNavHost(
         nav.hasCultureOverlay -> CultureOverlayHost(
             nav = nav,
             quotesViewModel = quotesViewModel,
+            greetingsViewModel = greetingsViewModel,
             modifier = modifier,
         )
 
@@ -250,12 +256,19 @@ fun LichVanNienNavHost(
 private fun CultureOverlayHost(
     nav: NavOverlayState,
     quotesViewModel: QuotesViewModel,
+    greetingsViewModel: GreetingsViewModel,
     modifier: Modifier,
 ) {
     when {
         nav.isQuotesOpen -> QuotesScreen(
             viewModel = quotesViewModel,
             onBack = { nav.isQuotesOpen = false },
+            modifier = modifier,
+        )
+
+        nav.isGreetingsOpen -> GreetingsScreen(
+            viewModel = greetingsViewModel,
+            onBack = { nav.isGreetingsOpen = false },
             modifier = modifier,
         )
     }

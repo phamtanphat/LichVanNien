@@ -16,6 +16,7 @@ import app.lichvannien.ui.events.ImportedEventsViewModel
 import app.lichvannien.ui.events.PastEventsViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
+import app.lichvannien.ui.loichuc.GreetingsViewModel
 import app.lichvannien.ui.memory.MemoryEditViewModel
 import app.lichvannien.ui.memory.MemoryListViewModel
 import app.lichvannien.ui.month.MonthViewModel
@@ -69,6 +70,7 @@ fun LichVanNienApp(
         val calendarSourcesViewModel: CalendarSourcesViewModel = koinViewModel()
         val importedEventsViewModel: ImportedEventsViewModel = koinViewModel()
         val quotesViewModel: QuotesViewModel = koinViewModel()
+        val greetingsViewModel: GreetingsViewModel = koinViewModel()
 
         StartGate(
             settingsRepository = settingsRepository,
@@ -100,6 +102,7 @@ fun LichVanNienApp(
                 calendarSourcesViewModel = calendarSourcesViewModel,
                 importedEventsViewModel = importedEventsViewModel,
                 quotesViewModel = quotesViewModel,
+                greetingsViewModel = greetingsViewModel,
                 dateJumpState = dateJumpState,
                 initialLaunchConvert = initialLaunchConvert,
                 initialLaunchNewEvent = initialLaunchNewEvent,

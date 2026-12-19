@@ -22,6 +22,7 @@ enum class ToolAction {
     OPEN_CALENDAR_SOURCES,
     OPEN_IMPORTED_EVENTS,
     OPEN_QUOTES,
+    OPEN_GREETINGS,
     UPCOMING,
 }
 
@@ -183,6 +184,16 @@ object ToolRegistry {
             iconKey = ToolIconKey.BOOK,
             action = ToolAction.OPEN_QUOTES,
             keywords = "danh ngon ca dao tuc ngu thu phap van hoa",
+        ),
+        ToolEntry(
+            id = "loi-chuc",
+            titleVi = "Kho Lời chúc & Câu đối Tết",
+            shortLabelVi = "Lời chúc",
+            subtitleVi = "Lời chúc Tết, mừng thọ, khai trương, tân gia, Vu Lan và câu đối",
+            category = ToolCategory.CULTURE,
+            iconKey = ToolIconKey.BOOK,
+            action = ToolAction.OPEN_GREETINGS,
+            keywords = "loi chuc tet mung tho khai truong tan gia cuoi hoi cau doi",
         ),
         ToolEntry(
             id = "auspicious-date",
