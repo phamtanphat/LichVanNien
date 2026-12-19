@@ -258,4 +258,21 @@ object LichIcons {
             }
         }
     }
+
+    val Mic: ImageVector by lazy {
+        icon("Mic") {
+            path(stroke = stroke, strokeLineWidth = 1.85f, strokeLineCap = StrokeCap.Round, strokeLineJoin = StrokeJoin.Round) {
+                moveTo(12f, 3f)
+                arcTo(3f, 3f, 0f, false, true, 15f, 6f)
+                lineTo(15f, 11f)
+                arcTo(3f, 3f, 0f, false, true, 9f, 11f)
+                lineTo(9f, 6f)
+                arcTo(3f, 3f, 0f, false, true, 12f, 3f)
+                moveTo(6f, 11f)
+                arcTo(6f, 6f, 0f, false, false, 18f, 11f)
+                moveTo(12f, 17f); lineTo(12f, 21f)
+                moveTo(9f, 21f); lineTo(15f, 21f)
+            }
+        }
+    }
 }

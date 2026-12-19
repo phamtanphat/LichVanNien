@@ -62,3 +62,6 @@ data class NoteEditDestination(val isoDate: String)
 
 @Serializable
 data object MemoryListDestination
+
+@Serializable
+data class MemoryEditDestination(val memoryId: String? = null)

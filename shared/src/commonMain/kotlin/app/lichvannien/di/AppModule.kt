@@ -48,6 +48,7 @@ import app.lichvannien.ui.events.EventsViewModel
 import app.lichvannien.ui.events.PastEventsViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
+import app.lichvannien.ui.memory.MemoryEditViewModel
 import app.lichvannien.ui.memory.MemoryListViewModel
 import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
@@ -187,6 +188,12 @@ val appModule: Module = module {
     }
     viewModel {
         MemoryListViewModel(
+            memoryRepository = get(),
+            aiClient = get(),
+        )
+    }
+    viewModel {
+        MemoryEditViewModel(
             memoryRepository = get(),
             aiClient = get(),
         )
