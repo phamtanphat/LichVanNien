@@ -19,11 +19,15 @@ import app.lichvannien.data.events.TodoDataSource
 import app.lichvannien.data.events.TodoRepository
 import app.lichvannien.data.notes.DayNoteDataSource
 import app.lichvannien.data.notes.DayNoteRepository
+import app.lichvannien.data.notes.MemoryDataSource
+import app.lichvannien.data.notes.MemoryRepository
 import app.lichvannien.data.settings.SettingsRepository
 import app.lichvannien.data.settings.createSettingsDataStore
 import app.lichvannien.data.staticdata.ComposeResourceByteReader
 import app.lichvannien.data.staticdata.ResourceByteReader
 import app.lichvannien.data.staticdata.StaticContentRepository
+import app.lichvannien.domain.ai.AiClient
+import app.lichvannien.domain.ai.OfflineHeuristicStoryAnalyzer
 import app.lichvannien.domain.alarm.AlarmDataSource
 import app.lichvannien.domain.alarm.AlarmRepository
 import app.lichvannien.domain.alarm.PlatformAlarmScheduler
@@ -44,6 +48,7 @@ import app.lichvannien.ui.events.EventsViewModel
 import app.lichvannien.ui.events.PastEventsViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
+import app.lichvannien.ui.memory.MemoryListViewModel
 import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
 import app.lichvannien.ui.notes.NoteEditViewModel
@@ -70,6 +75,8 @@ val appModule: Module = module {
     single<EventDataSource> { EventRepository(get()) }
     single<TodoDataSource> { TodoRepository(get()) }
     single<DayNoteDataSource> { DayNoteRepository(get()) }
+    single<MemoryDataSource> { MemoryRepository(get()) }
+    single<AiClient> { OfflineHeuristicStoryAnalyzer() }
     single<EventCategoryDataSource> { EventCategoryRepository(get()) }
     single<ChecklistDataSource> { ChecklistRepository(get()) }
     single<PlanTemplateDataSource> { PlanTemplateRepository(get()) }
@@ -176,6 +183,12 @@ val appModule: Module = module {
         NoteEditViewModel(
             noteRepository = get(),
             shareSheet = get(),
+        )
+    }
+    viewModel {
+        MemoryListViewModel(
+            memoryRepository = get(),
+            aiClient = get(),
         )
     }
 }

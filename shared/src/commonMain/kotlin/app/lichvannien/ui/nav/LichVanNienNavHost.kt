@@ -29,6 +29,8 @@ import app.lichvannien.ui.holidays.HolidaysScreen
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursScreen
 import app.lichvannien.ui.hours.HoursViewModel
+import app.lichvannien.ui.memory.MemoryListScreen
+import app.lichvannien.ui.memory.MemoryListViewModel
 import app.lichvannien.ui.month.MonthScreen
 import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.notes.NoteEditScreen
@@ -72,6 +74,7 @@ private class NavOverlayState(
     var editingAlarmId by mutableStateOf<String?>(null)
     var isNotesOpen by mutableStateOf(false)
     var editingNoteIso by mutableStateOf<String?>(null)
+    var isMemoryListOpen by mutableStateOf(false)
 
     val hasEventsOverlay: Boolean
         get() = isEventEditOpen ||
@@ -80,7 +83,8 @@ private class NavOverlayState(
             isAlarmEditOpen ||
             isAlarmClockOpen ||
             editingNoteIso != null ||
-            isNotesOpen
+            isNotesOpen ||
+            isMemoryListOpen
 
     val hasCalendarOverlay: Boolean
         get() = yearOverviewYear != null ||
@@ -123,6 +127,7 @@ fun LichVanNienNavHost(
     alarmEditViewModel: AlarmEditViewModel,
     notesViewModel: NotesViewModel,
     noteEditViewModel: NoteEditViewModel,
+    memoryListViewModel: MemoryListViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -148,6 +153,7 @@ fun LichVanNienNavHost(
             alarmEditViewModel = alarmEditViewModel,
             notesViewModel = notesViewModel,
             noteEditViewModel = noteEditViewModel,
+            memoryListViewModel = memoryListViewModel,
             modifier = modifier,
         )
 
@@ -187,6 +193,7 @@ private fun EventsOverlayHost(
     alarmEditViewModel: AlarmEditViewModel,
     notesViewModel: NotesViewModel,
     noteEditViewModel: NoteEditViewModel,
+    memoryListViewModel: MemoryListViewModel,
     modifier: Modifier,
 ) {
     when {
@@ -272,6 +279,12 @@ private fun EventsOverlayHost(
             viewModel = notesViewModel,
             onBack = { nav.isNotesOpen = false },
             onOpenNoteEdit = { targetDate -> nav.editingNoteIso = targetDate.formatIso() },
+            modifier = modifier,
+        )
+
+        nav.isMemoryListOpen -> MemoryListScreen(
+            viewModel = memoryListViewModel,
+            onBack = { nav.isMemoryListOpen = false },
             modifier = modifier,
         )
     }
@@ -363,6 +376,7 @@ private fun CalendarOverlayHost(
                 onOpenYear = { nav.yearOverviewYear = today.year },
                 onOpenAlarmClock = { nav.isAlarmClockOpen = true },
                 onOpenNotes = { nav.isNotesOpen = true },
+                onOpenMemory = { nav.isMemoryListOpen = true },
                 modifier = modifier,
             )
         }

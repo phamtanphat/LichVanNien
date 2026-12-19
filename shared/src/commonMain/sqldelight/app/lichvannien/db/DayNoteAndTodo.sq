@@ -64,6 +64,27 @@ SET deleted = 1,
     updated_at = :updatedAt
 WHERE date_key = :dateKey;
 
+allActiveMemories:
+SELECT *
+FROM day_note
+WHERE deleted = 0
+  AND date_key LIKE 'memory:%'
+ORDER BY updated_at DESC;
+
+memoryById:
+SELECT *
+FROM day_note
+WHERE deleted = 0
+  AND id = :id
+  AND date_key LIKE 'memory:%'
+LIMIT 1;
+
+softDeleteDayNoteById:
+UPDATE day_note
+SET deleted = 1,
+    updated_at = :updatedAt
+WHERE id = :id;
+
 todosForDate:
 SELECT *
 FROM todo
