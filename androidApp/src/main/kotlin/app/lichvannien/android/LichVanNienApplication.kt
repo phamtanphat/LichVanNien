@@ -7,6 +7,7 @@ import app.lichvannien.di.initKoin
 import app.lichvannien.domain.alarm.initPlatformAlarmScheduler
 import app.lichvannien.domain.reminder.initNotificationScheduler
 import app.lichvannien.platform.initPlatformShareSheet
+import app.lichvannien.platform.initSystemCalendarBridge
 import org.koin.android.ext.koin.androidContext
 
 class LichVanNienApplication : Application() {
@@ -17,6 +18,7 @@ class LichVanNienApplication : Application() {
         initNotificationScheduler(this)
         initPlatformAlarmScheduler(this)
         initPlatformShareSheet(this)
+        initSystemCalendarBridge(this)
         initKoin {
             androidContext(this@LichVanNienApplication)
         }

@@ -19,6 +19,7 @@ enum class ToolAction {
     OPEN_NOTES,
     OPEN_MEMORY,
     OPEN_EVENT_IMPORT,
+    OPEN_CALENDAR_SOURCES,
     UPCOMING,
 }
 
@@ -140,6 +141,16 @@ object ToolRegistry {
             iconKey = ToolIconKey.EVENTS,
             action = ToolAction.OPEN_EVENT_IMPORT,
             keywords = "nhap lich ics icalendar webcal dong bo su kien",
+        ),
+        ToolEntry(
+            id = "calendar-sources",
+            titleVi = "Nguồn lịch ngoài & 7 Lịch Lễ",
+            shortLabelVi = "Nguồn lịch",
+            subtitleVi = "Đăng ký lịch HTTPS/webcal, 7 lịch ngày lễ khu vực và lịch thiết bị",
+            category = ToolCategory.EVENTS_NOTES,
+            iconKey = ToolIconKey.CALENDAR,
+            action = ToolAction.OPEN_CALENDAR_SOURCES,
+            keywords = "nguon lich ngoai icloud dong bo calendar contract eventkit",
         ),
         ToolEntry(
             id = "van-khan",
