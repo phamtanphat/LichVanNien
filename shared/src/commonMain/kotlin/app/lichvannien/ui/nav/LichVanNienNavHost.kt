@@ -27,6 +27,8 @@ import app.lichvannien.ui.events.EventViewScreen
 import app.lichvannien.ui.events.EventViewViewModel
 import app.lichvannien.ui.events.EventsScreen
 import app.lichvannien.ui.events.EventsViewModel
+import app.lichvannien.ui.events.ImportedEventsScreen
+import app.lichvannien.ui.events.ImportedEventsViewModel
 import app.lichvannien.ui.events.PastEventsScreen
 import app.lichvannien.ui.events.PastEventsViewModel
 import app.lichvannien.ui.holidays.HolidaysScreen
@@ -89,6 +91,7 @@ private class NavOverlayState(
     var isSearchOpen by mutableStateOf(false)
     var isEventImportOpen by mutableStateOf(false)
     var isCalendarSourcesOpen by mutableStateOf(false)
+    var isImportedEventsOpen by mutableStateOf(false)
 
     val hasEventsOverlay: Boolean
         get() = isEventEditOpen ||
@@ -96,6 +99,7 @@ private class NavOverlayState(
             isPastEventsOpen ||
             isEventImportOpen ||
             isCalendarSourcesOpen ||
+            isImportedEventsOpen ||
             isAlarmEditOpen ||
             isAlarmClockOpen ||
             editingNoteIso != null ||
@@ -122,6 +126,24 @@ private class NavOverlayState(
     fun closeEventView() {
         viewingEventId = null
         viewingOccurrenceIso = null
+    }
+
+    fun openToolAction(action: ToolAction) {
+        val today = IsoDate.todayInVietnam()
+        when (action) {
+            ToolAction.OPEN_CONVERTER -> convertInitialIso = today.formatIso()
+            ToolAction.OPEN_HOLIDAYS -> isHolidaysOpen = true
+            ToolAction.OPEN_HOURS -> hoursInitialIso = today.formatIso()
+            ToolAction.OPEN_WEEK -> weekInitialIso = today.formatIso()
+            ToolAction.OPEN_YEAR -> yearOverviewYear = today.year
+            ToolAction.OPEN_ALARM_CLOCK -> isAlarmClockOpen = true
+            ToolAction.OPEN_NOTES -> isNotesOpen = true
+            ToolAction.OPEN_MEMORY -> isMemoryListOpen = true
+            ToolAction.OPEN_EVENT_IMPORT -> isEventImportOpen = true
+            ToolAction.OPEN_CALENDAR_SOURCES -> isCalendarSourcesOpen = true
+            ToolAction.OPEN_IMPORTED_EVENTS -> isImportedEventsOpen = true
+            ToolAction.UPCOMING -> isToolsOpen = true
+        }
     }
 }
 
@@ -150,6 +172,7 @@ fun LichVanNienNavHost(
     searchViewModel: SearchViewModel,
     eventImportViewModel: EventImportViewModel,
     calendarSourcesViewModel: CalendarSourcesViewModel,
+    importedEventsViewModel: ImportedEventsViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -179,6 +202,7 @@ fun LichVanNienNavHost(
             memoryEditViewModel = memoryEditViewModel,
             eventImportViewModel = eventImportViewModel,
             calendarSourcesViewModel = calendarSourcesViewModel,
+            importedEventsViewModel = importedEventsViewModel,
             modifier = modifier,
         )
 
@@ -223,6 +247,7 @@ private fun EventsOverlayHost(
     memoryEditViewModel: MemoryEditViewModel,
     eventImportViewModel: EventImportViewModel,
     calendarSourcesViewModel: CalendarSourcesViewModel,
+    importedEventsViewModel: ImportedEventsViewModel,
     modifier: Modifier,
 ) {
     when {
@@ -284,6 +309,13 @@ private fun EventsOverlayHost(
             viewModel = calendarSourcesViewModel,
             onBack = { nav.isCalendarSourcesOpen = false },
             onOpenImportIcs = { nav.isEventImportOpen = true },
+            modifier = modifier,
+        )
+
+        nav.isImportedEventsOpen -> ImportedEventsScreen(
+            viewModel = importedEventsViewModel,
+            onBack = { nav.isImportedEventsOpen = false },
+            onOpenSources = { nav.isCalendarSourcesOpen = true },
             modifier = modifier,
         )
 
@@ -397,20 +429,7 @@ private fun CalendarOverlayHost(
             },
             onOpenTool = { tool ->
                 nav.isSearchOpen = false
-                val today = IsoDate.todayInVietnam()
-                when (tool.action) {
-                    ToolAction.OPEN_CONVERTER -> nav.convertInitialIso = today.formatIso()
-                    ToolAction.OPEN_HOLIDAYS -> nav.isHolidaysOpen = true
-                    ToolAction.OPEN_HOURS -> nav.hoursInitialIso = today.formatIso()
-                    ToolAction.OPEN_WEEK -> nav.weekInitialIso = today.formatIso()
-                    ToolAction.OPEN_YEAR -> nav.yearOverviewYear = today.year
-                    ToolAction.OPEN_ALARM_CLOCK -> nav.isAlarmClockOpen = true
-                    ToolAction.OPEN_NOTES -> nav.isNotesOpen = true
-                    ToolAction.OPEN_MEMORY -> nav.isMemoryListOpen = true
-                    ToolAction.OPEN_EVENT_IMPORT -> nav.isEventImportOpen = true
-                    ToolAction.OPEN_CALENDAR_SOURCES -> nav.isCalendarSourcesOpen = true
-                    ToolAction.UPCOMING -> nav.isToolsOpen = true
-                }
+                nav.openToolAction(tool.action)
             },
             modifier = modifier,
         )
@@ -490,6 +509,7 @@ private fun CalendarOverlayHost(
                 onOpenMemory = { nav.isMemoryListOpen = true },
                 onOpenEventImport = { nav.isEventImportOpen = true },
                 onOpenCalendarSources = { nav.isCalendarSourcesOpen = true },
+                onOpenImportedEvents = { nav.isImportedEventsOpen = true },
                 modifier = modifier,
             )
         }

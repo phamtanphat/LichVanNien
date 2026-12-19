@@ -5,6 +5,7 @@ import app.lichvannien.db.Imported_occurrence
 import app.lichvannien.db.LichVanNienDb
 import app.lichvannien.domain.ics.IanaTimezoneTable
 import app.lichvannien.domain.ics.ParsedIcsEvent
+import app.lichvannien.domain.search.VietnameseTextNormalizer
 import kotlin.random.Random
 import kotlin.time.Clock
 import kotlin.time.ExperimentalTime
@@ -48,6 +49,25 @@ interface CalendarSourceDataSource {
     suspend fun deleteSource(sourceId: String)
     suspend fun listEnabledOccurrences(): List<ImportedOccurrenceModel>
     suspend fun listOccurrencesBySource(sourceId: String): List<ImportedOccurrenceModel>
+    suspend fun queryImportedOccurrences(
+        sourceId: String? = null,
+        query: String = "",
+    ): List<ImportedOccurrenceModel> {
+        val base = if (sourceId.isNullOrBlank()) {
+            listEnabledOccurrences()
+        } else {
+            listOccurrencesBySource(sourceId)
+        }
+        val tokens = VietnameseTextNormalizer.tokenize(query)
+        return if (tokens.isEmpty()) {
+            base
+        } else {
+            base.filter { occ ->
+                val haystack = "${occ.title} ${occ.location.orEmpty()} ${occ.notes.orEmpty()} ${occ.startCivilDate.orEmpty()}"
+                VietnameseTextNormalizer.matchesAllTokens(haystack, tokens)
+            }
+        }
+    }
 }
 
 class CalendarSourceRepository(
@@ -156,9 +176,9 @@ class CalendarSourceRepository(
         sourceId = row.source_id,
         uid = row.uid,
         recurrenceId = row.recurrence_id,
-        title = row.title,
-        location = row.location,
-        notes = row.notes,
+        title = sanitizePlainText(row.title).ifBlank { "Sự kiện lịch ngoài" },
+        location = row.location?.let(::sanitizePlainText)?.takeIf { it.isNotBlank() },
+        notes = row.notes?.let(::sanitizePlainText)?.takeIf { it.isNotBlank() },
         startUtc = row.start_utc,
         endUtc = row.end_utc,
         isAllDay = row.is_all_day != 0L,
@@ -166,4 +186,19 @@ class CalendarSourceRepository(
         startCivilDate = row.start_civil_date,
         endCivilDate = row.end_civil_date,
     )
+
+    companion object {
+        private val HTML_TAG_REGEX = Regex("<[^>]*>")
+
+        fun sanitizePlainText(raw: String): String =
+            raw.replace("<br>", "\n", ignoreCase = true)
+                .replace("<br/>", "\n", ignoreCase = true)
+                .replace("<br />", "\n", ignoreCase = true)
+                .replace(HTML_TAG_REGEX, "")
+                .replace("&nbsp;", " ")
+                .replace("&amp;", "&")
+                .replace("&lt;", "<")
+                .replace("&gt;", ">")
+                .trim()
+    }
 }

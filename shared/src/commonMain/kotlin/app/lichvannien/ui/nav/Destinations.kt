@@ -74,3 +74,6 @@ data object EventImportDestination
 
 @Serializable
 data object CalendarSourcesDestination
+
+@Serializable
+data object ImportedEventsDestination
