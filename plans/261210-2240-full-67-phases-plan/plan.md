@@ -47,7 +47,7 @@ Unified technical plan for **Lich Van Nien** (Kotlin Multiplatform + Compose Mul
 | 16 | [Screen 15 — Alarm Clock List](./phase-16-screen-alarm-clock.md) | Completed |
 | 17 | [Screen 16 — Alarm Create & Edit](./phase-17-screen-alarm-edit.md) | Completed |
 | 18 | [Screen 17 — Daily Notes Notebook](./phase-18-screen-notes.md) | Completed |
-| 19 | [Screen 18 — Rich Note fmt v1 Editor](./phase-19-screen-note-edit.md) | Pending |
+| 19 | [Screen 18 — Rich Note fmt v1 Editor](./phase-19-screen-note-edit.md) | Completed |
 | 20 | [Screen 19 — Quick Notes & Memory Journal](./phase-20-screen-memory-list.md) | Pending |
 | 21 | [Screen 20 — Memory Editor & Word Suggestions](./phase-21-screen-memory-edit.md) | Pending |
 | 22 | [Screen 21 — Global Search & Date Jump](./phase-22-screen-global-search.md) | Pending |

@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P1
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** L
 - **Blocked By:** Phase 18
 - **Blocks:** Phase 22, Phase 66
@@ -69,10 +69,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-18-note-edit.html`); refine `pages/18-note-edit.md` only if edge cases arise during coding
-- [ ] Implement `NoteFormat` (`fmt` v1), `NoteCodec`, `SpanShifter`, and `EditorHistory`
-- [ ] Pass `NoteCodecAndSpanShifterTest` (Vietnamese diacritics, surrogate pairs, corrupted span clamping)
-- [ ] Implement `FormattingToolbar`, `RichNoteTextField`, `NoteEditViewModel`, and `NoteEditScreen`
-- [ ] Pass `NoteEditViewModelTest` and `:androidApp:assembleDebug`
+- [x] Implement `NoteFormat` (`fmt` v1), `NoteCodec`, `SpanShifter`, and `EditorHistory`
+- [x] Pass `NoteCodecAndSpanShifterTest` (Vietnamese diacritics, surrogate pairs, corrupted span clamping)
+- [x] Implement `FormattingToolbar`, `RichNoteTextField`, `NoteEditViewModel`, and `NoteEditScreen`
+- [x] Pass `NoteEditViewModelTest` and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `NoteCodecAndSpanShifterTest`, `EditorHistoryTest`, and `NoteEditViewModelTest`.

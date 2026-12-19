@@ -46,6 +46,7 @@ import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
 import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
+import app.lichvannien.ui.notes.NoteEditViewModel
 import app.lichvannien.ui.notes.NotesViewModel
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
@@ -171,6 +172,12 @@ val appModule: Module = module {
         )
     }
     viewModel { NotesViewModel(noteRepository = get()) }
+    viewModel {
+        NoteEditViewModel(
+            noteRepository = get(),
+            shareSheet = get(),
+        )
+    }
 }
 
 fun initKoin(appDeclaration: KoinAppDeclaration = {}) {
