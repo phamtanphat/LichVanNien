@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** M
 - **Blocked By:** Phase 11
 - **Blocks:** Phase 59
@@ -67,10 +67,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-25-quotes.html`); refine `pages/25-quotes.md` only if edge cases arise during coding
-- [ ] Implement `QuoteSearchIndex` and `QuoteFavorites`
-- [ ] Implement `QuotesViewModel`, `CalligraphySheet`, and `QuotesScreen`
-- [ ] Connect `TodayScreen` `quote` slot tap (`OPEN_QUOTES`) -> `QuotesDestination`
-- [ ] Pass `QuoteSearchIndexTest`, `QuotesViewModelTest`, `:androidApp:assembleDebug`, and Review Gate #5
+- [x] Implement `QuoteSearchIndex` and `QuoteFavorites`
+- [x] Implement `QuotesViewModel`, `CalligraphySheet`, and `QuotesScreen`
+- [x] Connect `TodayScreen` `quote` slot tap (`OPEN_QUOTES`) -> `QuotesDestination`
+- [x] Pass `QuoteSearchIndexTest`, `QuotesViewModelTest`, `:androidApp:assembleDebug`, and Review Gate #5
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `QuoteSearchIndexTest` (`0` `app-cu` items) and `QuotesViewModelTest`.

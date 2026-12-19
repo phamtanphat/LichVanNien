@@ -21,6 +21,7 @@ enum class ToolAction {
     OPEN_EVENT_IMPORT,
     OPEN_CALENDAR_SOURCES,
     OPEN_IMPORTED_EVENTS,
+    OPEN_QUOTES,
     UPCOMING,
 }
 
@@ -175,13 +176,13 @@ object ToolRegistry {
         ),
         ToolEntry(
             id = "quotes-knowledge",
-            titleVi = "Danh ngôn, Lời chúc & Tri thức lịch",
+            titleVi = "Danh ngôn & Ca dao Việt",
             shortLabelVi = "Danh ngôn",
-            subtitleVi = "Kho châm ngôn, lời chúc Tết và kiến thức văn hóa Việt",
+            subtitleVi = "Kho ca dao, tục ngữ, châm ngôn Việt và bản Thư Pháp Giấy Dó",
             category = ToolCategory.CULTURE,
             iconKey = ToolIconKey.BOOK,
-            action = ToolAction.UPCOMING,
-            keywords = "danh ngon loi chuc tri thuc van hoa phat day",
+            action = ToolAction.OPEN_QUOTES,
+            keywords = "danh ngon ca dao tuc ngu thu phap van hoa",
         ),
         ToolEntry(
             id = "auspicious-date",
