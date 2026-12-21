@@ -101,3 +101,6 @@ data object VanTeDestination
 
 @Serializable
 data object LoiPhatDayDestination
+
+@Serializable
+data class SettingsSectionDestination(val section: String)

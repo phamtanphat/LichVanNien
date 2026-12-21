@@ -47,6 +47,7 @@ import app.lichvannien.ui.theme.LocalLichTheme
 @Composable
 fun SettingsScreen(
     viewModel: SettingsViewModel,
+    onOpenPersonalProfile: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -88,6 +89,13 @@ fun SettingsScreen(
                         color = colors.inkFaint,
                     )
                 }
+            }
+
+            item(key = "personal-profile-entry") {
+                PersonalProfileEntryCard(
+                    isEn = isEn,
+                    onClick = onOpenPersonalProfile,
+                )
             }
 
             item(key = "signature-themes") {
@@ -147,6 +155,60 @@ fun SettingsScreen(
             onSearchQueryChange = viewModel::onLicenseSearchChanged,
             onDismiss = viewModel::onDismissLicenses,
         )
+    }
+}
+
+@Composable
+private fun PersonalProfileEntryCard(
+    isEn: Boolean,
+    onClick: () -> Unit,
+) {
+    val colors = LocalLichTheme.current.colors
+    val layout = LocalAutoLayout.current
+
+    Surface(
+        shape = RoundedCornerShape(layout.surfaceCornerRadius),
+        color = colors.surface,
+        border = BorderStroke(layout.borderStrokeWidth, colors.gold),
+        modifier = Modifier
+            .fillMaxWidth()
+            .defaultMinSize(minHeight = layout.minTouchTarget)
+            .clip(RoundedCornerShape(layout.surfaceCornerRadius))
+            .clickable(role = Role.Button, onClick = onClick),
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = layout.spaceLg, vertical = layout.spaceMd),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween,
+        ) {
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(layout.spaceXs),
+            ) {
+                Text(
+                    text = if (isEn) "Personal Birth Profile" else "Hồ sơ ngày sinh cá nhân",
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.SemiBold),
+                    color = colors.ink,
+                )
+                Text(
+                    text = if (isEn) {
+                        "Bát Tự, Nạp Âm & Cung Phi Bát Trạch stored locally"
+                    } else {
+                        "Tự điền Bát Tự, Nạp Âm & Cung Phi cho Xem tuổi, La bàn, Tử Vi"
+                    },
+                    style = MaterialTheme.typography.bodySmall,
+                    color = colors.inkFaint,
+                )
+            }
+            Icon(
+                imageVector = LichIcons.ChevronRight,
+                contentDescription = null,
+                tint = colors.vermilion,
+                modifier = Modifier.size(layout.dp(20f)),
+            )
+        }
     }
 }
 

@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P1
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** S
 - **Blocked By:** Phase 06
 - **Blocks:** Phase 34, Phase 38, Phase 39, Phase 41, Phase 43, Phase 44, Phase 45, Phase 52, Phase 62
@@ -26,8 +26,8 @@
 - **Design Spec:** Author `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\32-personal-profile.md`.
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-32-personal-profile.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) featuring: Name input, Solar vs Lunar birth-date entry toggle, 12-branch birth hour picker (`Không rõ giờ sinh` + `Tý..Hợi`), Gender selector (`Nam` / `Nữ`), live *Bản Mệnh & Bát Tự* preview card, and `Xóa hồ sơ trên thiết bị` button.
 - **Design Sign-Off Checklist:**
-  - [ ] Privacy note explicitly reassures users that birth data stays encrypted/local on device by default.
-  - [ ] Supports `Không rõ giờ sinh` gracefully without blocking save.
+  - [x] Privacy note explicitly reassures users that birth data stays encrypted/local on device by default.
+  - [x] Supports `Không rõ giờ sinh` gracefully without blocking save.
 
 ## Requirements
 ### Functional
@@ -70,10 +70,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-32-personal-profile.html`); refine `pages/32-personal-profile.md` only if edge cases arise during coding
-- [ ] Implement `BatTrachCungPhi` (including digit-5 Male->Khôn / Female->Cấn rule) and `ProfileRepository`
-- [ ] Pass `BatTrachCungPhiTest` across 1950..2050 golden birth years
-- [ ] Implement `PersonalProfileViewModel` and `PersonalProfileScreen`
-- [ ] Pass `PersonalProfileViewModelTest` and `:androidApp:assembleDebug`
+- [x] Implement `BatTrachCungPhi` (including digit-5 Male->Khôn / Female->Cấn rule) and `ProfileRepository`
+- [x] Pass `BatTrachCungPhiTest` across 1950..2050 golden birth years
+- [x] Implement `PersonalProfileViewModel` and `PersonalProfileScreen`
+- [x] Pass `PersonalProfileViewModelTest` and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `BatTrachCungPhiTest` and `PersonalProfileViewModelTest`.
