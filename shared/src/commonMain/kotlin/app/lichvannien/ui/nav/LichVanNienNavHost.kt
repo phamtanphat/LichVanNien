@@ -45,6 +45,8 @@ import app.lichvannien.ui.notes.NoteEditScreen
 import app.lichvannien.ui.notes.NoteEditViewModel
 import app.lichvannien.ui.notes.NotesScreen
 import app.lichvannien.ui.notes.NotesViewModel
+import app.lichvannien.ui.quotes.QuotesScreen
+import app.lichvannien.ui.quotes.QuotesViewModel
 import app.lichvannien.ui.search.SearchScreen
 import app.lichvannien.ui.search.SearchViewModel
 import app.lichvannien.ui.settings.SettingsScreen
@@ -92,6 +94,10 @@ private class NavOverlayState(
     var isEventImportOpen by mutableStateOf(false)
     var isCalendarSourcesOpen by mutableStateOf(false)
     var isImportedEventsOpen by mutableStateOf(false)
+    var isQuotesOpen by mutableStateOf(false)
+
+    val hasCultureOverlay: Boolean
+        get() = isQuotesOpen
 
     val hasEventsOverlay: Boolean
         get() = isEventEditOpen ||
@@ -142,6 +148,7 @@ private class NavOverlayState(
             ToolAction.OPEN_EVENT_IMPORT -> isEventImportOpen = true
             ToolAction.OPEN_CALENDAR_SOURCES -> isCalendarSourcesOpen = true
             ToolAction.OPEN_IMPORTED_EVENTS -> isImportedEventsOpen = true
+            ToolAction.OPEN_QUOTES -> isQuotesOpen = true
             ToolAction.UPCOMING -> isToolsOpen = true
         }
     }
@@ -173,6 +180,7 @@ fun LichVanNienNavHost(
     eventImportViewModel: EventImportViewModel,
     calendarSourcesViewModel: CalendarSourcesViewModel,
     importedEventsViewModel: ImportedEventsViewModel,
+    quotesViewModel: QuotesViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -188,6 +196,12 @@ fun LichVanNienNavHost(
     }
 
     when {
+        nav.hasCultureOverlay -> CultureOverlayHost(
+            nav = nav,
+            quotesViewModel = quotesViewModel,
+            modifier = modifier,
+        )
+
         nav.hasEventsOverlay -> EventsOverlayHost(
             nav = nav,
             eventsViewModel = eventsViewModel,
@@ -227,6 +241,21 @@ fun LichVanNienNavHost(
             eventsViewModel = eventsViewModel,
             settingsViewModel = settingsViewModel,
             dateJumpState = dateJumpState,
+            modifier = modifier,
+        )
+    }
+}
+
+@Composable
+private fun CultureOverlayHost(
+    nav: NavOverlayState,
+    quotesViewModel: QuotesViewModel,
+    modifier: Modifier,
+) {
+    when {
+        nav.isQuotesOpen -> QuotesScreen(
+            viewModel = quotesViewModel,
+            onBack = { nav.isQuotesOpen = false },
             modifier = modifier,
         )
     }
@@ -494,25 +523,12 @@ private fun CalendarOverlayHost(
             modifier = modifier,
         )
 
-        nav.isToolsOpen -> {
-            val today = IsoDate.todayInVietnam()
-            ToolsScreen(
-                viewModel = toolsViewModel,
-                onBack = { nav.isToolsOpen = false },
-                onOpenConverter = { nav.convertInitialIso = today.formatIso() },
-                onOpenHolidays = { nav.isHolidaysOpen = true },
-                onOpenHours = { nav.hoursInitialIso = today.formatIso() },
-                onOpenWeek = { nav.weekInitialIso = today.formatIso() },
-                onOpenYear = { nav.yearOverviewYear = today.year },
-                onOpenAlarmClock = { nav.isAlarmClockOpen = true },
-                onOpenNotes = { nav.isNotesOpen = true },
-                onOpenMemory = { nav.isMemoryListOpen = true },
-                onOpenEventImport = { nav.isEventImportOpen = true },
-                onOpenCalendarSources = { nav.isCalendarSourcesOpen = true },
-                onOpenImportedEvents = { nav.isImportedEventsOpen = true },
-                modifier = modifier,
-            )
-        }
+        nav.isToolsOpen -> ToolsScreen(
+            viewModel = toolsViewModel,
+            onBack = { nav.isToolsOpen = false },
+            onOpenAction = nav::openToolAction,
+            modifier = modifier,
+        )
     }
 }
 
@@ -543,6 +559,7 @@ private fun TopTabsChrome(
                 onOpenYear = { nav.yearOverviewYear = it },
                 onOpenToolsHub = { nav.isToolsOpen = true },
                 onOpenSearch = { nav.isSearchOpen = true },
+                onOpenQuotes = { nav.isQuotesOpen = true },
             )
 
             TopDestination.Month -> MonthScreen(

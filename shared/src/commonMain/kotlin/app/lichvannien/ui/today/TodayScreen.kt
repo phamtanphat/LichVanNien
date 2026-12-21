@@ -54,6 +54,7 @@ fun TodayScreen(
     onOpenYear: (Int) -> Unit = {},
     onOpenToolsHub: () -> Unit = {},
     onOpenSearch: () -> Unit = {},
+    onOpenQuotes: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -110,6 +111,8 @@ fun TodayScreen(
                             onOpenHours(date)
                         "month-year" ->
                             onOpenConverter(date)
+                        "quote" ->
+                            onOpenQuotes()
                         else -> Unit
                     }
                 },

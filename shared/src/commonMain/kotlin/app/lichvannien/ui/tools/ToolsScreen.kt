@@ -48,17 +48,7 @@ import app.lichvannien.ui.theme.LocalLichTheme
 fun ToolsScreen(
     viewModel: ToolsViewModel,
     onBack: () -> Unit,
-    onOpenConverter: () -> Unit,
-    onOpenHolidays: () -> Unit,
-    onOpenHours: () -> Unit,
-    onOpenWeek: () -> Unit,
-    onOpenYear: () -> Unit,
-    onOpenAlarmClock: () -> Unit = {},
-    onOpenNotes: () -> Unit = {},
-    onOpenMemory: () -> Unit = {},
-    onOpenEventImport: () -> Unit = {},
-    onOpenCalendarSources: () -> Unit = {},
-    onOpenImportedEvents: () -> Unit = {},
+    onOpenAction: (ToolAction) -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -67,19 +57,8 @@ fun ToolsScreen(
 
     val launchTool: (ToolEntry) -> Unit = { entry ->
         viewModel.onToolOpened(entry)
-        when (entry.action) {
-            ToolAction.OPEN_CONVERTER -> onOpenConverter()
-            ToolAction.OPEN_HOLIDAYS -> onOpenHolidays()
-            ToolAction.OPEN_HOURS -> onOpenHours()
-            ToolAction.OPEN_WEEK -> onOpenWeek()
-            ToolAction.OPEN_YEAR -> onOpenYear()
-            ToolAction.OPEN_ALARM_CLOCK -> onOpenAlarmClock()
-            ToolAction.OPEN_NOTES -> onOpenNotes()
-            ToolAction.OPEN_MEMORY -> onOpenMemory()
-            ToolAction.OPEN_EVENT_IMPORT -> onOpenEventImport()
-            ToolAction.OPEN_CALENDAR_SOURCES -> onOpenCalendarSources()
-            ToolAction.OPEN_IMPORTED_EVENTS -> onOpenImportedEvents()
-            ToolAction.UPCOMING -> Unit
+        if (entry.action != ToolAction.UPCOMING) {
+            onOpenAction(entry.action)
         }
     }
 

@@ -34,6 +34,8 @@ import app.lichvannien.domain.alarm.AlarmDataSource
 import app.lichvannien.domain.alarm.AlarmRepository
 import app.lichvannien.domain.alarm.PlatformAlarmScheduler
 import app.lichvannien.domain.alarm.createPlatformAlarmScheduler
+import app.lichvannien.domain.culture.QuoteFavoritesDataSource
+import app.lichvannien.domain.culture.QuoteFavoritesRepository
 import app.lichvannien.domain.events.RecurringEditContract
 import app.lichvannien.domain.events.RecurringEditService
 import app.lichvannien.domain.ics.CalendarImportService
@@ -66,6 +68,7 @@ import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
 import app.lichvannien.ui.notes.NoteEditViewModel
 import app.lichvannien.ui.notes.NotesViewModel
+import app.lichvannien.ui.quotes.QuotesViewModel
 import app.lichvannien.ui.search.SearchViewModel
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
@@ -84,6 +87,7 @@ val appModule: Module = module {
     single { StaticContentRepository(get()) }
     single { createSettingsDataStore() }
     single { SettingsRepository(get()) }
+    single<QuoteFavoritesDataSource> { QuoteFavoritesRepository(get()) }
     single { createLichVanNienDb() }
     single<DayUserItemsSource> { DayUserItemsRepository(get()) }
     single<EventDataSource> { EventRepository(get()) }
@@ -247,6 +251,14 @@ val appModule: Module = module {
         ImportedEventsViewModel(
             sourceRepository = get(),
             eventRepository = get(),
+        )
+    }
+    viewModel {
+        val staticContent: StaticContentRepository = get()
+        QuotesViewModel(
+            quoteProvider = { staticContent.getQuotes() },
+            favoritesRepository = get(),
+            shareSheet = get(),
         )
     }
 }
