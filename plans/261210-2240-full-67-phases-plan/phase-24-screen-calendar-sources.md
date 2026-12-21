@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** M
 - **Blocked By:** Phase 23
 - **Blocks:** Phase 25
@@ -73,10 +73,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-23-calendar-sources.html`); refine `pages/23-calendar-sources.md` only if edge cases arise during coding
-- [ ] Add Ktor client (`okhttp` / `darwin`) and implement `CalendarSyncService` + `SuggestedFeeds`
-- [ ] Implement `SystemCalendarBridge` (`androidMain` `CalendarContract` / `iosMain` `EventKit`)
-- [ ] Implement `CalendarSourcesViewModel` and `CalendarSourcesScreen`
-- [ ] Pass `CalendarSyncServiceTest`, `CalendarSourcesViewModelTest`, and `:androidApp:assembleDebug`
+- [x] Add Ktor client (`okhttp` / `darwin`) and implement `CalendarSyncService` + `SuggestedFeeds`
+- [x] Implement `SystemCalendarBridge` (`androidMain` `CalendarContract` / `iosMain` `EventKit`)
+- [x] Implement `CalendarSourcesViewModel` and `CalendarSourcesScreen`
+- [x] Pass `CalendarSyncServiceTest`, `CalendarSourcesViewModelTest`, and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `CalendarSyncServiceTest` and `CalendarSourcesViewModelTest`.

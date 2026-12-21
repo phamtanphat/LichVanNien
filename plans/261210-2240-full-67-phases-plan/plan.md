@@ -52,7 +52,7 @@ Unified technical plan for **Lich Van Nien** (Kotlin Multiplatform + Compose Mul
 | 21 | [Screen 20 — Memory Editor & Word Suggestions](./phase-21-screen-memory-edit.md) | Completed |
 | 22 | [Screen 21 — Global Search & Date Jump](./phase-22-screen-global-search.md) | Completed |
 | 23 | [Screen 22 — iCalendar .ics Event Import](./phase-23-screen-event-import.md) | Completed |
-| 24 | [Screen 23 — External Calendar Sources & Feeds](./phase-24-screen-calendar-sources.md) | Pending |
+| 24 | [Screen 23 — External Calendar Sources & Feeds](./phase-24-screen-calendar-sources.md) | Completed |
 | 25 | [Screen 24 — Imported External Events](./phase-25-screen-imported-events.md) | Pending |
 | 26 | [Screen 25 — Quotes Library & Calligraphy Card](./phase-26-screen-quotes.md) | Pending |
 | 27 | [Screen 26 — Seasonal Greetings Library](./phase-27-screen-greetings.md) | Pending |

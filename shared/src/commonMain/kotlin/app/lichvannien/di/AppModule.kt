@@ -37,15 +37,21 @@ import app.lichvannien.domain.alarm.createPlatformAlarmScheduler
 import app.lichvannien.domain.events.RecurringEditContract
 import app.lichvannien.domain.events.RecurringEditService
 import app.lichvannien.domain.ics.CalendarImportService
+import app.lichvannien.domain.ics.CalendarSyncService
 import app.lichvannien.domain.reminder.NotificationSchedulerContract
 import app.lichvannien.domain.reminder.createPlatformNotificationScheduler
 import app.lichvannien.domain.search.GlobalSearch
+import app.lichvannien.platform.IcsHttpFetcher
 import app.lichvannien.platform.PlatformShareSheet
+import app.lichvannien.platform.SystemCalendarBridge
+import app.lichvannien.platform.createIcsHttpFetcher
 import app.lichvannien.platform.createPlatformShareSheet
+import app.lichvannien.platform.createSystemCalendarBridge
 import app.lichvannien.ui.alarm.AlarmClockViewModel
 import app.lichvannien.ui.alarm.AlarmEditViewModel
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
+import app.lichvannien.ui.events.CalendarSourcesViewModel
 import app.lichvannien.ui.events.EventEditViewModel
 import app.lichvannien.ui.events.EventImportViewModel
 import app.lichvannien.ui.events.EventViewViewModel
@@ -84,7 +90,10 @@ val appModule: Module = module {
     single<DayNoteDataSource> { DayNoteRepository(get()) }
     single<MemoryDataSource> { MemoryRepository(get()) }
     single<CalendarSourceDataSource> { CalendarSourceRepository(get()) }
+    single<IcsHttpFetcher> { createIcsHttpFetcher() }
+    single<SystemCalendarBridge> { createSystemCalendarBridge() }
     single { CalendarImportService(eventRepository = get(), calendarSourceRepository = get()) }
+    single { CalendarSyncService(sourceRepository = get(), httpFetcher = get()) }
     single<AiClient> { OfflineHeuristicStoryAnalyzer() }
     single<EventCategoryDataSource> { EventCategoryRepository(get()) }
     single<ChecklistDataSource> { ChecklistRepository(get()) }
@@ -224,6 +233,13 @@ val appModule: Module = module {
     viewModel {
         EventImportViewModel(
             importService = get(),
+        )
+    }
+    viewModel {
+        CalendarSourcesViewModel(
+            sourceRepository = get(),
+            syncService = get(),
+            systemCalendarBridge = get(),
         )
     }
 }
