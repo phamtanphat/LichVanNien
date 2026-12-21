@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** S
 - **Blocked By:** Phase 11, Phase 14
 - **Blocks:** Phase 59
@@ -66,9 +66,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-26-greetings.html`); refine `pages/26-greetings.md` only if edge cases arise during coding
-- [ ] Author original `files/greetings_authored.json` (8 occasions × 3 tones, 100% original Vietnamese copy)
-- [ ] Implement `GreetingsRepository`, `GreetingsViewModel`, and `GreetingsScreen`
-- [ ] Pass `GreetingsRepositoryTest`, `GreetingsViewModelTest`, and `:androidApp:assembleDebug`
+- [x] Author original `files/greetings_authored.json` (8 occasions × 3 tones, 100% original Vietnamese copy)
+- [x] Implement `GreetingsRepository`, `GreetingsViewModel`, and `GreetingsScreen`
+- [x] Pass `GreetingsRepositoryTest`, `GreetingsViewModelTest`, and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `GreetingsRepositoryTest` (schema & non-empty categories) and `GreetingsViewModelTest`.

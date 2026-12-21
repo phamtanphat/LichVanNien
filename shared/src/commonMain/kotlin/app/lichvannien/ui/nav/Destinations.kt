@@ -80,3 +80,6 @@ data object ImportedEventsDestination
 
 @Serializable
 data object QuotesDestination
+
+@Serializable
+data object LoiChucDestination

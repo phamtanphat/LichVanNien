@@ -4,6 +4,8 @@ import app.lichvannien.core.lunar.LunarAlmanac
 import app.lichvannien.core.theme.ThemeRepository
 import app.lichvannien.data.calendar.CalendarSourceDataSource
 import app.lichvannien.data.calendar.CalendarSourceRepository
+import app.lichvannien.data.culture.GreetingsDataSource
+import app.lichvannien.data.culture.GreetingsRepository
 import app.lichvannien.data.db.DayUserItemsRepository
 import app.lichvannien.data.db.DayUserItemsSource
 import app.lichvannien.data.db.createLichVanNienDb
@@ -62,6 +64,7 @@ import app.lichvannien.ui.events.ImportedEventsViewModel
 import app.lichvannien.ui.events.PastEventsViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
+import app.lichvannien.ui.loichuc.GreetingsViewModel
 import app.lichvannien.ui.memory.MemoryEditViewModel
 import app.lichvannien.ui.memory.MemoryListViewModel
 import app.lichvannien.ui.month.MonthViewModel
@@ -88,6 +91,7 @@ val appModule: Module = module {
     single { createSettingsDataStore() }
     single { SettingsRepository(get()) }
     single<QuoteFavoritesDataSource> { QuoteFavoritesRepository(get()) }
+    single<GreetingsDataSource> { GreetingsRepository(reader = get(), dataStore = get()) }
     single { createLichVanNienDb() }
     single<DayUserItemsSource> { DayUserItemsRepository(get()) }
     single<EventDataSource> { EventRepository(get()) }
@@ -258,6 +262,12 @@ val appModule: Module = module {
         QuotesViewModel(
             quoteProvider = { staticContent.getQuotes() },
             favoritesRepository = get(),
+            shareSheet = get(),
+        )
+    }
+    viewModel {
+        GreetingsViewModel(
+            repository = get(),
             shareSheet = get(),
         )
     }
