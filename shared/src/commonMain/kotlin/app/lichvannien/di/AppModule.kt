@@ -10,6 +10,8 @@ import app.lichvannien.data.culture.KnowledgeDataSource
 import app.lichvannien.data.culture.KnowledgeRepository
 import app.lichvannien.data.culture.PrayerDataSource
 import app.lichvannien.data.culture.PrayerRepository
+import app.lichvannien.data.culture.VanTeDataSource
+import app.lichvannien.data.culture.VanTeRepository
 import app.lichvannien.data.db.DayUserItemsRepository
 import app.lichvannien.data.db.DayUserItemsSource
 import app.lichvannien.data.db.createLichVanNienDb
@@ -51,9 +53,11 @@ import app.lichvannien.domain.reminder.createPlatformNotificationScheduler
 import app.lichvannien.domain.search.GlobalSearch
 import app.lichvannien.platform.IcsHttpFetcher
 import app.lichvannien.platform.PlatformShareSheet
+import app.lichvannien.platform.PlatformSpeaker
 import app.lichvannien.platform.SystemCalendarBridge
 import app.lichvannien.platform.createIcsHttpFetcher
 import app.lichvannien.platform.createPlatformShareSheet
+import app.lichvannien.platform.createPlatformSpeaker
 import app.lichvannien.platform.createSystemCalendarBridge
 import app.lichvannien.ui.alarm.AlarmClockViewModel
 import app.lichvannien.ui.alarm.AlarmEditViewModel
@@ -83,6 +87,7 @@ import app.lichvannien.ui.today.TodayViewModel
 import app.lichvannien.ui.tools.ToolsViewModel
 import app.lichvannien.ui.vankhan.PrayerEditViewModel
 import app.lichvannien.ui.vankhan.VanKhanViewModel
+import app.lichvannien.ui.vante.VanTeViewModel
 import app.lichvannien.ui.week.WeekViewModel
 import app.lichvannien.ui.year.YearViewModel
 import org.koin.core.context.startKoin
@@ -101,6 +106,7 @@ val appModule: Module = module {
     single<GreetingsDataSource> { GreetingsRepository(reader = get(), dataStore = get()) }
     single<KnowledgeDataSource> { KnowledgeRepository(reader = get(), dataStore = get()) }
     single<PrayerDataSource> { PrayerRepository(reader = get(), db = get(), dataStore = get()) }
+    single<VanTeDataSource> { VanTeRepository(reader = get()) }
     single { createLichVanNienDb() }
     single<DayUserItemsSource> { DayUserItemsRepository(get()) }
     single<EventDataSource> { EventRepository(get()) }
@@ -127,6 +133,7 @@ val appModule: Module = module {
     }
     single<NotificationSchedulerContract> { createPlatformNotificationScheduler() }
     single<PlatformShareSheet> { createPlatformShareSheet() }
+    single<PlatformSpeaker> { createPlatformSpeaker() }
     single<AlarmDataSource> { AlarmRepository(get()) }
     single<PlatformAlarmScheduler> { createPlatformAlarmScheduler() }
     single { LunarAlmanac(get()) }
@@ -295,6 +302,13 @@ val appModule: Module = module {
     viewModel {
         PrayerEditViewModel(
             repository = get(),
+        )
+    }
+    viewModel {
+        VanTeViewModel(
+            repository = get(),
+            speaker = get(),
+            shareSheet = get(),
         )
     }
 }

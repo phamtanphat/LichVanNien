@@ -25,6 +25,7 @@ enum class ToolAction {
     OPEN_GREETINGS,
     OPEN_KNOWLEDGE,
     OPEN_VAN_KHAN,
+    OPEN_VAN_TE,
     UPCOMING,
 }
 
@@ -176,6 +177,16 @@ object ToolRegistry {
             iconKey = ToolIconKey.BOOK,
             action = ToolAction.OPEN_VAN_KHAN,
             keywords = "van khan co truyen cung gio ram mung 1 giao thua",
+        ),
+        ToolEntry(
+            id = "van-te",
+            titleVi = "Văn tế cổ truyền & Đọc giọng Việt",
+            shortLabelVi = "Văn tế",
+            subtitleVi = "Bài văn tế ngày giỗ, tiết lệ kèm chú thích và đọc thành tiếng",
+            category = ToolCategory.CULTURE,
+            iconKey = ToolIconKey.BOOK,
+            action = ToolAction.OPEN_VAN_TE,
+            keywords = "van te co truyen doc giong viet tts ngay gio tiet le",
         ),
         ToolEntry(
             id = "quotes-knowledge",
