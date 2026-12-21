@@ -56,6 +56,7 @@ fun ToolsScreen(
     onOpenAlarmClock: () -> Unit = {},
     onOpenNotes: () -> Unit = {},
     onOpenMemory: () -> Unit = {},
+    onOpenEventImport: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -73,6 +74,7 @@ fun ToolsScreen(
             ToolAction.OPEN_ALARM_CLOCK -> onOpenAlarmClock()
             ToolAction.OPEN_NOTES -> onOpenNotes()
             ToolAction.OPEN_MEMORY -> onOpenMemory()
+            ToolAction.OPEN_EVENT_IMPORT -> onOpenEventImport()
             ToolAction.UPCOMING -> Unit
         }
     }

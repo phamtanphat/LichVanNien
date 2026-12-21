@@ -66,3 +66,44 @@ INSERT OR REPLACE INTO imported_occurrence(
     start_utc, end_utc, is_all_day, reminder_minutes,
     start_civil_date, end_civil_date, alarm_json
 ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);
+
+-- Phase 23–25 Queries
+
+allActiveCalendarSources:
+SELECT *
+FROM calendar_source
+WHERE deleted = 0
+ORDER BY name COLLATE NOCASE ASC;
+
+calendarSourceById:
+SELECT *
+FROM calendar_source
+WHERE id = :id AND deleted = 0
+LIMIT 1;
+
+updateCalendarSourceEnabled:
+UPDATE calendar_source
+SET enabled = :enabled, revision = revision + 1
+WHERE id = :id;
+
+softDeleteCalendarSource:
+UPDATE calendar_source
+SET deleted = 1, raw_content = NULL, revision = revision + 1
+WHERE id = :id;
+
+deleteOccurrencesBySource:
+DELETE FROM imported_occurrence
+WHERE source_id = :sourceId;
+
+importedOccurrencesBySource:
+SELECT *
+FROM imported_occurrence
+WHERE source_id = :sourceId
+ORDER BY start_utc ASC;
+
+allEnabledImportedOccurrences:
+SELECT o.*
+FROM imported_occurrence o
+INNER JOIN calendar_source s ON s.id = o.source_id
+WHERE s.deleted = 0 AND s.enabled = 1
+ORDER BY o.start_utc ASC;

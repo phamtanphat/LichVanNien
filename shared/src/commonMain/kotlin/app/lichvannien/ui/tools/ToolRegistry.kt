@@ -18,6 +18,7 @@ enum class ToolAction {
     OPEN_ALARM_CLOCK,
     OPEN_NOTES,
     OPEN_MEMORY,
+    OPEN_EVENT_IMPORT,
     UPCOMING,
 }
 
@@ -129,6 +130,16 @@ object ToolRegistry {
             iconKey = ToolIconKey.SPARKLES,
             action = ToolAction.OPEN_MEMORY,
             keywords = "so ky uc ghi nhanh giac mo biet on y tuong",
+        ),
+        ToolEntry(
+            id = "ics-import",
+            titleVi = "Nhập lịch iCalendar (.ics)",
+            shortLabelVi = "Nhập .ics",
+            subtitleVi = "Nhập sự kiện từ tệp .ics hoặc liên kết webcal với kiểm tra an toàn",
+            category = ToolCategory.EVENTS_NOTES,
+            iconKey = ToolIconKey.EVENTS,
+            action = ToolAction.OPEN_EVENT_IMPORT,
+            keywords = "nhap lich ics icalendar webcal dong bo su kien",
         ),
         ToolEntry(
             id = "van-khan",

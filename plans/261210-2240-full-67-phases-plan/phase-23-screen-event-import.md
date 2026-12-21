@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** L
 - **Blocked By:** Phase 13
 - **Blocks:** Phase 24
@@ -71,11 +71,11 @@ flowchart LR
 4. **Verify:** Run `.\gradlew.bat :shared:testDebugUnitTest :androidApp:assembleDebug`.
 
 ## Todo List
-- [ ] Lock Decision D5 in `openspec/specs/dong-bo-lich-ngoai/spec.md`
+- [x] Lock Decision D5 in `openspec/specs/dong-bo-lich-ngoai/spec.md`
 - [x] Approved HTML mockup ready (`preview/screen-22-event-import.html`); refine `pages/22-event-import.md` only if edge cases arise during coding
-- [ ] Implement `IcsParser` (`2 MiB` / `200k` step caps) and `CalendarImportService`
-- [ ] Pass `IcsParserCapsAndRruleTest` (folded lines, VTIMEZONE, bomb rejection)
-- [ ] Implement `EventImportViewModel` and `EventImportScreen` and pass `:androidApp:assembleDebug`
+- [x] Implement `IcsParser` (`2 MiB` / `200k` step caps) and `CalendarImportService`
+- [x] Pass `IcsParserCapsAndRruleTest` (folded lines, VTIMEZONE, bomb rejection)
+- [x] Implement `EventImportViewModel` and `EventImportScreen` and pass `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `IcsParserCapsAndRruleTest` and `EventImportViewModelTest`.

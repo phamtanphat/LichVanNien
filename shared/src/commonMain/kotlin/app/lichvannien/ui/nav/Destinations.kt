@@ -68,3 +68,6 @@ data class MemoryEditDestination(val memoryId: String? = null)
 
 @Serializable
 data object SearchDestination
+
+@Serializable
+data object EventImportDestination

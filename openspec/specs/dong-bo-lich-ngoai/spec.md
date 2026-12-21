@@ -68,6 +68,13 @@
   - `timezones.json`: IANA tzdata `2026e` (`https://data.iana.org/time-zones/releases/tzdata2026e.tar.gz`), **597 định nghĩa `VTIMEZONE`**.
 - **Classes & Services**: `CalendarSourceRepository`, `CalendarImportService`, `CalendarSyncService`, `CalendarSyncPlanner`, `DownloadCalendar`, `ReadImportedCalendar.kt`, `SuggestedSourceHealth.kt`.
 
+## Locked Architecture Decision D5 (Phase 23)
+
+- **Decision D5 — Pure-KMP RFC 5545 Parser (`IcsParser` + `IanaTimezoneTable`):**
+  - Instead of embedding native QuickJS/Zipline C++ runtimes across Android ABIs and iOS arm64, `LichVanNien` implements a pure Kotlin Multiplatform RFC 5545 parser (`app.lichvannien.domain.ics.IcsParser`) paired with `IanaTimezoneTable` (defaulting floating times to `Asia/Ho_Chi_Minh` UTC+7).
+  - **Hard DoS Guardrails:** Rejects payloads exceeding `2 MiB` (`2,097,152` bytes) with `ImportError.PayloadTooLarge`, caps RRULE expansion at `200,000` steps with `ImportError.StepLimitExceeded`, caps total events/occurrences per file, and bounds expansion to `[today - 2y, today + 5y]`.
+  - **Network Security (SSRF Guard):** Accepts only `https://` (rewriting `webcal://` to `https://`), rejecting plaintext `http://`, `file://`, and loopback/RFC-1918/link-local hosts (`127.0.0.0/8`, `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16`, `169.254.0.0/16`, `localhost`, `::1`).
+
 ## Open Questions
 
 - **Hằng số `maximum` & kích thước `calendar_cache_window`** *(binary arm64 đã strip symbol)*: Cần dịch ngược `ReadImportedCalendar.kt` và `CalendarImportService` để xác định ngưỡng `maximum` cho `VEVENT` / `occurrences` và số tháng mở rộng mỗi lần gọi `ensureRange`.
