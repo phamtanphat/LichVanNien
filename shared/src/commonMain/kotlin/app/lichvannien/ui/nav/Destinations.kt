@@ -98,3 +98,6 @@ data class VanKhanEditDestination(
 
 @Serializable
 data object VanTeDestination
+
+@Serializable
+data object LoiPhatDayDestination

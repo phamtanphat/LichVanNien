@@ -60,7 +60,7 @@ Unified technical plan for **Lich Van Nien** (Kotlin Multiplatform + Compose Mul
 | 29 | [Screen 28 — Traditional Prayers (Van Khan)](./phase-29-screen-van-khan.md) | Completed |
 | 30 | [Screen 29 — Custom Prayer Editor](./phase-30-screen-van-khan-edit.md) | Completed |
 | 31 | [Screen 30 — Ceremonial Oration (Van Te) & TTS](./phase-31-screen-van-te.md) | Completed |
-| 32 | [Screen 31 — Buddhist Teachings (Loi Phat Day)](./phase-32-screen-loi-phat-day.md) | Pending |
+| 32 | [Screen 31 — Buddhist Teachings (Loi Phat Day)](./phase-32-screen-loi-phat-day.md) | Completed |
 | 33 | [Screen 32 — Settings: Personal Birth Profile](./phase-33-screen-personal-profile.md) | Pending |
 | 34 | [Screen 33 — Age Compatibility (Pair & Group)](./phase-34-screen-age-compatibility.md) | Pending |
 | 35 | [Screen 34 — Auspicious Date Picker by Task](./phase-35-screen-auspicious-date-picker.md) | Pending |

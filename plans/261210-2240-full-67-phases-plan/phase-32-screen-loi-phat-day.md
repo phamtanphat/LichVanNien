@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P3
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** M
 - **Blocked By:** Phase 31
 - **Blocks:** None
@@ -26,7 +26,7 @@
 - **Design Spec:** Author `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\31-loi-phat-day.md`.
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-31-loi-phat-day.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) featuring: `Kệ Pháp Cú hôm nay` lotus/bodhi vector card, *Ngày Trai* lunar indicator, *Phẩm* chapter filter pills, search, favorite bookmark, TTS read-aloud button (reusing `PlatformSpeaker` from Phase 31), and contemplative share preview.
 - **Design Sign-Off Checklist:**
-  - [ ] Calm, spacious layout (`paper` + `gold` subtle ornament, zero flashy badges) honoring contemplative reading.
+  - [x] Calm, spacious layout (`paper` + `gold` subtle ornament, zero flashy badges) honoring contemplative reading.
 
 ## Requirements
 ### Functional
@@ -67,9 +67,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-31-loi-phat-day.html`); refine `pages/31-loi-phat-day.md` only if edge cases arise during coding
-- [ ] Author clean `files/phap_cu_authored.json` organized by Dhammapada chapters
-- [ ] Implement `PhapCuRepository`, `LoiPhatDayViewModel`, and `LoiPhatDayScreen`
-- [ ] Pass `PhapCuRepositoryTest`, `LoiPhatDayViewModelTest`, and `:androidApp:assembleDebug`
+- [x] Author clean `files/phap_cu_authored.json` organized by Dhammapada chapters
+- [x] Implement `PhapCuRepository`, `LoiPhatDayViewModel`, and `LoiPhatDayScreen`
+- [x] Pass `PhapCuRepositoryTest`, `LoiPhatDayViewModelTest`, and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `PhapCuRepositoryTest` and `LoiPhatDayViewModelTest`.

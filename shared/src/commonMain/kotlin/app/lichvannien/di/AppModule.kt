@@ -8,6 +8,8 @@ import app.lichvannien.data.culture.GreetingsDataSource
 import app.lichvannien.data.culture.GreetingsRepository
 import app.lichvannien.data.culture.KnowledgeDataSource
 import app.lichvannien.data.culture.KnowledgeRepository
+import app.lichvannien.data.culture.PhapCuDataSource
+import app.lichvannien.data.culture.PhapCuRepository
 import app.lichvannien.data.culture.PrayerDataSource
 import app.lichvannien.data.culture.PrayerRepository
 import app.lichvannien.data.culture.VanTeDataSource
@@ -80,6 +82,7 @@ import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
 import app.lichvannien.ui.notes.NoteEditViewModel
 import app.lichvannien.ui.notes.NotesViewModel
+import app.lichvannien.ui.phatday.LoiPhatDayViewModel
 import app.lichvannien.ui.quotes.QuotesViewModel
 import app.lichvannien.ui.search.SearchViewModel
 import app.lichvannien.ui.settings.SettingsViewModel
@@ -107,6 +110,7 @@ val appModule: Module = module {
     single<KnowledgeDataSource> { KnowledgeRepository(reader = get(), dataStore = get()) }
     single<PrayerDataSource> { PrayerRepository(reader = get(), db = get(), dataStore = get()) }
     single<VanTeDataSource> { VanTeRepository(reader = get()) }
+    single<PhapCuDataSource> { PhapCuRepository(reader = get(), dataStore = get()) }
     single { createLichVanNienDb() }
     single<DayUserItemsSource> { DayUserItemsRepository(get()) }
     single<EventDataSource> { EventRepository(get()) }
@@ -306,6 +310,13 @@ val appModule: Module = module {
     }
     viewModel {
         VanTeViewModel(
+            repository = get(),
+            speaker = get(),
+            shareSheet = get(),
+        )
+    }
+    viewModel {
+        LoiPhatDayViewModel(
             repository = get(),
             speaker = get(),
             shareSheet = get(),
