@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** S
 - **Blocked By:** Phase 24
 - **Blocks:** None
@@ -62,9 +62,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-24-imported-events.html`); refine `pages/24-imported-events.md` only if edge cases arise during coding
-- [ ] Add `queryImportedOccurrences` and clone helper to `CalendarSourceRepository`
-- [ ] Implement `ImportedEventsViewModel` and `ImportedEventsScreen`
-- [ ] Pass `ImportedEventsViewModelTest` and `:androidApp:assembleDebug`
+- [x] Add `queryImportedOccurrences` and clone helper to `CalendarSourceRepository`
+- [x] Implement `ImportedEventsViewModel` and `ImportedEventsScreen`
+- [x] Pass `ImportedEventsViewModelTest` and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `ImportedEventsViewModelTest`.

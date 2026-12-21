@@ -58,6 +58,7 @@ fun ToolsScreen(
     onOpenMemory: () -> Unit = {},
     onOpenEventImport: () -> Unit = {},
     onOpenCalendarSources: () -> Unit = {},
+    onOpenImportedEvents: () -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -77,6 +78,7 @@ fun ToolsScreen(
             ToolAction.OPEN_MEMORY -> onOpenMemory()
             ToolAction.OPEN_EVENT_IMPORT -> onOpenEventImport()
             ToolAction.OPEN_CALENDAR_SOURCES -> onOpenCalendarSources()
+            ToolAction.OPEN_IMPORTED_EVENTS -> onOpenImportedEvents()
             ToolAction.UPCOMING -> Unit
         }
     }

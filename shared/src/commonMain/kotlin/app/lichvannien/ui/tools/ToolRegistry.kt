@@ -20,6 +20,7 @@ enum class ToolAction {
     OPEN_MEMORY,
     OPEN_EVENT_IMPORT,
     OPEN_CALENDAR_SOURCES,
+    OPEN_IMPORTED_EVENTS,
     UPCOMING,
 }
 
@@ -151,6 +152,16 @@ object ToolRegistry {
             iconKey = ToolIconKey.CALENDAR,
             action = ToolAction.OPEN_CALENDAR_SOURCES,
             keywords = "nguon lich ngoai icloud dong bo calendar contract eventkit",
+        ),
+        ToolEntry(
+            id = "imported-events",
+            titleVi = "Sự kiện Lịch ngoài đã nhập",
+            shortLabelVi = "Lịch đã nhập",
+            subtitleVi = "Duyệt sự kiện từ nguồn .ics và sao chép vào Sự kiện cá nhân",
+            category = ToolCategory.EVENTS_NOTES,
+            iconKey = ToolIconKey.EVENTS,
+            action = ToolAction.OPEN_IMPORTED_EVENTS,
+            keywords = "su kien lich ngoai da nhap sao chep ics",
         ),
         ToolEntry(
             id = "van-khan",
