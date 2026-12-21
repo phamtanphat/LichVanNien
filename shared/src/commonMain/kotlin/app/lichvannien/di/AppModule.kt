@@ -36,6 +36,7 @@ import app.lichvannien.domain.events.RecurringEditContract
 import app.lichvannien.domain.events.RecurringEditService
 import app.lichvannien.domain.reminder.NotificationSchedulerContract
 import app.lichvannien.domain.reminder.createPlatformNotificationScheduler
+import app.lichvannien.domain.search.GlobalSearch
 import app.lichvannien.platform.PlatformShareSheet
 import app.lichvannien.platform.createPlatformShareSheet
 import app.lichvannien.ui.alarm.AlarmClockViewModel
@@ -54,6 +55,7 @@ import app.lichvannien.ui.month.MonthViewModel
 import app.lichvannien.ui.nav.DateJumpState
 import app.lichvannien.ui.notes.NoteEditViewModel
 import app.lichvannien.ui.notes.NotesViewModel
+import app.lichvannien.ui.search.SearchViewModel
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
 import app.lichvannien.ui.tools.ToolsViewModel
@@ -95,6 +97,16 @@ val appModule: Module = module {
     single<AlarmDataSource> { AlarmRepository(get()) }
     single<PlatformAlarmScheduler> { createPlatformAlarmScheduler() }
     single { LunarAlmanac(get()) }
+    single {
+        val staticContent: StaticContentRepository = get()
+        GlobalSearch(
+            eventRepository = get(),
+            todoRepository = get(),
+            dayNoteRepository = get(),
+            memoryRepository = get(),
+            holidayProvider = { staticContent.getHolidays() },
+        )
+    }
     single { ThemeRepository(get()) }
     single { DateJumpState() }
     viewModel { TodayViewModel(almanac = get(), settingsRepository = get()) }
@@ -196,6 +208,11 @@ val appModule: Module = module {
         MemoryEditViewModel(
             memoryRepository = get(),
             aiClient = get(),
+        )
+    }
+    viewModel {
+        SearchViewModel(
+            globalSearch = get(),
         )
     }
 }

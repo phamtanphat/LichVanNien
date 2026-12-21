@@ -51,6 +51,7 @@ fun TodayToolsSheet(
     onOpenHours: () -> Unit = {},
     onOpenWeek: () -> Unit = {},
     onOpenYear: () -> Unit = {},
+    onOpenSearch: () -> Unit = {},
     onDismiss: () -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
@@ -125,6 +126,16 @@ fun TodayToolsSheet(
                     }
                 }
             }
+
+            ToolsSheetActionRow(
+                icon = LichIcons.Search,
+                iconTint = colors.vermilion,
+                label = "Tìm kiếm & Nhảy nhanh tới ngày",
+                onClick = {
+                    onDismiss()
+                    onOpenSearch()
+                },
+            )
 
             ToolsSheetActionRow(
                 icon = LichIcons.Grid,
