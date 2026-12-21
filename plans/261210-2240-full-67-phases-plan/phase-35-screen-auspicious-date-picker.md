@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P1
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** L
 - **Blocked By:** Phase 34
 - **Blocks:** Phase 36
@@ -68,10 +68,10 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-34-auspicious-date-picker.html`); refine `pages/34-auspicious-date-picker.md` only if edge cases arise during coding
-- [ ] Implement `ChonNgayDtos`, `ChonNgayEngine`, and `NgayHopTuoiUseCase`
-- [ ] Pass `ChonNgayEngineTest` (all 12 tasks in `chon_ngay.json` + taboo filtering + `< 35ms` benchmark)
-- [ ] Implement `ChonNgayViewModel` and `ChonNgayScreen`
-- [ ] Pass `ChonNgayViewModelTest` and `:androidApp:assembleDebug`
+- [x] Implement `ChonNgayDtos`, `ChonNgayEngine`, and `NgayHopTuoiUseCase`
+- [x] Pass `ChonNgayEngineTest` (all 12 tasks in `chon_ngay.json` + taboo filtering + `< 35ms` benchmark)
+- [x] Implement `ChonNgayViewModel` and `ChonNgayScreen`
+- [x] Pass `ChonNgayViewModelTest` and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `ChonNgayEngineTest` and `ChonNgayViewModelTest`.

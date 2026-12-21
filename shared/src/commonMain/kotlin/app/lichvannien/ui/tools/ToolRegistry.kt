@@ -28,6 +28,7 @@ enum class ToolAction {
     OPEN_VAN_TE,
     OPEN_LOI_PHAT_DAY,
     OPEN_XEM_TUOI,
+    OPEN_CHON_NGAY,
     UPCOMING,
 }
 
@@ -237,7 +238,7 @@ object ToolRegistry {
             subtitleVi = "Tìm ngày tốt cưới hỏi, khai trương, động thổ, xuất hành",
             category = ToolCategory.FENG_SHUI,
             iconKey = ToolIconKey.COMPASS,
-            action = ToolAction.UPCOMING,
+            action = ToolAction.OPEN_CHON_NGAY,
             keywords = "chon ngay tot khai truong cuoi hoi dong tho xuat hanh",
         ),
         ToolEntry(

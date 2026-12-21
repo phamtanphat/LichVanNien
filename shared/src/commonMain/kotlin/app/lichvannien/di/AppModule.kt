@@ -1,5 +1,7 @@
 package app.lichvannien.di
 
+import app.lichvannien.core.fengshui.ChonNgayDataSource
+import app.lichvannien.core.fengshui.NgayHopTuoiUseCase
 import app.lichvannien.core.lunar.LunarAlmanac
 import app.lichvannien.core.theme.ThemeRepository
 import app.lichvannien.data.calendar.CalendarSourceDataSource
@@ -66,6 +68,7 @@ import app.lichvannien.platform.createPlatformSpeaker
 import app.lichvannien.platform.createSystemCalendarBridge
 import app.lichvannien.ui.alarm.AlarmClockViewModel
 import app.lichvannien.ui.alarm.AlarmEditViewModel
+import app.lichvannien.ui.chonngay.ChonNgayViewModel
 import app.lichvannien.ui.convert.ConvertViewModel
 import app.lichvannien.ui.detail.DayDetailViewModel
 import app.lichvannien.ui.events.CalendarSourcesViewModel
@@ -148,6 +151,7 @@ val appModule: Module = module {
     single<AlarmDataSource> { AlarmRepository(get()) }
     single<PlatformAlarmScheduler> { createPlatformAlarmScheduler() }
     single { LunarAlmanac(get()) }
+    single<ChonNgayDataSource> { NgayHopTuoiUseCase(reader = get(), staticContent = get()) }
     single {
         val staticContent: StaticContentRepository = get()
         GlobalSearch(
@@ -338,6 +342,12 @@ val appModule: Module = module {
         XemTuoiViewModel(
             profileRepository = get(),
             acquaintanceRepository = get(),
+        )
+    }
+    viewModel {
+        ChonNgayViewModel(
+            useCase = get(),
+            profileRepository = get(),
         )
     }
 }
