@@ -53,12 +53,13 @@ internal class NavOverlayState(
     var activeSettingsSection by mutableStateOf<String?>(null)
     var isXemTuoiOpen by mutableStateOf(false)
     var isChonNgayOpen by mutableStateOf(false)
+    var isLamNhaOpen by mutableStateOf(false)
 
     val hasSettingsOverlay: Boolean
         get() = activeSettingsSection != null
 
     val hasFengShuiOverlay: Boolean
-        get() = isXemTuoiOpen || isChonNgayOpen
+        get() = isXemTuoiOpen || isChonNgayOpen || isLamNhaOpen
 
     val hasCultureOverlay: Boolean
         get() = isQuotesOpen ||
@@ -129,6 +130,7 @@ internal class NavOverlayState(
             ToolAction.OPEN_LOI_PHAT_DAY -> isLoiPhatDayOpen = true
             ToolAction.OPEN_XEM_TUOI -> isXemTuoiOpen = true
             ToolAction.OPEN_CHON_NGAY -> isChonNgayOpen = true
+            ToolAction.OPEN_LAM_NHA -> isLamNhaOpen = true
             ToolAction.UPCOMING -> isToolsOpen = true
         }
     }

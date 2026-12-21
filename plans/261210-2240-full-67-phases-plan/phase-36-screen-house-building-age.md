@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** M
 - **Blocked By:** Phase 35
 - **Blocks:** None
@@ -67,9 +67,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-35-house-building-age.html`); refine `pages/35-house-building-age.md` only if edge cases arise during coding
-- [ ] Implement `LamNhaEngine` and pass `LamNhaEngineTest` (Hoang Ốc 10..80 table + Kim Lâu + Tam Tai)
-- [ ] Implement `LamNhaViewModel` and `LamNhaScreen`
-- [ ] Pass `LamNhaViewModelTest`, `:androidApp:assembleDebug`, and Review Gate #7
+- [x] Implement `LamNhaEngine` and pass `LamNhaEngineTest` (Hoang Ốc 10..80 table + Kim Lâu + Tam Tai)
+- [x] Implement `LamNhaViewModel` and `LamNhaScreen`
+- [x] Pass `LamNhaViewModelTest`, `:androidApp:assembleDebug`, and Review Gate #7
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `LamNhaEngineTest` and `LamNhaViewModelTest`.

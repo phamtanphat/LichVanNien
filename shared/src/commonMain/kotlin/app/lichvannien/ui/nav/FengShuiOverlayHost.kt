@@ -4,6 +4,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import app.lichvannien.ui.chonngay.ChonNgayScreen
 import app.lichvannien.ui.chonngay.ChonNgayViewModel
+import app.lichvannien.ui.lamnha.LamNhaScreen
+import app.lichvannien.ui.lamnha.LamNhaViewModel
 import app.lichvannien.ui.xemtuoi.XemTuoiScreen
 import app.lichvannien.ui.xemtuoi.XemTuoiViewModel
 import org.koin.compose.viewmodel.koinViewModel
@@ -14,6 +16,19 @@ internal fun FengShuiOverlayHost(
     modifier: Modifier,
 ) {
     when {
+        nav.isLamNhaOpen -> {
+            val viewModel: LamNhaViewModel = koinViewModel()
+            LamNhaScreen(
+                viewModel = viewModel,
+                onBack = { nav.isLamNhaOpen = false },
+                onOpenChonNgay = {
+                    nav.isLamNhaOpen = false
+                    nav.isChonNgayOpen = true
+                },
+                modifier = modifier,
+            )
+        }
+
         nav.isChonNgayOpen -> {
             val viewModel: ChonNgayViewModel = koinViewModel()
             ChonNgayScreen(

@@ -81,6 +81,7 @@ import app.lichvannien.ui.events.PastEventsViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
 import app.lichvannien.ui.kienthuc.KnowledgeViewModel
+import app.lichvannien.ui.lamnha.LamNhaViewModel
 import app.lichvannien.ui.loichuc.GreetingsViewModel
 import app.lichvannien.ui.memory.MemoryEditViewModel
 import app.lichvannien.ui.memory.MemoryListViewModel
@@ -347,6 +348,11 @@ val appModule: Module = module {
     viewModel {
         ChonNgayViewModel(
             useCase = get(),
+            profileRepository = get(),
+        )
+    }
+    viewModel {
+        LamNhaViewModel(
             profileRepository = get(),
         )
     }
