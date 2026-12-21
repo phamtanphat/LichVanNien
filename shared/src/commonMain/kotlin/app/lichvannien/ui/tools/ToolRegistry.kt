@@ -27,6 +27,7 @@ enum class ToolAction {
     OPEN_VAN_KHAN,
     OPEN_VAN_TE,
     OPEN_LOI_PHAT_DAY,
+    OPEN_XEM_TUOI,
     UPCOMING,
 }
 
@@ -240,14 +241,24 @@ object ToolRegistry {
             keywords = "chon ngay tot khai truong cuoi hoi dong tho xuat hanh",
         ),
         ToolEntry(
-            id = "age-house",
-            titleVi = "Xem tuổi hợp & Tuổi làm nhà",
+            id = "xem-tuoi",
+            titleVi = "Xem tuổi hợp (Đôi & Nhóm)",
             shortLabelVi = "Xem tuổi",
-            subtitleVi = "Đối chiếu Tam Tai, Kim Lâu, Hoang Ốc và hợp tuổi",
+            subtitleVi = "Đối chiếu Ngũ hành Nạp Âm, Cung Phi, Địa Chi và ma trận nhóm 3–6 người",
+            category = ToolCategory.FENG_SHUI,
+            iconKey = ToolIconKey.COMPASS,
+            action = ToolAction.OPEN_XEM_TUOI,
+            keywords = "xem tuoi hop vo chong lam an nhom cung phi nap am",
+        ),
+        ToolEntry(
+            id = "lam-nha",
+            titleVi = "Xem tuổi làm nhà",
+            shortLabelVi = "Làm nhà",
+            subtitleVi = "Đối chiếu Tam Tai, Kim Lâu, Hoang Ốc và gợi ý mượn tuổi",
             category = ToolCategory.FENG_SHUI,
             iconKey = ToolIconKey.COMPASS,
             action = ToolAction.UPCOMING,
-            keywords = "xem tuoi lam nha kim lau hoang oc tam tai hop tuoi",
+            keywords = "xem tuoi lam nha kim lau hoang oc tam tai muon tuoi",
         ),
         ToolEntry(
             id = "lo-ban-compass",

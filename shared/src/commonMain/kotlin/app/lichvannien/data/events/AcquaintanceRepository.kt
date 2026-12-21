@@ -13,10 +13,16 @@ data class AcquaintanceModel(
     val gender: String = "UNKNOWN",
 )
 
+interface AcquaintanceDataSource {
+    fun listAll(): List<AcquaintanceModel>
+    fun upsert(model: AcquaintanceModel)
+    fun softDelete(id: String)
+}
+
 class AcquaintanceRepository(
     private val db: LichVanNienDb,
-) {
-    fun listAll(): List<AcquaintanceModel> =
+) : AcquaintanceDataSource {
+    override fun listAll(): List<AcquaintanceModel> =
         db.familyAndPeopleQueries.allAcquaintances().executeAsList().map { row ->
             AcquaintanceModel(
                 id = row.id,
@@ -27,7 +33,7 @@ class AcquaintanceRepository(
         }
 
     @OptIn(ExperimentalTime::class)
-    fun upsert(model: AcquaintanceModel) {
+    override fun upsert(model: AcquaintanceModel) {
         val now = Clock.System.now().toEpochMilliseconds()
         db.familyAndPeopleQueries.insertAcquaintance(
             id = model.id,
@@ -38,6 +44,15 @@ class AcquaintanceRepository(
             sort_order = 0L,
             updated_at = now,
             deleted = 0L,
+        )
+    }
+
+    @OptIn(ExperimentalTime::class)
+    override fun softDelete(id: String) {
+        val now = Clock.System.now().toEpochMilliseconds()
+        db.familyAndPeopleQueries.softDeleteAcquaintance(
+            updatedAt = now,
+            id = id,
         )
     }
 }

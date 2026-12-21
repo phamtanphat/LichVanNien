@@ -17,6 +17,7 @@ import app.lichvannien.data.culture.VanTeRepository
 import app.lichvannien.data.db.DayUserItemsRepository
 import app.lichvannien.data.db.DayUserItemsSource
 import app.lichvannien.data.db.createLichVanNienDb
+import app.lichvannien.data.events.AcquaintanceDataSource
 import app.lichvannien.data.events.AcquaintanceRepository
 import app.lichvannien.data.events.ChecklistDataSource
 import app.lichvannien.data.events.ChecklistRepository
@@ -95,6 +96,7 @@ import app.lichvannien.ui.vankhan.PrayerEditViewModel
 import app.lichvannien.ui.vankhan.VanKhanViewModel
 import app.lichvannien.ui.vante.VanTeViewModel
 import app.lichvannien.ui.week.WeekViewModel
+import app.lichvannien.ui.xemtuoi.XemTuoiViewModel
 import app.lichvannien.ui.year.YearViewModel
 import org.koin.core.context.startKoin
 import org.koin.core.module.Module
@@ -131,6 +133,7 @@ val appModule: Module = module {
     single<ChecklistDataSource> { ChecklistRepository(get()) }
     single<PlanTemplateDataSource> { PlanTemplateRepository(get()) }
     single { AcquaintanceRepository(get()) }
+    single<AcquaintanceDataSource> { get<AcquaintanceRepository>() }
     single { ItemPeopleRepository(get()) }
     single<RecurringEditContract> {
         RecurringEditService(
@@ -329,6 +332,12 @@ val appModule: Module = module {
     viewModel {
         PersonalProfileViewModel(
             repository = get(),
+        )
+    }
+    viewModel {
+        XemTuoiViewModel(
+            profileRepository = get(),
+            acquaintanceRepository = get(),
         )
     }
 }
