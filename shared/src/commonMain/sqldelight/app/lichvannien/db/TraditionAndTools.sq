@@ -36,3 +36,27 @@ CREATE TABLE IF NOT EXISTS tarot_draw (
 );
 
 CREATE INDEX IF NOT EXISTS tarot_draw_day_idx ON tarot_draw(julian_day DESC);
+
+allActivePrayers:
+SELECT *
+FROM prayer
+WHERE deleted = 0
+ORDER BY sort_order ASC, updated_at DESC;
+
+prayerById:
+SELECT *
+FROM prayer
+WHERE id = :id
+  AND deleted = 0
+LIMIT 1;
+
+upsertPrayer:
+INSERT OR REPLACE INTO prayer(
+    id, title, body, occasion, sort_order, updated_at, deleted
+) VALUES (?, ?, ?, ?, ?, ?, ?);
+
+softDeletePrayer:
+UPDATE prayer
+SET deleted = 1,
+    updated_at = :updatedAt
+WHERE id = :id;
