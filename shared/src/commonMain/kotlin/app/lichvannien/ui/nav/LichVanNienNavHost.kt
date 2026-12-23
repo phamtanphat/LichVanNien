@@ -55,6 +55,8 @@ import app.lichvannien.ui.quotes.QuotesScreen
 import app.lichvannien.ui.quotes.QuotesViewModel
 import app.lichvannien.ui.search.SearchScreen
 import app.lichvannien.ui.search.SearchViewModel
+import app.lichvannien.ui.settings.PersonalProfileScreen
+import app.lichvannien.ui.settings.PersonalProfileViewModel
 import app.lichvannien.ui.settings.SettingsScreen
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayScreen
@@ -116,6 +118,10 @@ private class NavOverlayState(
     var cloningPrayerTemplateId by mutableStateOf<String?>(null)
     var isVanTeOpen by mutableStateOf(false)
     var isLoiPhatDayOpen by mutableStateOf(false)
+    var activeSettingsSection by mutableStateOf<String?>(null)
+
+    val hasSettingsOverlay: Boolean
+        get() = activeSettingsSection != null
 
     val hasCultureOverlay: Boolean
         get() = isQuotesOpen ||
@@ -222,6 +228,7 @@ fun LichVanNienNavHost(
     prayerEditViewModel: PrayerEditViewModel,
     vanTeViewModel: VanTeViewModel,
     loiPhatDayViewModel: LoiPhatDayViewModel,
+    personalProfileViewModel: PersonalProfileViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -237,6 +244,12 @@ fun LichVanNienNavHost(
     }
 
     when {
+        nav.hasSettingsOverlay -> SettingsOverlayHost(
+            nav = nav,
+            personalProfileViewModel = personalProfileViewModel,
+            modifier = modifier,
+        )
+
         nav.hasCultureOverlay -> CultureOverlayHost(
             nav = nav,
             quotesViewModel = quotesViewModel,
@@ -288,6 +301,21 @@ fun LichVanNienNavHost(
             eventsViewModel = eventsViewModel,
             settingsViewModel = settingsViewModel,
             dateJumpState = dateJumpState,
+            modifier = modifier,
+        )
+    }
+}
+
+@Composable
+private fun SettingsOverlayHost(
+    nav: NavOverlayState,
+    personalProfileViewModel: PersonalProfileViewModel,
+    modifier: Modifier,
+) {
+    when (nav.activeSettingsSection) {
+        "profile" -> PersonalProfileScreen(
+            viewModel = personalProfileViewModel,
+            onBack = { nav.activeSettingsSection = null },
             modifier = modifier,
         )
     }
@@ -703,6 +731,7 @@ private fun TopTabsChrome(
 
             TopDestination.Settings -> SettingsScreen(
                 viewModel = settingsViewModel,
+                onOpenPersonalProfile = { nav.activeSettingsSection = "profile" },
             )
         }
     }

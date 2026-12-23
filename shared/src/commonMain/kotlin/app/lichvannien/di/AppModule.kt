@@ -33,6 +33,8 @@ import app.lichvannien.data.notes.DayNoteDataSource
 import app.lichvannien.data.notes.DayNoteRepository
 import app.lichvannien.data.notes.MemoryDataSource
 import app.lichvannien.data.notes.MemoryRepository
+import app.lichvannien.data.profile.ProfileDataSource
+import app.lichvannien.data.profile.ProfileRepository
 import app.lichvannien.data.settings.SettingsRepository
 import app.lichvannien.data.settings.createSettingsDataStore
 import app.lichvannien.data.staticdata.ComposeResourceByteReader
@@ -85,6 +87,7 @@ import app.lichvannien.ui.notes.NotesViewModel
 import app.lichvannien.ui.phatday.LoiPhatDayViewModel
 import app.lichvannien.ui.quotes.QuotesViewModel
 import app.lichvannien.ui.search.SearchViewModel
+import app.lichvannien.ui.settings.PersonalProfileViewModel
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
 import app.lichvannien.ui.tools.ToolsViewModel
@@ -105,6 +108,7 @@ val appModule: Module = module {
     single { StaticContentRepository(get()) }
     single { createSettingsDataStore() }
     single { SettingsRepository(get()) }
+    single<ProfileDataSource> { ProfileRepository(get()) }
     single<QuoteFavoritesDataSource> { QuoteFavoritesRepository(get()) }
     single<GreetingsDataSource> { GreetingsRepository(reader = get(), dataStore = get()) }
     single<KnowledgeDataSource> { KnowledgeRepository(reader = get(), dataStore = get()) }
@@ -320,6 +324,11 @@ val appModule: Module = module {
             repository = get(),
             speaker = get(),
             shareSheet = get(),
+        )
+    }
+    viewModel {
+        PersonalProfileViewModel(
+            repository = get(),
         )
     }
 }
