@@ -52,6 +52,7 @@ fun EventViewScreen(
     onBack: () -> Unit,
     onEdit: (eventId: String, occurrenceIso: String) -> Unit,
     onDeleted: () -> Unit,
+    onOpenPrayer: (String) -> Unit = {},
     modifier: Modifier = Modifier,
 ) {
     val uiState by viewModel.uiState.collectAsState()
@@ -122,6 +123,7 @@ fun EventViewScreen(
                                 occurrenceIso = uiState.occurrenceIso,
                                 completedCount = uiState.completedChecklistCount,
                                 onToggleItem = viewModel::onToggleChecklistItem,
+                                onOpenPrayer = onOpenPrayer,
                             )
                         }
                     }
@@ -416,6 +418,7 @@ private fun EventChecklistSection(
     occurrenceIso: String,
     completedCount: Int,
     onToggleItem: (String) -> Unit,
+    onOpenPrayer: (String) -> Unit,
 ) {
     val colors = LocalLichTheme.current.colors
     val layout = LocalAutoLayout.current
@@ -507,6 +510,19 @@ private fun EventChecklistSection(
                                 color = colors.inkFaint,
                             )
                         }
+                    }
+
+                    val linkedPrayerId = item.prayerId?.takeIf { it.isNotBlank() }
+                    if (linkedPrayerId != null) {
+                        Text(
+                            text = "Văn khấn",
+                            style = MaterialTheme.typography.labelMedium,
+                            color = colors.vermilion,
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(layout.dp(10f)))
+                                .clickable(role = Role.Button, onClick = { onOpenPrayer(linkedPrayerId) })
+                                .padding(horizontal = layout.spaceSm, vertical = layout.spaceXs),
+                        )
                     }
                 }
                 if (idx < items.lastIndex) {

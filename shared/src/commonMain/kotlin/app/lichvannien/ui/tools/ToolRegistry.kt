@@ -24,6 +24,7 @@ enum class ToolAction {
     OPEN_QUOTES,
     OPEN_GREETINGS,
     OPEN_KNOWLEDGE,
+    OPEN_VAN_KHAN,
     UPCOMING,
 }
 
@@ -173,7 +174,7 @@ object ToolRegistry {
             subtitleVi = "Bài khấn Mùng 1, Rằm, Giao thừa, Gia tiên & Tân gia",
             category = ToolCategory.CULTURE,
             iconKey = ToolIconKey.BOOK,
-            action = ToolAction.UPCOMING,
+            action = ToolAction.OPEN_VAN_KHAN,
             keywords = "van khan co truyen cung gio ram mung 1 giao thua",
         ),
         ToolEntry(

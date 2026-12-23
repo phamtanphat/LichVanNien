@@ -8,6 +8,8 @@ import app.lichvannien.data.culture.GreetingsDataSource
 import app.lichvannien.data.culture.GreetingsRepository
 import app.lichvannien.data.culture.KnowledgeDataSource
 import app.lichvannien.data.culture.KnowledgeRepository
+import app.lichvannien.data.culture.PrayerDataSource
+import app.lichvannien.data.culture.PrayerRepository
 import app.lichvannien.data.db.DayUserItemsRepository
 import app.lichvannien.data.db.DayUserItemsSource
 import app.lichvannien.data.db.createLichVanNienDb
@@ -79,6 +81,7 @@ import app.lichvannien.ui.search.SearchViewModel
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
 import app.lichvannien.ui.tools.ToolsViewModel
+import app.lichvannien.ui.vankhan.VanKhanViewModel
 import app.lichvannien.ui.week.WeekViewModel
 import app.lichvannien.ui.year.YearViewModel
 import org.koin.core.context.startKoin
@@ -96,6 +99,7 @@ val appModule: Module = module {
     single<QuoteFavoritesDataSource> { QuoteFavoritesRepository(get()) }
     single<GreetingsDataSource> { GreetingsRepository(reader = get(), dataStore = get()) }
     single<KnowledgeDataSource> { KnowledgeRepository(reader = get(), dataStore = get()) }
+    single<PrayerDataSource> { PrayerRepository(reader = get(), db = get(), dataStore = get()) }
     single { createLichVanNienDb() }
     single<DayUserItemsSource> { DayUserItemsRepository(get()) }
     single<EventDataSource> { EventRepository(get()) }
@@ -277,6 +281,12 @@ val appModule: Module = module {
     }
     viewModel {
         KnowledgeViewModel(
+            repository = get(),
+            shareSheet = get(),
+        )
+    }
+    viewModel {
+        VanKhanViewModel(
             repository = get(),
             shareSheet = get(),
         )

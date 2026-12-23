@@ -60,6 +60,8 @@ import app.lichvannien.ui.today.TodayViewModel
 import app.lichvannien.ui.tools.ToolAction
 import app.lichvannien.ui.tools.ToolsScreen
 import app.lichvannien.ui.tools.ToolsViewModel
+import app.lichvannien.ui.vankhan.VanKhanScreen
+import app.lichvannien.ui.vankhan.VanKhanViewModel
 import app.lichvannien.ui.week.WeekScreen
 import app.lichvannien.ui.week.WeekViewModel
 import app.lichvannien.ui.year.YearScreen
@@ -101,9 +103,11 @@ private class NavOverlayState(
     var isQuotesOpen by mutableStateOf(false)
     var isGreetingsOpen by mutableStateOf(false)
     var isKnowledgeOpen by mutableStateOf(false)
+    var isVanKhanOpen by mutableStateOf(false)
+    var initialVanKhanPrayerId by mutableStateOf<String?>(null)
 
     val hasCultureOverlay: Boolean
-        get() = isQuotesOpen || isGreetingsOpen || isKnowledgeOpen
+        get() = isQuotesOpen || isGreetingsOpen || isKnowledgeOpen || isVanKhanOpen
 
     val hasEventsOverlay: Boolean
         get() = isEventEditOpen ||
@@ -157,6 +161,10 @@ private class NavOverlayState(
             ToolAction.OPEN_QUOTES -> isQuotesOpen = true
             ToolAction.OPEN_GREETINGS -> isGreetingsOpen = true
             ToolAction.OPEN_KNOWLEDGE -> isKnowledgeOpen = true
+            ToolAction.OPEN_VAN_KHAN -> {
+                initialVanKhanPrayerId = null
+                isVanKhanOpen = true
+            }
             ToolAction.UPCOMING -> isToolsOpen = true
         }
     }
@@ -191,6 +199,7 @@ fun LichVanNienNavHost(
     quotesViewModel: QuotesViewModel,
     greetingsViewModel: GreetingsViewModel,
     knowledgeViewModel: KnowledgeViewModel,
+    vanKhanViewModel: VanKhanViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -211,6 +220,7 @@ fun LichVanNienNavHost(
             quotesViewModel = quotesViewModel,
             greetingsViewModel = greetingsViewModel,
             knowledgeViewModel = knowledgeViewModel,
+            vanKhanViewModel = vanKhanViewModel,
             modifier = modifier,
         )
 
@@ -264,6 +274,7 @@ private fun CultureOverlayHost(
     quotesViewModel: QuotesViewModel,
     greetingsViewModel: GreetingsViewModel,
     knowledgeViewModel: KnowledgeViewModel,
+    vanKhanViewModel: VanKhanViewModel,
     modifier: Modifier,
 ) {
     when {
@@ -282,6 +293,16 @@ private fun CultureOverlayHost(
         nav.isKnowledgeOpen -> KnowledgeScreen(
             viewModel = knowledgeViewModel,
             onBack = { nav.isKnowledgeOpen = false },
+            modifier = modifier,
+        )
+
+        nav.isVanKhanOpen -> VanKhanScreen(
+            viewModel = vanKhanViewModel,
+            initialPrayerId = nav.initialVanKhanPrayerId,
+            onBack = {
+                nav.isVanKhanOpen = false
+                nav.initialVanKhanPrayerId = null
+            },
             modifier = modifier,
         )
     }
@@ -336,6 +357,10 @@ private fun EventsOverlayHost(
             onDeleted = {
                 nav.closeEventView()
                 eventsViewModel.refreshAll()
+            },
+            onOpenPrayer = { prayerId ->
+                nav.initialVanKhanPrayerId = prayerId
+                nav.isVanKhanOpen = true
             },
             modifier = modifier,
         )

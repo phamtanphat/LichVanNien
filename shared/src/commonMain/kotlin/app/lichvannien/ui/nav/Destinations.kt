@@ -86,3 +86,6 @@ data object LoiChucDestination
 
 @Serializable
 data object KienThucDestination
+
+@Serializable
+data class VanKhanDestination(val prayerId: String? = null)

@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P1
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** M
 - **Blocked By:** Phase 11
 - **Blocks:** Phase 30, Phase 31, Phase 44
@@ -26,7 +26,7 @@
 - **Design Spec:** Author `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\28-van-khan.md`.
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-28-van-khan.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) featuring: 8 ritual category chips (`Gia tiên`, `Mùng 1 & Rằm`, `Tết Nguyên Đán`, `Thần Tài`, `Động thổ · Nhập trạch`, `Chùa · Lễ Phật`, `Giải hạn`, `Của tôi`), today's recommended prayer banner (e.g. on Mùng 1/Rằm), hands-free reader view with `Giữ sáng màn hình` toggle, `A-/A+` slider, and `Tạo bài khấn riêng` CTA.
 - **Design Sign-Off Checklist:**
-  - [ ] Reader defaults to `20.sp` (`1.7x` line-height) with high contrast (`>= 7:1` AAA on `giay-do` and `muc-dem`) for dim altar lighting.
+  - [x] Reader defaults to `20.sp` (`1.7x` line-height) with high contrast (`>= 7:1` AAA on `giay-do` and `muc-dem`) for dim altar lighting.
 
 ## Requirements
 ### Functional
@@ -72,9 +72,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-28-van-khan.html`); refine `pages/28-van-khan.md` only if edge cases arise during coding
-- [ ] Implement `PrayerRepository`, `PrayerPlaceholderFiller`, and `KeepScreenAwake` (`androidMain`/`iosMain`)
-- [ ] Implement `VanKhanViewModel` and `VanKhanScreen`
-- [ ] Pass `PrayerRepositoryTest`, `VanKhanViewModelTest`, and `:androidApp:assembleDebug`
+- [x] Implement `PrayerRepository`, `PrayerPlaceholderFiller`, and `KeepScreenAwake` (`androidMain`/`iosMain`)
+- [x] Implement `VanKhanViewModel` and `VanKhanScreen`
+- [x] Pass `PrayerRepositoryTest`, `VanKhanViewModelTest`, and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `PrayerRepositoryTest` (all 8 categories from `van_khan.json` loaded) and `VanKhanViewModelTest`.
