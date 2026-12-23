@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** S
 - **Blocked By:** Phase 29
 - **Blocks:** Phase 63
@@ -25,8 +25,8 @@
 - **Design Spec:** Author `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\29-van-khan-edit.md`.
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-29-van-khan-edit.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) featuring: Title & occasion selector, quick-insert placeholder chips (`{{NgayAmHomNay}}`, `{{CanChiNgay}}`, `{{TinChu}}`), multi-line liturgical body editor, live preview toggle, and Save / Soft-Delete actions.
 - **Design Sign-Off Checklist:**
-  - [ ] Placeholder insertion chips sit cleanly above IME (`>= 44×48dp`).
-  - [ ] Preview mode renders exact auto-filled text before saving.
+  - [x] Placeholder insertion chips sit cleanly above IME (`>= 44×48dp`).
+  - [x] Preview mode renders exact auto-filled text before saving.
 
 ## Requirements
 ### Functional
@@ -61,9 +61,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-29-van-khan-edit.html`); refine `pages/29-van-khan-edit.md` only if edge cases arise during coding
-- [ ] Implement `PrayerEditViewModel` and `PrayerEditScreen` (create, clone builtin, edit, soft-delete)
-- [ ] Wire `VanKhanEditDestination` from `VanKhanScreen`
-- [ ] Pass `PrayerEditViewModelTest` and `:androidApp:assembleDebug`
+- [x] Implement `PrayerEditViewModel` and `PrayerEditScreen` (create, clone builtin, edit, soft-delete)
+- [x] Wire `VanKhanEditDestination` from `VanKhanScreen`
+- [x] Pass `PrayerEditViewModelTest` and `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `PrayerEditViewModelTest`.

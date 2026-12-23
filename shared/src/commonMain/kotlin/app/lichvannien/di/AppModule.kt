@@ -81,6 +81,7 @@ import app.lichvannien.ui.search.SearchViewModel
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
 import app.lichvannien.ui.tools.ToolsViewModel
+import app.lichvannien.ui.vankhan.PrayerEditViewModel
 import app.lichvannien.ui.vankhan.VanKhanViewModel
 import app.lichvannien.ui.week.WeekViewModel
 import app.lichvannien.ui.year.YearViewModel
@@ -289,6 +290,11 @@ val appModule: Module = module {
         VanKhanViewModel(
             repository = get(),
             shareSheet = get(),
+        )
+    }
+    viewModel {
+        PrayerEditViewModel(
+            repository = get(),
         )
     }
 }

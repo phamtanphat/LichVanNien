@@ -60,6 +60,8 @@ import app.lichvannien.ui.today.TodayViewModel
 import app.lichvannien.ui.tools.ToolAction
 import app.lichvannien.ui.tools.ToolsScreen
 import app.lichvannien.ui.tools.ToolsViewModel
+import app.lichvannien.ui.vankhan.PrayerEditScreen
+import app.lichvannien.ui.vankhan.PrayerEditViewModel
 import app.lichvannien.ui.vankhan.VanKhanScreen
 import app.lichvannien.ui.vankhan.VanKhanViewModel
 import app.lichvannien.ui.week.WeekScreen
@@ -105,9 +107,12 @@ private class NavOverlayState(
     var isKnowledgeOpen by mutableStateOf(false)
     var isVanKhanOpen by mutableStateOf(false)
     var initialVanKhanPrayerId by mutableStateOf<String?>(null)
+    var isPrayerEditOpen by mutableStateOf(false)
+    var editingPrayerId by mutableStateOf<String?>(null)
+    var cloningPrayerTemplateId by mutableStateOf<String?>(null)
 
     val hasCultureOverlay: Boolean
-        get() = isQuotesOpen || isGreetingsOpen || isKnowledgeOpen || isVanKhanOpen
+        get() = isQuotesOpen || isGreetingsOpen || isKnowledgeOpen || isPrayerEditOpen || isVanKhanOpen
 
     val hasEventsOverlay: Boolean
         get() = isEventEditOpen ||
@@ -200,6 +205,7 @@ fun LichVanNienNavHost(
     greetingsViewModel: GreetingsViewModel,
     knowledgeViewModel: KnowledgeViewModel,
     vanKhanViewModel: VanKhanViewModel,
+    prayerEditViewModel: PrayerEditViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -221,6 +227,7 @@ fun LichVanNienNavHost(
             greetingsViewModel = greetingsViewModel,
             knowledgeViewModel = knowledgeViewModel,
             vanKhanViewModel = vanKhanViewModel,
+            prayerEditViewModel = prayerEditViewModel,
             modifier = modifier,
         )
 
@@ -275,9 +282,28 @@ private fun CultureOverlayHost(
     greetingsViewModel: GreetingsViewModel,
     knowledgeViewModel: KnowledgeViewModel,
     vanKhanViewModel: VanKhanViewModel,
+    prayerEditViewModel: PrayerEditViewModel,
     modifier: Modifier,
 ) {
     when {
+        nav.isPrayerEditOpen -> PrayerEditScreen(
+            prayerId = nav.editingPrayerId,
+            templateBuiltinId = nav.cloningPrayerTemplateId,
+            viewModel = prayerEditViewModel,
+            onBack = {
+                nav.isPrayerEditOpen = false
+                nav.editingPrayerId = null
+                nav.cloningPrayerTemplateId = null
+            },
+            onCompleted = {
+                nav.isPrayerEditOpen = false
+                nav.editingPrayerId = null
+                nav.cloningPrayerTemplateId = null
+                vanKhanViewModel.refresh()
+            },
+            modifier = modifier,
+        )
+
         nav.isQuotesOpen -> QuotesScreen(
             viewModel = quotesViewModel,
             onBack = { nav.isQuotesOpen = false },
@@ -302,6 +328,11 @@ private fun CultureOverlayHost(
             onBack = {
                 nav.isVanKhanOpen = false
                 nav.initialVanKhanPrayerId = null
+            },
+            onOpenPrayerEdit = { prayerId, templateId ->
+                nav.editingPrayerId = prayerId
+                nav.cloningPrayerTemplateId = templateId
+                nav.isPrayerEditOpen = true
             },
             modifier = modifier,
         )

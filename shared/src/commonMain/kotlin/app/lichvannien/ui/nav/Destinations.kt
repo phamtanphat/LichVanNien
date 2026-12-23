@@ -89,3 +89,9 @@ data object KienThucDestination
 
 @Serializable
 data class VanKhanDestination(val prayerId: String? = null)
+
+@Serializable
+data class VanKhanEditDestination(
+    val prayerId: String? = null,
+    val templateBuiltinId: String? = null,
+)

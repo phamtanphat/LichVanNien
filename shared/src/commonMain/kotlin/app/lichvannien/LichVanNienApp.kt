@@ -31,6 +31,7 @@ import app.lichvannien.ui.search.SearchViewModel
 import app.lichvannien.ui.settings.SettingsViewModel
 import app.lichvannien.ui.today.TodayViewModel
 import app.lichvannien.ui.tools.ToolsViewModel
+import app.lichvannien.ui.vankhan.PrayerEditViewModel
 import app.lichvannien.ui.vankhan.VanKhanViewModel
 import app.lichvannien.ui.week.WeekViewModel
 import app.lichvannien.ui.year.YearViewModel
@@ -75,6 +76,7 @@ fun LichVanNienApp(
         val greetingsViewModel: GreetingsViewModel = koinViewModel()
         val knowledgeViewModel: KnowledgeViewModel = koinViewModel()
         val vanKhanViewModel: VanKhanViewModel = koinViewModel()
+        val prayerEditViewModel: PrayerEditViewModel = koinViewModel()
 
         StartGate(
             settingsRepository = settingsRepository,
@@ -109,6 +111,7 @@ fun LichVanNienApp(
                 greetingsViewModel = greetingsViewModel,
                 knowledgeViewModel = knowledgeViewModel,
                 vanKhanViewModel = vanKhanViewModel,
+                prayerEditViewModel = prayerEditViewModel,
                 dateJumpState = dateJumpState,
                 initialLaunchConvert = initialLaunchConvert,
                 initialLaunchNewEvent = initialLaunchNewEvent,
