@@ -26,6 +26,7 @@ enum class ToolAction {
     OPEN_KNOWLEDGE,
     OPEN_VAN_KHAN,
     OPEN_VAN_TE,
+    OPEN_LOI_PHAT_DAY,
     UPCOMING,
 }
 
@@ -187,6 +188,16 @@ object ToolRegistry {
             iconKey = ToolIconKey.BOOK,
             action = ToolAction.OPEN_VAN_TE,
             keywords = "van te co truyen doc giong viet tts ngay gio tiet le",
+        ),
+        ToolEntry(
+            id = "loi-phat-day",
+            titleVi = "Lời Phật Dạy · Kinh Pháp Cú",
+            shortLabelVi = "Pháp Cú",
+            subtitleVi = "Kệ chiêm nghiệm hằng ngày, lịch Ngày Trai và đọc thành tiếng",
+            category = ToolCategory.CULTURE,
+            iconKey = ToolIconKey.BOOK,
+            action = ToolAction.OPEN_LOI_PHAT_DAY,
+            keywords = "loi phat day kinh phap cu dhammapada ngay trai an chay",
         ),
         ToolEntry(
             id = "quotes-knowledge",
