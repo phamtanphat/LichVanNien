@@ -56,6 +56,7 @@ kotlin {
             implementation(libs.datastore.preferences.core)
             implementation(libs.okio)
             implementation(libs.navigation.compose)
+            implementation(libs.compose.ui.backhandler)
             implementation(libs.lifecycle.viewmodel.compose)
             implementation(libs.sqldelight.coroutines)
         }

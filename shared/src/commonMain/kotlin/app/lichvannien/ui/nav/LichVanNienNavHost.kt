@@ -35,6 +35,8 @@ import app.lichvannien.ui.holidays.HolidaysScreen
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursScreen
 import app.lichvannien.ui.hours.HoursViewModel
+import app.lichvannien.ui.kienthuc.KnowledgeScreen
+import app.lichvannien.ui.kienthuc.KnowledgeViewModel
 import app.lichvannien.ui.loichuc.GreetingsScreen
 import app.lichvannien.ui.loichuc.GreetingsViewModel
 import app.lichvannien.ui.memory.MemoryEditScreen
@@ -98,9 +100,10 @@ private class NavOverlayState(
     var isImportedEventsOpen by mutableStateOf(false)
     var isQuotesOpen by mutableStateOf(false)
     var isGreetingsOpen by mutableStateOf(false)
+    var isKnowledgeOpen by mutableStateOf(false)
 
     val hasCultureOverlay: Boolean
-        get() = isQuotesOpen || isGreetingsOpen
+        get() = isQuotesOpen || isGreetingsOpen || isKnowledgeOpen
 
     val hasEventsOverlay: Boolean
         get() = isEventEditOpen ||
@@ -153,6 +156,7 @@ private class NavOverlayState(
             ToolAction.OPEN_IMPORTED_EVENTS -> isImportedEventsOpen = true
             ToolAction.OPEN_QUOTES -> isQuotesOpen = true
             ToolAction.OPEN_GREETINGS -> isGreetingsOpen = true
+            ToolAction.OPEN_KNOWLEDGE -> isKnowledgeOpen = true
             ToolAction.UPCOMING -> isToolsOpen = true
         }
     }
@@ -186,6 +190,7 @@ fun LichVanNienNavHost(
     importedEventsViewModel: ImportedEventsViewModel,
     quotesViewModel: QuotesViewModel,
     greetingsViewModel: GreetingsViewModel,
+    knowledgeViewModel: KnowledgeViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -205,6 +210,7 @@ fun LichVanNienNavHost(
             nav = nav,
             quotesViewModel = quotesViewModel,
             greetingsViewModel = greetingsViewModel,
+            knowledgeViewModel = knowledgeViewModel,
             modifier = modifier,
         )
 
@@ -257,6 +263,7 @@ private fun CultureOverlayHost(
     nav: NavOverlayState,
     quotesViewModel: QuotesViewModel,
     greetingsViewModel: GreetingsViewModel,
+    knowledgeViewModel: KnowledgeViewModel,
     modifier: Modifier,
 ) {
     when {
@@ -269,6 +276,12 @@ private fun CultureOverlayHost(
         nav.isGreetingsOpen -> GreetingsScreen(
             viewModel = greetingsViewModel,
             onBack = { nav.isGreetingsOpen = false },
+            modifier = modifier,
+        )
+
+        nav.isKnowledgeOpen -> KnowledgeScreen(
+            viewModel = knowledgeViewModel,
+            onBack = { nav.isKnowledgeOpen = false },
             modifier = modifier,
         )
     }

@@ -6,6 +6,8 @@ import app.lichvannien.data.calendar.CalendarSourceDataSource
 import app.lichvannien.data.calendar.CalendarSourceRepository
 import app.lichvannien.data.culture.GreetingsDataSource
 import app.lichvannien.data.culture.GreetingsRepository
+import app.lichvannien.data.culture.KnowledgeDataSource
+import app.lichvannien.data.culture.KnowledgeRepository
 import app.lichvannien.data.db.DayUserItemsRepository
 import app.lichvannien.data.db.DayUserItemsSource
 import app.lichvannien.data.db.createLichVanNienDb
@@ -64,6 +66,7 @@ import app.lichvannien.ui.events.ImportedEventsViewModel
 import app.lichvannien.ui.events.PastEventsViewModel
 import app.lichvannien.ui.holidays.HolidaysViewModel
 import app.lichvannien.ui.hours.HoursViewModel
+import app.lichvannien.ui.kienthuc.KnowledgeViewModel
 import app.lichvannien.ui.loichuc.GreetingsViewModel
 import app.lichvannien.ui.memory.MemoryEditViewModel
 import app.lichvannien.ui.memory.MemoryListViewModel
@@ -92,6 +95,7 @@ val appModule: Module = module {
     single { SettingsRepository(get()) }
     single<QuoteFavoritesDataSource> { QuoteFavoritesRepository(get()) }
     single<GreetingsDataSource> { GreetingsRepository(reader = get(), dataStore = get()) }
+    single<KnowledgeDataSource> { KnowledgeRepository(reader = get(), dataStore = get()) }
     single { createLichVanNienDb() }
     single<DayUserItemsSource> { DayUserItemsRepository(get()) }
     single<EventDataSource> { EventRepository(get()) }
@@ -267,6 +271,12 @@ val appModule: Module = module {
     }
     viewModel {
         GreetingsViewModel(
+            repository = get(),
+            shareSheet = get(),
+        )
+    }
+    viewModel {
+        KnowledgeViewModel(
             repository = get(),
             shareSheet = get(),
         )

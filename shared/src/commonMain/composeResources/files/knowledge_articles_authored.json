@@ -1,0 +1,398 @@
+[
+  {
+    "id": "kt-soc-vong-thang-am",
+    "topic": "lich-phap",
+    "title": "Điểm Sóc, Điểm Vọng và cách xác định Mùng 1 Âm lịch",
+    "summary": "Vì sao ngày Mùng 1 luôn trùng với trăng non không nhìn thấy, còn ngày Rằm trăng lại tròn vào ngày 15 hoặc 16?",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Điểm Sóc quyết định ngày Mùng 1",
+        "body": "Trong thiên văn học lịch pháp Á Đông, thời điểm Mặt Trăng đi qua vị trí nằm cùng kinh độ hoàng đạo với Mặt Trời nhìn từ Trái Đất được gọi là điểm Sóc. Ngày Dương lịch chứa thời điểm Sóc tính theo múi giờ chuẩn của quốc gia (với Việt Nam là UTC+7) được ấn định chính xác là ngày Mùng 1 đầu tháng Âm lịch."
+      },
+      {
+        "heading": "Vì sao trăng tròn có khi rơi vào 16 Âm lịch?",
+        "body": "Quỹ đạo của Mặt Trăng quanh Trái Đất có hình elip chứ không tròn đều, nên vận tốc góc của Mặt Trăng thay đổi theo từng chặng. Khoảng thời gian từ điểm Sóc đến điểm Vọng (trăng tròn thực sự) dao động từ 13,9 đến 15,6 ngày. Khi chặng đầu đi chậm, thời khắc Vọng rơi sang ngày thứ 16 hoặc thậm chí rạng sáng ngày 17 của tháng Âm lịch."
+      }
+    ],
+    "keyTakeaway": "Ngày Mùng 1 Âm lịch không phải quy ước ước chừng mà gắn chặt với thời điểm hợp sóc thiên văn thực tế tại múi giờ UTC+7."
+  },
+  {
+    "id": "kt-trung-khi-thang-nhuan",
+    "topic": "lich-phap",
+    "title": "Quy tắc Vô Trung Khí và vì sao năm 2025 nhuận tháng 6",
+    "summary": "Cơ chế đặt tháng nhuận giúp lịch Âm Dương luôn khớp với bốn mùa Xuân Hạ Thu Đông của Mặt Trời.",
+    "readingMinutes": 4,
+    "sections": [
+      {
+        "heading": "Độ lệch 11 ngày giữa năm Âm và năm Dương",
+        "body": "Mười hai chu kỳ trăng tròn chỉ dài khoảng 354,36 ngày, ngắn hơn năm nhiệt đới của Mặt Trời khoảng 10,88 ngày. Nếu không bổ sung tháng nhuận, chỉ sau ba năm Tết Nguyên Đán sẽ trôi sớm hơn một tháng và dần rơi vào giữa mùa hè."
+      },
+      {
+        "heading": "Quy tắc Đông Chí và tháng không có Trung khí",
+        "body": "Trong 24 Tiết khí có 12 Tiết khí và 12 Trung khí xen kẽ nhau, mỗi Trung khí cách nhau trung bình 30,44 ngày trong khi tháng Âm chỉ dài 29,53 ngày. Khi khoảng cách giữa hai tháng Đông Chí liên tiếp có 13 tháng Âm lịch (năm nhuận), tháng Âm đầu tiên không chứa bất kỳ Trung khí nào sẽ trở thành tháng nhuận và mang số hiệu của tháng ngay trước nó, chẳng hạn tháng 6 nhuận năm Ất Tỵ 2025."
+      }
+    ],
+    "keyTakeaway": "Tháng nhuận trong lịch Việt Nam được định đoạt bằng phép tính thiên văn của 12 Trung khí, không phải chu kỳ cố định cứng nhắc."
+  },
+  {
+    "id": "kt-mui-gio-utc7-lich-viet",
+    "topic": "lich-phap",
+    "title": "Múi giờ UTC+7 và dấu mốc độc lập của Lịch Việt Nam",
+    "summary": "Giải thích vì sao có những năm Tết Nguyên Đán hoặc ngày Mùng 1 của Việt Nam khác biệt một ngày so với lịch UTC+8.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Một giờ chênh lệch làm đổi cả ngày Sóc",
+        "body": "Giả sử thời khắc hợp sóc thiên văn diễn ra lúc 23 giờ 30 phút theo giờ Việt Nam (UTC+7). Cùng khoảnh khắc vật lý đó, đồng hồ tại các quốc gia dùng múi giờ UTC+8 đã bước sang 00 giờ 30 phút ngày hôm sau. Do đó, ngày Mùng 1 tại Việt Nam bắt đầu sớm hơn một ngày Dương lịch so với lịch tính theo UTC+8."
+      },
+      {
+        "heading": "Từ Tết Mậu Thân 1968 đến chuẩn lịch hiện đại",
+        "body": "Từ ngày 8 tháng 8 năm 1967, Việt Nam chính thức áp dụng múi giờ chuẩn UTC+7 để biên soạn lịch pháp quốc gia. Hệ quả thiên văn nổi tiếng nhất là Tết Mậu Thân 1968 tại miền Bắc đón Giao thừa ngày 29/01/1968, sớm hơn một ngày so với lịch theo múi giờ UTC+8, và sự khác biệt tương tự còn lặp lại vào các năm như 1985, 2007 hay 2030."
+      }
+    ],
+    "keyTakeaway": "Lịch Vạn Niên Việt Nam tính hoàn toàn theo kinh tuyến chuẩn 105 độ Đông (UTC+7), phản ánh đúng bầu trời thực tế trên lãnh thổ Việt Nam."
+  },
+  {
+    "id": "kt-am-duong-lich-khac-am-lich",
+    "topic": "lich-phap",
+    "title": "Phân biệt Âm Dương lịch Á Đông với Âm lịch thuần túy",
+    "summary": "Vì sao tên gọi thông thường là Lịch Âm nhưng bản chất khoa học lại là hệ lịch kết hợp cả Mặt Trăng lẫn Mặt Trời?",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Mặt Trăng định ngày, Mặt Trời định mùa",
+        "body": "Hệ lịch thuần Âm (như lịch Hồi giáo Hijri) chỉ gồm đúng 12 tháng trăng mỗi năm mà không bao giờ đặt tháng nhuận, khiến ngày đầu năm trôi qua tất cả các mùa trong chu kỳ 33 năm. Ngược lại, lịch truyền thống Việt Nam dùng pha Mặt Trăng để định ngày trong tháng, đồng thời dùng vị trí Mặt Trời trên hoàng đạo (24 Tiết khí) để giữ mùa vụ ổn định."
+      },
+      {
+        "heading": "Giá trị thực tiễn với nông nghiệp nhiệt đới gió mùa",
+        "body": "Nhờ cấu trúc Âm Dương song hành, ngư dân nhìn ngày Âm để biết con nước thủy triều lên xuống theo lực hút Mặt Trăng, còn nhà nông nhìn Tiết khí để biết chính xác thời điểm gieo mạ, gặt mùa theo bức xạ Mặt Trời."
+      }
+    ],
+    "keyTakeaway": "Gọi đầy đủ lịch truyền thống Việt Nam là Âm Dương lịch giúp hiểu đúng vai trò cân bằng giữa thủy triều Mặt Trăng và thời tiết Mặt Trời."
+  },
+  {
+    "id": "kt-thang-du-thang-thieu",
+    "topic": "lich-phap",
+    "title": "Tháng đủ 30 ngày và Tháng thiếu 29 ngày không cố định",
+    "summary": "Vì sao tháng Chạp không phải năm nào cũng có ngày 30 Tết, và có khi ba tháng đủ hoặc thiếu đi liền nhau?",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Độ dài thực của một tuần trăng",
+        "body": "Chu kỳ từ điểm Sóc này tới điểm Sóc kế tiếp dài trung bình 29 ngày 12 giờ 44 phút, nhưng thực tế biến thiên từ 29,27 đến 29,83 ngày do nhiễu động hấp dẫn giữa Mặt Trời, Trái Đất và Mặt Trăng. Vì ngày lịch phải là số nguyên, khoảng cách giữa hai ngày Mùng 1 liên tiếp sẽ tự nhiên nhận giá trị 29 ngày (tháng thiếu) hoặc 30 ngày (tháng đủ)."
+      },
+      {
+        "heading": "Những năm đón Giao thừa vào tối 29 tháng Chạp",
+        "body": "Không có quy luật tháng chẵn đủ, tháng lẻ thiếu trong lịch thiên văn hiện đại. Giai đoạn từ năm 2025 đến năm 2032 là chuỗi 8 năm liên tiếp tháng Chạp chỉ có 29 ngày do hình học quỹ đạo khiến tuần trăng mùa đông ngắn hơn trung bình; phải tới Tết Quý Sửu 2033 mới có lại ngày 30 tháng Chạp."
+      }
+    ],
+    "keyTakeaway": "Tháng đủ hay tháng thiếu hoàn toàn do khoảng cách giữa hai điểm Sóc liên tiếp quyết định, nên việc đón Giao thừa tối 29 Tết là hiện tượng thiên văn tự nhiên."
+  },
+  {
+    "id": "kt-ngay-julius-jdn",
+    "topic": "lich-phap",
+    "title": "Số Ngày Julius (JDN) — Thước đo nối liền mọi hệ lịch",
+    "summary": "Cách các nhà thiên văn đổi ngày Dương sang Âm cách nhau hàng thế kỷ mà không bị rối bởi năm nhuận hay cải cách lịch.",
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Trục đếm ngày liên tục không đứt quãng",
+        "body": "Số Ngày Julius (Julian Day Number — JDN) đếm liên tiếp từng ngày một kể từ mốc trưa ngày 1 tháng 1 năm 4713 TCN theo lịch Julius mở rộng. Mỗi ngày trong lịch sử nhân loại đều mang một số nguyên duy nhất, ví dụ ngày 01/01/2000 có JDN là 2451545."
+      },
+      {
+        "heading": "Ứng dụng khi tính khoảng cách ngày và Can Chi",
+        "body": "Nhờ JDN, việc tính hai sự kiện cách nhau bao nhiêu ngày chỉ còn là một phép trừ số nguyên đơn giản. Đặc biệt, Can Chi của ngày lặp lại tuyệt đối đều đặn sau mỗi 60 ngày trên trục JDN mà chưa từng ngắt quãng suốt hàng nghìn năm lịch sử."
+      }
+    ],
+    "keyTakeaway": "Trục số Ngày Julius giúp phép đổi lịch Âm – Dương và tính Can Chi ngày đạt độ chính xác tuyệt đối xuyên qua nhiều thế kỷ."
+  },
+  {
+    "id": "kt-ban-chat-24-tiet-khi",
+    "topic": "tiet-khi",
+    "title": "Bản chất thiên văn của 24 Tiết khí trên Hoàng đạo",
+    "summary": "24 Tiết khí thực chất thuộc về chu kỳ Dương lịch của Mặt Trời chứ không phụ thuộc vào Mặt Trăng.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Chia vòng Hoàng đạo 360 độ thành 24 cung bằng nhau",
+        "body": "Khi Trái Đất quay quanh Mặt Trời một vòng trọn vẹn 360 độ, đường đi biểu kiến của Mặt Trời trên nền sao được chia đều thành 24 mốc, mỗi mốc cách nhau đúng 15 độ kinh độ hoàng đạo. Mốc 0 độ là Xuân Phân, 90 độ là Hạ Chí, 180 độ là Thu Phân và 270 độ là Đông Chí."
+      },
+      {
+        "heading": "Vì sao ngày Tiết khí trên Dương lịch hầu như cố định?",
+        "body": "Vì gắn trực tiếp với kinh độ Mặt Trời, mỗi Tiết khí luôn rơi vào gần như cùng một ngày Dương lịch hằng năm (chỉ xê dịch 1–2 ngày quanh năm nhuận Dương lịch). Chẳng hạn Lập Xuân luôn rơi vào ngày 3, 4 hoặc 5 tháng 2 Dương lịch."
+      }
+    ],
+    "keyTakeaway": "24 Tiết khí là thành phần Dương lịch thuần túy nằm bên trong Lịch Vạn Niên, phản ánh góc chiếu của Mặt Trời xuống Bắc bán cầu."
+  },
+  {
+    "id": "kt-lap-xuan-ranh-gioi-nam",
+    "topic": "tiet-khi",
+    "title": "Tiết Lập Xuân và ranh giới chuyển giao Khí tiết đầu năm",
+    "summary": "Vì sao có năm Lập Xuân đến trước Tết Nguyên Đán, và khi nào dùng Tết hay Lập Xuân để tính năm Can Chi?",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Mốc kinh độ Mặt Trời 315 độ",
+        "body": "Lập Xuân bắt đầu đúng khoảnh khắc Mặt Trời đạt kinh độ hoàng đạo 315 độ, đánh dấu ngày đầu tiên bước vào mùa xuân khí hậu ở Bắc bán cầu. Do năm Âm lịch có độ dài co giãn từ 353 đến 385 ngày, Tết Nguyên Đán luôn dao động quanh mốc Lập Xuân trong khoảng từ 21/01 đến 20/02 Dương lịch."
+      },
+      {
+        "heading": "Phân biệt phong tục dân gian và mệnh lý",
+        "body": "Trong sinh hoạt dân sự, lễ Tết, mừng tuổi và giỗ chạp của người Việt, năm mới Can Chi luôn tính từ thời khắc Giao thừa Mùng 1 Tết Nguyên Đán. Riêng trong một số bộ môn phong thủy Bát Tự cổ điển tính theo tiết lệnh Mặt Trời, trụ Năm mới chuyển giao tại thời khắc Lập Xuân."
+      }
+    ],
+    "keyTakeaway": "Đời sống văn hóa Việt tính tuổi và năm mới từ Mùng 1 Tết Nguyên Đán, còn tiết Lập Xuân là mốc khí hậu Mặt Trời dùng chuyên biệt trong khảo cứu tiết lệnh."
+  },
+  {
+    "id": "kt-tu-tuyet-tu-lap-phan-chi",
+    "topic": "tiet-khi",
+    "title": "Nhị Phân, Nhị Chí và Tứ Lập — Tám cột mốc lớn của bốn mùa",
+    "summary": "Ý nghĩa độ dài ngày đêm tại Xuân Phân, Hạ Chí, Thu Phân, Đông Chí và sự chuyển mùa tại bốn tiết Lập.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Bốn ngày đặc biệt của độ dài ban ngày",
+        "body": "Tại Xuân Phân (khoảng 20–21/03) và Thu Phân (khoảng 22–23/09), Mặt Trời chiếu thẳng góc xuống xích đạo nên ngày và đêm dài gần như bằng nhau trên khắp Trái Đất. Tại Hạ Chí (21–22/06), Bắc bán cầu có ban ngày dài nhất trong năm; ngược lại tại Đông Chí (21–22/12), ban đêm dài nhất rồi ánh sáng ban ngày bắt đầu tăng dần trở lại."
+      },
+      {
+        "heading": "Tứ Lập mở đầu bốn mùa khí hậu",
+        "body": "Lập Xuân, Lập Hạ, Lập Thu và Lập Đông nằm chính giữa các mốc Phân – Chí, báo hiệu luồng hoàn lưu khí quyển bắt đầu chuyển pha sang mùa mới để con người chủ động điều chỉnh nhịp sinh hoạt, ăn mặc và mùa màng."
+      }
+    ],
+    "keyTakeaway": "Tám mốc Tứ Lập, Nhị Phân, Nhị Chí tạo nên bộ khung thời gian tự nhiên giúp con người sống hài hòa cùng nhịp điệu ánh sáng Mặt Trời."
+  },
+  {
+    "id": "kt-tiet-thanh-minh",
+    "topic": "tiet-khi",
+    "title": "Tiết Thanh Minh — Bầu trời quang đãng và đạo lý uống nước nhớ nguồn",
+    "summary": "Nguồn gốc tên gọi Thanh Minh và nét đẹp tảo mộ, sum họp gia tộc đầu tháng Ba của người Việt.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Khí trời trong sáng sau mưa bụi cuối xuân",
+        "body": "Thanh Minh bắt đầu khi Mặt Trời đạt kinh độ 15 độ (khoảng ngày 4 hoặc 5 tháng 4 Dương lịch). Lúc này mưa phùn ẩm ướt cuối xuân dần tan, bầu trời trở nên quang đãng, cỏ cây xanh tốt đúng như nghĩa chữ Thanh (trong trẻo) và Minh (tươi sáng)."
+      },
+      {
+        "heading": "Lễ tảo mộ trong văn hóa gia đình Việt",
+        "body": "Từ bao đời và đi vào thơ Nguyễn Du, tiết Thanh Minh gắn liền với dịp con cháu cùng nhau sửa sang phần mộ tổ tiên sau mùa mưa xuân, thắp nén hương tri ân cội nguồn và kể cho thế hệ trẻ nghe gia phong dòng tộc trong không khí thanh tịnh, ấm áp."
+      }
+    ],
+    "keyTakeaway": "Tiết Thanh Minh kết hợp hài hòa giữa thời tiết đẹp nhất cuối xuân với truyền thống hiếu kính tổ tiên của gia đình Việt."
+  },
+  {
+    "id": "kt-tieu-man-mang-chung-mua-vu",
+    "topic": "tiet-khi",
+    "title": "Tiểu Mãn, Mang Chủng và nhịp lúa nước đồng bằng Việt Nam",
+    "summary": "Cách cha ông gửi gắm kinh nghiệm canh tác lúa nước và thời tiết đầu hạ vào tên gọi các Tiết khí.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Hạt lúa bắt đầu căng sữa đến mùa gặt hái",
+        "body": "Tiểu Mãn (khoảng 21/05) mang ý nghĩa hạt ngũ cốc vụ chiêm xuân bắt đầu mẩy hạt, đồng thời mưa đầu mùa làm đầy dần ao hồ, sông ngòi. Nối tiếp là Mang Chủng (khoảng 05–06/06), chữ Mang chỉ các giống lúa có râu, báo hiệu kỳ thu hoạch vụ trước và chuẩn bị gieo cấy vụ mùa kế tiếp."
+      },
+      {
+        "heading": "Kinh nghiệm thích ứng tại vùng nhiệt đới Việt Nam",
+        "body": "Dù hệ tên gọi 24 Tiết khí hình thành ở vĩ độ ôn đới, nông dân Việt Nam qua hàng thế kỷ đã Việt hóa thành ca dao thời vụ phù hợp với đồng bằng sông Hồng và sông Cửu Long, như câu 'Đêm tháng Năm chưa nằm đã sáng' ứng đúng dịp Mang Chủng – Hạ Chí."
+      }
+    ],
+    "keyTakeaway": "Hiểu ý nghĩa nông lịch của từng Tiết khí giúp ta cảm nhận rõ sự gắn bó tinh tế giữa ngôn ngữ cha ông và thiên nhiên đất Việt."
+  },
+  {
+    "id": "kt-tieu-han-dai-han-duong-sinh",
+    "topic": "tiet-khi",
+    "title": "Tiểu Hàn, Đại Hàn và phép giữ gìn sức khỏe cuối năm",
+    "summary": "Vì sao sau Đông Chí trời mới rét đậm nhất và cách chăm sóc thân tâm trước thềm xuân mới.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Quán tính nhiệt của mặt đất và đại dương",
+        "body": "Dù Đông Chí là ngày Bắc bán cầu nhận ít bức xạ Mặt Trời nhất, mặt đất và biển cả vẫn còn tích trữ nhiệt lượng từ mùa thu rồi tiếp tục tỏa nhiệt nhiều hơn hấp thu suốt một tháng sau đó. Vì vậy hai tiết Tiểu Hàn và Đại Hàn (tháng 1 Dương lịch) mới là giai đoạn nhiệt độ trung bình xuống thấp nhất trong năm."
+      },
+      {
+        "heading": "Nhịp sống thu liễm, giữ ấm trước Lập Xuân",
+        "body": "Y học dưỡng sinh truyền thống khuyên trong tiết Tiểu Hàn – Đại Hàn nên giữ ấm cổ, lưng và bàn chân, ngủ sớm hơn thường lệ, dùng món ăn ấm nóng dễ tiêu và tránh làm việc quá sức dịp tất niên để tích trữ sinh lực đón mùa xuân."
+      }
+    ],
+    "keyTakeaway": "Hai tiết cuối cùng trong chu kỳ 24 Tiết khí nhắc nhở con người sống chậm lại, bồi đắp sức khỏe trước khi vạn vật khai mở ở Lập Xuân."
+  },
+  {
+    "id": "kt-thien-can-dia-chi-hoa-giap",
+    "topic": "can-chi",
+    "title": "Mười Thiên Can, Mười hai Địa Chi và vòng Lục thập Hoa giáp",
+    "summary": "Cấu trúc toán học thanh thoát tạo nên chu kỳ 60 năm, 60 tháng, 60 ngày và 60 giờ không trùng lặp.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Quy tắc ghép chẵn với chẵn, lẻ với lẻ",
+        "body": "Hệ Can Chi gồm 10 Thiên Can (Giáp, Ất, Bính, Đinh, Mậu, Kỷ, Canh, Tân, Nhâm, Quý) ghép lần lượt với 12 Địa Chi (Tý, Sửu, Dần, Mão, Thìn, Tỵ, Ngọ, Mùi, Thân, Dậu, Tuất, Hợi). Vì Can Dương (vị trí lẻ) chỉ ghép với Chi Dương và Can Âm (vị trí chẵn) chỉ ghép với Chi Âm, bội số chung nhỏ nhất của 10 và 12 là 60 tổ hợp — gọi là Lục thập Hoa giáp."
+      },
+      {
+        "heading": "Cách nhẩm nhanh Can Chi của năm Dương lịch",
+        "body": "Chữ số tận cùng của năm Dương lịch quyết định trực tiếp Thiên Can: 4 là Giáp, 5 là Ất, 6 là Bính, 7 là Đinh, 8 là Mậu, 9 là Kỷ, 0 là Canh, 1 là Tân, 2 là Nhâm, 3 là Quý. Phần dư của phép chia năm Dương lịch cho 12 xác định Địa Chi (dư 4 là Tý, dư 5 là Sửu... tới dư 3 là Hợi)."
+      }
+    ],
+    "keyTakeaway": "Lục thập Hoa giáp là hệ đếm chu kỳ 60 bậc vừa giàu hình tượng văn hóa vừa chặt chẽ về mặt số học mô-đun."
+  },
+  {
+    "id": "kt-ngu-hanh-sinh-khac",
+    "topic": "can-chi",
+    "title": "Ngũ hành Tương sinh – Tương khắc dưới góc nhìn cân bằng",
+    "summary": "Kim, Mộc, Thủy, Hỏa, Thổ không phải vật chất tĩnh mà là năm trạng thái vận động và điều hòa lẫn nhau.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Năm trạng thái vận động của tự nhiên",
+        "body": "Triết học phương Đông dùng năm biểu tượng để mô tả quy luật biến đổi: Mộc là sự vươn lên sinh trưởng, Hỏa là sự tỏa nhiệt lan rộng, Thổ là sự dung nạp chuyển hóa ở trung tâm, Kim là sự thu liễm định hình, còn Thủy là sự lắng đọng nuôi dưỡng."
+      },
+      {
+        "heading": "Khắc không phải hủy diệt mà là tiết chế",
+        "body": "Vòng Tương sinh (Mộc sinh Hỏa, Hỏa sinh Thổ, Thổ sinh Kim, Kim sinh Thủy, Thủy sinh Mộc) thúc đẩy phát triển; vòng Tương khắc (Mộc khắc Thổ, Thổ khắc Thủy, Thủy khắc Hỏa, Hỏa khắc Kim, Kim khắc Mộc) giữ cho không một hành nào phát triển thái quá. Có sinh có khắc mới tạo nên thế cân bằng bền vững."
+      }
+    ],
+    "keyTakeaway": "Hiểu Ngũ hành đúng tinh thần cổ học là hướng tới sự hài hòa, tiết chế chứ không phải nỗi lo xung khắc cực đoan."
+  },
+  {
+    "id": "kt-nap-am-ngu-hanh-30-menh",
+    "topic": "can-chi",
+    "title": "Lục thập Hoa giáp Nạp Âm — 30 hình tượng bản mệnh tinh tế",
+    "summary": "Vì sao cùng thuộc hành Thủy nhưng Đại Hải Thủy (nước biển lớn) lại khác Tuyền Trung Thủy (nước suối nguồn)?",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Mỗi cặp hai năm liên tiếp chung một Nạp Âm",
+        "body": "Khi ghép 60 cặp Can Chi với quy luật âm luật cổ đại (Ngũ âm Cung, Thương, Giốc, Chủy, Vũ), người xưa quy nạp thành 30 mệnh Nạp Âm, mỗi mệnh ứng với hai năm Âm Dương liền kề như Giáp Tý – Ất Sửu là Hải Trung Kim (vàng trong biển)."
+      },
+      {
+        "heading": "Chiều sâu hình tượng văn hóa",
+        "body": "Sáu biến thể trong mỗi hành gợi mở những phẩm chất sống động: Đại Lâm Mộc vững chãi che chở cộng đồng, Tùng Bách Mộc bền bỉ trước sương gió, còn Dương Liễu Mộc mềm mại linh hoạt. Đây là ngôn ngữ ẩn dụ giàu chất thơ để mỗi người tự soi chiếu và rèn luyện bản thân."
+      }
+    ],
+    "keyTakeaway": "30 mệnh Nạp Âm là bức tranh ẩn dụ về khí chất và cách ứng xử linh hoạt của con người trong từng hoàn cảnh sống."
+  },
+  {
+    "id": "kt-12-canh-gio-hoang-dao",
+    "topic": "can-chi",
+    "title": "12 Canh giờ Tý – Hợi và quy luật Giờ Hoàng Đạo trong ngày",
+    "summary": "Cách quy đổi khung 2 tiếng Dương lịch sang 12 canh giờ cổ truyền và ý nghĩa chọn khung giờ thuận lợi.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Mỗi canh giờ kéo dài đúng hai tiếng đồng hồ",
+        "body": "Một ngày đêm 24 giờ được chia thành 12 canh giờ mang tên 12 Địa Chi: Giờ Tý từ 23:00 đến 01:00, Sửu (01:00–03:00), Dần (03:00–05:00), Mão (05:00–07:00), Thìn (07:00–09:00), Tỵ (09:00–11:00), Ngọ (11:00–13:00), Mùi (13:00–15:00), Thân (15:00–17:00), Dậu (17:00–19:00), Tuất (19:00–21:00) và Hợi (21:00–23:00)."
+      },
+      {
+        "heading": "Sáu giờ Hoàng Đạo và sáu giờ Hắc Đạo mỗi ngày",
+        "body": "Tùy theo Địa Chi của từng ngày mà vòng 12 thần Thanh Long, Minh Đường, Thiên Hình, Chu Tước, Kim Quỹ, Thiên Đức, Bạch Hổ, Ngọc Đường, Thiên Lao, Nguyên Vũ, Tư Mệnh, Câu Trần khởi đầu ở những giờ khác nhau. Trong đó luôn có đúng 6 khung giờ Hoàng Đạo mang ý nghĩa hanh thông, giúp gia chủ an tâm khởi sự đúng giờ giấc đã chuẩn bị chu đáo."
+      }
+    ],
+    "keyTakeaway": "Mỗi ngày đều có đủ 6 khung giờ Hoàng Đạo trải đều sáng – chiều – tối, luôn tạo sự chủ động và thuận tiện cho công việc thực tế."
+  },
+  {
+    "id": "kt-12-truc-kien-tru",
+    "topic": "can-chi",
+    "title": "Thập nhị Kiến Trừ — Ý nghĩa 12 Trực trên tờ lịch hằng ngày",
+    "summary": "Giải nghĩa các chữ Trực Kiến, Trừ, Mãn, Bình, Định, Chấp, Phá, Nguy, Thành, Thu, Khai, Bế.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Nhịp điệu khởi đầu – viên mãn – khép lại",
+        "body": "Mười hai Trực vận hành nối tiếp nhau theo tiết lệnh của từng tháng: khởi đầu từ chữ Kiến (gầy dựng), Trừ (dọn bỏ điều cũ), Mãn (đầy đặn), Bình (cân bằng), Định (ổn định), Chấp (giữ gìn), Phá (tháo dỡ cái lỗi thời), Nguy (thận trọng), Thành (hoàn tất), Thu (thu hoạch), Khai (mở mang) và Bế (cất giữ, nghỉ ngơi)."
+      },
+      {
+        "heading": "Không có ngày hoàn toàn xấu cho mọi việc",
+        "body": "Ngay cả ngày Trực Phá vốn không hợp cưới hỏi hay khai trương lại rất hợp cho việc phá dỡ công trình cũ hoặc điều trị dứt điểm bệnh tật; ngày Trực Trừ hợp tổng vệ sinh, dọn dẹp nhà cửa. Hiểu đúng 12 Trực giúp sắp xếp công việc thuận theo tính chất tự nhiên của từng ngày."
+      }
+    ],
+    "keyTakeaway": "Mười hai Trực mô tả chu kỳ sinh hoạt tự nhiên: mỗi ngày đều phù hợp với một nhóm công việc cụ thể nếu biết chọn đúng việc."
+  },
+  {
+    "id": "kt-ong-cong-ong-tao-23-chap",
+    "topic": "phong-tuc",
+    "title": "Lễ tiễn Ông Công Ông Táo 23 tháng Chạp và nếp ấm bếp nhà",
+    "summary": "Ý nghĩa nhân văn của sự tích Ba Ông Đầu Rau và phong tục thả cá chép giữ gìn môi trường sông nước.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Biểu tượng của sự thủy chung và hòa thuận gia đình",
+        "body": "Trong văn hóa dân gian Việt Nam, Táo Quân gồm hai ông một bà gắn với sự tích cảm động về nghĩa tình trọn vẹn bên bếp lửa hồng. Bếp nhà không chỉ là nơi nấu nướng mà còn là trái tim giữ lửa sum vầy, ghi nhận nếp sống hiền hòa của cả gia đình suốt một năm lao động."
+      },
+      {
+        "heading": "Ứng xử văn minh khi phóng sinh cá chép",
+        "body": "Cá chép tượng trưng cho ý chí vượt Vũ Môn hóa rồng và là phương tiện tiễn Táo Quân chầu trời. Ngày nay, nét đẹp truyền thống càng trọn vẹn khi mỗi gia đình nhẹ nhàng thả cá xuống mặt nước sạch tại bến thấp và mang túi đựng về đúng nơi quy định, giữ cho dòng sông quê hương luôn trong lành."
+      }
+    ],
+    "keyTakeaway": "Lễ 23 tháng Chạp là dịp gia đình tự nhìn lại một năm sống tử tế, dọn dẹp căn bếp ấm cúng để chuẩn bị đón xuân mới."
+  },
+  {
+    "id": "kt-giao-thua-xong-dat-xuat-hanh",
+    "topic": "phong-tuc",
+    "title": "Đêm Giao thừa, tục Xông đất và Xuất hành đầu xuân",
+    "summary": "Khoảnh khắc thiêng liêng nối hai năm cũ – mới và nét đẹp trao nhau lời lành sáng Mùng 1 Tết.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Ý nghĩa của chữ Giao thừa — Cũ giao lại, Mới tiếp nhận",
+        "body": "Thời khắc chuyển giao từ giờ Hợi ngày cuối tháng Chạp sang giờ Tý Mùng 1 tháng Giêng là lúc đất trời và lòng người khép lại những lo toan năm cũ, đón nhận sinh khí tinh khôi của mùa xuân mới bên mâm hương gia tiên ấm áp."
+      },
+      {
+        "heading": "Xông đất bằng tâm thế vui tươi, hiền hòa",
+        "body": "Bên cạnh yếu tố hợp tuổi theo quan niệm truyền thống, điều dân gian Việt Nam coi trọng nhất ở người xông đất đầu năm chính là tính tình xởi lởi, gia đạo êm ấm và tấm lòng chân thành chúc phúc. Gia chủ cũng có thể tự xuất hành hái lộc rồi trở về tự xông nhà mình với tâm trạng hoan hỷ."
+      }
+    ],
+    "keyTakeaway": "Nụ cười hiền hòa, lời nói thiện lành và tâm thế an vui trong ngày đầu năm chính là điềm lành quý giá nhất cho cả gia đình."
+  },
+  {
+    "id": "kt-ram-thang-gieng-nguyen-tieu",
+    "topic": "phong-tuc",
+    "title": "Rằm tháng Giêng — Tết Nguyên Tiêu và đêm trăng tròn đầu năm",
+    "summary": "Vì sao dân gian có câu nhắc nhớ về lễ Rằm tháng Giêng và nét đẹp cầu an, thưởng thơ đầu xuân.",
+    "readingMinutes": 2,
+    "sections": [
+      {
+        "heading": "Đêm Vọng đầu tiên của năm mới",
+        "body": "Nguyên có nghĩa là thứ nhất, Tiêu là đêm: Tết Nguyên Tiêu là đêm trăng tròn đầu tiên mở màn cho cả năm Âm lịch. Sau những ngày Tết bận rộn thăm hỏi họ hàng, Rằm tháng Giêng là dịp lắng lòng dâng hương cầu mong quốc thái dân an, gia đình khỏe mạnh bình yên."
+      },
+      {
+        "heading": "Ngày Thơ Việt Nam dưới ánh trăng Nguyên Tiêu",
+        "body": "Tại Việt Nam, Rằm tháng Giêng không chỉ gắn với lễ chùa cầu phúc đầu năm mà còn trở thành Ngày Thơ Việt Nam, tôn vinh vẻ đẹp tiếng Việt và truyền thống thi ca dân tộc mỗi độ xuân về."
+      }
+    ],
+    "keyTakeaway": "Rằm tháng Giêng là điểm lắng thanh tịnh khép lại chuỗi lễ hội Tết để bước vào nhịp lao động hăng say của năm mới."
+  },
+  {
+    "id": "kt-tet-doan-ngo-5-thang-5",
+    "topic": "phong-tuc",
+    "title": "Tết Đoan Ngọ Mùng 5 tháng 5 — Phong tục phòng bệnh giao mùa",
+    "summary": "Ý nghĩa khoa học dân gian ẩn sau tục ăn cơm rượu nếp, trái cây chua và hái lá thuốc giờ Ngọ.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Đoan là mở đầu, Ngọ là chính trưa",
+        "body": "Tháng 5 Âm lịch là tháng Ngọ, ngày mùng 5 vào khung giờ Ngọ (11:00–13:00) được xem là thời điểm dương khí thịnh vượng bậc nhất trong năm, đồng thời thời tiết nóng ẩm dễ phát sinh sâu bệnh mùa màng và rối loạn tiêu hóa."
+      },
+      {
+        "heading": "Cơm rượu nếp và chợ lá thuốc truyền thống",
+        "body": "Tục 'diệt sâu bọ' sáng sớm mùng 5 bằng cơm rượu nếp lên men tự nhiên cùng mận, vải, bánh tro thực chất giúp kích thích tiêu hóa và thanh nhiệt cơ thể. Nhiều vùng quê Việt Nam còn giữ tục đi hái lá thảo dược lúc chính Ngọ để phơi khô nấu nước uống mát lành quanh năm."
+      }
+    ],
+    "keyTakeaway": "Tết Đoan Ngọ của người Việt mang đậm tri thức y học dân gian về chăm sóc tiêu hóa và bảo vệ mùa màng giữa mùa nắng gắt."
+  },
+  {
+    "id": "kt-vu-lan-trung-thu-doan-vien",
+    "topic": "phong-tuc",
+    "title": "Rằm tháng Bảy Vu Lan và Rằm tháng Tám Trung Thu đoàn viên",
+    "summary": "Hai mùa trăng thu liên tiếp tôn vinh chữ Hiếu với đấng sinh thành và tình thương dành cho trẻ thơ.",
+    "readingMinutes": 3,
+    "sections": [
+      {
+        "heading": "Tháng Bảy mùa Vu Lan báo hiếu và Xá tội vong nhân",
+        "body": "Trong tâm thức Việt, Rằm tháng Bảy là sự giao thoa giữa lễ Vu Lan báo hiếu công ơn cha mẹ của Phật giáo và lễ cúng cô hồn sẻ chia lòng trắc ẩn với những phận đời không nơi nương tựa. Bông hồng cài áo nhắc mỗi người trân quý từng ngày còn cha mẹ bên cạnh."
+      },
+      {
+        "heading": "Tháng Tám Tết trông trăng sum họp nhiều thế hệ",
+        "body": "Một tháng sau Vu Lan, khi tiết trời thu mát dịu và vụ mùa tạm ngơi, đêm Rằm tháng Tám quy tụ ông bà, cha mẹ và con trẻ quanh mâm cỗ trông trăng, bánh nướng bánh dẻo, đèn ông sao. Hai mùa trăng nối tiếp nhau hoàn thiện sợi dây yêu thương từ cội nguồn tới tương lai."
+      }
+    ],
+    "keyTakeaway": "Vu Lan hướng lòng biết ơn lên ông bà cha mẹ, Trung Thu gửi trọn yêu thương xuống con cháu — tạo nên nét nhân hậu bền chặt của gia đình Việt."
+  }
+]
