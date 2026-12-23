@@ -64,6 +64,8 @@ import app.lichvannien.ui.vankhan.PrayerEditScreen
 import app.lichvannien.ui.vankhan.PrayerEditViewModel
 import app.lichvannien.ui.vankhan.VanKhanScreen
 import app.lichvannien.ui.vankhan.VanKhanViewModel
+import app.lichvannien.ui.vante.VanTeScreen
+import app.lichvannien.ui.vante.VanTeViewModel
 import app.lichvannien.ui.week.WeekScreen
 import app.lichvannien.ui.week.WeekViewModel
 import app.lichvannien.ui.year.YearScreen
@@ -110,9 +112,15 @@ private class NavOverlayState(
     var isPrayerEditOpen by mutableStateOf(false)
     var editingPrayerId by mutableStateOf<String?>(null)
     var cloningPrayerTemplateId by mutableStateOf<String?>(null)
+    var isVanTeOpen by mutableStateOf(false)
 
     val hasCultureOverlay: Boolean
-        get() = isQuotesOpen || isGreetingsOpen || isKnowledgeOpen || isPrayerEditOpen || isVanKhanOpen
+        get() = isQuotesOpen ||
+            isGreetingsOpen ||
+            isKnowledgeOpen ||
+            isPrayerEditOpen ||
+            isVanKhanOpen ||
+            isVanTeOpen
 
     val hasEventsOverlay: Boolean
         get() = isEventEditOpen ||
@@ -170,6 +178,7 @@ private class NavOverlayState(
                 initialVanKhanPrayerId = null
                 isVanKhanOpen = true
             }
+            ToolAction.OPEN_VAN_TE -> isVanTeOpen = true
             ToolAction.UPCOMING -> isToolsOpen = true
         }
     }
@@ -206,6 +215,7 @@ fun LichVanNienNavHost(
     knowledgeViewModel: KnowledgeViewModel,
     vanKhanViewModel: VanKhanViewModel,
     prayerEditViewModel: PrayerEditViewModel,
+    vanTeViewModel: VanTeViewModel,
     dateJumpState: DateJumpState,
     initialLaunchConvert: Boolean = false,
     initialLaunchNewEvent: Boolean = false,
@@ -228,6 +238,7 @@ fun LichVanNienNavHost(
             knowledgeViewModel = knowledgeViewModel,
             vanKhanViewModel = vanKhanViewModel,
             prayerEditViewModel = prayerEditViewModel,
+            vanTeViewModel = vanTeViewModel,
             modifier = modifier,
         )
 
@@ -283,6 +294,7 @@ private fun CultureOverlayHost(
     knowledgeViewModel: KnowledgeViewModel,
     vanKhanViewModel: VanKhanViewModel,
     prayerEditViewModel: PrayerEditViewModel,
+    vanTeViewModel: VanTeViewModel,
     modifier: Modifier,
 ) {
     when {
@@ -334,6 +346,12 @@ private fun CultureOverlayHost(
                 nav.cloningPrayerTemplateId = templateId
                 nav.isPrayerEditOpen = true
             },
+            modifier = modifier,
+        )
+
+        nav.isVanTeOpen -> VanTeScreen(
+            viewModel = vanTeViewModel,
+            onBack = { nav.isVanTeOpen = false },
             modifier = modifier,
         )
     }

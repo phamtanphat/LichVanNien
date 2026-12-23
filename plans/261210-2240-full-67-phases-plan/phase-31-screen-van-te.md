@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P3
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** M
 - **Blocked By:** Phase 29
 - **Blocks:** Phase 32
@@ -25,8 +25,8 @@
 - **Design Spec:** Author `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\pages\30-van-te.md`.
 - **Standalone HTML Preview (Approved v3):** Ready at `c:\Users\PC\Desktop\LichVanNien\design-system\lich-van-nien\preview\screen-30-van-te.html` (Calm Modern Heritage — `Inter` default sans-serif, 1 Hero focus, soft segmented controls, short natural Vietnamese copy without developer jargon) featuring: 3 classical *Văn Tế* tabs, cadence-formatted couplet cards with Sino-Vietnamese term glossary popovers, bottom TTS player bar (`▶ Đọc văn tế`, Pause/Stop, `0.8x` slow liturgical speed chip), and `A-/A+` typography control.
 - **Design Sign-Off Checklist:**
-  - [ ] Active spoken stanza highlights with subtle `gold` `10%` background tint + `2dp` left accent bar.
-  - [ ] TTS Play/Pause/Stop controls meet `>= 48×48dp`.
+  - [x] Active spoken stanza highlights with subtle `gold` `10%` background tint + `2dp` left accent bar.
+  - [x] TTS Play/Pause/Stop controls meet `>= 48×48dp`.
 
 ## Requirements
 ### Functional
@@ -72,9 +72,9 @@ flowchart LR
 
 ## Todo List
 - [x] Approved HTML mockup ready (`preview/screen-30-van-te.html`); refine `pages/30-van-te.md` only if edge cases arise during coding
-- [ ] Implement `VanTeRepository` and `PlatformSpeaker` (`androidMain` / `iosMain`)
-- [ ] Implement `VanTeViewModel` and `VanTeScreen`
-- [ ] Pass `VanTeRepositoryTest`, `VanTeViewModelTest`, `:androidApp:assembleDebug`, and Review Gate #6
+- [x] Implement `VanTeRepository` and `PlatformSpeaker` (`androidMain` / `iosMain`)
+- [x] Implement `VanTeViewModel` and `VanTeScreen`
+- [x] Pass `VanTeRepositoryTest`, `VanTeViewModelTest`, `:androidApp:assembleDebug`, and Review Gate #6
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `VanTeRepositoryTest` and `VanTeViewModelTest`.

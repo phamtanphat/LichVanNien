@@ -275,4 +275,20 @@ object LichIcons {
             }
         }
     }
+
+    val Play: ImageVector by lazy {
+        icon("Play") {
+            path(fill = stroke, pathFillType = PathFillType.NonZero) {
+                moveTo(7f, 5f); lineTo(19f, 12f); lineTo(7f, 19f); close()
+            }
+        }
+    }
+
+    val Stop: ImageVector by lazy {
+        icon("Stop") {
+            path(fill = stroke, pathFillType = PathFillType.NonZero) {
+                moveTo(6f, 6f); lineTo(18f, 6f); lineTo(18f, 18f); lineTo(6f, 18f); close()
+            }
+        }
+    }
 }
