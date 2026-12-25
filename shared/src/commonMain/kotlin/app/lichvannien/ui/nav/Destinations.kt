@@ -110,3 +110,6 @@ data object XemTuoiDestination
 
 @Serializable
 data object ChonNgayDestination
+
+@Serializable
+data object LamNhaDestination

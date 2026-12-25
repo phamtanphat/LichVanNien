@@ -29,6 +29,7 @@ enum class ToolAction {
     OPEN_LOI_PHAT_DAY,
     OPEN_XEM_TUOI,
     OPEN_CHON_NGAY,
+    OPEN_LAM_NHA,
     UPCOMING,
 }
 
@@ -258,7 +259,7 @@ object ToolRegistry {
             subtitleVi = "Đối chiếu Tam Tai, Kim Lâu, Hoang Ốc và gợi ý mượn tuổi",
             category = ToolCategory.FENG_SHUI,
             iconKey = ToolIconKey.COMPASS,
-            action = ToolAction.UPCOMING,
+            action = ToolAction.OPEN_LAM_NHA,
             keywords = "xem tuoi lam nha kim lau hoang oc tam tai muon tuoi",
         ),
         ToolEntry(
