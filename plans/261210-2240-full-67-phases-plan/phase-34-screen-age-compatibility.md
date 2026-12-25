@@ -12,7 +12,7 @@
 
 ## Overview
 - **Priority:** P2
-- **Status:** Pending
+- **Status:** Completed
 - **Complexity:** L
 - **Blocked By:** Phase 11, Phase 13, Phase 33
 - **Blocks:** Phase 35
@@ -70,11 +70,11 @@ flowchart LR
 4. **Verify:** Run `.\gradlew.bat :shared:testDebugUnitTest :androidApp:assembleDebug`.
 
 ## Todo List
-- [ ] Record locked Decision D3 in `openspec/specs/phong-thuy-chon-ngay/spec.md`
+- [x] Record locked Decision D3 in `openspec/specs/phong-thuy-chon-ngay/spec.md`
 - [x] Approved HTML mockup ready (`preview/screen-33-age-compatibility.html`); refine `pages/33-age-compatibility.md` only if edge cases arise during coding
-- [ ] Implement `SoTuoiEngine`, `NhomSoTuoiEngine`, and `AcquaintanceRepository`
-- [ ] Pass `SoTuoiEngineTest` (Tam Hợp, Tứ Hành Xung, Tết vs Lập Xuân Jan/Feb birth dates)
-- [ ] Implement `XemTuoiViewModel`, `XemNhomPane`, and `XemTuoiScreen` and pass `:androidApp:assembleDebug`
+- [x] Implement `SoTuoiEngine`, `NhomSoTuoiEngine`, and `AcquaintanceRepository`
+- [x] Pass `SoTuoiEngineTest` (Tam Hợp, Tứ Hành Xung, Tết vs Lập Xuân Jan/Feb birth dates)
+- [x] Implement `XemTuoiViewModel`, `XemNhomPane`, and `XemTuoiScreen` and pass `:androidApp:assembleDebug`
 
 ## Success Criteria
 - `:shared:testDebugUnitTest` passes `SoTuoiEngineTest` and `XemTuoiViewModelTest`.

@@ -59,9 +59,20 @@
 - **`FengShuiPlants`**: `Plant(slug, element, onDesk)` và `Suggestion(nourishing, kindred, avoid)` với ít nhất 16 loại (`kim-tien`, `trau-ba`, `ngu-gia-bi`, `van-nien-thanh`, `hong-mon`, `phu-quy`, `trang-nguyen`, `luoi-ho-vang`, `sen-da`, `xuong-rong`, `la-soc-dua-hau`, `ngoc-ngan`, `lan-y`, `phat-loc`, `thuy-tung`, `duoi-cong`).
 - **Lưu trữ**: Không có bảng SQLDelight riêng; dùng state bộ nhớ tạm và đọc dữ liệu người dùng từ `HoSoCuaToi`, `family_member`, `acquaintance`.
 
+## Locked Decisions
+
+### Decision D3 — Age Compatibility Scoring Rubric & Year Boundary (`SoTuoiEngine`, `NhomSoTuoiEngine`)
+- **100-Point Transparent 5-Factor Rubric (`SoTuoiHai`):**
+  1. **Ngũ hành Nạp Âm (`30` pts):** Tương Sinh (`30`), Bình Hòa / Cùng Hành (`20`), Tương Khắc (`6`).
+  2. **Cung Phi Bát Trạch (`25` pts):** Sinh Khí (`25`), Diên Niên (`22`), Thiên Y (`20`), Phục Vị (`16`), Họa Hại (`10`), Lục Sát (`8`), Ngũ Quỷ (`5`), Tuyệt Mệnh (`2`).
+  3. **Địa Chi (`25` pts):** Tam Hợp (`25`), Lục Hợp (`23`), Bình Hòa (`15`), Tương Hại / Tương Hình (`8`), Lục Xung / Tứ Hành Xung (`4`).
+  4. **Thiên Can (`10` pts):** Ngũ Hợp Hóa Khí (`10`), Tương Sinh (`8`), Bình Hòa (`6`), Tương Phá / Tương Xung (`2`).
+  5. **Cung Mệnh Thiên Mệnh (`10` pts):** Cùng nhóm Đông/Tây Tứ Mệnh (`10`), Khác nhóm có Cung Phi tương sinh (`6`), Khác nhóm tương khắc (`3`).
+- **Context Framing:** `Đôi lứa · Vợ chồng`, `Hợp tác làm ăn`, `Nhóm nhiều người (3–6)`. Scores below 50 are framed constructively (*Cần dung hòa · Gợi ý hóa giải*), never fatalistically.
+- **Year Boundary Mode (`YearBoundaryMode`):** User-visible toggle between `TET` (default Vietnamese folk convention: year changes on Mùng 1 Tết Nguyên Đán) and `LAP_XUAN` (solar-term convention: year changes at Tiết Lập Xuân ~Feb 4).
+- **Group Score (`NhomSoTuoiEngine`):** Evaluates all `N*(N-1)/2` pairs for `3..6` members, averages pairwise totals, and highlights the strongest pair and bottleneck pair.
+
 ## Open Questions
 
 - **Công thức chấm điểm `NgayHopTuoiUseCase`**: Trọng số cộng/trừ của từng loại `DieuKienNgay` (`sao_app`, `than_sat`, `truc`, `chi`, `can`), Hoàng Đạo và mức phạt `xung tuổi` để phân ngưỡng `Hợp` / `Bình thường` / `Nên tránh`.
-- **Bảng điểm `SoTuoiHai` & `SoTuoiNhom`**: Cách quy đổi điểm cho từng trục (Mệnh, Can, Chi, Cung phi) và công thức tính điểm tổng hợp cho nhóm >2 người trong `NhomSoTuoi.kt`.
-- **Mốc chuyển năm âm lịch trong `LamNha` và `BatTrach`**: Tuổi làm nhà và Cung phi Bát Trạch tính theo mùng 1 Tết âm lịch hay theo tiết Lập Xuân.
 - **Bộ lọc cảm biến `CompassRules`**: Thuật toán lọc nhiễu/rung của `CLHeading` (`HeadingSupport_ios.kt`) trước khi render lên `CompassDrawing.kt`.

@@ -90,6 +90,11 @@ INSERT OR REPLACE INTO acquaintance(
     id, name, birth_date, birth_time, gender, sort_order, updated_at, deleted
 ) VALUES (?, ?, ?, ?, ?, ?, ?, ?);
 
+softDeleteAcquaintance:
+UPDATE acquaintance
+SET deleted = 1, updated_at = :updatedAt
+WHERE id = :id;
+
 itemPeopleForOwner:
 SELECT *
 FROM item_people
