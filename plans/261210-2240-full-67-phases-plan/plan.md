@@ -63,7 +63,7 @@ Unified technical plan for **Lich Van Nien** (Kotlin Multiplatform + Compose Mul
 | 32 | [Screen 31 — Buddhist Teachings (Loi Phat Day)](./phase-32-screen-loi-phat-day.md) | Completed |
 | 33 | [Screen 32 — Settings: Personal Birth Profile](./phase-33-screen-personal-profile.md) | Completed |
 | 34 | [Screen 33 — Age Compatibility (Pair & Group)](./phase-34-screen-age-compatibility.md) | Completed |
-| 35 | [Screen 34 — Auspicious Date Picker by Task](./phase-35-screen-auspicious-date-picker.md) | Pending |
+| 35 | [Screen 34 — Auspicious Date Picker by Task](./phase-35-screen-auspicious-date-picker.md) | Completed |
 | 36 | [Screen 35 — House-Building Age Check](./phase-36-screen-house-building-age.md) | Pending |
 | 37 | [Screen 36 — Interactive Lo Ban Ruler](./phase-37-screen-lo-ban-ruler.md) | Pending |
 | 38 | [Screen 37 — Five-Element Feng Shui Plants](./phase-38-screen-feng-shui-plants.md) | Pending |
